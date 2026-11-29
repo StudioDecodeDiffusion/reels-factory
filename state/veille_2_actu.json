@@ -1,25 +1,35 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-29",
   "compte": "actu",
-  "sources": ["state/veille_brute.json (maj 2026-11-25 15:45 UTC, top_par_compte.actu)", "state/feedback_cm_actu.json (25/11)", "state/rapport_3_actu.json (stats 24/11 23 h 28)"],
+  "sources": {
+    "veille_brute": "state/veille_brute.json (maj 2026-11-29 14:25 UTC, 1589 articles ; GDELT en erreur 429, ESA et L'Usine Nouvelle en erreur)",
+    "sons": "Dash Social, « Trending Instagram Songs (November 2026) », mis à jour le 24/11/2026 ; Napoleoncat, « Instagram Reels Trends », article du 01/11/2026 (sources tierces, non vérifiées sur Instagram)",
+    "communaute": "state/feedback_cm_actu.json (agent 9, bilan du 2026-11-28)"
+  },
   "formats": [
-    "Accroche par un chiffre sourcé en première phrase (18/10 : 1 156 vues, 20 interactions ; 24/10 : 244 vues)",
-    "Titre sans « oui ou non » (23 vidéos à 2,17 interactions en moyenne contre 0,83 pour 6 titres « oui ou non » : petit échantillon)"
+    "Chiffre marquant en première phrase, source citée (reprise du schéma du 18/10 : 1 156 vues, pic du compte ; agent 9, 2026-11-28)"
   ],
   "accroches_types": [
-    "« Croissance, déficit : la France, cancre de la zone euro » : chiffre officiel en tête, sujet porté par 28 articles",
-    "« Maintien de l'ordre : pourquoi la France ne pratique pas la désescalade » : explication d'un mécanisme, 12 articles",
-    "Question de fin de légende liée à un chiffre de la vidéo (à tester sur 2 ou 3 vidéos)"
+    "« La France entre en récession technique : ce que ça change pour vous » (sujet chiffré, source citée)",
+    "Question ouverte en fin de légende sur 2 ou 3 vidéos (0 commentaire sur 29 vidéos, agent 9, 2026-11-28)"
   ],
   "sujets_qui_buzzent": [
-    "Croissance et déficit de la France (score 15,19, 28 articles, 12 sources, veille du 25/11)",
-    "Maintien de l'ordre et désescalade en manifestation (score 13,9, 12 articles, 25/11)"
+    {"sujet": "S&P : la France garde son A+, perspective dégradée", "signal": "score 48,65 ; 28 articles ; 12 sources (20 Minutes, Les Echos, Le Point, Franceinfo…)", "source": "state/veille_brute.json, 2026-11-29"},
+    {"sujet": "Entrée de la France en récession : que signifie-t-elle ?", "signal": "score 46,6 ; 32 articles ; 14 sources (Banque de France, BFM, Boursorama…)", "source": "state/veille_brute.json, 2026-11-29"},
+    {"sujet": "Violences contre le banquet du « Canon français » : quatre gardes à vue", "signal": "vitesse 0,61 (la plus forte de la liste) ; 36 articles", "source": "state/veille_brute.json, 2026-11-29", "prudence": "faits judiciaires en cours, à traiter sans qualificatif non sourcé"},
+    {"sujet": "Élections législatives en Espagne : le pari de Pedro Sanchez", "signal": "vitesse 0,44 ; 32 articles", "source": "state/veille_brute.json, 2026-11-29"}
   ],
-  "communaute": "7 abonnés depuis le 26/10, 0,19 % d'engagement sur les 10 dernières vidéos, 0 commentaire (feedback agent 9 du 25/11). Demande : sourcer chaque chiffre de l'accroche.",
+  "sons": [
+    {"nom": "Housewife", "artiste": "Tate McRae", "signal": "386 K Reels en novembre 2026", "source": "Dash Social, 24/11/2026", "type_video": "chorégraphie en duo (format non transposable tel quel) : on peut seulement en reprendre l'idée de rythme court"},
+    {"nom": "Time", "artiste": "Pink Floyd", "signal": "470 K Reels en novembre 2026", "source": "Dash Social, 24/11/2026", "type_video": "non précisé par la source ; hypothèse à tester : fond musical pour un chiffre à révéler"},
+    {"nom": "Angel Of My Dreams", "artiste": "JADE", "signal": "328 K Reels en novembre 2026", "source": "Dash Social, 24/11/2026", "type_video": "non précisé par la source"}
+  ],
+  "communaute": "Agent 9 (2026-11-28) : 7 abonnés stables depuis le 26/10 ; médiane 114 vues sur 29 vidéos ; 0 question, 0 demande, 0 critique, 0 commentaire. Rien de nouveau à traiter côté communauté.",
   "a_eviter": [
-    "Sujet « présidentielle 2027 » : déjà traité le 19/11 (historique_actu)",
-    "Sujet « priorité nationale » et « Acte IV de la colère sociale » : déjà traités (historique_actu)",
-    "Titres « oui ou non » : engagement plus faible sur l'échantillon disponible",
-    "Aucun son ni format TikTok/Instagram vérifié dans cette session : rien n'est recommandé sur ce point"
-  ]
+    "Sons en droits non vérifiés : ils ne sont pas intégrés par le code ; l'agent 6 les recommande, le propriétaire les ajoute dans l'app, sinon on transpose le style dans la musique composée",
+    "Titres sensationnalistes sur les faits judiciaires en cours (banquet « Canon français »)",
+    "Chiffres de la veille tiers (Reels par son) : indicatifs, à ne pas citer comme faits dans une vidéo"
+  ],
+  "alerte": "Aucune publication du compte depuis le 19/11 (agent 9) : à vérifier avant planification",
+  "notes_proprietaire": "Aucune note en attente pour l'agent 2 (state/messages/agent_2.json, trends/actu.md : seulement l'exemple)"
 }
