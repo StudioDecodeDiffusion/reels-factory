@@ -95,12 +95,10 @@
     {
       "n": 1,
       "type": "hook",
-      "titre": "Qui va payer, vraiment ?",
-      "mot_fort": "payer",
-      "prompt": "a French tax form with a large question mark, pixel art, single object",
-      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
-      "fond_photo_requete": "convention citoyenne finances publiques 2026 citoyens tirés au sort France",
-      "title": "Qui va payer, vraiment ?",
+      "titre": "LA NOTE COMPTE MOINS",
+      "title": "LA NOTE COMPTE MOINS",
+      "mot_fort": "moins",
+      "prompt": "a pixel art rating certificate, single object",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -112,11 +110,12 @@
     },
     {
       "n": 2,
-      "type": "pd_objet",
-      "titre": "La note de la France bouge",
-      "mot_fort": "bouge",
-      "prompt": "a pixel art rating certificate with a red downward arrow, single object",
-      "etiquette": "Perspective",
+      "type": "photo",
+      "titre": "S&P BAISSE LA PERSPECTIVE",
+      "mot_fort": "PERSPECTIVE",
+      "src": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
+      "fond_photo_requete": "note de la France S&P perspective négative 2026 dette publique",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -128,15 +127,11 @@
     },
     {
       "n": 3,
-      "type": "kinetic",
-      "titre": "Une agence de notation tranche",
-      "mot_fort": "tranche",
-      "prompt": "a pixel art scale of justice, single object",
-      "fond_photo": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
-      "fond_photo_requete": "agence de notation S&P Global bureau France dette 2026",
-      "lines": [
-        "Une agence de notation tranche"
-      ],
+      "type": "pd_objet",
+      "titre": "PERSPECTIVE NÉGATIVE",
+      "mot_fort": "négative",
+      "prompt": "a pixel art rating certificate with a red downward arrow, single object",
+      "etiquette": "Perspective",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -148,18 +143,12 @@
     },
     {
       "n": 4,
-      "type": "pd_flux",
-      "titre": "Qui paie la dette ?",
-      "mot_fort": "paie",
-      "de": {
-        "label": "Budget",
-        "prompt": "a pixel art stack of coins on a desk, single object"
-      },
-      "vers": {
-        "label": "Efforts",
-        "prompt": "a pixel art worker carrying a heavy box, single object"
-      },
-      "montant": "efforts",
+      "type": "photo",
+      "titre": "CE QUE JUGE LA NOTE",
+      "mot_fort": "JUGE",
+      "src": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
+      "fond_photo_requete": "agence de notation S&P Global bureau France dette 2026",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -171,15 +160,18 @@
     },
     {
       "n": 5,
-      "type": "kinetic",
-      "titre": "La récession inquiète",
-      "mot_fort": "inquiète",
-      "prompt": "a pixel art shrinking bar chart, single object",
-      "fond_photo": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
-      "fond_photo_requete": "récession France inquiétude économie novembre 2026 pouvoir d'achat",
-      "lines": [
-        "La récession inquiète"
-      ],
+      "type": "pd_versus",
+      "titre": "EMPRUNTER COÛTE PLUS",
+      "mot_fort": "COÛTE",
+      "gauche": {
+        "label": "Note",
+        "prompt": "a pixel art rating certificate, single object"
+      },
+      "droite": {
+        "label": "Emprunt",
+        "prompt": "a pixel art stack of coins with a high price tag, single object"
+      },
+      "verdict": "Emprunter coûte plus",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -191,11 +183,11 @@
     },
     {
       "n": 6,
-      "type": "pd_tampon",
-      "titre": "Ce qu'on sait, vraiment",
-      "mot_fort": "sait",
-      "tampon": "SOURCÉ",
-      "prompt": "a pixel art official newspaper page, single object",
+      "type": "pd_jauge",
+      "titre": "QUI PAIE LA DIFFÉRENCE",
+      "mot_fort": "PAIE",
+      "valeur": 50,
+      "legende": "Qui paie la différence",
       "dialogue": [
         {
           "qui": "mascotte",
@@ -207,15 +199,18 @@
     },
     {
       "n": 7,
-      "type": "kinetic",
-      "titre": "Des citoyens tirés au sort",
-      "mot_fort": "tirés au sort",
-      "prompt": "a pixel art ballot box, single object",
-      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
-      "fond_photo_requete": "note de la France S&P perspective négative 2026 dette publique",
-      "lines": [
-        "Des citoyens tirés au sort"
-      ],
+      "type": "pd_flux",
+      "titre": "DÉPENSES OU RECETTES",
+      "mot_fort": "RECETTES",
+      "de": {
+        "label": "Dépenses",
+        "prompt": "a pixel art pile of bills, single object"
+      },
+      "vers": {
+        "label": "Recettes",
+        "prompt": "a pixel art coin jar, single object"
+      },
+      "montant": "dette",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -227,18 +222,11 @@
     },
     {
       "n": 8,
-      "type": "pd_versus",
-      "titre": "Impôts ou services publics ?",
-      "mot_fort": "services",
-      "gauche": {
-        "label": "Impôts",
-        "prompt": "a pixel art tax form, single object"
-      },
-      "droite": {
-        "label": "Services publics",
-        "prompt": "a pixel art school and hospital building, single object"
-      },
-      "verdict": "Le choix reste politique",
+      "type": "pd_tampon",
+      "titre": "TRADUCTION : DES CHOIX",
+      "mot_fort": "CHOIX",
+      "tampon": "DES CHOIX",
+      "prompt": "a pixel art budget sheet, single object",
       "dialogue": [
         {
           "qui": "mascotte",
@@ -250,15 +238,12 @@
     },
     {
       "n": 9,
-      "type": "kinetic",
-      "titre": "Le budget 2027 se joue",
-      "mot_fort": "budget",
-      "prompt": "a pixel art parliament dome, single object",
-      "fond_photo": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
-      "fond_photo_requete": "dette publique France budget 2027 Assemblée nationale novembre 2026",
-      "lines": [
-        "Le budget 2027 se joue"
-      ],
+      "type": "photo",
+      "titre": "CONVENTION CITOYENNE",
+      "mot_fort": "CONVENTION",
+      "src": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
+      "fond_photo_requete": "convention citoyenne finances publiques 2026 citoyens tirés au sort France",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -270,11 +255,12 @@
     },
     {
       "n": 10,
-      "type": "pd_objet",
-      "titre": "Chercher un compromis",
-      "mot_fort": "compromis",
-      "prompt": "a pixel art handshake over a budget sheet, single object",
-      "etiquette": "Compromis",
+      "type": "photo",
+      "titre": "TIRÉS AU SORT",
+      "mot_fort": "SORT",
+      "src": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
+      "fond_photo_requete": "dette publique France budget 2027 Assemblée nationale novembre 2026",
       "dialogue": [
         {
           "qui": "mascotte",
@@ -286,15 +272,11 @@
     },
     {
       "n": 11,
-      "type": "kinetic",
-      "titre": "Austérité : le mot qui fâche",
-      "mot_fort": "austérité",
-      "prompt": "a pixel art protest sign, single object",
-      "fond_photo": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
-      "fond_photo_requete": "Bercy budget 2027 économies austérité manifestation Paris 2026",
-      "lines": [
-        "Austérité : le mot qui fâche"
-      ],
+      "type": "pd_objet",
+      "titre": "QUI SUPPORTE ?",
+      "mot_fort": "SUPPORTE",
+      "prompt": "a pixel art worker with a lunch box, single object",
+      "etiquette": "Salariés",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -306,11 +288,12 @@
     },
     {
       "n": 12,
-      "type": "pd_objet",
-      "titre": "Les premiers touchés ?",
-      "mot_fort": "premiers",
-      "prompt": "a pixel art worker with a lunch box, single object",
-      "etiquette": "Salariés",
+      "type": "photo",
+      "titre": "RÉCESSION : L'INQUIÉTUDE",
+      "mot_fort": "INQUIÉTUDE",
+      "src": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
+      "fond_photo_requete": "récession France inquiétude économie novembre 2026 pouvoir d'achat",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -322,15 +305,12 @@
     },
     {
       "n": 13,
-      "type": "kinetic",
-      "titre": "Et ceux qui ont le plus ?",
-      "mot_fort": "plus",
-      "prompt": "a pixel art wallet with a question mark, single object",
+      "type": "photo",
+      "titre": "CONCRÈTEMENT, POUR VOUS",
+      "mot_fort": "VOUS",
+      "src": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
       "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
-      "fond_photo_requete": "récession France pouvoir d'achat novembre 2026 manifestation",
-      "lines": [
-        "Et ceux qui ont le plus ?"
-      ],
+      "fond_photo_requete": "Bercy budget 2027 économies austérité 2026",
       "dialogue": [
         {
           "qui": "mascotte",
@@ -342,17 +322,12 @@
     },
     {
       "n": 14,
-      "type": "quiz",
-      "titre": "Vous le saviez ?",
-      "mot_fort": "saviez",
-      "question": "Qui doit payer la dette ?",
-      "prompt": "a French government building with a question mark, pixel art, single object",
-      "options": [
-        "Les salariés et les précaires",
-        "Les plus riches",
-        "Personne"
-      ],
-      "bonne": 0,
+      "type": "outro",
+      "titre": "À vous",
+      "mot_fort": "payer",
+      "text": "Qui doit payer la dette ?",
+      "cta": "Dites-le en commentaire",
+      "prompt": "a French government building, pixel art, single object",
       "dialogue": [
         {
           "qui": "narrateur",

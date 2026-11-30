@@ -1,0 +1,59 @@
+{
+  "id": "actu-20261130-0800",
+  "agent": "7.4 pre-critique",
+  "compte": "actu",
+  "decision": "retour",
+  "bloquants": [
+    {
+      "scene": "14 (quiz, DA ; outro dans le scénario)",
+      "defaut": "La question « Vous le saviez ? » présente comme un fait une réponse marquée correcte (bonne = 0 : « Les salariés et les précaires ») qui relève d'un angle éditorial, sans source dans 4_concept.json. Le titre « Vous le saviez ? » et le marquage « bonne » en font un fait affirmé.",
+      "correction": "Retirer le marquage de bonne réponse et le titre « Vous le saviez ? » ; soit reformuler en question d'opinion (« Qui doit payer la dette, selon vous ? », titre « Votre avis ? », sans bonne réponse), soit remplacer par une question dont la réponse est sourcée dans 4_concept.json."
+    }
+  ],
+  "non_bloquants": [
+    {
+      "scene": "Scénario et DA, ensemble",
+      "defaut": "Incohérence scénario/DA : les types de plans ne coïncident pas. Scénario : hook, photo, pd_objet, photo, pd_versus, pd_jauge, pd_flux, pd_tampon, photo, photo, pd_objet, photo, photo, outro. DA : hook, pd_objet, kinetic, pd_flux, kinetic, pd_tampon, kinetic, pd_versus, kinetic, pd_objet, kinetic, pd_objet, kinetic, quiz. Les titres d'écran diffèrent aussi (scène 1 : « LA NOTE COMPTE MOINS » vs « Qui va payer, vraiment ? »). La DA ne contient aucun dialogue, donc la spec risque d'associer des dialogues à de mauvais visuels.",
+      "correction": "Aligner les deux fichiers sur une seule liste de 14 plans (type, ordre, titre) avant tool spec. Le scénario fait foi pour le dialogue ; la DA fait foi pour le visuel. Décider de la scène 14 : outro (« Abonne-toi ») ou quiz corrigé."
+    },
+    {
+      "scene": "Scène 2 et scénario 1 (S&P)",
+      "defaut": "Le fait « S&P abaisse la perspective de la note de la France » est sourcé sur un lien L'Express dont le titre parle du Danemark et de Sanchez ; le statut dit lui-même que le lien exact est à confirmer. Le fait n'est pas faux à ce stade, mais la source n'est pas vérifiée.",
+      "correction": "Confirmer le lien de l'article S&P (ou une source qui annonce la décision) avant publication ; sinon retirer la mention « abaisse » et écrire « la note de la France est sous surveillance » si la source le permet."
+    },
+    {
+      "scene": "Scène 3 (« Une agence de notation tranche »)",
+      "defaut": "« Tranche » suggère une décision de notation, alors que le fait est un changement de perspective (signal, pas une baisse de note).",
+      "correction": "Remplacer par « Une agence de notation alerte » ou « Une agence de notation signale »."
+    },
+    {
+      "scene": "Scènes 1, 7, 13 ; 3, 9 ; 5, 11 (fond_photo)",
+      "defaut": "Seulement 3 photos distinctes pour 7 scènes photo (la même URL revient 3 fois, deux fois pour les autres). La consigne demande une image différente par scène si possible. Des fond_photo_requete ne correspondent parfois pas à l'image (scène 13 : requête « manifestation » sur une photo de convention).",
+      "correction": "Garder les URL du dossier, ajuster les requêtes au sujet de la scène ; le nombre minimum de 6 scènes avec photo est respecté (7)."
+    },
+    {
+      "scene": "Légende, première ligne",
+      "defaut": "La première ligne est l'accroche sans chiffre ; la règle demande accroche + chiffre.",
+      "correction": "Ajouter le chiffre le plus solide disponible, uniquement s'il est sourcé ; sinon garder l'accroche seule."
+    },
+    {
+      "scene": "Hashtags",
+      "defaut": "Cinq hashtags, dont #ConventionCitoyenne ; #France est trop large pour une entité.",
+      "correction": "Facultatif : remplacer #France par une entité précise (ex. #Bercy) ; le reste est conforme."
+    }
+  ],
+  "verifications": {
+    "duree": "14 plans x 4 s = 56 s (>= 55 s) : OK",
+    "nombre_scenes": "14 (dans 12-15) : OK",
+    "dialogue_mots": "environ 165-170 mots au total (compte approximatif) : OK",
+    "contenu_interdit": "aucune fausse citation, aucune accusation nominative, aucun appel à la violence, aucune mention d'IA : OK",
+    "chiffres": "aucun chiffre affiché ; le 158 citoyens est bien retiré (absent du scénario et de la DA) : OK",
+    "voix": "voix_override présent pour narrateur et mascotte dans 4_concept, 5_scenario et 6_da ; dialogues non vides ; vérification finale dans 7_spec.json (rendu de contrôle muet, pas de piste audio attendue) : OK",
+    "variete_vs_derniere_video": "accroche contre_intuitif (avant question_choc) ; fonctionnement explication_mecanisme (avant debat) ; musique trap8bit (avant orchestral) ; voix V2+V4 (avant V1+V3) ; palette papier_journal (avant nuit_citron) ; mise en page jt (avant plein_ecran) : OK, toutes différentes",
+    "accroche_miniature": "titre_miniature 7 mots (<= 8), mots_choc 3 mots, surtitre_miniature « France · 30 novembre 2026 » : OK",
+    "photos_reelles": "7 scènes avec fond_photo + fond_photo_requete (>= 6) : OK",
+    "pd_et_mecanisme": "scènes pd_* présentes, scène 4 flux animé, scène 6 tampon, scène 8 versus avec verdict : OK",
+    "faits_sources": "faits 1 et 3 sourcés sur La Croix ; fait 1 à confirmer (voir non bloquants) ; la récession est un titre de veille, à traiter comme contexte et non comme chiffre : OK avec réserve"
+  },
+  "resume": "Retour pour une seule correction bloquante (quiz de la scène 14 présenté comme un fait). L'incohérence scénario/DA et la source S&P sont à corriger dans le même passage, sans bloquer."
+}
