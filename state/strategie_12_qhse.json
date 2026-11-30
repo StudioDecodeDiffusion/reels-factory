@@ -1,44 +1,57 @@
 {
-  "date": "2026-11-23",
-  "type": "strategie_complete",
+  "date": "2026-11-30",
+  "type": "strategie_complete (lundi)",
   "compte": "qhse",
-  "sources": "state/stats_qhse.json (maj 22/11 20 h 41 UTC), state/abonnes_qhse.json, travail/rapport3_qhse.md, state/feedback_cm_qhse.json",
-  "statut": "non exploitable pour une strategie de revenus : conseils de demarrage ci-dessous",
-  "ou_on_en_est": "3 publications (2 le 27/10, 1 le 22/11, reprise), 256 vues cumulees, mediane 108. 4 interactions au total. Aucune publication entre le 27/10 et le 22/11. Abonnes a 0 sur les 29 releves : non fiable.",
+  "sources": "state/rapport_3_qhse.json, state/feedback_cm_qhse.json, travail/rapport8_qhse.json, travail/rapport3_qhse.md (chiffres de l'agent 9 et de l'agent 3, sans recherche web)",
+  "statut": "non exploitable pour une strategie de revenus : audience trop faible et abonnes non fiables",
+  "ou_on_en_est": "3 publications (2 le 27/10, 1 le 22/11), 256 vues cumulees, mediane 108, moyenne 85, 4 interactions au total. Aucune publication depuis le 22/11. Abonnes a 0 sur la periode 25/10-29/11 : non fiable. Aucun revenu constate.",
   "statistiques_generales": {
     "publications": 3,
     "vues_cumulees": 256,
     "vues_mediane": 108,
+    "vues_moyenne": 85,
     "vues_min_max": "17 a 131",
-    "interactions_total": 4,
-    "abonnes": "0 sur 29 releves : non fiable",
+    "derniere_publication_22_11": "108 vues, 95 de portee, 1 j'aime, 1 enregistrement, 0 commentaire, 0 partage",
+    "commentaires": 0,
+    "abonnes": "0 : non fiable",
     "revenus": "aucun revenu constate",
-    "seuils_programmes": "non verifies ; aucune recherche web faite"
+    "seuils_programmes": "non verifies : aucune recherche web faite dans cette session, aucun chiffre avance"
+  },
+  "sources_de_revenus": {
+    "statut": "aucune source activable a ce stade",
+    "pistes_a_verifier": [
+      "Programmes de monétisation Meta : conditions d'acces a verifier avant toute decision",
+      "Contenus de marque ou partenariats avec des acteurs du secteur : seulement apres une audience stable et une audience verifiee",
+      "Reprise sur d'autres plateformes : a evaluer apres 3 a 4 videos de test"
+    ]
   },
   "plan_action": [
-    "Proprietaire ou technique (avant le 30/11) : verifier et retablir la chaine de publication (job qhse-20261027-1200). Action hors agent 10.",
-    "Agents 4 a 6 (avant le 14/12) : rythme regulier, puis comparer sur 3 a 4 videos un sujet concret (usine Seveso, 131 vues) a un sujet de norme seule (ISO 9001, 17 vues).",
-    "Agent 9 (avant le 14/12) : relever les abonnes (0 sur 29 releves) avant toute interpretation."
+    "Lun. 30/11, proprietaire ou technique (hors agent 10) : verifier la chaine de publication (job qhse-20261027-1200) et le suivi d'abonnes.",
+    "Avant le 6/12, agents 4 a 6 : une video normative (EN 9100 ou Seveso) avec question finale ; objectif de test : au moins 131 vues (meilleure publication actuelle).",
+    "Avant le 14/12, agents 4 a 6 : rythme d'au moins 1 video par semaine (3 en 5 semaines actuellement), 3 a 4 videos pour comparer un sujet Seveso a un sujet de norme seule (ISO 9001 : 17 vues).",
+    "Avant le 7/12, agent 9 : relever les abonnes ; sans valeur fiable, ne plus les utiliser comme indicateur et suivre portee et enregistrements.",
+    "Avant le 14/12, agent 3 : bilan des videos de test face a la mediane de 108 vues."
   ],
   "risques": [
-    "3 publications seulement : aucune conclusion d'audience.",
+    "3 publications seulement : aucune conclusion d'audience solide, les chiffres sont indicatifs.",
+    "Compteur d'abonnes a 0 : erreur de suivi possible, a confirmer avant toute decision.",
     "Droits sur les normes (ISO, EN) : citer sans reproduire le texte, a verifier.",
     "Ne pas nommer une entreprise reelle sans source."
   ],
   "questions_agents": {
-    "agent_9": "Quel est l'etat du job qhse-20261027-1200 et de la chaine de publication depuis le 27/10 ?"
+    "agent_9": "Quel est l'etat du job qhse-20261027-1200 et de la chaine de publication depuis le 27/10 ?",
+    "agent_3": "Le compteur d'abonnes est-il alimente ? Peut-on recouper la valeur 0 avec les vues et les enregistrements ?"
   },
-  "date_maj_resume": "2026-11-25",
+  "date_maj_resume": "2026-11-30",
   "dernier_resume": {
-    "date": "2026-11-25",
-    "type": "resume_du_jour (pas lundi : pas de strategie complete)",
-    "ou_on_en_est": "3 publications (2 le 27/10, 1 le 22/11), 256 vues cumulees, mediane 108, 4 interactions. Aucune publication depuis le 22/11. Abonnes a 0 : non fiable. Aucun revenu constate.",
-    "ce_qui_a_bouge": "Rien de nouveau dans les chiffres depuis le 23/11 (stats du 24/11). Aucun commentaire ni critique d'audience.",
+    "date": "2026-11-30",
+    "type": "strategie_complete (lundi)",
+    "ou_on_en_est": "3 publications, 256 vues cumulees, mediane 108, 4 interactions. Aucune publication depuis le 22/11. Abonnes a 0 : non fiable.",
     "actions_du_jour": [
-      "Proprietaire ou technique, avant le 30/11 : verifier la chaine de publication (job qhse-20261027-1200). Hors agent 10.",
-      "Preparer la video du dimanche 29/11 08 h avec la reference exacte du texte (article, clause) dans le titre ou la premiere phrase.",
-      "Ne pas utiliser le compteur d'abonnes comme indicateur tant qu'il est a 0 ; suivre portee et enregistrements."
+      "Proprietaire ou technique, lun. 30/11 : verifier la chaine de publication (hors agent 10).",
+      "Preparer une video normative (EN 9100 ou Seveso) avec question finale, objectif 131 vues.",
+      "Agent 9 : relever les abonnes avant le 7/12."
     ],
-    "sources": "travail/rapport8_qhse.json, state/feedback_cm_qhse.json, state/rapport_3_qhse.json"
+    "sources": "state/rapport_3_qhse.json, state/feedback_cm_qhse.json, travail/rapport8_qhse.json"
   }
 }

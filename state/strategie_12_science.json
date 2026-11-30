@@ -1,27 +1,41 @@
 {
-  "date": "2026-11-25",
-  "type": "resume_du_jour",
+  "date": "2026-11-30",
+  "type": "strategie_complete",
   "compte": "science",
-  "sources": "travail/rapport8_science.json (agent 9, 25/11), state/feedback_cm_science.json (25/11), state/rapport_3_science.json (agent 3, 25/11, base state/stats_science.json maj 24/11 selon agent 3)",
-  "statut": "non exploitable pour une strategie de revenus : pas de revenu, pas de seuil programme verifie, pas de recherche web faite",
-  "ou_on_en_est": "6 reels (27/10 au 18/11), 588 vues cumulees, moyenne 98, mediane 109 (calcul sur les 6 valeurs de rapport_3). 1 enregistrement d'interaction sur 6 reels, 0 commentaire. Abonnes a 0 du 25/10 au 24/11 : collecte a verifier, non fiable.",
-  "ce_qui_a_bouge": "Aucun reel publie depuis le 18/11. Reel du 25/11 bloque en production (agent 4, sourcing non fait).",
-  "signaux": [
-    "Robot canard : 120 vues, 115 de portee, 1 enregistrement (27/10). Meilleur reel.",
-    "Moteur sans essence : 30 vues (4/11). Plus faible, un seul reel, pas de conclusion.",
-    "Ponts, avions, robot, beton : 101 a 120 vues (4 reels, moyenne 112 arrondie)."
+  "sources": "state/rapport_3_science.json (agent 3, 30/11), state/feedback_cm_science.json (agent 9, 30/11), travail/rapport8_science.json, travail/rapport3_science.md. Aucune recherche web faite dans cette session : aucun chiffre externe.",
+  "statut": "non exploitable pour chiffrer un revenu : pas de revenu, pas de seuil de programme verifie, abonnes non fiables",
+  "ou_on_en_est": "6 reels (27/10 au 18/11), 588 vues cumulees, moyenne 98, mediane 109. Meilleur : robot canard 120 vues. 1 enregistrement d'interaction sur 6 reels, 0 commentaire. Aucun reel publie depuis le 18/11 (12 jours au 30/11). Abonnes a 0 du 25/10 au 29/11 : collecte a verifier.",
+  "cadence_observee": "6 reels en 23 jours (27/10 au 18/11), soit environ 2 par semaine. Calcul sur les dates de publication de rapport_3.",
+  "statistiques_generales": {
+    "statut": "non sourcees a ce jour",
+    "detail": "Aucune fourchette de revenu, de CPM/RPM ou de prix de Reel sponsorise n'est retenue : aucune source verifiee dans cette session. A completer par une recherche sourcee avant tout chiffre."
+  },
+  "sources_de_revenu": [
+    {"source": "Programmes de monetisation Meta (bonus, abonnements, cadeaux)", "statut": "eligibilite non verifiee", "a_faire": "lire les conditions sur la page officielle Meta, avec date"},
+    {"source": "Contenus de marque / partenariats", "statut": "prematuré : pas d'audience mesuree", "a_faire": "attendre une audience stable"},
+    {"source": "Reprise sur TikTok / YouTube Shorts", "statut": "non etudie", "a_faire": "verifier les conditions de chaque plateforme"}
   ],
-  "actions_du_jour": [
-    "Agent 9 : verifier la collecte des abonnes et de la portee (compteur fige a 0).",
-    "Agent 4 : debloquer le reel du 25/11 avec faits sources et dates avant publication.",
-    "Agents 4 a 6 : tester sur 2 reels une question de fin ouverte, mesurer commentaires et enregistrements a 48 h."
+  "signaux": [
+    "Mecanique et ingenierie (ponts, avions, robots, beton) : 101 a 120 vues. Tendance sur 6 reels seulement.",
+    "Moteur sans essence : 30 vues, un seul reel, a retester avant de trancher."
+  ],
+  "plan_action": [
+    {"quand": "cette semaine", "qui": "proprietaire et agents 4 a 8", "action": "Reprendre la publication a environ 2 reels par semaine, sur le rythme observe. Debloquer ou remplacer le reel du 25/11 dont le statut n'est pas connu."},
+    {"quand": "cette semaine", "qui": "agents 4 a 6", "action": "Finir chaque reel par une question ouverte. Test sur 2 reels, comparaison des commentaires avec le lot precedent (0 sur 6)."},
+    {"quand": "sous 4 semaines", "qui": "agent 3", "action": "Garder la mecanique et l'ingenierie comme axe principal. Retester un sujet moteur avant de le retenir ou l'ecarter."},
+    {"quand": "cette semaine", "qui": "agent 9", "action": "Verifier la collecte des abonnes et de la portee depuis le 25/10. Sans donnee fiable, aucun objectif chiffre n'est fixe."},
+    {"quand": "sous 2 semaines", "qui": "agent 10 avec le proprietaire", "action": "Verifier les conditions des programmes sur les pages officielles, avec date, et dire si le compte est eligible. Presenter le resultat avant tout objectif de revenu."}
+  ],
+  "objectifs": "Aucun objectif chiffre de revenu ou d'abonnes a ce jour : la base de mesure n'est pas fiable.",
+  "risques": [
+    "Exactitude des faits : chaque affirmation scientifique a sourcer et dater.",
+    "Droits sur images et videos de ponts, robots et machines.",
+    "Regles Meta sur le contenu fait par IA et sur l'actualite : a verifier avant tout programme.",
+    "Aucun abonne mesure fiable : pas de base pour un programme de revenu."
   ],
   "questions_agents": {
-    "agent_9": "Les abonnes sont-ils bien collectes depuis le 25/10 ? La portee est-elle fiable ?"
+    "agent_9": "Les abonnes sont-ils collectes depuis le 25/10 ? Le compteur reste a 0 : quelle est la cause ?",
+    "agent_3": "Le reel du 25/11 est-il publie, retire ou toujours bloque ? Peux-tu confirmer le dernier chiffre de portee ?"
   },
-  "risques": [
-    "Exactitude des faits : chaque affirmation scientifique a sourcer.",
-    "Droits sur images et videos de ponts, robots et machines.",
-    "Aucun abonne mesure fiable : pas de base pour un programme de revenu."
-  ]
+  "fiabilite": "Faible : 6 reels, pas d'abonnes exploitables, aucune statistique externe sourcee."
 }
