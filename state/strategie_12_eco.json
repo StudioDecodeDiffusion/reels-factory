@@ -1,54 +1,59 @@
 {
-  "date": "2026-11-25",
-  "type": "resume_du_jour",
+  "date": "2026-11-30",
   "compte": "eco",
-  "sources": [
-    "travail/rapport8_eco.json (agent 9, données GitHub du 24/11 23 h 28)",
-    "state/rapport_3_eco.json (agent 3, 25/11)",
-    "state/feedback_cm_eco.json (25/11)",
-    "memoire précédente : strategie_12_eco.json du 23/11"
-  ],
-  "statut": "résumé du jour (non lundi). Pas de recherche web : seuils de programmes et revenus toujours non vérifiés.",
-  "ou_on_en_est": "6 vidéos (25/10 au 24/11), 738 vues cumulées, moyenne 123. 7 interactions (0,95 %) : 5 j'aimé, 2 enregistrements, 0 partage, 0 commentaire. Abonnés à 0 sur toute la période : non fiable. Aucun revenu constaté.",
-  "statistiques_generales": {
-    "videos": 6,
-    "vues_cumulees": 738,
-    "vues_moyenne": 123,
-    "vues_mediane_5_stables": 131,
-    "vues_min_max": "23 (24/11, moins de 24 h) ; 94 à 203 hors cette vidéo",
-    "interactions_total": 7,
-    "taux_interactions": "0,95 %",
-    "abonnes": "0 sur toute la période : non fiable",
-    "revenus": "aucun revenu constaté",
-    "seuils_programmes": "non vérifiés"
+  "type": "complete",
+  "ou_on_en_est": {
+    "videos": 7,
+    "periode": "25/10 au 27/11",
+    "vues_cumulees": 804,
+    "vues_moyenne": 115,
+    "vues_meilleure": {"sujet": "Dette publique", "vues": 203, "date": "27/10"},
+    "vues_pire": {"sujet": "Dépenses de l'État", "vues": 24, "date": "24/11"},
+    "interactions": {"total": 8, "taux_pct": 1.0, "jaime": 5, "enregistrements": 2, "partages": 0, "commentaires": 0},
+    "abonnes": "non fiable (affiché à 0 sur toute la période)",
+    "source": "state/rapport_3_eco.json et travail/rapport8_eco.json (données GitHub du 29/11 21 h 41 UTC)"
   },
-  "ce_qui_a_bouge": [
-    "Vidéos : 5 à 6 (ajout du 24/11, 23 vues) ; vues cumulées 715 à 738",
-    "Interactions : 8 à 7 (post du 27/10 « salaire brut/net » ramené de 3 à 2 : rapport 8 ; le fichier stats affiche encore 3, à corriger par l'agent 3)",
-    "Rythme : aucune publication enregistrée entre le 4/11 et le 23/11 (seule celle du 24/11 apparaît). Brouillons des 10, 13, 17 et 20/11 absents des stats",
-    "Commentaires : 0 (commentaires_eco.json vide) : le test « question ouverte en fin de vidéo » n'a pas encore été mesuré"
+  "sources_de_revenus": [
+    {"source": "Programmes de monétisation Instagram/Meta (bonus, abonnements, cadeaux)", "conditions": "Seuils d'accès non vérifiés dans cette session : à confirmer sur la page officielle avant toute décision", "eligibilite_fr": "à vérifier", "compatibilite_actu_ia": "à vérifier (règles Meta sur le contenu IA et l'actualité)"},
+    {"source": "Partenariats directs avec des marques", "conditions": "Audience et régularité requises, pas de seuil vérifié", "eligibilite_fr": "à vérifier", "compatibilite_actu_ia": "à vérifier (compte finances publiques : risque de conflit d'intérêt à examiner)"},
+    {"source": "Reprise des vidéos sur TikTok / YouTube Shorts", "conditions": "Programmes et seuils non vérifiés", "eligibilite_fr": "à vérifier", "compatibilite_actu_ia": "à vérifier"},
+    {"source": "Produits numériques ou affiliation", "conditions": "Pas de condition de plateforme ; dépend de l'audience", "eligibilite_fr": "oui en principe", "compatibilite_actu_ia": "à vérifier pour les liens et mentions commerciales"}
   ],
-  "actions_du_jour": [
-    "Propriétaire : vérifier dans l'app la planification des brouillons des 10, 13, 17 et 20/11 (publiés, bloqués ou supprimés ?) avant de produire de nouveaux brouillons",
-    "Agents 9 et 3 : confirmer le doublon éventuel du 27/10 (07:10 et 07:11 UTC) et corriger le total d'interactions du post « salaire brut/net » (3 affiché, 2 retenu)",
-    "Agents 4 à 6 : prochaine vidéo finances publiques avec un chiffre officiel et daté dans la première phrase, et une question ouverte en fin de vidéo (test de l'agent 3)"
-  ],
+  "statistiques_generales": {
+    "statut": "non incluses",
+    "raison": "Aucun chiffre de revenu, CPM ou RPM n'a pu être vérifié auprès d'une source primaire (la page officielle Meta n'a pas été consultée : accès refusé). Les résultats de recherche trouvés sont des blogs non vérifiés : retirés par précaution."
+  },
   "plan_action": [
-    "Agents 4 à 6 (avant le 14/12) : 3 vidéos finances publiques avec chiffre sourcé en accroche (référence : dette publique 203 vues, niches fiscales 172 vues)",
-    "Ne tirer aucune conclusion sur les sujets : 6 vidéos seulement ; recalcul après 10 publications"
+    {"date": "30/11", "action": "Vérifier la planification Instagram du compte eco et l'absence de doublon (créneau du 27/10 à 07 h 10 et 07 h 11 UTC)", "qui": "propriétaire"},
+    {"date": "02/12", "action": "Répondre dans chaque vidéo à une question ouverte en fin de vidéo (test sur les 2 prochaines publications)", "qui": "agents 4, 5, 8"},
+    {"date": "02/12", "action": "Garder le fil finances publiques : chiffre officiel dès la première phrase", "qui": "agents 4, 5, 6"},
+    {"date": "07/12", "action": "Relever le compteur d'abonnés et corriger la donnée à 0 dans les statistiques", "qui": "agent 3, propriétaire"},
+    {"date": "07/12", "action": "Lire la page officielle des programmes Meta et noter les seuils réels d'éligibilité en France", "qui": "agent 10 (recherche), propriétaire (validation)"},
+    {"date": "14/12", "action": "Bilan de la semaine : vues par vidéo, taux d'interaction, réponses au test de question", "qui": "agents 3 et 9"}
+  ],
+  "objectifs_chiffres": {
+    "statut": "objectifs proposés par l'agent 10, pas des constats",
+    "vues_moyenne_cible_4_semaines": 150,
+    "interactions_taux_cible_pct": 2.0,
+    "commentaires_cible_par_video": 1,
+    "publications_cible_par_semaine": 2
+  },
+  "ameliorations_videos": [
+    "Chiffre officiel dès la première phrase (formats finances publiques)",
+    "Question ouverte en fin de vidéo",
+    "Publication régulière : au moins 2 vidéos par semaine, sans trou de plus de 7 jours"
   ],
   "risques": [
-    "Sujets budgétaires et politiques : neutralité et sourçage de chaque chiffre",
-    "Droits sur les images et extraits utilisés",
-    "Données d'abonnés non fiables : aucune base pour une décision de revenu",
-    "Source complémentaire instrack.app non utilisable (suit le compte actu, pas @decode.eco, selon l'agent 3)"
+    {"risque": "Règles Meta sur le contenu fait par IA et sur l'actualité politique", "niveau": "élevé", "action": "Vérifier les règles en vigueur avant toute demande de monétisation"},
+    {"risque": "Droits d'auteur sur les images et extraits repris", "niveau": "moyen", "action": "Sources et images libres de droits, mentions visibles"},
+    {"risque": "Neutralité perçue sur les finances publiques (image de marque)", "niveau": "moyen", "action": "Chiffres officiels cités avec leur source"},
+    {"risque": "Échantillon de 7 vidéos seulement : conclusions fragiles", "niveau": "moyen", "action": "Attendre 4 semaines de données avant de changer la ligne éditoriale"}
   ],
-  "blocages": [
-    "Abonnés non fiables, donc aucun seuil de programme évaluable",
-    "Publications du 4/11 au 23/11 non tracées : cause à confirmer par le propriétaire ou l'agent 9"
+  "anomalies": [
+    "Compteur d'abonnés à 0 : donnée non fiable",
+    "Mise à jour de 16 h absente des données du 29/11",
+    "Date du 24/11 à confirmer au regard du trou de publication (03/11 au 24/11)",
+    "Page officielle Meta non consultée (accès refusé) : aucune statistique de revenus incluse"
   ],
-  "questions_agents": {
-    "agent_9": "Publication eco arrêtée ou brouillons absents des stats ? Doublon du 27/10 à confirmer.",
-    "agent_3": "Corriger le total d'interactions du 27/10 (3 à 2) dans state/stats_eco.json."
-  }
+  "notes_agents": {"agent_3": "Aucune question en attente", "agent_9": "Aucune question en attente"}
 }
