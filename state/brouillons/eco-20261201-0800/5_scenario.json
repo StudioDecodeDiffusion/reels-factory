@@ -1,0 +1,168 @@
+{
+ "plans": [
+  {
+   "type": "hook",
+   "duree_s": 3.5,
+   "texte_ecran": "Ton impôt retraite va bondir ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Ton impôt sur la retraite va-t-il bondir dès l'année prochaine ?",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "fait",
+   "duree_s": 3.5,
+   "texte_ecran": "Rabot fiscal sur les pensions",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Le projet de budget envisage de raboter un avantage fiscal majeur.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "fait",
+   "duree_s": 3.5,
+   "texte_ecran": "Abattement forfaitaire de 10 %",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Actuellement, les retraités bénéficient d'un abattement forfaitaire automatique de dix pour cent.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "chiffre",
+   "duree_s": 3.5,
+   "texte_ecran": "Plafond actuel : 4 321 €",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Ce montant déductible est aujourd'hui plafonné à quatre mille trois cent vingt et un euros.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "duree_s": 3.5,
+   "texte_ecran": "Nouveau plafond : 1 000 €",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "La mesure propose d'abaisser ce plafond maximal à seulement mille euros par foyer.",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "fait",
+   "duree_s": 3.5,
+   "texte_ecran": "Simulation de l'impact réel",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Faisons le calcul exact pour savoir à quel niveau vous serez concerné.",
+     "expression": "pense"
+    }
+   ]
+  },
+  {
+   "type": "chiffre",
+   "duree_s": 3.5,
+   "texte_ecran": "Seuil : 10 000 € bruts/an",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Le seuil de bascule se situe précisément à dix mille euros bruts par an.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "chiffre",
+   "duree_s": 3.5,
+   "texte_ecran": "Soit 833 € par mois",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Cela correspond à une pension de huit cent trente-trois euros bruts par mois.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "duree_s": 3.5,
+   "texte_ecran": "Sous 833 € : rien ne change",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "En dessous de ce montant, l'abattement complet de dix pour cent s'applique toujours.",
+     "expression": "content"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "duree_s": 3.5,
+   "texte_ecran": "Au-dessus : abattement bloqué",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Au-dessus de cette somme, votre abattement fiscal est immédiatement bloqué à mille euros.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "fait",
+   "duree_s": 3.5,
+   "texte_ecran": "Hausse de la base taxable",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Conséquence directe : la base taxable augmente automatiquement pour tous les retraités concernés.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "chute",
+   "duree_s": 3.5,
+   "texte_ecran": "Pensions moyennes directement ciblées",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Une pension moyenne verra donc son assiette d'imposition s'alourdir dès le premier euro supplémentaire.",
+     "expression": "pense"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "duree_s": 3.5,
+   "texte_ecran": "Faut-il raboter cet abattement ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Faut-il toucher à cet abattement fiscal des retraités pour assainir les finances publiques ?",
+     "expression": "neutre"
+    }
+   ]
+  }
+ ],
+ "legende": "Plafonnement de l'abattement fiscal à 1 000 € : qui va payer plus d'impôts ?\n\nLe projet de budget prévoit de réduire le plafond de l'abattement de 10 % sur les pensions, aujourd'hui fixé à 4 321 €. Dès 833 € par mois, la base imposable des retraités commencera à augmenter mécaniquement.\n\nFaut-il raboter cet abattement fiscal pour réduire le déficit de l'État ? 👇\nEnvoie cette simulation à un proche retraité pour qu'il vérifie son seuil 📤\nSources : Service-Public.fr, Le Figaro Économie",
+ "hashtags": [
+  "#impots",
+  "#retraite",
+  "#budget2025",
+  "#financespubliques",
+  "#decodeleco"
+ ]
+}
