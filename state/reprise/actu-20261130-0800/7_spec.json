@@ -1,0 +1,366 @@
+{
+  "id": "actu-20261130-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#EFE6D2",
+    "texte": "#141414",
+    "accent": "#C8102E",
+    "accent2": "#6B5B45",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": "#141414",
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_journal",
+    "palette": [
+      "#EFE6D2",
+      "#D8CBB0",
+      "#141414",
+      "#C8102E",
+      "#6B5B45"
+    ],
+    "mise_en_page": "jt",
+    "titre": "LA DETTE : QUI VA PAYER ?",
+    "tenues": {
+      "narrateur": "classique",
+      "mascotte": "economie"
+    }
+  },
+  "variete": {
+    "accroche": "contre_intuitif",
+    "trend": "Dette : la France sous surveillance de S&P",
+    "fonctionnement": "explication_mecanisme",
+    "mise_en_page": "jt",
+    "musique": "trap8bit",
+    "voix": "V2+V4",
+    "palette": "papier_journal"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?ref=jessica&exag=0.7&cfg=0.35",
+    "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "trap8bit",
+    "volume": 0.4
+  },
+  "titre_miniature": "La dette : qui va payer, vraiment ?",
+  "mots_choc": "qui va payer",
+  "surtitre_miniature": "France · 30 novembre 2026",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Qui va payer, vraiment ?",
+      "mot_fort": "payer",
+      "prompt": "a French tax form with a large question mark, pixel art, single object",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
+      "fond_photo_requete": "convention citoyenne finances publiques 2026 citoyens tirés au sort France",
+      "title": "Qui va payer, vraiment ?",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La note compte moins que qui paie. La dette est au cœur du débat.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "titre": "La note de la France bouge",
+      "mot_fort": "bouge",
+      "prompt": "a pixel art rating certificate with a red downward arrow, single object",
+      "etiquette": "Perspective",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "L'agence S&P abaisse la perspective de la note de la France.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 3,
+      "type": "kinetic",
+      "titre": "Une agence de notation tranche",
+      "mot_fort": "tranche",
+      "prompt": "a pixel art scale of justice, single object",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
+      "fond_photo_requete": "agence de notation S&P Global bureau France dette 2026",
+      "lines": [
+        "Une agence de notation tranche"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Une perspective négative signale qu'une note pourrait baisser un jour.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "titre": "Qui paie la dette ?",
+      "mot_fort": "paie",
+      "de": {
+        "label": "Budget",
+        "prompt": "a pixel art stack of coins on a desk, single object"
+      },
+      "vers": {
+        "label": "Efforts",
+        "prompt": "a pixel art worker carrying a heavy box, single object"
+      },
+      "montant": "efforts",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La note juge la capacité de l'État à rembourser ses dettes.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 5,
+      "type": "kinetic",
+      "titre": "La récession inquiète",
+      "mot_fort": "inquiète",
+      "prompt": "a pixel art shrinking bar chart, single object",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
+      "fond_photo_requete": "récession France inquiétude économie novembre 2026 pouvoir d'achat",
+      "lines": [
+        "La récession inquiète"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Emprunter peut coûter plus cher si la note baisse, pour l'État.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 6,
+      "type": "pd_tampon",
+      "titre": "Ce qu'on sait, vraiment",
+      "mot_fort": "sait",
+      "tampon": "SOURCÉ",
+      "prompt": "a pixel art official newspaper page, single object",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Plus cher ? Mais au final, ça tombe sur qui, concrètement ?",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 7,
+      "type": "kinetic",
+      "titre": "Des citoyens tirés au sort",
+      "mot_fort": "tirés au sort",
+      "prompt": "a pixel art ballot box, single object",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
+      "fond_photo_requete": "note de la France S&P perspective négative 2026 dette publique",
+      "lines": [
+        "Des citoyens tirés au sort"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Réduire la dette, c'est moins de dépenses ou plus de recettes.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 8,
+      "type": "pd_versus",
+      "titre": "Impôts ou services publics ?",
+      "mot_fort": "services",
+      "gauche": {
+        "label": "Impôts",
+        "prompt": "a pixel art tax form, single object"
+      },
+      "droite": {
+        "label": "Services publics",
+        "prompt": "a pixel art school and hospital building, single object"
+      },
+      "verdict": "Le choix reste politique",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Traduction : des dépenses en moins, ou des impôts en plus.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 9,
+      "type": "kinetic",
+      "titre": "Le budget 2027 se joue",
+      "mot_fort": "budget",
+      "prompt": "a pixel art parliament dome, single object",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
+      "fond_photo_requete": "dette publique France budget 2027 Assemblée nationale novembre 2026",
+      "lines": [
+        "Le budget 2027 se joue"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Une convention citoyenne réunit des Français tirés au sort. Ils doivent imaginer un compromis budgétaire.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "n": 10,
+      "type": "pd_objet",
+      "titre": "Chercher un compromis",
+      "mot_fort": "compromis",
+      "prompt": "a pixel art handshake over a budget sheet, single object",
+      "etiquette": "Compromis",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Tirés au sort, pas élus, et ils parlent budget. Leur mission : un compromis.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 11,
+      "type": "kinetic",
+      "titre": "Austérité : le mot qui fâche",
+      "mot_fort": "austérité",
+      "prompt": "a pixel art protest sign, single object",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
+      "fond_photo_requete": "Bercy budget 2027 économies austérité manifestation Paris 2026",
+      "lines": [
+        "Austérité : le mot qui fâche"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Reste une question : qui supporte ces choix ? Pour un salarié, tout change.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "titre": "Les premiers touchés ?",
+      "mot_fort": "premiers",
+      "prompt": "a pixel art worker with a lunch box, single object",
+      "etiquette": "Salariés",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pendant ce temps, la récession inquiète. C'est le sujet central.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 13,
+      "type": "kinetic",
+      "titre": "Et ceux qui ont le plus ?",
+      "mot_fort": "plus",
+      "prompt": "a pixel art wallet with a question mark, single object",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
+      "fond_photo_requete": "récession France pouvoir d'achat novembre 2026 manifestation",
+      "lines": [
+        "Et ceux qui ont le plus ?"
+      ],
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Pour les salariés et les précaires, la question est très concrète.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 14,
+      "type": "quiz",
+      "titre": "Vous le saviez ?",
+      "mot_fort": "saviez",
+      "question": "Qui doit payer la dette ?",
+      "prompt": "a French government building with a question mark, pixel art, single object",
+      "options": [
+        "Les salariés et les précaires",
+        "Les plus riches",
+        "Personne"
+      ],
+      "bonne": 0,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Et vous, qui doit payer ? Abonne-toi pour l'actu décodée chaque soir.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    }
+  ]
+}

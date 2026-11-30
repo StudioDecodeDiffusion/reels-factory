@@ -1,0 +1,208 @@
+{
+ "compte": "actu",
+ "accroche": "contre_intuitif",
+ "fonctionnement": "explication_mecanisme",
+ "voix": "V2+V4",
+ "voix_override": {
+  "narrateur": "chatterbox:fr?ref=jessica&exag=0.7&cfg=0.35",
+  "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+  "mascotte_effet": "aucun"
+ },
+ "variete": {
+  "accroche": "contre_intuitif",
+  "trend": "Dette : la France sous surveillance de S&P",
+  "fonctionnement": "explication_mecanisme",
+  "mise_en_page": "jt",
+  "musique": "trap8bit",
+  "voix": "V2+V4",
+  "palette": "papier_journal"
+ },
+ "plans": [
+  {
+   "type": "hook",
+   "duree_s": 4.0,
+   "texte_ecran": "LA NOTE COMPTE MOINS",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "La note compte moins que qui paie. La dette est au cœur du débat.",
+     "expression": "neutre"
+    }
+   ],
+   "title": "LA NOTE COMPTE MOINS"
+  },
+  {
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "S&P BAISSE LA PERSPECTIVE",
+   "fond_photo": "https://www.lexpress.fr/resizer/v2/FWPAAEMW7BGEHG5KKQPKLPKBGI.JPG?auth=a8b820dc35b4399d7e5bff99fcc2874d32129aff7c3b61329c202283a9352897&width=1200&height=630&quality=85&focal=2865%2C1658",
+   "fond_photo_requete": "note de la France S&P perspective négative 2026 dette publique",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "L'agence S&P abaisse la perspective de la note de la France.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "PERSPECTIVE NÉGATIVE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Une perspective négative signale qu'une note pourrait baisser un jour.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "CE QUE JUGE LA NOTE",
+   "fond_photo_requete": "agence de notation S&P Global bureau France dette 2026",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "La note juge la capacité de l'État à rembourser ses dettes.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_versus",
+   "duree_s": 4.0,
+   "texte_ecran": "EMPRUNTER COÛTE PLUS",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Emprunter peut coûter plus cher si la note baisse, pour l'État.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_jauge",
+   "duree_s": 4.0,
+   "texte_ecran": "QUI PAIE LA DIFFÉRENCE",
+   "dialogue": [
+    {
+     "qui": "mascotte",
+     "texte": "Plus cher ? Mais au final, ça tombe sur qui, concrètement ?",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "DÉPENSES OU RECETTES",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Réduire la dette, c'est moins de dépenses ou plus de recettes.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_tampon",
+   "duree_s": 4.0,
+   "texte_ecran": "TRADUCTION : DES CHOIX",
+   "dialogue": [
+    {
+     "qui": "mascotte",
+     "texte": "Traduction : des dépenses en moins, ou des impôts en plus.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "CONVENTION CITOYENNE",
+   "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/11/29/2601758-claire-thoury-a-accueilli-du-27-au-29-novembre-a-p.jpeg",
+   "fond_photo_requete": "convention citoyenne finances publiques 2026 citoyens tirés au sort France",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Une convention citoyenne réunit des Français tirés au sort. Ils doivent imaginer un compromis budgétaire.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "TIRÉS AU SORT",
+   "fond_photo_requete": "dette publique France budget 2027 Assemblée nationale novembre 2026",
+   "dialogue": [
+    {
+     "qui": "mascotte",
+     "texte": "Tirés au sort, pas élus, et ils parlent budget. Leur mission : un compromis.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "QUI SUPPORTE ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Reste une question : qui supporte ces choix ? Pour un salarié, tout change.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "RÉCESSION : L'INQUIÉTUDE",
+   "fond_photo": "https://www.lexpress.fr/resizer/v2/AVJC7M5KVVDBXCYDIOLZNORUZ4.JPG?auth=8af5327a33041b2a36c7e27f47c8a558d23cabb2d6072aa76d154cf632d42fdd&width=1200&height=630&quality=85&focal=5133%2C1332",
+   "fond_photo_requete": "récession France inquiétude économie novembre 2026 pouvoir d'achat",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Pendant ce temps, la récession inquiète. C'est le sujet central.",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "CONCRÈTEMENT, POUR VOUS",
+   "fond_photo_requete": "Bercy budget 2027 économies austérité 2026",
+   "dialogue": [
+    {
+     "qui": "mascotte",
+     "texte": "Pour les salariés et les précaires, la question est très concrète.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "duree_s": 4.0,
+   "texte_ecran": "ABONNE-TOI",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Et vous, qui doit payer ? Abonne-toi pour l'actu décodée chaque soir.",
+     "expression": "sourire"
+    }
+   ]
+  }
+ ],
+ "legende": "La note compte moins que qui paie.\n\nL'agence S&P abaisse la perspective de la note de la France, pendant que la récession inquiète. Une convention citoyenne réunit des Français tirés au sort pour imaginer un compromis budgétaire.\n\nEt vous, qui doit payer ? 👇\n\nEnvoie-la à quelqu'un qui se pose la question ! 📤\n\nSources : La Croix, L'Express",
+ "hashtags": [
+  "#économie",
+  "#dettepublique",
+  "#France",
+  "#ConventionCitoyenne",
+  "#decodeactu"
+ ]
+}
