@@ -1,59 +1,74 @@
 {
   "id": "actu-20261130-0800",
-  "agent": "7.4 pre-critique",
   "compte": "actu",
+  "agent": "7.4",
+  "role": "precritique",
+  "essai": 3,
   "decision": "retour",
-  "bloquants": [
-    {
-      "scene": "14 (quiz, DA ; outro dans le scénario)",
-      "defaut": "La question « Vous le saviez ? » présente comme un fait une réponse marquée correcte (bonne = 0 : « Les salariés et les précaires ») qui relève d'un angle éditorial, sans source dans 4_concept.json. Le titre « Vous le saviez ? » et le marquage « bonne » en font un fait affirmé.",
-      "correction": "Retirer le marquage de bonne réponse et le titre « Vous le saviez ? » ; soit reformuler en question d'opinion (« Qui doit payer la dette, selon vous ? », titre « Votre avis ? », sans bonne réponse), soit remplacer par une question dont la réponse est sourcée dans 4_concept.json."
-    }
-  ],
-  "non_bloquants": [
-    {
-      "scene": "Scénario et DA, ensemble",
-      "defaut": "Incohérence scénario/DA : les types de plans ne coïncident pas. Scénario : hook, photo, pd_objet, photo, pd_versus, pd_jauge, pd_flux, pd_tampon, photo, photo, pd_objet, photo, photo, outro. DA : hook, pd_objet, kinetic, pd_flux, kinetic, pd_tampon, kinetic, pd_versus, kinetic, pd_objet, kinetic, pd_objet, kinetic, quiz. Les titres d'écran diffèrent aussi (scène 1 : « LA NOTE COMPTE MOINS » vs « Qui va payer, vraiment ? »). La DA ne contient aucun dialogue, donc la spec risque d'associer des dialogues à de mauvais visuels.",
-      "correction": "Aligner les deux fichiers sur une seule liste de 14 plans (type, ordre, titre) avant tool spec. Le scénario fait foi pour le dialogue ; la DA fait foi pour le visuel. Décider de la scène 14 : outro (« Abonne-toi ») ou quiz corrigé."
-    },
-    {
-      "scene": "Scène 2 et scénario 1 (S&P)",
-      "defaut": "Le fait « S&P abaisse la perspective de la note de la France » est sourcé sur un lien L'Express dont le titre parle du Danemark et de Sanchez ; le statut dit lui-même que le lien exact est à confirmer. Le fait n'est pas faux à ce stade, mais la source n'est pas vérifiée.",
-      "correction": "Confirmer le lien de l'article S&P (ou une source qui annonce la décision) avant publication ; sinon retirer la mention « abaisse » et écrire « la note de la France est sous surveillance » si la source le permet."
-    },
-    {
-      "scene": "Scène 3 (« Une agence de notation tranche »)",
-      "defaut": "« Tranche » suggère une décision de notation, alors que le fait est un changement de perspective (signal, pas une baisse de note).",
-      "correction": "Remplacer par « Une agence de notation alerte » ou « Une agence de notation signale »."
-    },
-    {
-      "scene": "Scènes 1, 7, 13 ; 3, 9 ; 5, 11 (fond_photo)",
-      "defaut": "Seulement 3 photos distinctes pour 7 scènes photo (la même URL revient 3 fois, deux fois pour les autres). La consigne demande une image différente par scène si possible. Des fond_photo_requete ne correspondent parfois pas à l'image (scène 13 : requête « manifestation » sur une photo de convention).",
-      "correction": "Garder les URL du dossier, ajuster les requêtes au sujet de la scène ; le nombre minimum de 6 scènes avec photo est respecté (7)."
-    },
-    {
-      "scene": "Légende, première ligne",
-      "defaut": "La première ligne est l'accroche sans chiffre ; la règle demande accroche + chiffre.",
-      "correction": "Ajouter le chiffre le plus solide disponible, uniquement s'il est sourcé ; sinon garder l'accroche seule."
-    },
-    {
-      "scene": "Hashtags",
-      "defaut": "Cinq hashtags, dont #ConventionCitoyenne ; #France est trop large pour une entité.",
-      "correction": "Facultatif : remplacer #France par une entité précise (ex. #Bercy) ; le reste est conforme."
-    }
-  ],
-  "verifications": {
-    "duree": "14 plans x 4 s = 56 s (>= 55 s) : OK",
-    "nombre_scenes": "14 (dans 12-15) : OK",
-    "dialogue_mots": "environ 165-170 mots au total (compte approximatif) : OK",
-    "contenu_interdit": "aucune fausse citation, aucune accusation nominative, aucun appel à la violence, aucune mention d'IA : OK",
-    "chiffres": "aucun chiffre affiché ; le 158 citoyens est bien retiré (absent du scénario et de la DA) : OK",
-    "voix": "voix_override présent pour narrateur et mascotte dans 4_concept, 5_scenario et 6_da ; dialogues non vides ; vérification finale dans 7_spec.json (rendu de contrôle muet, pas de piste audio attendue) : OK",
-    "variete_vs_derniere_video": "accroche contre_intuitif (avant question_choc) ; fonctionnement explication_mecanisme (avant debat) ; musique trap8bit (avant orchestral) ; voix V2+V4 (avant V1+V3) ; palette papier_journal (avant nuit_citron) ; mise en page jt (avant plein_ecran) : OK, toutes différentes",
-    "accroche_miniature": "titre_miniature 7 mots (<= 8), mots_choc 3 mots, surtitre_miniature « France · 30 novembre 2026 » : OK",
-    "photos_reelles": "7 scènes avec fond_photo + fond_photo_requete (>= 6) : OK",
-    "pd_et_mecanisme": "scènes pd_* présentes, scène 4 flux animé, scène 6 tampon, scène 8 versus avec verdict : OK",
-    "faits_sources": "faits 1 et 3 sourcés sur La Croix ; fait 1 à confirmer (voir non bloquants) ; la récession est un titre de veille, à traiter comme contexte et non comme chiffre : OK avec réserve"
+  "verifie": {
+    "coherence_scenario_da": "OK : 14 plans, mêmes types, mêmes titres et même ordre dans 5_scenario.json et 6_da.json ; outro identique (« À vous », « Qui doit payer la dette ? »).",
+    "duree": "OK : 14 scènes x 4 s = 56 s (>= 55 s).",
+    "dialogue_mots": "OK : environ 163 mots de dialogue (cible 160-170).",
+    "contenu_interdit": "OK : aucune citation, aucune accusation nominative, aucun appel à la violence, aucune mention d'IA, aucune personne réelle dessinée.",
+    "variete_vs_derniere_video": "OK : accroche (question_choc -> contre_intuitif), trend, fonctionnement (debat -> explication_mecanisme), mise_en_page (plein_ecran -> jt), musique (orchestral -> trap8bit), voix (V1+V3 -> V2+V4), palette (nuit_citron -> papier_journal) : tout diffère.",
+    "voix": "OK : voix_override.narrateur et mascotte présents dans 5 et 6 ; dialogues non vides.",
+    "photos": "OK : 6 scènes avec fond_photo dans 6_da.json (2, 4, 9, 10, 12, 13), toutes avec fond_photo_requete ; URL toutes issues du dossier.",
+    "chiffre_158": "OK : le 158 citoyens est absent de 5 et 6 (retiré comme prévu)."
   },
-  "resume": "Retour pour une seule correction bloquante (quiz de la scène 14 présenté comme un fait). L'incohérence scénario/DA et la source S&P sont à corriger dans le même passage, sans bloquer."
+  "defauts_bloquants": [
+    {
+      "scene": 6,
+      "type": "pd_jauge",
+      "defaut": "6_da.json donne valeur: 0 à la jauge, sans aucun chiffre sourcé dans 4_concept.json. Une jauge à 0 se lit comme une mesure (vide = zéro) : chiffre affiché non sourcé.",
+      "correction": "Retirer la valeur numérique (pas de « valeur » ni de libellé chiffré) ou rendre la jauge qualitative (pas de graduation chiffrée). Si un chiffre est voulu, il doit être ajouté à 4_concept.json avec sa source et confirmé par l'agent 3 avant. Reprendre ensuite 6_da.json et 7_spec.json pour cette scène uniquement."
+    }
+  ],
+  "defauts_non_bloquants": [
+    {
+      "scene": 2,
+      "defaut": "Fait « S&P abaisse la perspective » : la source indiquée (L'Express, article sur le Danemark et Sánchez) ne prouve pas la décision de S&P ; le lien exact est à confirmer (statut déjà signalé dans 4_concept.json).",
+      "correction": "Remplacer la source par l'article S&P confirmé, ou attribuer explicitement (« selon la veille »). Fait non sourcé : signalé, ne bloque pas."
+    },
+    {
+      "scene": 5,
+      "defaut": "Verdict « Emprunter coûte plus » affirmé sans condition, alors que la voix dit « peut coûter plus cher si la note baisse ».",
+      "correction": "Aligner le verdict sur la voix : « Peut coûter plus » (5_scenario.json et 6_da.json)."
+    },
+    {
+      "scene": 12,
+      "defaut": "« La récession inquiète » est repris du seul titre de la veille, sans chiffre ni source d'article ; formulé comme fait établi.",
+      "correction": "Attribuer (« l'inquiétude monte »/« selon la presse ») ou garder en l'état si l'agent 1 confirme."
+    },
+    {
+      "scene": "2, 4, 9, 10, 12, 13",
+      "defaut": "Images répétées : 3 URL uniques pour 6 scènes (la-croix 9 et 13 ; lexpress FWPA 2 et 10 ; lexpress AVJC 4 et 12). La scène 10 « Tirés au sort » montre une image issue de l'article sur l'Espagne/Sánchez, dont le contenu n'est pas vérifiable pour ce sujet.",
+      "correction": "Si possible, varier la scène par la requête seule (fond_photo_requete) pour une des deux scènes répétées ; sinon accepter. Vérifier visuellement que l'image de la scène 10 correspond au sujet, sinon passer à la requête seule."
+    },
+    {
+      "scene": 13,
+      "defaut": "Incohérence scénario/DA : 5_scenario.json n'a que fond_photo_requete ; 6_da.json ajoute une URL de fond. Scénario : fond_photo sur 4 scènes seulement (2, 9, 10, 12) ; la DA en a 6.",
+      "correction": "Garder la DA (6 scènes avec photo, exigence respectée). Aligner 5_scenario.json sur la DA lors de la prochaine édition."
+    },
+    {
+      "scene": "consignes_animation et message_au_proprietaire (6_da.json)",
+      "defaut": "Les consignes disent « scènes 1, 3, 5, 7, 9, 11, 13 : photo réelle » et « 7 scènes avec photos », alors que les scènes réellement en photo sont 2, 4, 9, 10, 12, 13 (6 scènes). Les scènes 1, 3, 5, 7, 11 sont des pd_*/hook/outro.",
+      "correction": "Corriger le texte des consignes et du message au propriétaire pour correspondre aux scènes réelles (les champs de scène font foi)."
+    },
+    {
+      "scene": "titres",
+      "defaut": "Quelques titres sous la norme 3-5 mots : « PERSPECTIVE NÉGATIVE » (2), « CONVENTION CITOYENNE » (2), « QUI SUPPORTE ? » (2), « RÉCESSION : L'INQUIÉTUDE » (2-3), « À vous » (2).",
+      "correction": "Facultatif : allonger à 3 mots ou plus si l'espace le permet. Style, ne bloque pas."
+    },
+    {
+      "scene": "legende",
+      "defaut": "La première ligne de légende n'a pas de chiffre (règle : accroche + chiffre). Sans chiffre sourcé disponible, le défaut est accepté.",
+      "correction": "Garder l'accroche seule ; ne pas ajouter de chiffre non sourcé."
+    }
+  ],
+  "corrections_prioritaires": [
+    "Scène 6 : retirer valeur: 0 de la jauge (bloquant).",
+    "Scène 5 : verdict « Peut coûter plus » (aligné sur la voix).",
+    "Scène 2 : confirmer la source S&P ou attribuer le fait."
+  ],
+  "a_reprendre_par": "agent 6 (DA) pour la scène 6 bloquante, et agent 5 pour le verdict de la scène 5 ; puis relancer le pré-critique (essai 3 dépassé : signaler au Manager)."
 }
