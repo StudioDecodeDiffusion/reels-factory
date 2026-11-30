@@ -1,29 +1,24 @@
 {
-  "date": "2026-11-28",
-  "compte": "qhse",
-  "source": "state/stats_qhse.json (maj 27/11/2026 22 h 39), state/abonnes_qhse.json, state/feedback_cm_qhse.json, travail/rapport8_qhse.json",
-  "en_une_phrase": "3 publications dans les statistiques, aucune depuis le 22/11 ; échantillon trop petit pour conclure, et compteur d'abonnés à 0 non fiable.",
+  "date": "2026-11-30",
   "classement": [
-    "27/10 : usine Seveso seuil haut, 131 vues, portée 129, 2 j'aime (meilleure)",
-    "22/11 : EN 9100 clause 8.1.4, 108 vues, portée 95, 1 j'aime, 1 enregistrement",
-    "27/10 : ISO 9001 en chiffres, 17 vues, portée 15, 0 interaction (plus faible)"
+    {"publication": "27/10", "vues": 131, "note": "meilleure, norme EN 9100 / Seveso"},
+    {"publication": "22/11", "vues": 108, "portee": 95, "j_aime": 1, "enregistrements": 1, "commentaires": 0, "partages": 0},
+    {"publication": "27/10", "vues": 17, "note": "la moins lue"}
   ],
   "ce_qui_marche": [
-    "Usine Seveso : 131 vues et 2 j'aime, la meilleure du compte",
-    "EN 9100 : 108 vues et le seul enregistrement du compte",
-    "Les deux vidéos les plus vues citent un texte précis (Seveso III, clause 8.1.4)"
+    "Le sujet normatif (EN 9100 / Seveso) : 131 vues, la meilleure publication",
+    "La publication du 22/11 : 108 vues, la plus recente, presque au niveau de la meilleure"
   ],
   "ce_qui_ne_marche_pas": [
-    "ISO 9001 en chiffres : 17 vues, 0 interaction",
-    "Aucune publication depuis le 22/11 (6 jours au 28/11) : rythme à rétablir",
-    "Abonnés à 0 sur tout le suivi : valeur non fiable, à ne pas interpréter",
-    "0 commentaire, 0 partage : aucune question ni critique d'audience à relever"
+    "Frequence trop basse : 3 videos en 5 semaines",
+    "0 abonne enregistre du 25/10 au 29/11 : chiffre a verifier (suivi non alimente ou valeur reelle)",
+    "0 commentaire sur la periode : aucune question posee a l'audience"
   ],
   "enseignements": [
-    "Pas d'enseignement ferme : 3 vidéos seulement, dont une seule depuis la reprise",
-    "Les deux sujets les plus vus portent sur un cas concret (usine, clause précise) : à confirmer sur les prochaines vidéos",
-    "Garder la référence exacte du texte (article, clause) dans chaque vidéo"
+    "Reprendre le format normatif (EN 9100 / Seveso), le seul qui a depasse 100 vues",
+    "Finir chaque video par une question pour lancer les commentaires",
+    "Publier plus regulierement pour avoir assez de donnees"
   ],
-  "test": "Publier la prochaine vidéo sur un cas concret avec une clause ou un article cité dès l'accroche, pour comparer avec la moyenne actuelle de 85 vues.",
-  "reperes_projection": {"vues_mediane": 108, "meilleure": 131}
+  "test": "Une video normative (EN 9100 ou Seveso) avec question finale, publiee cette semaine, comparee aux 131 et 108 vues",
+  "reperes_projection": {"vues_mediane": 108, "meilleure": 131, "moyenne": 85, "base": "3 publications, 25/10 au 29/11"}
 }

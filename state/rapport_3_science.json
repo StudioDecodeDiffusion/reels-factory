@@ -1,33 +1,28 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "classement": [
-    {"rang": 1, "titre": "Robot canard à 399 $ (27 oct.)", "vues": 120, "portee": 115, "enregistrements": 1},
-    {"rang": 2, "titre": "Pont Tacoma Narrows (28 oct.)", "vues": 119, "portee": 104, "enregistrements": 0},
-    {"rang": 3, "titre": "Pompes : match à 5 rounds (18 nov.)", "vues": 110, "portee": 100, "enregistrements": 0},
-    {"rang": 4, "titre": "Dalle en béton sans acier (11 nov.)", "vues": 108, "portee": 106, "enregistrements": 0},
-    {"rang": 5, "titre": "Avion de 575 t (27 oct.)", "vues": 101, "portee": 96, "enregistrements": 0},
-    {"rang": 6, "titre": "Moteur sans essence (4 nov.)", "vues": 30, "portee": 25, "enregistrements": 0}
+    {"titre": "robot canard", "vues": 120, "date": "2026-10-27"},
+    {"titre": "pompes (dernier reel)", "vues": 110, "date": "2026-11-18"},
+    {"titre": "moteur sans essence", "vues": 30, "date": "2026-11-04"}
   ],
   "ce_qui_marche": [
-    "Sujets de mécanique et d'ingénierie (ponts, avions, robots, béton) : 101 à 120 vues, moyenne 111,6 sur 5 reels (source : state/stats_science.json, maj 27 nov. 2026).",
-    "Le seul enregistrement de la période est sur le robot canard (120 vues, 115 de portée)."
+    "Sujets de mécanique et d'ingénierie (ponts, avions, robots, béton) : 101 à 120 vues. Tendance sur 6 reels seulement."
   ],
   "ce_qui_ne_marche_pas": [
-    "Moteur sans essence : 30 vues, 25 de portée, le plus faible (un seul reel, à ne pas trancher seul).",
-    "Interactions quasi nulles : 1 enregistrement sur 6 reels, 0 like, 0 commentaire, 0 partage.",
-    "Cadence : aucun reel publié depuis le 18 nov. (10 jours). Le reel du 25 nov. signalé bloqué n'apparaît pas dans les données du 27 nov."
+    "Moteur sans essence : 30 vues, le plus faible. Un seul reel, à retester avant de trancher.",
+    "Interactions quasi nulles : 1 enregistrement sur 6 reels, 0 like, 0 commentaire, 0 partage."
   ],
   "enseignements": [
-    "Garder les sujets d'ingénierie du quotidien (ponts, avions, béton, robots) comme base : ce sont les 5 reels au-dessus de 100 vues. Échantillon de 6 reels, pas de conclusion ferme.",
-    "Finir chaque reel par une question simple pour susciter un commentaire : 0 commentaire reçu sur 6 reels.",
-    "Vérifier la collecte des abonnés (compteur figé à 0 du 25 oct. au 27 nov.) avant d'en tirer des conclusions sur la croissance."
+    "Finir chaque reel par une question simple pour susciter un commentaire (0 commentaire sur 6 reels).",
+    "Reprendre la publication : aucun reel depuis le 18 nov. (12 jours au 30 nov.)."
   ],
-  "test": "Pendant 2 reels, terminer par une question ouverte en lien avec le sujet (ex. « Et toi, tu aurais parié sur quelle pompe ? ») et mesurer enregistrements et commentaires à 48 h. Pas encore lancé : aucun reel publié depuis le 18 nov.",
+  "test": "Terminer les 2 prochains reels par une question ouverte et comparer les commentaires au lot précédent.",
   "reperes_projection": {
     "vues_mediane": 109,
-    "vues_moyenne": 98,
     "meilleure": 120,
-    "plus_faible": 30,
-    "base": "6 reels publiés du 27 oct. au 18 nov. 2026 (state/stats_science.json, maj 27 nov. 2026)"
-  }
+    "vues_moyenne": 98,
+    "nombre_reels": 6,
+    "vues_total": 588
+  },
+  "fiabilite": "Faible : 6 reels, période du 27 oct. au 18 nov. Compteur d'abonnés figé à 0 du 25 oct. au 29 nov. (collecte à vérifier, non exploitable). Source instrack non consultée (page bloquée)."
 }
