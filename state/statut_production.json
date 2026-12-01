@@ -1112,5 +1112,67 @@
    "etape": "pré-critique essai 3 (final)",
    "resultat": "ARRÊT : retour critique (scène 6 pd_jauge affiche un chiffre non sourcé), 3 essais refusés"
   }
+ ],
+ "eco-20261201-0800": [
+  {
+   "heure": "04:51",
+   "etape": "creneau",
+   "resultat": "OK : eco, mardi 08 h 00"
+  },
+  {
+   "heure": "04:51",
+   "etape": "brouillon",
+   "resultat": "copié (Gemini) : 4_concept.json et 5_scenario.json ; l'agent 4 vérifie, l'agent 5 corrige"
+  },
+  {
+   "heure": "04:57",
+   "etape": "agent 4 concept",
+   "resultat": "OK sous réserve : plafond 1000 € non confirmé (page bloquée), présenté comme piste"
+  },
+  {
+   "heure": "04:59",
+   "etape": "agents 5 et 6",
+   "resultat": "OK : scénario corrigé (167 mots, 15 scènes), DA écrite ; contrôle de format à relancer"
+  },
+  {
+   "heure": "05:00",
+   "etape": "agent 7 pré-critique",
+   "resultat": "RETOUR (1er) : plafond présenté comme acquis (titre scène 1, scène 7 au présent) ; relance agents 5 et 6"
+  },
+  {
+   "heure": "05:01",
+   "etape": "relance 5 et 6",
+   "resultat": "OK : corrections faites ; reste scène 4 (pd_chiffre) à reformuler en piste"
+  },
+  {
+   "heure": "05:02",
+   "etape": "agent 7 pré-critique (2e essai)",
+   "resultat": "GO : aucun défaut bloquant"
+  },
+  {
+   "heure": "05:11",
+   "etape": "render",
+   "resultat": "OK : video.mp4 rendu (npm ci dans video/ puis render avec arguments spec et out)"
+  },
+  {
+   "heure": "05:11",
+   "etape": "frames, légende, story",
+   "resultat": "OK : planche apercu.png, legende.txt, story produits"
+  },
+  {
+   "heure": "05:12",
+   "etape": "critique finale (1er essai)",
+   "resultat": "RETOUR : libellé « PAR AN » déborde (scène 6) ; sous-titre « cent trente-trois » à corriger ; relance 5/6 puis rendu"
+  },
+  {
+   "heure": "05:20",
+   "etape": "critique finale (2e essai)",
+   "resultat": "RETOUR : chevauchement scène 6 persistant (jauge / ligne « Soit environ 833 € »). 3e essai après retouche de la scène 6."
+  },
+  {
+   "heure": "05:27",
+   "etape": "critique finale (3e essai)",
+   "resultat": "PUBLIABLE"
+  }
  ]
 }
