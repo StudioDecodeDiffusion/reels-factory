@@ -1,27 +1,35 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "classement": [
-    "Meilleure, 18/10 : 1 156 vues, 20 interactions, 2 commentaires (pic du compte)",
-    "Dernière, 19/11 : 55 vues, 0 interaction",
-    "Plus faible, 09/11 : 26 vues"
+    "1156 vues (18/10, 20 interactions) : Macron au concert de Céline Dion, 550 000 manifestants",
+    "348 vues (17/10, 4 interactions) : « Contenu effrayant… ou pas ? » 17 octobre",
+    "244 vues (24/10, 5 interactions) : citation du ministre de l'Intérieur « nous avons perdu le contrôle »",
+    "26 vues (09/11, 18 comptes) : moins bonne performance, grève du 10/11"
   ],
   "ce_qui_marche": [
-    "Le pic du 18/10 : 1 156 vues, environ 10 fois la médiane (114), 20 interactions",
-    "Abonnés : 7, stables depuis le 26/10"
+    "Les pics viennent de citations directes ou de faits à forte charge (24/10 : 244 vues ; 17/10 et 18/10 : 348 et 1156 vues).",
+    "Depuis le 25/10 la régularité tient autour de 100 à 130 vues par vidéo (médiane des 10 dernières : 113,5)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune vidéo actu publiée depuis le 19/11 (11 jours) ; aucune fiche actu dans state/attente après le 19/11 (à vérifier)",
-    "Interactions faibles : 2 sur les 10 dernières vidéos (0,19 %), 0 commentaire sur les 10 dernières",
-    "Moyenne des 10 dernières : 103 vues, contre 161 sur 29 vidéos (moyenne tirée par le pic du 18/10)"
+    "Aucune publication depuis le 19/11 (12 jours).",
+    "Engagement quasi nul : 2 interactions sur les 10 dernières vidéos, 0 commentaire.",
+    "Croissance nulle : 7 abonnés depuis le 26/10."
   ],
   "enseignements": [
-    "Reprendre la production avant d'optimiser : le compte ne publie plus depuis le 19/11",
-    "Reprendre l'accroche du 18/10 : chiffre marquant en première phrase, source citée (format de la fiche du 18/10 non relu ici)",
-    "Ajouter une question ouverte en fin de légende sur 2 ou 3 vidéos : aucune réaction écrite sur les 10 dernières"
+    "Reprendre un rythme de publication régulier : la reprise est la priorité avant tout test de format.",
+    "Garder le format « citation directe sourcée » qui a produit les meilleurs pics.",
+    "Les sujets chiffrés du quotidien (loyers, prix) tiennent la moyenne (113 vues le 16/11) : à retester."
   ],
-  "test": "Sur les 2 à 3 prochaines publications actu : chiffre sourcé en première phrase et question ouverte en fin de légende. Mesure : commentaires et vues, comparées à la médiane (114).",
+  "test": "Publier 3 vidéos sur 7 jours avec une citation directe en accroche, puis comparer aux 10 dernières (médiane 113,5 vues).",
   "reperes_projection": {
-    "vues_mediane": 114,
-    "meilleure": 1156
-  }
+    "vues_mediane": 113.5,
+    "vues_moyenne_10": 103,
+    "meilleure": 1156,
+    "meilleure_10_dernieres": 134,
+    "pire": 26,
+    "note": "Le pic de 1156 vues est isolé : ne pas l'utiliser comme projection de base. La projection raisonnable se situe autour de 100 à 130 vues."
+  },
+  "abonnes": 7,
+  "publications_total": 29,
+  "source": "state/stats_actu.json et state/abonnes_actu.json (maj 2026-12-01)"
 }
