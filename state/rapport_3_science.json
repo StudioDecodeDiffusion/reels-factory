@@ -1,28 +1,28 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "classement": [
-    {"titre": "robot canard", "vues": 120, "date": "2026-10-27"},
-    {"titre": "pompes (dernier reel)", "vues": 110, "date": "2026-11-18"},
-    {"titre": "moteur sans essence", "vues": 30, "date": "2026-11-04"}
+    "1. 120 vues (27/10, robot canard 399 $) : portée 115, 1 enregistrement",
+    "2. 119 vues (28/10, pont de Tacoma) : portée 104",
+    "3. 110 vues (18/11, pompes centrifuge/piston/engrenages) : portée 100",
+    "4. 108 vues (11/11, dalle sans acier) : portée 106",
+    "5. 101 vues (27/10, avion 575 t) : portée 96",
+    "6. 30 vues (04/11, moteur électrique, salon de l'auto) : portée 25"
   ],
   "ce_qui_marche": [
-    "Sujets de mécanique et d'ingénierie (ponts, avions, robots, béton) : 101 à 120 vues. Tendance sur 6 reels seulement."
+    "Cinq vidéos sur six entre 101 et 120 vues (portée 96 à 115) : un niveau stable, pas une tendance à la hausse.",
+    "Seul enregistrement du compte : la vidéo la plus vue (robot canard, 1 enregistrement)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Moteur sans essence : 30 vues, le plus faible. Un seul reel, à retester avant de trancher.",
-    "Interactions quasi nulles : 1 enregistrement sur 6 reels, 0 like, 0 commentaire, 0 partage."
+    "Moteur électrique (04/11) : 30 vues, la seule vidéo sous 100. Un cas isolé, la cause n'est pas démontrée (sujet d'actualité, ou simple variation)."
   ],
   "enseignements": [
-    "Finir chaque reel par une question simple pour susciter un commentaire (0 commentaire sur 6 reels).",
-    "Reprendre la publication : aucun reel depuis le 18 nov. (12 jours au 30 nov.)."
+    "A vérifier avant toute conclusion sur l'engagement : 0 like, 0 commentaire, 0 partage sur les 6 vidéos, et 0 abonné à chaque date des 38 jours de suivi (25/10 au 01/12). Ces zéros peuvent venir de la capture.",
+    "Le format question en accroche n'apparaît pas dans les chiffres : 4 légendes sur 6 commencent par une question, et ces 4 vidéos font en moyenne 90 vues contre 115 pour les 2 autres. La piste de l'agent 9 n'est pas soutenue par ces données (portée sur les légendes uniquement).",
+    "Volume : 6 vidéos en 25 jours, soit une vidéo tous les 4 jours environ. Trop peu pour dégager un facteur de performance."
   ],
-  "test": "Terminer les 2 prochains reels par une question ouverte et comparer les commentaires au lot précédent.",
+  "test": "Sur la prochaine vidéo, changer une seule chose (accroche sans question, à la place de la question) et la comparer à la médiane de 109 vues. Ne conclure qu'après au moins 3 vidéos du même type.",
   "reperes_projection": {
     "vues_mediane": 109,
-    "meilleure": 120,
-    "vues_moyenne": 98,
-    "nombre_reels": 6,
-    "vues_total": 588
-  },
-  "fiabilite": "Faible : 6 reels, période du 27 oct. au 18 nov. Compteur d'abonnés figé à 0 du 25 oct. au 29 nov. (collecte à vérifier, non exploitable). Source instrack non consultée (page bloquée)."
+    "meilleure": 120
+  }
 }
