@@ -1,36 +1,38 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
+  "source": "state/stats_eco.json (7 posts vérifiés), state/abonnes_eco.json",
   "classement": [
-    {"sujet": "Dette publique", "vues": 203, "date": "27/10"},
-    {"sujet": "Niches fiscales", "vues": 172},
-    {"sujet": "Dernière vidéo (27/11)", "vues": 65, "interactions": 0},
-    {"sujet": "Dépenses de l'État", "vues": 24, "date": "24/11"}
+    {"date": "2026-10-27", "vues": 203, "sujet": "Dette publique 2 882 milliards d'euros"},
+    {"date": "2026-11-03", "vues": 172, "sujet": "Niches fiscales 88 milliards d'euros par an"},
+    {"date": "2026-10-25", "vues": 131, "sujet": "Fonderie de Bretagne, liquidation"},
+    {"date": "2026-10-30", "vues": 115, "sujet": "Déficit budget 2026 de l'État"},
+    {"date": "2026-10-27", "vues": 94, "sujet": "Brut et net du salaire"},
+    {"date": "2026-11-27", "vues": 65, "sujet": "Inflation 3,4 %"},
+    {"date": "2026-11-24", "vues": 24, "sujet": "Règle d'or (titre « Devinez »)"}
   ],
   "ce_qui_marche": [
-    "Finances publiques en tête : dette publique (203 vues) et niches fiscales (172 vues)",
-    "Enregistrements et j'aimé : 5 j'aimé et 2 enregistrements sur 7 vidéos"
+    "Les deux vidéos les plus vues (203 et 172 vues) ouvrent sur un montant précis dans la légende.",
+    "Les interactions restent faibles : 5 likes et 2 enregistrements pour 7 vidéos, 0 partage, 0 commentaire."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucun commentaire, aucune question, aucun partage sur 7 vidéos",
-    "Interactions faibles : 8 sur 804 vues (1,0 %)",
-    "Trou de publication du 03/11 au 24/11"
+    "Le format « Devinez : ... » a fait le plus faible score (24 vues), mais c'est un seul cas.",
+    "Aucune publication enregistrée entre le 3/11 et le 24/11 : la tendance récente est à la baisse (2 dernières vidéos : 24 et 65 vues, moyenne 44,5, contre 143 pour les 5 précédentes)."
   ],
   "enseignements": [
-    "Garder le fil finances publiques avec un chiffre officiel dès la première phrase (échantillon de 7 vidéos seulement)",
-    "Publier régulièrement : vérifier la planification avant de produire de nouveaux brouillons",
-    "Vérifier le double créneau du 27/10 (07 h 10 et 07 h 11 UTC) pour écarter un doublon de planification"
+    "Mettre un chiffre précis dans le titre ou les 3 premières secondes.",
+    "Éviter l'accroche-devinette : à retester seulement avec un chiffre concret.",
+    "Ajouter une question ouverte en fin de vidéo pour susciter likes, enregistrements et commentaires."
   ],
-  "test": "Question ouverte en fin de vidéo sur les 2 prochaines publications, pour mesurer les commentaires",
+  "test": "Une vidéo avec chiffre dans le titre, sur un sujet de même type que la meilleure (dette ou budget de l'État), au créneau habituel, pour comparer à la médiane de 115 vues.",
   "reperes_projection": {
+    "vues_mediane": 115,
     "vues_moyenne": 115,
-    "vues_mediane": null,
     "meilleure": 203,
-    "pire": 24,
-    "interactions_taux_pct": 1.0
+    "plus_faible": 24,
+    "derniere": 65
   },
-  "anomalies": [
-    "Compteur d'abonnés à 0 sur toute la période : donnée non fiable, à vérifier",
-    "Mise à jour de 16 h absente des données du 29/11 21 h 41 UTC",
-    "Vidéo du 24/11 à la date du trou de publication (03/11 au 24/11) : date à confirmer"
+  "a_verifier": [
+    "state/abonnes_eco.json affiche 0 abonné sur toute la période (25/10 au 1/12) : donnée à vérifier, non interprétée.",
+    "Échantillon de 7 vidéos seulement : toute conclusion est indicative."
   ]
 }
