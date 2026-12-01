@@ -1,24 +1,25 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "classement": [
-    {"publication": "27/10", "vues": 131, "note": "meilleure, norme EN 9100 / Seveso"},
-    {"publication": "22/11", "vues": 108, "portee": 95, "j_aime": 1, "enregistrements": 1, "commentaires": 0, "partages": 0},
-    {"publication": "27/10", "vues": 17, "note": "la moins lue"}
+    {"publication": "27/10 11:10 UTC", "vues": 131, "portee": 129, "j_aime": 2, "enregistrements": 0, "commentaires": 0, "partages": 0, "note": "meilleure, Seveso seuil haut (veille reglementaire)"},
+    {"publication": "22/11 13:09 UTC", "vues": 108, "portee": 95, "j_aime": 1, "enregistrements": 1, "commentaires": 0, "partages": 0, "note": "EN 9100 clause 8.1.4, la plus recente"},
+    {"publication": "27/10 07:13 UTC", "vues": 17, "portee": 15, "j_aime": 0, "enregistrements": 0, "commentaires": 0, "partages": 0, "note": "la moins lue, ISO 9001 (un million de certificats)"}
   ],
   "ce_qui_marche": [
-    "Le sujet normatif (EN 9100 / Seveso) : 131 vues, la meilleure publication",
-    "La publication du 22/11 : 108 vues, la plus recente, presque au niveau de la meilleure"
+    "Le sujet normatif ou reglementaire precis : 131 vues (Seveso) et 108 vues (EN 9100, clause 8.1.4), les deux seuls posts au-dessus de 100 vues",
+    "La publication du 22/11 a fait 108 vues sur 95 comptes touches, presque au niveau de la meilleure"
   ],
   "ce_qui_ne_marche_pas": [
-    "Frequence trop basse : 3 videos en 5 semaines",
-    "0 abonne enregistre du 25/10 au 29/11 : chiffre a verifier (suivi non alimente ou valeur reelle)",
-    "0 commentaire sur la periode : aucune question posee a l'audience"
+    "Echantillon de 3 publications seulement : aucune tendance statistiquement fiable",
+    "0 abonne sur la periode 25/10 au 01/12 (abonnes_qhse.json, constant a 0 sur 38 jours) : chiffre a verifier, la capture est peut-etre defaillante. Non interprete",
+    "0 commentaire et 0 partage sur les 3 publications : aucune question posee a l'audience",
+    "Frequence faible : 3 publications en 5 semaines"
   ],
   "enseignements": [
-    "Reprendre le format normatif (EN 9100 / Seveso), le seul qui a depasse 100 vues",
-    "Finir chaque video par une question pour lancer les commentaires",
-    "Publier plus regulierement pour avoir assez de donnees"
+    "Garder les sujets a reference precise (norme, clause, seuil reglementaire) : les deux meilleures vues en ont une",
+    "Terminer chaque video par une question ou un appel a l'action pour susciter des commentaires",
+    "Publier plus regulierement pour obtenir un echantillon exploitable"
   ],
   "test": "Une video normative (EN 9100 ou Seveso) avec question finale, publiee cette semaine, comparee aux 131 et 108 vues",
-  "reperes_projection": {"vues_mediane": 108, "meilleure": 131, "moyenne": 85, "base": "3 publications, 25/10 au 29/11"}
+  "reperes_projection": {"vues_mediane": 108, "meilleure": 131, "moyenne": 85, "base": "3 publications, 27/10 au 22/11 (statistiques du 01/12)"}
 }
