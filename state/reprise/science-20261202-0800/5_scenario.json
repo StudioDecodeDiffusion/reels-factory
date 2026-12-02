@@ -1,0 +1,180 @@
+{
+ "plans": [
+  {
+   "type": "hook",
+   "duree_s": 4.0,
+   "texte_ecran": "TIENT EN CORRIGEANT ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Un robot humanoïde tient en corrigeant sans arrêt. Comment reste-il debout ?",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "DEUX PIEDS, BASE ÉTROITE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Il ne repose que sur deux pieds, une base étroite.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "CENTRE DE MASSE HAUT",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Son centre de masse, haut dans le torse, bascule vite au moindre écart.",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "CAPTEUR : INCLINAISON",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Une centrale inertielle mesure en continu son inclinaison et sa vitesse de rotation.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "CAPTEUR : APPUI",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Des capteurs sous les pieds mesurent où porte chaque appui et avec quelle force.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "CALCUL : ÉCART",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Le calculateur compare la position voulue à la position réelle, en continu.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_jauge",
+   "duree_s": 4.0,
+   "texte_ecran": "ÉCART CORRIGÉ",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Il calcule l'écart, puis envoie un ordre aux moteurs, presque aussitôt.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "MOTEUR À CHAQUE ARTICULATION",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Chaque articulation abrite un moteur qui tourne dans les deux sens pour freiner ou pousser.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "MESURE, CALCUL, ACTION",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Mesure, calcul, action : la boucle tourne sans arrêt, à chaque instant.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_versus",
+   "duree_s": 4.0,
+   "texte_ecran": "MARCHER = TOMBER + RATTRAPER",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Marcher revient à tomber vers l'avant, puis à se rattraper à chaque pas.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "pd_chiffre",
+   "duree_s": 4.0,
+   "texte_ecran": "QUASI-TOTALITÉ DES VENTES",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "La Chine réalise la quasi-totalité des ventes de robots humanoïdes.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_tampon",
+   "duree_s": 4.0,
+   "texte_ecran": "EXPORTATION RESTREINTE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Pourtant, la Chine restreint l'exportation de certains systèmes de pointe.",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "pd_versus",
+   "duree_s": 4.0,
+   "texte_ecran": "CIBLE : SYSTÈMES DE POINTE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "La restriction vise certains systèmes de pointe.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "duree_s": 4.0,
+   "texte_ecran": "VOUS LE SAVIEZ ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Et vous, que se passerait-il sans la boucle de correction, à votre avis ?",
+     "expression": "sourire"
+    }
+   ]
+  }
+ ],
+ "legende": "Presque toutes les ventes de robots humanoïdes viennent de Chine.\n\nUn robot humanoïde tient debout en corrigeant sans arrêt : capteurs, calculateur et moteurs tournent en boucle. Or la Chine restreint maintenant l'exportation de certains de ses systèmes de pointe.\n\nEt vous, que se passerait-il sans cette boucle de correction ? 👇\n\nEnvoie-la à quelqu'un qui rêve d'un robot à la maison ! 📤\n\nSources : Courrier international",
+ "hashtags": [
+  "#science",
+  "#robothumanoide",
+  "#robotique",
+  "#Chine",
+  "#décodelasciencesimplement"
+ ]
+}

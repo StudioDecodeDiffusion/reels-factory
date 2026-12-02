@@ -1,0 +1,311 @@
+{
+  "id": "science-20261202-0800",
+  "compte": "science",
+  "theme": {
+    "fond": "#0A1A2F",
+    "texte": "#EAF2FB",
+    "accent": "#7CE0FF",
+    "accent2": "#FFC233",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "bleu_labo",
+    "palette": [
+      "#0A1A2F",
+      "#133A5C",
+      "#7CE0FF",
+      "#FFC233",
+      "#EAF2FB",
+      "#E4572E"
+    ],
+    "mise_en_page": "jt",
+    "titre": "Robots humanoïdes : la Chine verrouille ses exportations",
+    "tenues": {
+      "narrateur": "science",
+      "mascotte": "detective"
+    }
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "aucune (sujet de la veille)",
+    "fonctionnement": "explication_mecanisme",
+    "mise_en_page": "jt",
+    "musique": "synthwave",
+    "voix": "V1+V3",
+    "palette": "bleu_labo"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0",
+    "mascotte_effet": "aucun"
+  },
+  "musique": {
+    "genre": "synthwave",
+    "volume": 0.4,
+    "ambiance_globale": "curieux",
+    "energie": {
+      "1": 3,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 3,
+      "7": 2,
+      "8": 3,
+      "9": 3,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 3,
+      "14": 3
+    },
+    "ambiance_par_scene": {
+      "1": "effroi",
+      "2": "curieux",
+      "3": "curieux",
+      "4": "tension",
+      "5": "curieux",
+      "6": "curieux",
+      "7": "tension",
+      "8": "tension",
+      "9": "tension",
+      "10": "curieux",
+      "11": "curieux",
+      "12": "curieux",
+      "13": "tension",
+      "14": "joyeux"
+    }
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "impact"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "whoosh"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "whoosh"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "duree_s": 4.0,
+      "titre": "Comment tient debout ?",
+      "mot_fort": "debout",
+      "prompt": "a humanoid robot standing on one leg, pixel art, side view, single object",
+      "fond_photo_requete": "robot humanoïde Unitree marche 2026",
+      "title": "Comment tient debout ?"
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Un capteur d'équilibre",
+      "mot_fort": "équilibre",
+      "prompt": "a small gyroscope sensor board, pixel art, single object",
+      "etiquette": "Capteur"
+    },
+    {
+      "n": 3,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "Le corps se corrige",
+      "mot_fort": "corrige",
+      "de": {
+        "label": "Inclinaison",
+        "prompt": "a tilted robot torso outline, pixel art, single object"
+      },
+      "vers": {
+        "label": "Moteurs",
+        "prompt": "an electric servo motor, pixel art, single object"
+      },
+      "montant": "correction",
+      "fond_photo_requete": "robot humanoïde articulations moteurs démonstration équilibre"
+    },
+    {
+      "n": 4,
+      "type": "pd_jauge",
+      "duree_s": 4.0,
+      "titre": "Corriger sans arrêt",
+      "mot_fort": "sans arrêt",
+      "niveau": "élevé",
+      "etiquette": "Boucle continue",
+      "legende": "Le robot ajuste ses appuis en permanence",
+      "valeur": 80
+    },
+    {
+      "n": 5,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Une articulation, un moteur",
+      "mot_fort": "moteur",
+      "prompt": "a robot knee joint with an electric motor, pixel art, single object",
+      "etiquette": "Genou",
+      "fond_photo_requete": "robot humanoïde genou articulation moteur atelier 2026"
+    },
+    {
+      "n": 6,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "L'énergie circule",
+      "mot_fort": "circule",
+      "de": {
+        "label": "Batterie",
+        "prompt": "a battery pack, pixel art, single object"
+      },
+      "vers": {
+        "label": "Articulations",
+        "prompt": "a set of gear joints, pixel art, single object"
+      },
+      "montant": "énergie"
+    },
+    {
+      "n": 7,
+      "type": "pd_versus",
+      "duree_s": 4.0,
+      "titre": "Tomber ou rattraper",
+      "mot_fort": "rattraper",
+      "gauche": {
+        "label": "Tomber",
+        "valeur": "Chute",
+        "prompt": "a falling humanoid figure, pixel art, single object"
+      },
+      "droite": {
+        "label": "Rattraper",
+        "valeur": "Retour",
+        "prompt": "a humanoid figure with arms outstretched recovering balance, pixel art, single object"
+      }
+    },
+    {
+      "n": 8,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Le verrou chinois",
+      "mot_fort": "verrou",
+      "prompt": "a padlock on a shipping container, pixel art, single object",
+      "etiquette": "Export",
+      "fond_photo_requete": "Chine restriction exportation robots humanoïdes 2026"
+    },
+    {
+      "n": 9,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Contrôles renforcés",
+      "mot_fort": "renforcés",
+      "tampon": "CONTRÔLE",
+      "prompt": "an export permit stamp document, pixel art, single object"
+    },
+    {
+      "n": 10,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "De l'usine au marché",
+      "mot_fort": "marché",
+      "de": {
+        "label": "Usine",
+        "prompt": "a factory assembly line, pixel art, single object"
+      },
+      "vers": {
+        "label": "Export",
+        "prompt": "a cargo ship, pixel art, single object"
+      },
+      "montant": "robots",
+      "fond_photo_requete": "robot humanoïde chaîne de montage Chine 2026"
+    },
+    {
+      "n": 11,
+      "type": "pd_jauge",
+      "duree_s": 4.0,
+      "titre": "Une place dominante",
+      "mot_fort": "dominante",
+      "niveau": "élevé",
+      "etiquette": "Part des ventes",
+      "legende": "Presque toutes les ventes viennent de Chine",
+      "valeur": 80
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Démonstration en salon",
+      "mot_fort": "salon",
+      "prompt": "a humanoid robot waving on a stage, pixel art, single object",
+      "etiquette": "Démo",
+      "fond_photo_requete": "robot humanoïde salon Shanghai 2026"
+    },
+    {
+      "n": 13,
+      "type": "pd_versus",
+      "duree_s": 4.0,
+      "titre": "Vendre ou retenir",
+      "mot_fort": "retenir",
+      "gauche": {
+        "label": "Vendre",
+        "valeur": "Export",
+        "prompt": "a shipping box, pixel art, single object"
+      },
+      "droite": {
+        "label": "Retenir",
+        "valeur": "Contrôle",
+        "prompt": "a closed vault door, pixel art, single object"
+      }
+    },
+    {
+      "n": 14,
+      "type": "quiz",
+      "duree_s": 4.0,
+      "titre": "Vous le saviez ?",
+      "mot_fort": "saviez",
+      "question": "Quel est le secret de son équilibre ?",
+      "prompt": "a humanoid robot with a question mark, pixel art, single object",
+      "fond_photo_requete": "robot humanoïde atelier usine démonstration 2026",
+      "options": [
+        "Des capteurs et des moteurs qui corrigent en continu",
+        "Un poids énorme dans les pieds",
+        "Une colle sous les semelles"
+      ],
+      "bonne": 0
+    }
+  ],
+  "consignes_animation": "Rythme : un plan toutes les 4 s, 14 scènes, durée 56 s, un plan par plan du scénario dans le même ordre. Mise en page jt : bandeau défilant du titre, Déco en duplex dans une incrustation. Titres 3 à 5 mots, mot_fort en accent cyan #7CE0FF ; étiquettes courtes. Scènes 3, 6, 10 : flux animés (pièces qui circulent entre les deux étiquettes). Scène 7 et 13 : versus avec verdict. Scènes 4 et 11 : jauge qualitative, sans chiffre. Scène 9 : tampon CONTRÔLE. Fond bleu labo : texte #EAF2FB partout. Photos réelles en fond sur les scènes 1, 3, 5, 8, 10, 12, 14, assombries, alternées avec les scènes pd_*. Pas de personne réelle, pas de visage de ministre. Mascotte Déco en tenue détective seulement sur la scène 14.",
+  "evolution_charte": "aucune (palette bleu_labo pour cette vidéo seulement ; palette cuivre_nuit écartée)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA science-20261202-0800 (robots humanoïdes et contrôle chinois des exportations) : 14 scènes de 4 s, style pixeldoc, palette bleu_labo, mise en page jt, musique synthwave (lofi écartée car le sujet n'est pas grave), voix V1+V3. Photos en fond sur 7 scènes (requêtes précises, sans Wikipédia). Pas de chiffre affiché : seule la quasi-totalité des ventes est citée, sans pourcentage."
+}
