@@ -98,7 +98,7 @@
       "type": "hook",
       "titre": "Comment tient debout ?",
       "mot_fort": "debout",
-      "prompt": "a humanoid robot standing on one leg, pixel art, side view, single object",
+      "prompt": "a humanoid robot standing on two feet with correction arrows, pixel art, side view, single object",
       "fond_photo_requete": "robot humanoïde Unitree marche 2026",
       "title": "Comment tient debout ?",
       "dialogue": [
@@ -113,10 +113,10 @@
     {
       "n": 2,
       "type": "pd_objet",
-      "titre": "Un capteur d'équilibre",
-      "mot_fort": "équilibre",
-      "prompt": "a small gyroscope sensor board, pixel art, single object",
-      "etiquette": "Capteur",
+      "titre": "Base étroite, deux pieds",
+      "mot_fort": "étroite",
+      "prompt": "a pair of small robot feet on a narrow base, pixel art, single object",
+      "etiquette": "Pieds",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -128,19 +128,12 @@
     },
     {
       "n": 3,
-      "type": "pd_flux",
-      "titre": "Le corps se corrige",
-      "mot_fort": "corrige",
-      "de": {
-        "label": "Inclinaison",
-        "prompt": "a tilted robot torso outline, pixel art, single object"
-      },
-      "vers": {
-        "label": "Moteurs",
-        "prompt": "an electric servo motor, pixel art, single object"
-      },
-      "montant": "correction",
-      "fond_photo_requete": "robot humanoïde articulations moteurs démonstration équilibre",
+      "type": "pd_objet",
+      "titre": "Centre de masse haut",
+      "mot_fort": "haut",
+      "prompt": "a humanoid robot torso with a high center of mass marker, pixel art, single object",
+      "etiquette": "Centre de masse",
+      "fond_photo_requete": "robot humanoïde centre de masse équilibre 2026",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -152,13 +145,18 @@
     },
     {
       "n": 4,
-      "type": "pd_jauge",
-      "titre": "Corriger sans arrêt",
-      "mot_fort": "sans arrêt",
-      "niveau": "élevé",
-      "etiquette": "Boucle continue",
-      "legende": "Le robot ajuste ses appuis en permanence",
-      "valeur": 80,
+      "type": "pd_flux",
+      "titre": "Une centrale mesure",
+      "mot_fort": "mesure",
+      "de": {
+        "label": "Inclinaison",
+        "prompt": "a tilted robot torso outline, pixel art, single object"
+      },
+      "vers": {
+        "label": "Centrale inertielle",
+        "prompt": "a small inertial measurement unit chip, pixel art, single object"
+      },
+      "montant": "mesure",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -170,12 +168,19 @@
     },
     {
       "n": 5,
-      "type": "pd_objet",
-      "titre": "Une articulation, un moteur",
-      "mot_fort": "moteur",
-      "prompt": "a robot knee joint with an electric motor, pixel art, single object",
-      "etiquette": "Genou",
-      "fond_photo_requete": "robot humanoïde genou articulation moteur atelier 2026",
+      "type": "pd_flux",
+      "titre": "Capteurs sous les pieds",
+      "mot_fort": "appui",
+      "de": {
+        "label": "Appui",
+        "prompt": "a robot foot pressing on the ground, pixel art, single object"
+      },
+      "vers": {
+        "label": "Capteurs",
+        "prompt": "a pressure sensor pad, pixel art, single object"
+      },
+      "montant": "force",
+      "fond_photo_requete": "capteurs pieds robot humanoïde 2026",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -188,17 +193,17 @@
     {
       "n": 6,
       "type": "pd_flux",
-      "titre": "L'énergie circule",
-      "mot_fort": "circule",
+      "titre": "Le calculateur compare",
+      "mot_fort": "compare",
       "de": {
-        "label": "Batterie",
-        "prompt": "a battery pack, pixel art, single object"
+        "label": "Position réelle",
+        "prompt": "a robot figure with a dashed outline, pixel art, single object"
       },
       "vers": {
-        "label": "Articulations",
-        "prompt": "a set of gear joints, pixel art, single object"
+        "label": "Calculateur",
+        "prompt": "a small computer processor chip, pixel art, single object"
       },
-      "montant": "énergie",
+      "montant": "écart",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -210,19 +215,13 @@
     },
     {
       "n": 7,
-      "type": "pd_versus",
-      "titre": "Tomber ou rattraper",
-      "mot_fort": "rattraper",
-      "gauche": {
-        "label": "Tomber",
-        "valeur": "Chute",
-        "prompt": "a falling humanoid figure, pixel art, single object"
-      },
-      "droite": {
-        "label": "Rattraper",
-        "valeur": "Retour",
-        "prompt": "a humanoid figure with arms outstretched recovering balance, pixel art, single object"
-      },
+      "type": "pd_jauge",
+      "titre": "Écart corrigé très vite",
+      "mot_fort": "très vite",
+      "niveau": "élevé",
+      "etiquette": "Délai de réaction",
+      "legende": "Ordre aux moteurs presque aussitôt",
+      "valeur": null,
       "dialogue": [
         {
           "qui": "narrateur",
@@ -235,11 +234,11 @@
     {
       "n": 8,
       "type": "pd_objet",
-      "titre": "Le verrou chinois",
-      "mot_fort": "verrou",
-      "prompt": "a padlock on a shipping container, pixel art, single object",
-      "etiquette": "Export",
-      "fond_photo_requete": "Chine restriction exportation robots humanoïdes 2026",
+      "titre": "Un moteur par articulation",
+      "mot_fort": "moteur",
+      "prompt": "a robot knee joint with an electric motor and two-way rotation arrows, pixel art, single object",
+      "etiquette": "Articulation",
+      "fond_photo_requete": "robot humanoïde articulation moteur genou 2026",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -251,11 +250,18 @@
     },
     {
       "n": 9,
-      "type": "pd_tampon",
-      "titre": "Contrôles renforcés",
-      "mot_fort": "renforcés",
-      "tampon": "CONTRÔLE",
-      "prompt": "an export permit stamp document, pixel art, single object",
+      "type": "pd_flux",
+      "titre": "La boucle ne s'arrête pas",
+      "mot_fort": "boucle",
+      "de": {
+        "label": "Mesure",
+        "prompt": "a measuring ruler icon, pixel art, single object"
+      },
+      "vers": {
+        "label": "Action",
+        "prompt": "a robot arm pushing a lever, pixel art, single object"
+      },
+      "montant": "boucle",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -267,19 +273,21 @@
     },
     {
       "n": 10,
-      "type": "pd_flux",
-      "titre": "De l'usine au marché",
-      "mot_fort": "marché",
-      "de": {
-        "label": "Usine",
-        "prompt": "a factory assembly line, pixel art, single object"
+      "type": "pd_versus",
+      "titre": "Marcher = tomber + rattraper",
+      "mot_fort": "rattraper",
+      "gauche": {
+        "label": "Tomber",
+        "valeur": "Chute",
+        "prompt": "a falling humanoid figure leaning forward, pixel art, single object"
       },
-      "vers": {
-        "label": "Export",
-        "prompt": "a cargo ship, pixel art, single object"
+      "droite": {
+        "label": "Rattraper",
+        "valeur": "Retour",
+        "prompt": "a humanoid figure with arms outstretched recovering balance, pixel art, single object"
       },
-      "montant": "robots",
-      "fond_photo_requete": "robot humanoïde chaîne de montage Chine 2026",
+      "verdict": "À chaque pas",
+      "fond_photo_requete": "robot humanoïde marche pas 2026",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -291,13 +299,12 @@
     },
     {
       "n": 11,
-      "type": "pd_jauge",
-      "titre": "Une place dominante",
-      "mot_fort": "dominante",
-      "niveau": "élevé",
-      "etiquette": "Part des ventes",
-      "legende": "Presque toutes les ventes viennent de Chine",
-      "valeur": 80,
+      "type": "pd_chiffre",
+      "titre": "Quasi-totalité des ventes",
+      "mot_fort": "quasi-totalité",
+      "valeur": null,
+      "legende": "Ventes de robots humanoïdes : la Chine",
+      "source": "Courrier international",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -309,12 +316,12 @@
     },
     {
       "n": 12,
-      "type": "pd_objet",
-      "titre": "Démonstration en salon",
-      "mot_fort": "salon",
-      "prompt": "a humanoid robot waving on a stage, pixel art, single object",
-      "etiquette": "Démo",
-      "fond_photo_requete": "robot humanoïde salon Shanghai 2026",
+      "type": "pd_tampon",
+      "titre": "Exportation restreinte",
+      "mot_fort": "restreinte",
+      "tampon": "RESTREINT",
+      "prompt": "an export permit document with a restriction stamp, pixel art, single object",
+      "fond_photo_requete": "Chine restriction exportation robots humanoïdes 2026",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -327,18 +334,19 @@
     {
       "n": 13,
       "type": "pd_versus",
-      "titre": "Vendre ou retenir",
-      "mot_fort": "retenir",
+      "titre": "Ciblé : systèmes de pointe",
+      "mot_fort": "pointe",
       "gauche": {
-        "label": "Vendre",
-        "valeur": "Export",
+        "label": "Export courant",
+        "valeur": "Libre",
         "prompt": "a shipping box, pixel art, single object"
       },
       "droite": {
-        "label": "Retenir",
-        "valeur": "Contrôle",
-        "prompt": "a closed vault door, pixel art, single object"
+        "label": "Systèmes de pointe",
+        "valeur": "Ciblé",
+        "prompt": "a high-end processor chip behind a restriction stamp, pixel art, single object"
       },
+      "verdict": "Visé par la restriction",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -353,13 +361,13 @@
       "type": "quiz",
       "titre": "Vous le saviez ?",
       "mot_fort": "saviez",
-      "question": "Quel est le secret de son équilibre ?",
+      "question": "Sans cette boucle, que se passerait-il ?",
       "prompt": "a humanoid robot with a question mark, pixel art, single object",
-      "fond_photo_requete": "robot humanoïde atelier usine démonstration 2026",
+      "fond_photo_requete": "robot humanoïde atelier 2026",
       "options": [
-        "Des capteurs et des moteurs qui corrigent en continu",
-        "Un poids énorme dans les pieds",
-        "Une colle sous les semelles"
+        "Le robot tomberait",
+        "Rien ne changerait",
+        "Il marcherait plus vite"
       ],
       "bonne": 0,
       "dialogue": [
