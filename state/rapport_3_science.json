@@ -1,28 +1,69 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
+  "source": "state/stats_science.json (maj 2026-12-02, 6 publications), state/abonnes_science.json, state/feedback_cm_science.json (agent 9)",
   "classement": [
-    "1. 120 vues (27/10, robot canard 399 $) : portée 115, 1 enregistrement",
-    "2. 119 vues (28/10, pont de Tacoma) : portée 104",
-    "3. 110 vues (18/11, pompes centrifuge/piston/engrenages) : portée 100",
-    "4. 108 vues (11/11, dalle sans acier) : portée 106",
-    "5. 101 vues (27/10, avion 575 t) : portée 96",
-    "6. 30 vues (04/11, moteur électrique, salon de l'auto) : portée 25"
+    {
+      "date": "2026-10-27",
+      "vues": 120,
+      "interactions": 1,
+      "sujet": "Robot canard à 399 $ et équilibre"
+    },
+    {
+      "date": "2026-10-28",
+      "vues": 119,
+      "interactions": 0,
+      "sujet": "Pont de Tacoma Narrows, 7 novembre 1940"
+    },
+    {
+      "date": "2026-11-18",
+      "vues": 110,
+      "interactions": 0,
+      "sujet": "Pompes centrifuge, piston, engrenages"
+    },
+    {
+      "date": "2026-11-11",
+      "vues": 108,
+      "interactions": 0,
+      "sujet": "Dalle sans acier qui se fissure"
+    },
+    {
+      "date": "2026-10-27",
+      "vues": 101,
+      "interactions": 0,
+      "sujet": "Avion de 575 t qui ne tombe pas"
+    },
+    {
+      "date": "2026-11-04",
+      "vues": 30,
+      "interactions": 0,
+      "sujet": "Moteur sans essence (salon de l'auto)"
+    }
   ],
   "ce_qui_marche": [
-    "Cinq vidéos sur six entre 101 et 120 vues (portée 96 à 115) : un niveau stable, pas une tendance à la hausse.",
-    "Seul enregistrement du compte : la vidéo la plus vue (robot canard, 1 enregistrement)."
+    "Cinq vidéos sur six entre 101 et 120 vues : niveau stable (médiane 109 vues, moyenne 114,7).",
+    "Seul enregistrement du compte : la vidéo la plus vue (robot canard)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Moteur électrique (04/11) : 30 vues, la seule vidéo sous 100. Un cas isolé, la cause n'est pas démontrée (sujet d'actualité, ou simple variation)."
+    "Moteur sans essence (04/11) : 30 vues, la seule vidéo sous 100. Cause non démontrée.",
+    "Engagement nul : 0 like, 0 commentaire, 0 partage sur les 6 vidéos ; 1 enregistrement au total.",
+    "Aucun abonné enregistré du 25/10 au 02/12 : donnée à vérifier, non interprétée.",
+    "Aucune publication depuis le 18/11 (14 jours au 02/12)."
   ],
   "enseignements": [
-    "A vérifier avant toute conclusion sur l'engagement : 0 like, 0 commentaire, 0 partage sur les 6 vidéos, et 0 abonné à chaque date des 38 jours de suivi (25/10 au 01/12). Ces zéros peuvent venir de la capture.",
-    "Le format question en accroche n'apparaît pas dans les chiffres : 4 légendes sur 6 commencent par une question, et ces 4 vidéos font en moyenne 90 vues contre 115 pour les 2 autres. La piste de l'agent 9 n'est pas soutenue par ces données (portée sur les légendes uniquement).",
-    "Volume : 6 vidéos en 25 jours, soit une vidéo tous les 4 jours environ. Trop peu pour dégager un facteur de performance."
+    "À vérifier avant toute conclusion sur l'engagement : les zéros (likes, commentaires, abonnés) peuvent venir de la capture.",
+    "Le format « question en accroche » ne ressort pas des chiffres : 4 légendes sur 6 commencent par une question, avec 90 vues en moyenne contre 115 pour les 2 autres. La piste de l'agent 9 n'est pas soutenue par ces données.",
+    "Volume trop faible (6 vidéos entre le 27/10 et le 18/11) pour dégager un facteur de performance."
   ],
-  "test": "Sur la prochaine vidéo, changer une seule chose (accroche sans question, à la place de la question) et la comparer à la médiane de 109 vues. Ne conclure qu'après au moins 3 vidéos du même type.",
+  "test": "Sur la prochaine vidéo, changer une seule chose : accroche sans question, à la place de la question. La comparer à la médiane de 109 vues. Ne conclure qu'après au moins 3 vidéos du même type.",
   "reperes_projection": {
     "vues_mediane": 109,
-    "meilleure": 120
-  }
+    "vues_moyenne": 114.7,
+    "meilleure": 120,
+    "plus_faible": 30
+  },
+  "abonnes": 0,
+  "publications_total": 6,
+  "a_verifier": [
+    "abonnes_science.json affiche 0 abonné à toutes les dates ; likes et commentaires à 0 : vérifier la capture avant toute conclusion sur l'engagement."
+  ]
 }
