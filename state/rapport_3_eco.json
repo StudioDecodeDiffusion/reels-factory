@@ -1,38 +1,84 @@
 {
-  "date": "2026-12-01",
-  "source": "state/stats_eco.json (7 posts vérifiés), state/abonnes_eco.json",
+  "date": "2026-12-02",
+  "source": "state/stats_eco.json (maj 2026-12-02, 8 publications), state/abonnes_eco.json, state/feedback_cm_eco.json (agent 9)",
   "classement": [
-    {"date": "2026-10-27", "vues": 203, "sujet": "Dette publique 2 882 milliards d'euros"},
-    {"date": "2026-11-03", "vues": 172, "sujet": "Niches fiscales 88 milliards d'euros par an"},
-    {"date": "2026-10-25", "vues": 131, "sujet": "Fonderie de Bretagne, liquidation"},
-    {"date": "2026-10-30", "vues": 115, "sujet": "Déficit budget 2026 de l'État"},
-    {"date": "2026-10-27", "vues": 94, "sujet": "Brut et net du salaire"},
-    {"date": "2026-11-27", "vues": 65, "sujet": "Inflation 3,4 %"},
-    {"date": "2026-11-24", "vues": 24, "sujet": "Règle d'or (titre « Devinez »)"}
+    {
+      "date": "2026-10-27",
+      "vues": 203,
+      "interactions": 2,
+      "sujet": "Dette publique 2 882 milliards d'euros"
+    },
+    {
+      "date": "2026-11-03",
+      "vues": 172,
+      "interactions": 2,
+      "sujet": "Niches fiscales, environ 88 milliards d'euros par an"
+    },
+    {
+      "date": "2026-10-25",
+      "vues": 131,
+      "interactions": 1,
+      "sujet": "Fonderie de Bretagne, liquidation"
+    },
+    {
+      "date": "2026-10-30",
+      "vues": 115,
+      "interactions": 0,
+      "sujet": "Déficit du budget 2026 de l'État"
+    },
+    {
+      "date": "2026-10-27",
+      "vues": 94,
+      "interactions": 3,
+      "sujet": "Brut et net du salaire"
+    },
+    {
+      "date": "2026-11-27",
+      "vues": 65,
+      "interactions": 0,
+      "sujet": "Inflation à 3,4 %"
+    },
+    {
+      "date": "2026-12-01",
+      "vues": 29,
+      "interactions": 0,
+      "sujet": "Plafond de 1 000 € sur l'abattement des retraités"
+    },
+    {
+      "date": "2026-11-24",
+      "vues": 24,
+      "interactions": 0,
+      "sujet": "Devinette : dépenses de l'État (règle d'or)"
+    }
   ],
   "ce_qui_marche": [
-    "Les deux vidéos les plus vues (203 et 172 vues) ouvrent sur un montant précis dans la légende.",
-    "Les interactions restent faibles : 5 likes et 2 enregistrements pour 7 vidéos, 0 partage, 0 commentaire."
+    "Les deux vidéos les plus vues (203 et 172 vues) ouvrent sur un montant précis.",
+    "Sujets chiffrés (dette, niches fiscales, budget) au-dessus de la médiane de 104,5 vues."
   ],
   "ce_qui_ne_marche_pas": [
-    "Le format « Devinez : ... » a fait le plus faible score (24 vues), mais c'est un seul cas.",
-    "Aucune publication enregistrée entre le 3/11 et le 24/11 : la tendance récente est à la baisse (2 dernières vidéos : 24 et 65 vues, moyenne 44,5, contre 143 pour les 5 précédentes)."
+    "Engagement faible : 8 interactions pour 8 publications, 0 commentaire, 0 partage.",
+    "Tendance récente à la baisse : moyenne de 39 vues sur les 3 dernières (29, 65, 24) contre 143 sur les 5 précédentes.",
+    "Aucun abonné enregistré sur toute la période (25/10 au 02/12) : donnée à vérifier, non interprétée.",
+    "Le format « Devinez » (24 vues) reste un cas isolé."
   ],
   "enseignements": [
     "Mettre un chiffre précis dans le titre ou les 3 premières secondes.",
-    "Éviter l'accroche-devinette : à retester seulement avec un chiffre concret.",
-    "Ajouter une question ouverte en fin de vidéo pour susciter likes, enregistrements et commentaires."
+    "Éviter l'accroche-devinette sauf si elle porte un chiffre concret.",
+    "Terminer chaque vidéo par une question précise pour déclencher les premiers commentaires (0 à ce jour, source agent 9)."
   ],
-  "test": "Une vidéo avec chiffre dans le titre, sur un sujet de même type que la meilleure (dette ou budget de l'État), au créneau habituel, pour comparer à la médiane de 115 vues.",
+  "test": "Une vidéo avec chiffre dans le titre, sur un sujet de dette ou de budget de l'État, au créneau habituel, comparée à la médiane de 104,5 vues. Ne pas conclure sur la vidéo du 01/12 avant 48 h de recul.",
   "reperes_projection": {
-    "vues_mediane": 115,
-    "vues_moyenne": 115,
+    "vues_mediane": 104.5,
+    "vues_moyenne": 104.1,
     "meilleure": 203,
     "plus_faible": 24,
-    "derniere": 65
+    "derniere": 29,
+    "moyenne_3_dernieres": 39.3
   },
+  "abonnes": 0,
+  "publications_total": 8,
   "a_verifier": [
-    "state/abonnes_eco.json affiche 0 abonné sur toute la période (25/10 au 1/12) : donnée à vérifier, non interprétée.",
-    "Échantillon de 7 vidéos seulement : toute conclusion est indicative."
+    "abonnes_eco.json affiche 0 abonné à toutes les dates : à vérifier avant toute conclusion sur la croissance.",
+    "Échantillon de 8 vidéos seulement : conclusions indicatives."
   ]
 }
