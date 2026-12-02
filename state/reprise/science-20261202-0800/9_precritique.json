@@ -1,0 +1,42 @@
+{
+  "id": "science-20261202-0800",
+  "compte": "science",
+  "agent": "7.4",
+  "type": "precritique",
+  "decision": "retour",
+  "raison": "Incohérence entre le scénario (5_scenario.json, plans 1 à 14) et la DA (6_da.json, scenes 1 à 14) : 8 scènes sur 14 n'ont pas le même type de visuel que le plan correspondant, et 2 scènes montrent un autre contenu que la voix. Scène 12 : la voix dit « la Chine restreint l'exportation » (plan 12, pd_tampon) alors que la DA affiche « Démonstration en salon » (pd_objet). Scène 8 : la voix parle des moteurs (plan 8) alors que la DA affiche un cadenas sur conteneur « Le verrou chinois ». La consigne d'animation de la DA (« un plan par plan du scénario dans le même ordre ») n'est pas respectée. Il faut réaligner 6_da.json sur les plans du scénario (types, titres, mots forts, fond_photo_requete), puis relancer la pré-critique.",
+  "incoherences": [
+    {"scene": 3, "scenario": "pd_objet (centre de masse haut)", "da": "pd_flux (inclinaison vers moteurs)"},
+    {"scene": 4, "scenario": "pd_flux (capteur : inclinaison)", "da": "pd_jauge (corriger sans arrêt)"},
+    {"scene": 5, "scenario": "pd_flux (capteur : appui)", "da": "pd_objet (genou, un moteur)"},
+    {"scene": 7, "scenario": "pd_jauge (écart corrigé)", "da": "pd_versus (tomber ou rattraper)"},
+    {"scene": 8, "scenario": "pd_objet (moteur à chaque articulation)", "da": "pd_objet (verrou chinois) : le contenu ne correspond pas à la voix"},
+    {"scene": 9, "scenario": "pd_flux (mesure, calcul, action)", "da": "pd_tampon (CONTRÔLE)"},
+    {"scene": 10, "scenario": "pd_versus (marcher = tomber + rattraper)", "da": "pd_flux (usine vers export) : le contenu ne correspond pas à la voix"},
+    {"scene": 11, "scenario": "pd_chiffre (quasi-totalité des ventes)", "da": "pd_jauge (une place dominante)"},
+    {"scene": 12, "scenario": "pd_tampon (exportation restreinte)", "da": "pd_objet (démonstration en salon) : le contenu ne correspond pas à la voix"}
+  ],
+  "defauts_bloquants": [
+    "Incohérence scénario / DA sur 8 scènes sur 14 (voir incoherences), dont 2 où l'image ne montre pas ce que dit la voix."
+  ],
+  "corrections": [
+    "Scènes 4 et 11 (DA) : la jauge est réglée sur valeur 80, ce qui suggère un pourcentage non sourcé. Retirer ce chiffre (le DA le dit « sans chiffre ») : jauge sans valeur numérique, ou jauge remplacée par un visuel qualitatif.",
+    "Scène 14 : la question à l'écran (« Quel est le secret de son équilibre ? ») diffère de la question dite par la voix (« que se passerait-il sans la boucle de correction ? »). À aligner, non bloquant.",
+    "Scène 1 : texte_ecran du plan 1 « TIENT EN CORRIGEANT ? » diffère du titre DA « Comment tient debout ? ». À harmoniser, non bloquant.",
+    "Légende : la première ligne n'a pas de chiffre (règle « accroche + chiffre »). Le DA a choisi de ne pas afficher de chiffre ; à valider ou ajouter le fait sourcé « quasi-totalité » déjà dans la légende, non bloquant.",
+    "Hashtags : #robotique n'est ni une entité ni un hashtag d'actu ; #Chine couvre l'actu. Non bloquant."
+  ],
+  "verifications_ok": [
+    "Durée : 14 plans x 4 s = 56 s (au moins 55 s).",
+    "Dialogue narrateur : 168 mots environ (dans la fourchette 160 à 170).",
+    "Accroche : question_choc, différente de « contraste » (dernière vidéo).",
+    "Fonctionnement : explication_mecanisme, différent de « match » (dernière vidéo).",
+    "Musique : synthwave, différente de « funk ». Voix : V1+V3, différente de V2+V4. Palette : bleu_labo, différente de cuivre_nuit.",
+    "Miniature : titre 6 mots (8 maximum), mots choc « tient debout », surtitre « Chine · déc. 2026 ».",
+    "Voix présentes dans 7_spec / voix_override : narrateur et mascotte définis, dialogues du narrateur non vides. Pas de voix absente.",
+    "Photos de fond : 7 scènes sur 14 (1, 3, 5, 8, 10, 12, 14), au-dessus du minimum de 6. Pas de photo de presse ni de Wikipédia.",
+    "Faits du scénario : quasi-totalité des ventes et contrôle à l'export sont couverts par la veille (Courrier international). Aucune citation, aucun deepfake, aucune mention d'IA dans le texte, la légende ou les titres.",
+    "Légende : question 👇, partage 📤, « Sources : Courrier international », 4 à 5 hashtags, pas de #viral ni #fyp."
+  ],
+  "prochaine_etape": "Retour à l'agent 6 (DA) : réaligner 6_da.json scène par scène sur 5_scenario.json, puis refaire la pré-critique. Le scénario (5) est validé en l'état."
+}
