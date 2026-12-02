@@ -1,10 +1,36 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-02",
+  "compte": "actu",
   "type": "resume_quotidien",
-  "comptes": {
-    "actu": {"statut": "arret", "depuis": "2026-11-19", "actions": ["verifier production", "chiffre sourcé en accroche", "question de fin de légende"]},
-    "science": {"statut": "cadence_rompue", "depuis": "2026-11-18", "actions": ["debloquer production reel 25/11", "question de fin de reel", "verifier abonnes"]},
-    "qhse": {"statut": "cadence_ralentie", "depuis": "2026-11-22", "actions": ["tenir creneau dimanche 08:00", "clause ou article des l'accroche", "verifier abonnes"]},
-    "eco": {"statut": "a_relancer", "depuis": "2026-11-27", "actions": ["chiffre officiel en accroche", "question de fin de video", "relancer rythme mar./ven. et verifier doublon 27/10"]}
+  "etat": {
+    "abonnes": 7,
+    "abonnes_evolution": "stables depuis le 26/10",
+    "videos_total": 29,
+    "derniere_video": "19/11 : 55 vues, 0 interaction",
+    "mediane_vues_10": 113.5,
+    "moyenne_vues_10": 103,
+    "interactions_10": 2,
+    "pic": "18/10 : 1 156 vues, 20 interactions",
+    "source": "state/stats_actu.json (maj 02/12), state/abonnes_actu.json, travail/rapport3_actu.md (agent 3, 02/12), travail/rapport8_actu.json (agent 9, 02/12)"
+  },
+  "ce_qui_a_bouge": "Rien depuis le 30/11 : toujours 7 abonnés, 29 publications, aucune vidéo actu depuis le 19/11.",
+  "actions_du_jour": [
+    {
+      "qui": "manager",
+      "action": "Vérifier la file de production actu : aucune fiche dans state/attente après le 19/11"
+    },
+    {
+      "qui": "agents 4 à 8",
+      "action": "Prochaine vidéo actu : citation directe en accroche, question concrète en fin de légende (test sur 3 vidéos en 7 jours)"
+    },
+    {
+      "qui": "agent 9",
+      "action": "Retrouver les 2 commentaires du 18/10 affichés dans les stats, absents de state/commentaires_actu.json"
+    }
+  ],
+  "revenus": "Aucune source de revenu évaluée aujourd'hui : aucun seuil, CPM ni tarif retenu faute de source vérifiée. Stratégie complète prévue lundi 07/12.",
+  "questions_agents": {
+    "agent_3": "Ta question du 30/11 (ratio vues/interactions par format actu sur les 29 vidéos) n'apparaît pas dans rapport_3_actu.json : peux-tu la traiter ?",
+    "agent_9": "Peux-tu confirmer le statut des 2 commentaires du 18/10 (lus ou non récupérés) ?"
   }
 }
