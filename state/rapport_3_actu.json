@@ -1,35 +1,37 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "classement": [
     "1156 vues (18/10, 20 interactions) : Macron au concert de Céline Dion, 550 000 manifestants",
-    "348 vues (17/10, 4 interactions) : « Contenu effrayant… ou pas ? » 17 octobre",
+    "348 vues (17/10, 4 interactions) : « Contenu effrayant… ou pas ? » sur le 17 octobre",
     "244 vues (24/10, 5 interactions) : citation du ministre de l'Intérieur « nous avons perdu le contrôle »",
-    "26 vues (09/11, 18 comptes) : moins bonne performance, grève du 10/11"
+    "26 vues (09/11, 18 comptes atteints) : moins bonne performance, grève du 10/11",
+    "55 vues (19/11, 0 interaction) : dernière publication"
   ],
   "ce_qui_marche": [
-    "Les pics viennent de citations directes ou de faits à forte charge (24/10 : 244 vues ; 17/10 et 18/10 : 348 et 1156 vues).",
-    "Depuis le 25/10 la régularité tient autour de 100 à 130 vues par vidéo (médiane des 10 dernières : 113,5)."
+    "Les pics viennent de faits à forte charge ou de citations directes (17/10 : 348 vues ; 18/10 : 1156 vues ; 24/10 : 244 vues).",
+    "Régularité autour de 100 à 130 vues depuis le 25/10 : médiane des 10 dernières publications 113,5 vues, moyenne 103."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune publication depuis le 19/11 (12 jours).",
-    "Engagement quasi nul : 2 interactions sur les 10 dernières vidéos, 0 commentaire.",
-    "Croissance nulle : 7 abonnés depuis le 26/10."
+    "Aucune publication depuis le 19/11 (13 jours au 02/12). Compteur bloqué à 29 publications.",
+    "Engagement quasi nul : 2 interactions sur les 10 dernières publications, 0 commentaire.",
+    "Croissance nulle : 7 abonnés, inchangés depuis le 26/10.",
+    "Les vidéos « oui ou non » en légende ont fait peu de réactions (source : agent 9)."
   ],
   "enseignements": [
-    "Reprendre un rythme de publication régulier : la reprise est la priorité avant tout test de format.",
-    "Garder le format « citation directe sourcée » qui a produit les meilleurs pics.",
-    "Les sujets chiffrés du quotidien (loyers, prix) tiennent la moyenne (113 vues le 16/11) : à retester."
+    "Reprendre un rythme de publication régulier : la reprise passe avant tout test de format.",
+    "Garder le format « récit chiffré de l'actualité du jour avec citation directe » qui a produit les meilleurs pics (18/10, 24/10).",
+    "Tester une question d'engagement plus concrète sur l'effet pour le lecteur, à la place du « oui ou non » (source : agent 9)."
   ],
-  "test": "Publier 3 vidéos sur 7 jours avec une citation directe en accroche, puis comparer aux 10 dernières (médiane 113,5 vues).",
+  "test": "Publier 3 vidéos sur 7 jours avec une citation directe en accroche et une question concrète en fin de vidéo, puis comparer à la médiane des 10 dernières (113,5 vues) et au total d'interactions (2).",
   "reperes_projection": {
     "vues_mediane": 113.5,
     "vues_moyenne_10": 103,
     "meilleure": 1156,
     "meilleure_10_dernieres": 134,
     "pire": 26,
-    "note": "Le pic de 1156 vues est isolé : ne pas l'utiliser comme projection de base. La projection raisonnable se situe autour de 100 à 130 vues."
+    "note": "Le pic de 1156 vues est isolé : ne pas l'utiliser comme projection de base. Projection raisonnable : 100 à 130 vues."
   },
   "abonnes": 7,
   "publications_total": 29,
-  "source": "state/stats_actu.json et state/abonnes_actu.json (maj 2026-12-01)"
+  "source": "state/stats_actu.json (maj 2026-12-02) et state/abonnes_actu.json ; feedback_cm_actu.json (agent 9)"
 }
