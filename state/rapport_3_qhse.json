@@ -1,34 +1,19 @@
 {
-  "date": "2026-12-02",
-  "source": "state/stats_qhse.json (maj 2026-12-02, 3 publications), state/abonnes_qhse.json, state/feedback_cm_qhse.json (agent 9)",
+  "date": "2026-12-03",
+  "source": "state/stats_qhse.json (maj 2026-12-03, 3 publications), state/abonnes_qhse.json (jusqu'au 2026-12-03), state/feedback_cm_qhse.json (agent 9, 2026-12-03)",
   "classement": [
-    {
-      "date": "2026-10-27",
-      "vues": 131,
-      "interactions": 2,
-      "sujet": "Seveso seuil haut (veille réglementaire)"
-    },
-    {
-      "date": "2026-11-22",
-      "vues": 108,
-      "interactions": 2,
-      "sujet": "EN 9100 : ce que change la norme par rapport à l'ISO 9001"
-    },
-    {
-      "date": "2026-10-27",
-      "vues": 17,
-      "interactions": 0,
-      "sujet": "ISO 9001 : plus d'un million de certificats"
-    }
+    {"date": "2026-10-27", "vues": 131, "interactions": 2, "sujet": "Seveso seuil haut (veille réglementaire)"},
+    {"date": "2026-11-22", "vues": 108, "interactions": 2, "sujet": "EN 9100 : ce que change la norme par rapport à l'ISO 9001"},
+    {"date": "2026-10-27", "vues": 17, "interactions": 0, "sujet": "ISO 9001 : plus d'un million de certificats"}
   ],
   "ce_qui_marche": [
     "Les deux meilleures publications (131 et 108 vues) portent sur un texte normatif ou réglementaire précis (Seveso seuil haut, EN 9100).",
     "La publication du 22/11 a touché 95 comptes, proche du niveau de la meilleure."
   ],
   "ce_qui_ne_marche_pas": [
-    "Rythme très faible : 3 publications, la dernière le 22/11 (10 jours au 02/12).",
+    "Rythme très faible : 3 publications, la dernière le 22/11 (11 jours au 03/12).",
     "Aucun commentaire ni partage sur les 3 publications.",
-    "Aucun abonné enregistré du 25/10 au 02/12 : donnée à vérifier, non interprétée.",
+    "Aucun abonné enregistré du 25/10 au 03/12 : donnée à vérifier, non interprétée.",
     "Échantillon de 3 publications : aucune tendance fiable."
   ],
   "enseignements": [
@@ -47,6 +32,6 @@
   "abonnes": 0,
   "publications_total": 3,
   "a_verifier": [
-    "abonnes_qhse.json affiche 0 abonné à toutes les dates : capture possiblement défaillante, non interprétée."
+    "abonnes_qhse.json affiche 0 abonné à toutes les dates (25/10 au 03/12) : capture possiblement défaillante, non interprétée."
   ]
 }
