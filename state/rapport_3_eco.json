@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "source": "state/stats_eco.json (maj 2026-12-02, 8 publications), state/abonnes_eco.json, state/feedback_cm_eco.json (agent 9)",
+  "date": "2026-12-03",
+  "source": "state/stats_eco.json (maj 2026-12-03, 8 publications), state/abonnes_eco.json (0 partout), state/feedback_cm_eco.json et travail/rapport8_eco.json (agent 9, 2026-12-03)",
   "classement": [
     {
       "date": "2026-10-27",
@@ -53,20 +53,20 @@
   ],
   "ce_qui_marche": [
     "Les deux vidéos les plus vues (203 et 172 vues) ouvrent sur un montant précis.",
-    "Sujets chiffrés (dette, niches fiscales, budget) au-dessus de la médiane de 104,5 vues."
+    "Sujets de dette, niches fiscales et budget de l'État au-dessus de la médiane de 104,5 vues (échantillon de 8 : indicatif)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Engagement faible : 8 interactions pour 8 publications, 0 commentaire, 0 partage.",
-    "Tendance récente à la baisse : moyenne de 39 vues sur les 3 dernières (29, 65, 24) contre 143 sur les 5 précédentes.",
-    "Aucun abonné enregistré sur toute la période (25/10 au 02/12) : donnée à vérifier, non interprétée.",
+    "Engagement faible : 8 interactions pour 8 publications, 0 commentaire, 0 partage (environ 1,0 % de la portée cumulée de 777).",
+    "Tendance récente plus faible : moyenne de 39 vues sur les 3 dernières (29, 65, 24) contre 143 sur les 5 précédentes (indicatif).",
+    "Aucun abonné enregistré sur toute la période (25/10 au 03/12) : donnée à vérifier, non interprétée.",
     "Le format « Devinez » (24 vues) reste un cas isolé."
   ],
   "enseignements": [
     "Mettre un chiffre précis dans le titre ou les 3 premières secondes.",
     "Éviter l'accroche-devinette sauf si elle porte un chiffre concret.",
-    "Terminer chaque vidéo par une question précise pour déclencher les premiers commentaires (0 à ce jour, source agent 9)."
+    "Terminer chaque vidéo par une question précise : 0 commentaire à ce jour (source agent 9)."
   ],
-  "test": "Une vidéo avec chiffre dans le titre, sur un sujet de dette ou de budget de l'État, au créneau habituel, comparée à la médiane de 104,5 vues. Ne pas conclure sur la vidéo du 01/12 avant 48 h de recul.",
+  "test": "Une vidéo avec chiffre dans le titre, sur un sujet de dette ou de budget de l'État, au créneau habituel, comparée à la médiane de 104,5 vues. La vidéo du 01/12 a maintenant plus de 48 h (environ 49 h au moment de la mise à jour des stats) : elle peut être lue, avec prudence.",
   "reperes_projection": {
     "vues_mediane": 104.5,
     "vues_moyenne": 104.1,
@@ -78,7 +78,8 @@
   "abonnes": 0,
   "publications_total": 8,
   "a_verifier": [
-    "abonnes_eco.json affiche 0 abonné à toutes les dates : à vérifier avant toute conclusion sur la croissance.",
-    "Échantillon de 8 vidéos seulement : conclusions indicatives."
+    "abonnes_eco.json affiche 0 abonné à toutes les dates (25/10 au 03/12) : à vérifier (collecte ou source) avant toute conclusion sur la croissance.",
+    "Échantillon de 8 vidéos seulement : conclusions indicatives.",
+    "Source complémentaire instrack non consultée dans cette session : aucun chiffre n'en est tiré."
   ]
 }
