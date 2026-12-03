@@ -1,69 +1,36 @@
 {
-  "date": "2026-12-02",
-  "source": "state/stats_science.json (maj 2026-12-02, 6 publications), state/abonnes_science.json, state/feedback_cm_science.json (agent 9)",
+  "date": "2026-12-03",
   "classement": [
-    {
-      "date": "2026-10-27",
-      "vues": 120,
-      "interactions": 1,
-      "sujet": "Robot canard à 399 $ et équilibre"
-    },
-    {
-      "date": "2026-10-28",
-      "vues": 119,
-      "interactions": 0,
-      "sujet": "Pont de Tacoma Narrows, 7 novembre 1940"
-    },
-    {
-      "date": "2026-11-18",
-      "vues": 110,
-      "interactions": 0,
-      "sujet": "Pompes centrifuge, piston, engrenages"
-    },
-    {
-      "date": "2026-11-11",
-      "vues": 108,
-      "interactions": 0,
-      "sujet": "Dalle sans acier qui se fissure"
-    },
-    {
-      "date": "2026-10-27",
-      "vues": 101,
-      "interactions": 0,
-      "sujet": "Avion de 575 t qui ne tombe pas"
-    },
-    {
-      "date": "2026-11-04",
-      "vues": 30,
-      "interactions": 0,
-      "sujet": "Moteur sans essence (salon de l'auto)"
-    }
+    "1. Robot canard (27/10) : 120 vues, portee 115, 1 enregistrement",
+    "2. Pompes (18/11) : 110 vues, portee 100, 0 interaction",
+    "3. Pont Tacoma (28/10) : 119 vues, portee 104, 0 interaction",
+    "4. Dalle beton (11/11) : 108 vues, portee 106, 0 interaction",
+    "5. Avion (27/10) : 101 vues, portee 96, 0 interaction",
+    "6. Moteur electrique (04/11) : 30 vues, portee 25, 0 interaction"
   ],
   "ce_qui_marche": [
-    "Cinq vidéos sur six entre 101 et 120 vues : niveau stable (médiane 109 vues, moyenne 114,7).",
-    "Seul enregistrement du compte : la vidéo la plus vue (robot canard)."
+    "Le robot canard est la plus vue (120) et la seule avec un enregistrement.",
+    "Moyenne 98 vues, mediane 109, portee moyenne 91 sur 6 videos."
   ],
   "ce_qui_ne_marche_pas": [
-    "Moteur sans essence (04/11) : 30 vues, la seule vidéo sous 100. Cause non démontrée.",
-    "Engagement nul : 0 like, 0 commentaire, 0 partage sur les 6 vidéos ; 1 enregistrement au total.",
-    "Aucun abonné enregistré du 25/10 au 02/12 : donnée à vérifier, non interprétée.",
-    "Aucune publication depuis le 18/11 (14 jours au 02/12)."
+    "Aucune publication depuis le 18/11 (15 jours) : 6 videos au total.",
+    "0 abonne a chaque date du suivi (25/10 au 03/12) : donnee a verifier, voir ci-dessous.",
+    "0 like, 0 commentaire, 0 partage sur les 6 videos : donnee a verifier.",
+    "Moteur electrique : 30 vues, la plus faible."
   ],
   "enseignements": [
-    "À vérifier avant toute conclusion sur l'engagement : les zéros (likes, commentaires, abonnés) peuvent venir de la capture.",
-    "Le format « question en accroche » ne ressort pas des chiffres : 4 légendes sur 6 commencent par une question, avec 90 vues en moyenne contre 115 pour les 2 autres. La piste de l'agent 9 n'est pas soutenue par ces données.",
-    "Volume trop faible (6 vidéos entre le 27/10 et le 18/11) pour dégager un facteur de performance."
+    "Sur 6 videos, les 4 legendes en question font en moyenne 89,8 vues contre 114,5 pour les 2 qui n'en font pas : trop peu de donnees pour conclure, mais pas de signal en faveur de la question.",
+    "Le sujet seul ne ressort pas : les 6 videos vont de 30 a 120 vues sans lien evident avec la thematique.",
+    "Priorite : relancer la publication au creneau mercredi 08 h avant toute analyse de tendance."
   ],
-  "test": "Sur la prochaine vidéo, changer une seule chose : accroche sans question, à la place de la question. La comparer à la médiane de 109 vues. Ne conclure qu'après au moins 3 vidéos du même type.",
+  "test": "Une seule variable sur les prochaines videos : accroche en question vs affirmation (le sujet et l'heure restent fixes), des qu'une publication reprend.",
   "reperes_projection": {
     "vues_mediane": 109,
-    "vues_moyenne": 114.7,
-    "meilleure": 120,
-    "plus_faible": 30
+    "meilleure": 120
   },
-  "abonnes": 0,
-  "publications_total": 6,
-  "a_verifier": [
-    "abonnes_science.json affiche 0 abonné à toutes les dates ; likes et commentaires à 0 : vérifier la capture avant toute conclusion sur l'engagement."
-  ]
+  "verifier": [
+    "Abonnes = 0 sur 39 jours et likes = 0 sur 6 videos (un enregistrement existe) : capture a controler avant de conclure sur l'engagement.",
+    "Pas de publication depuis le 18/11 : verifier le planning / la generation."
+  ],
+  "source": "state/stats_science.json (maj 2026-12-03), state/abonnes_science.json, state/feedback_cm_science.json, travail/rapport8_science.json"
 }
