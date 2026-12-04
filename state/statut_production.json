@@ -1243,5 +1243,52 @@
    "etape": "Vérification du fait",
    "resultat": "ARRÊT : chiffre 5,6 M (La Croix, 2 déc.) non confirmé par recherche ; aucune vidéo produite"
   }
+ ],
+ "eco-20261204-0800": [
+  {
+   "heure": "04:50",
+   "etape": "dossier",
+   "resultat": "OK — créneau eco 08 h 00, dossier créé"
+  },
+  {
+   "heure": "04:51",
+   "etape": "concept (agent 4)",
+   "resultat": "OK — sujet dette_qui, chiffres vérifiés (BdF 2026-Q2), scènes chiffrées retirées"
+  },
+  {
+   "heure": "04:52",
+   "etape": "scénario + DA (agents 5, 6)",
+   "resultat": "OK — 5_scenario.json (15 scènes, 60 s) et 6_da.json écrits"
+  },
+  {
+   "heure": "04:54",
+   "etape": "valider",
+   "resultat": "OK — contrat de format"
+  },
+  {
+   "heure": "04:55",
+   "etape": "pré-critique (agent 7)",
+   "resultat": "GO — corrections factuelles appliquées"
+  },
+  {
+   "heure": "04:56",
+   "etape": "rendu (agent 8)",
+   "resultat": "ÉCHEC — npx remotion introuvable"
+  },
+  {
+   "heure": "05:08",
+   "etape": "rendu (agent 8)",
+   "resultat": "relance — scène jauge remplacée par texte, rendu en cours"
+  },
+  {
+   "heure": "05:15",
+   "etape": "rendu",
+   "resultat": "OK — video.mp4 rendu (11,6 Mo)"
+  },
+  {
+   "heure": "05:16",
+   "etape": "critique finale (agent 7)",
+   "resultat": "publiable — défauts non bloquants signalés (attribution 58,4 %, « assurance-vie » non sourcé)"
+  }
  ]
 }
