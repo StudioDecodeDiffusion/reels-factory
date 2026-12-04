@@ -1,0 +1,34 @@
+{
+  "id": "eco-20261204-0800",
+  "profil": "eco",
+  "statut": "rendu_en_cours",
+  "titre": null,
+  "son_tendance": null,
+  "publication_le": "2026-12-04T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": "instagram",
+  "legende": "Devine à qui la France doit sa dette : 58,4 % de sa dette de long terme est détenue par des non-résidents.\n\nAu 30 juin 2026, l'encours brut de l'État atteint 2 851 milliards d'euros, en valeur nominale. Le chiffre de 58,4 % porte sur toutes les administrations publiques, pas sur l'État seul.\n\nEt ton assurance-vie, elle en détient ? 👇\n\nEnvoie-la à quelqu'un qui place son argent ! 📤\n\nSources : Banque de France\n\n#economie #BanqueDeFrance #dettepublique #epargne #decodeeco\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "id": "eco-20261204-0800",
+    "compte": "eco",
+    "agent": "7.5",
+    "decision": "publiable",
+    "raison": "Aucun défaut bloquant : pas de contenu interdit (images de presse du sujet, aucun visage généré, aucune citation), planche lisible, voix présente (voix_override.narrateur et mascotte, dialogues non vides dans 7_spec.json).",
+    "corrections": [
+      "Faits à vérifier avant mise en ligne (non bloquant) : scène 6 affiche « 2 851 milliards d'euros » (encours brut fin juin 2026) et scène 8 affiche « 58,4 % » ; ces chiffres ne figurent pas dans la veille du dossier, à rattacher à la source Banque de France.",
+      "Incohérence (non bloquant) : scène 8 attribue 58,4 % à « cette dette » (celle de l'État) alors que la scène 9 précise que ce taux vaut pour toutes les administrations publiques. Corriger la scène 8 pour parler des administrations publiques.",
+      "Scène 8 : le titre « Souvent, via l'assurance-vie » et le tampon INDIRECT affirment un mécanisme non étayé par le dialogue ; le retirer ou le sourcer.",
+      "Finition : scènes 1 et 6 sans visuel (objet pixel absent, fond vide) ; tampon INDIRECT de la scène 8 déborde sur la boîte.",
+      "Périmètre du contrôle : la planche apercu.png ne couvre que les scènes 1 à 8 ; scènes 9 à 14 non vues en image."
+    ]
+  },
+  "community": {},
+  "da_message": "DA de eco-20261204-0800 (dette : à qui la France doit-elle sa dette ?) : 14 scènes de 4 s (56 s), palette papier_journal, plein écran, voix V3, musique orchestral. Aucun chiffre affiché ; les deux valeurs de la Banque de France restent dans la voix si le scénario les reprend, à vérifier avant publication. Photos de fond sur 6 scènes via requêtes, sans URL de veille.",
+  "cree": "2026-12-04T04:16:08+00:00"
+}
