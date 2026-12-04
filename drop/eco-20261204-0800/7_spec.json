@@ -1,0 +1,384 @@
+{
+  "id": "eco-20261204-0800",
+  "compte": "eco",
+  "theme": {
+    "fond": "#F4EFE3",
+    "texte": "#1B1B1B",
+    "accent": "#C0392B",
+    "accent2": "#2C4A6B",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_journal",
+    "palette": [
+      "#F4EFE3",
+      "#E8DFCB",
+      "#C0392B",
+      "#2C4A6B",
+      "#1B1B1B",
+      "#7A7A72"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "economie",
+      "mascotte": "detective"
+    }
+  },
+  "variete": {
+    "accroche": "devinette",
+    "trend": "enquête : qui détient la dette publique",
+    "fonctionnement": "enquete",
+    "mise_en_page": "plein_ecran",
+    "musique": "orchestral",
+    "voix": "V3",
+    "palette": "papier_journal"
+  },
+  "voix_override": {
+    "narrateur": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0",
+    "mascotte": "chatterbox:fr?ref=jessica&exag=0.7&cfg=0.35",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "pop"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "pop"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "pop"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "pop"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "orchestral",
+    "volume": 0.4
+  },
+  "titre_miniature": "À qui la France doit-elle sa dette ?",
+  "mots_choc": "créanciers, dette",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Devine à qui la dette ?",
+      "title": "Devine à qui la dette ?",
+      "mot_fort": "dette",
+      "energie": 3,
+      "fond_photo_requete": "dette publique France détenteurs titres d'État 2026",
+      "prompt": "a French state bond certificate with a large question mark, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Devine à qui la France doit sa dette. Les chiffres officiels donnent la réponse.",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "L'État emprunte sur les marchés pour financer ses dépenses.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 10.4
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "titre": "Un titre d'État",
+      "mot_fort": "titre",
+      "energie": 2,
+      "etiquette": "OAT",
+      "prompt": "a French government bond certificate, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Qui prête à l'État ? Des investisseurs, en France ou à l'étranger.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 3,
+      "type": "pd_flux",
+      "titre": "L'État vend, on achète",
+      "mot_fort": "achète",
+      "energie": 3,
+      "fond_photo_requete": "Agence France Trésor adjudication OAT 2026",
+      "de": {
+        "label": "État",
+        "prompt": "a government ministry building, pixel art, single object"
+      },
+      "vers": {
+        "label": "Investisseurs",
+        "prompt": "a stack of coins, pixel art, single object"
+      },
+      "montant": "titres",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Il vend des titres de dette, appelés obligations, aux enchères.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 4,
+      "type": "pd_versus",
+      "titre": "Qui achète ?",
+      "mot_fort": "achète",
+      "energie": 2,
+      "de": {
+        "label": "Résidents",
+        "prompt": "a French flag, pixel art, single object"
+      },
+      "vers": {
+        "label": "Non-résidents",
+        "prompt": "a globe with a world map, pixel art, single object"
+      },
+      "gauche": "Résidents",
+      "droite": "Non-résidents",
+      "verdict": "Une part venue de l'étranger",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "L'acheteur touche des intérêts, puis il est remboursé à l'échéance.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 5,
+      "type": "pd_objet",
+      "titre": "La source, c'est qui ?",
+      "mot_fort": "source",
+      "energie": 2,
+      "fond_photo_requete": "Banque de France siège Paris dette publique 2026",
+      "etiquette": "Banque de France",
+      "prompt": "a stone central bank building with columns, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Quand un titre arrive à échéance, l'État le rembourse. Il emprunte alors à nouveau.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 6,
+      "type": "hook",
+      "titre": "Une part bien réelle",
+      "title": "Une part bien réelle",
+      "mot_fort": "réelle",
+      "energie": 3,
+      "prompt": "a globe with stacked coins and a rising arrow, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Fin juin 2026, l'encours brut de l'État atteint 2 851 milliards d'euros.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 7,
+      "type": "pd_flux",
+      "titre": "Et les épargnants ?",
+      "mot_fort": "épargnants",
+      "energie": 3,
+      "fond_photo_requete": "assurance-vie épargnants France dette État 2026",
+      "de": {
+        "label": "Épargne",
+        "prompt": "a piggy bank, pixel art, single object"
+      },
+      "vers": {
+        "label": "Assurance-vie",
+        "prompt": "a shield with a coin, pixel art, single object"
+      },
+      "montant": "épargne",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "C'est un encours brut, en valeur nominale, tel que la source l'indique.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 8,
+      "type": "pd_tampon",
+      "titre": "Souvent, via l'assurance-vie",
+      "mot_fort": "assurance-vie",
+      "energie": 2,
+      "tampon": "INDIRECT",
+      "prompt": "a savings jar passing coins through a tube into a bond, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Au 30 juin 2026, 58,4 % de cette dette : des non-résidents.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 9,
+      "type": "pd_versus",
+      "titre": "Banques, assureurs",
+      "mot_fort": "assureurs",
+      "energie": 2,
+      "de": {
+        "label": "Banques",
+        "prompt": "a bank tower, pixel art, single object"
+      },
+      "vers": {
+        "label": "Assureurs",
+        "prompt": "a stone shield for insurance, pixel art, single object"
+      },
+      "gauche": "Banques",
+      "droite": "Assureurs",
+      "verdict": "Des intermédiaires",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce 58,4 % vaut pour toutes les administrations publiques, pas seulement l'État.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 10,
+      "type": "pd_objet",
+      "titre": "Et l'étranger aussi",
+      "mot_fort": "étranger",
+      "energie": 2,
+      "fond_photo_requete": "investisseurs étrangers obligations françaises OAT 2026",
+      "etiquette": "Fonds étrangers",
+      "prompt": "a globe with a bond certificate, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce sont des investisseurs qui ne résident pas en France.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 11,
+      "type": "pd_flux",
+      "titre": "Ton épargne, la dette",
+      "mot_fort": "épargne",
+      "energie": 3,
+      "de": {
+        "label": "Ton épargne",
+        "prompt": "a small wallet, pixel art, single object"
+      },
+      "vers": {
+        "label": "Dette de l'État",
+        "prompt": "a government bond, pixel art, single object"
+      },
+      "montant": "épargne",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce chiffre ne détaille ni les banques ni les assureurs.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 12,
+      "type": "pd_tampon",
+      "titre": "Vérifie la source",
+      "mot_fort": "source",
+      "energie": 2,
+      "tampon": "SOURCE",
+      "prompt": "an official stamp on a financial report, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Il ne dit pas non plus qui détient le reste.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 13,
+      "type": "pd_objet",
+      "titre": "Le budget en débat",
+      "mot_fort": "débat",
+      "energie": 2,
+      "fond_photo_requete": "Assemblée nationale finances publiques dette décembre 2026",
+      "etiquette": "Budget",
+      "prompt": "a parliament hemicycle, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les chiffres viennent de la Banque de France, au 30 juin 2026.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "titre": "Et ton assurance-vie ?",
+      "mot_fort": "assurance-vie",
+      "energie": 3,
+      "text": "Et ton assurance-vie, elle en détient ?",
+      "cta": "Sources : Banque de France, Agence France Trésor",
+      "prompt": "a question mark on a savings jar, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Et ton assurance-vie, elle en détient ?",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.0
+    }
+  ]
+}
