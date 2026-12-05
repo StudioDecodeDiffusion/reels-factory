@@ -1,44 +1,30 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
+  "source": "state/stats_actu.json (maj 2026-12-04, 29 publications), state/abonnes_actu.json (jusqu'au 2026-12-04), state/historique_actu.json (47 entrées, dernière le 19/11), state/feedback_cm_actu.json (agent 9, 2026-12-04)",
   "classement": [
-    "1156 vues (18/10, 20 interactions) : Macron au concert de Céline Dion, 550 000 manifestants",
+    "1156 vues (18/10, 20 interactions) : « Macron au concert de Céline Dion, 550 000 manifestants »",
     "348 vues (17/10, 4 interactions) : « Contenu effrayant… ou pas ? » sur le 17 octobre",
     "244 vues (24/10, 5 interactions) : citation du ministre de l'Intérieur « nous avons perdu le contrôle »",
-    "26 vues (09/11, 0 interaction) : moins bonne performance, grève du 10/11",
-    "55 vues (19/11, 0 interaction) : dernière publication"
+    "26 vues (09/11, 0 interaction) : publication la plus faible des 3 dernières semaines",
+    "55 vues (19/11, 0 interaction) : dernière publication visible"
   ],
   "ce_qui_marche": [
-    "Les pics viennent de faits à forte charge ou de citations directes (17/10 : 348 vues ; 18/10 : 1156 vues ; 24/10 : 244 vues).",
-    "Régularité autour de 100 à 130 vues depuis le 25/10 : médiane des 10 dernières publications 113,5 vues, moyenne 103."
+    "Les deux plus gros pics (1156 et 244 vues) reposent sur une citation directe ou un chiffre daté et précis.",
+    "Médiane sur 29 publications : 114 vues, moyenne 161 (4 664 vues cumulées)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune publication visible depuis le 19/11 (14 jours au 03/12). Compteur bloqué à 29 publications. Cause non identifiée dans les fichiers lus.",
-    "Engagement quasi nul : 2 interactions sur les 10 dernières publications, 0 commentaire.",
-    "Croissance nulle : 7 abonnés, inchangés depuis le 26/10.",
-    "Les vidéos « oui ou non » en légende ont fait peu de réactions (source : agent 9)."
+    "Aucune publication visible depuis le 19/11 (16 jours au 05/12). Compteur bloqué à 29 publications. Cause non identifiée dans les fichiers lus.",
+    "Engagement quasi nul : 55 interactions au total sur 29 publications, 12 publications sans aucune interaction ; 2 interactions sur les 10 dernières.",
+    "Croissance nulle : 7 abonnés, inchangés depuis le 26/10 (abonnes_actu.json).",
+    "Dernières 10 publications : moyenne 103 vues contre 161 pour l'ensemble du compte."
   ],
   "enseignements": [
-    "Reprendre un rythme de publication régulier : la reprise passe avant tout test de format.",
-    "Garder le format « récit chiffré de l'actualité du jour avec citation directe » qui a produit les meilleurs pics (18/10, 24/10).",
-    "Tester une question d'engagement plus concrète sur l'effet pour le lecteur, à la place du « oui ou non » (source : agent 9)."
+    "Reprendre un rythme de publication régulier avant de tester un format : aucun test A/B ne peut être lu sans publications.",
+    "Garder en tête de vidéo un chiffre sourcé ou une citation datée, comme les deux meilleurs pics.",
+    "Ne pas généraliser la règle au 348 vues : sa légende tronquée ne montre pas de chiffre sourcé, sa source de performance reste à vérifier."
   ],
-  "ratio_vues_interactions": {
-    "posts": 29,
-    "vues_total": 4664,
-    "interactions_total": 55,
-    "vues_par_interaction": 84.8,
-    "note": "Calcul global sur les 29 publications de state/stats_actu.json (maj 2026-12-03). Le fichier ne contient pas de champ « format » : pas de ventilation par format possible. La réponse du 30/11 n'est pas dans les fichiers : elle n'est pas reprise ici."
-  },
-  "test": "Publier 3 vidéos sur 7 jours avec une citation directe en accroche et une question concrète en fin de vidéo, puis comparer à la médiane des 10 dernières (113,5 vues) et au total d'interactions (2).",
-  "reperes_projection": {
-    "vues_mediane": 113.5,
-    "vues_moyenne_10": 103,
-    "meilleure": 1156,
-    "meilleure_10_dernieres": 134,
-    "pire": 26,
-    "note": "Le pic de 1156 vues est isolé : ne pas l'utiliser comme projection de base. Projection raisonnable : 100 à 130 vues."
-  },
-  "abonnes": 7,
-  "publications_total": 29,
-  "source": "state/stats_actu.json (maj 2026-12-03) et state/abonnes_actu.json ; travail/rapport8_actu.json (agent 9)"
+  "limites": [
+    "Les 2 commentaires comptés par Instagram sur le 18/10 n'ont pas été récupérés (commentaires vides) : aucun contenu à classer.",
+    "Aucune note du propriétaire en attente pour l'agent 3 sur ce compte."
+  ]
 }
