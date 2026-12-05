@@ -1,25 +1,19 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-12-05",
   "compte": "eco",
-  "sources": ["state/veille_brute.json (maj 2026-11-25 15:45 UTC, top_par_compte.eco)", "state/feedback_cm_eco.json (25/11, données du 24/11)", "state/rapport_3_eco.json (25/11)"],
-  "formats": [
-    "Un chiffre officiel dans la première phrase : c'est le cas des 2 meilleures vidéos (2 882 milliards ; 88 milliards)",
-    "Question ouverte en fin de vidéo, à ajouter (aucun commentaire ni partage sur 6 vidéos)"
-  ],
-  "accroches_types": [
-    "« Les États-Unis : l'inflation grimpe à 3,8 % en octobre, au plus haut depuis 3 ans » : chiffre en tête, 11 articles",
-    "« Budget 2027 : le Sénat renonce à supprimer l'abattement des retraités, mais le rabote » : décision et impact concret, 15 articles",
-    "« Réduction d'impôt 2026 : les plafonds de 10 000 et 18 000 euros » : utilité pratique, chiffre dans le titre, 8 articles"
-  ],
+  "sources": {
+    "veille_brute": "state/veille_brute.json (maj 2026-12-05 14:33 UTC, 1683 articles ; ESA et L'Usine Nouvelle en erreur)",
+    "sons": "non vérifiés aujourd'hui (pas de recherche approfondie)",
+    "communaute": "state/feedback_cm_eco.json (agent 9, bilan du 2026-12-04)"
+  },
+  "formats": ["Explication d'un chiffre du budget en première phrase, source citée (agent 9, 2026-12-04)"],
+  "accroches_types": ["Budget 2027 face aux promesses : question directe sur ce que ça change pour le lecteur (La Tribune, 2026-12-05)"],
   "sujets_qui_buzzent": [
-    "Inflation américaine (3,8 % en octobre) et marchés (score 13,23, 25/11)",
-    "Budget 2027 et abattement fiscal des retraités (score 12,8, 25/11)",
-    "Réduction d'impôt 2026 (score 9,91, 25/11) : pouvoir d'achat, format utile"
+    {"sujet": "Loi de finances 2027 : le gouvernement n'exclut ni le 49.3 ni l'ordonnance", "signal": "19 articles ; 12 sources", "source": "https://www.latribune.fr/article/economie/2378064514105914/budget-2027-le-gouvernement-nexclut-ni-le-49-3-ni-lordonnance-budgetaire-mais-sinquiete-fortement-dune-loi-speciale (2026-12-05)"},
+    {"sujet": "Niches fiscales : une charge de plus en plus lourde pour les finances publiques", "signal": "13 articles ; 12 sources", "source": "https://www.alternatives-economiques.fr/les-niches-fiscales-une-charge-de-plus-en-plus-lourde-pour-les-finances-publiques_04-12-2026 (2026-12-04)"},
+    {"sujet": "Récession, dette, pouvoir d'achat : la France décroche-t-elle ?", "signal": "17 articles ; 12 sources", "source": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261205-budget-r%C3%A9forme-%C3%A9tat-comment-france-peut-sortir-crise (2026-12-05)"}
   ],
-  "communaute": "6 vidéos (25/10 au 24/11) : 738 vues, 7 interactions (0,95 %), 0 commentaire, 0 partage. Finances publiques en tête (163 vues en moyenne sur 3 vidéos, petit échantillon). Abonnés non fiables (0 sur toute la période).",
-  "a_eviter": [
-    "« Règle d'or budgétaire » et « Budget de l'État » : déjà traités les 24/11 et plus tôt (historique_eco)",
-    "Nouveaux brouillons avant de vérifier le trou de publication du 03/11 au 24/11 (rapport 3)",
-    "Aucun son ni format TikTok/Instagram vérifié dans cette session : rien n'est recommandé sur ce point"
-  ]
+  "communaute": "Compte à 0 abonné sur la période ; 0 commentaire, 8 interactions sur 9 vidéos (agent 9, 2026-12-04).",
+  "a_eviter": ["Vidéos sans chiffre sourcé : interactions faibles (agent 9, 2026-12-04)", "Rumeurs non confirmées (profil)"],
+  "tendances_tiktok_sons": []
 }
