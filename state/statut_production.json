@@ -1295,5 +1295,47 @@
    "etape": "dépôt",
    "resultat": "OK — déposé pour le créneau 08 h 00 (publication GitHub)"
   }
+ ],
+ "fun-20261205-0800": [
+  {
+   "heure": "04:50",
+   "etape": "démarrage",
+   "resultat": "OK : créneau fun samedi 08 h 00, dossier créé"
+  },
+  {
+   "heure": "04:51",
+   "etape": "brouillon copié",
+   "resultat": "OK : 4_concept.json et 5_scenario.json de state/brouillons copiés ; agent 4 vérifie, agent 5 corrige"
+  },
+  {
+   "heure": "04:56",
+   "etape": "4 concept",
+   "resultat": "OK : robot humanoïde New York (top 1 veille), 1 fait sourcé du dossier"
+  },
+  {
+   "heure": "04:58",
+   "etape": "5 scénario + 6 DA + valider",
+   "resultat": "OK : scénario 163 mots, 15 plans, DA 14 scènes, valider sans erreur"
+  },
+  {
+   "heure": "04:59",
+   "etape": "7 pré-critique",
+   "resultat": "go : aucun défaut bloquant ; non bloquant : désynchro 15 plans/60 s vs 56 s, blagues non sourcées"
+  },
+  {
+   "heure": "04:59",
+   "etape": "spec",
+   "resultat": "OK"
+  },
+  {
+   "heure": "05:00",
+   "etape": "render",
+   "resultat": "erreur 1 : npx remotion render, npm error could not determine executable to run (CalledProcessError exit 1)"
+  },
+  {
+   "heure": "05:01",
+   "etape": "render",
+   "resultat": "erreur 2 : npx remotion render, npm error could not determine executable to run (CalledProcessError exit 1) ; arrêt"
+  }
  ]
 }
