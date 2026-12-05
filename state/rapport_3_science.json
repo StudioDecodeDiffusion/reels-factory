@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "classement": [
-    "1. Robot canard (27/10) : 120 vues, portee 115, 1 enregistrement",
-    "2. Pompes (18/11) : 110 vues, portee 100, 0 interaction",
-    "3. Pont Tacoma (28/10) : 119 vues, portee 104, 0 interaction",
-    "4. Dalle beton (11/11) : 108 vues, portee 106, 0 interaction",
+    "1. Robot canard (27/10) : 120 vues, portee 115, 1 sauvegarde",
+    "2. Pont Tacoma (28/10) : 119 vues, portee 104, 0 interaction",
+    "3. Dalle beton (11/11) : 108 vues, portee 106, 0 interaction",
+    "4. Pompes (18/11) : 110 vues, portee 100, 0 interaction",
     "5. Avion (27/10) : 101 vues, portee 96, 0 interaction",
     "6. Moteur electrique (04/11) : 30 vues, portee 25, 0 interaction"
   ],
   "ce_qui_marche": [
-    "Le robot canard est la plus vue (120) et la seule avec un enregistrement.",
-    "Moyenne 98 vues, mediane 109, portee moyenne 91 sur 6 videos."
+    "Robot canard : la plus vue (120) et la seule avec une sauvegarde.",
+    "Sur 6 videos : moyenne 98 vues, mediane 109, portee moyenne 91."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune publication depuis le 18/11 (15 jours) : 6 videos au total.",
-    "0 abonne a chaque date du suivi (25/10 au 03/12) : donnee a verifier, voir ci-dessous.",
-    "0 like, 0 commentaire, 0 partage sur les 6 videos : donnee a verifier.",
+    "Aucune publication depuis le 18/11 (17 jours au 05/12).",
+    "0 like, 0 commentaire, 0 partage ; 0 abonne a chaque date du suivi (25/10 au 04/12).",
     "Moteur electrique : 30 vues, la plus faible."
   ],
   "enseignements": [
-    "Sur 6 videos, les 4 legendes en question font en moyenne 89,8 vues contre 114,5 pour les 2 qui n'en font pas : trop peu de donnees pour conclure, mais pas de signal en faveur de la question.",
-    "Le sujet seul ne ressort pas : les 6 videos vont de 30 a 120 vues sans lien evident avec la thematique.",
-    "Priorite : relancer la publication au creneau mercredi 08 h avant toute analyse de tendance."
+    "Accroche en question (4 videos) : 89,8 vues en moyenne, contre 114,5 pour les 2 sans question. Trop peu de donnees pour conclure.",
+    "Heure (hypothese, 3 contre 3, heure de Paris) : 8 h (08:01, 08:14, 08:52) = 115,7 vues en moyenne ; 12 h 53, 14 h 44, 20 h 19 = 80,3. A surveiller, non significatif.",
+    "Sujet : pas de lien net entre thematique et vues."
   ],
-  "test": "Une seule variable sur les prochaines videos : accroche en question vs affirmation (le sujet et l'heure restent fixes), des qu'une publication reprend.",
+  "test": "Une seule variable a la fois : accroche question vs affirmation, heure fixe a 8 h. Lire le resultat seulement apres 6 videos par variante.",
+  "verifier": [
+    "Abonnes et likes a 0 sur 41 jours (un enregistrement existe) : capture a controler.",
+    "Historique : doublon de la ligne 26/10 (job science-20261026-2000, sans statistique), 3 entrees sans titre (04/11, 11/11, 18/11).",
+    "Statistiques non rafraichies depuis le 04/12 21 h 58 UTC."
+  ],
   "reperes_projection": {
     "vues_mediane": 109,
     "meilleure": 120
   },
-  "verifier": [
-    "Abonnes = 0 sur 39 jours et likes = 0 sur 6 videos (un enregistrement existe) : capture a controler avant de conclure sur l'engagement.",
-    "Pas de publication depuis le 18/11 : verifier le planning / la generation."
-  ],
-  "source": "state/stats_science.json (maj 2026-12-03), state/abonnes_science.json, state/feedback_cm_science.json, travail/rapport8_science.json"
+  "source": "state/stats_science.json (maj 2026-12-04), state/abonnes_science.json, state/feedback_cm_science.json, state/historique_science.json"
 }
