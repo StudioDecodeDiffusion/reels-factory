@@ -1,37 +1,39 @@
 {
-  "date": "2026-12-03",
-  "source": "state/stats_qhse.json (maj 2026-12-03, 3 publications), state/abonnes_qhse.json (jusqu'au 2026-12-03), state/feedback_cm_qhse.json (agent 9, 2026-12-03)",
-  "classement": [
-    {"date": "2026-10-27", "vues": 131, "interactions": 2, "sujet": "Seveso seuil haut (veille réglementaire)"},
-    {"date": "2026-11-22", "vues": 108, "interactions": 2, "sujet": "EN 9100 : ce que change la norme par rapport à l'ISO 9001"},
-    {"date": "2026-10-27", "vues": 17, "interactions": 0, "sujet": "ISO 9001 : plus d'un million de certificats"}
-  ],
-  "ce_qui_marche": [
-    "Les deux meilleures publications (131 et 108 vues) portent sur un texte normatif ou réglementaire précis (Seveso seuil haut, EN 9100).",
-    "La publication du 22/11 a touché 95 comptes, proche du niveau de la meilleure."
-  ],
-  "ce_qui_ne_marche_pas": [
-    "Rythme très faible : 3 publications, la dernière le 22/11 (11 jours au 03/12).",
-    "Aucun commentaire ni partage sur les 3 publications.",
-    "Aucun abonné enregistré du 25/10 au 03/12 : donnée à vérifier, non interprétée.",
-    "Échantillon de 3 publications : aucune tendance fiable."
-  ],
-  "enseignements": [
-    "Garder les sujets à référence précise (norme, seuil réglementaire) : les deux meilleures vues en ont une.",
-    "Terminer chaque vidéo par une question précise pour susciter les premiers commentaires (retour de l'agent 9).",
-    "Reprendre un rythme régulier pour obtenir un échantillon exploitable."
-  ],
-  "test": "Une vidéo normative (EN 9100 ou Seveso) avec question finale, publiée cette semaine, comparée aux 131 et 108 vues.",
-  "reperes_projection": {
-    "vues_mediane": 108,
-    "vues_moyenne": 85.3,
-    "meilleure": 131,
-    "plus_faible": 17,
-    "base": "3 publications, 27/10 au 22/11"
+  "date": "2026-12-05",
+  "compte": "qhse",
+  "agent": 3,
+  "sources": ["state/feedback_cm_qhse.json", "state/stats_qhse.json", "state/abonnes_qhse.json", "state/historique_qhse.json"],
+  "chiffres": {
+    "publications": 3,
+    "dernier_post": "2026-11-22",
+    "vues_total": 256,
+    "vues_moyenne": 85,
+    "reach_par_post": [95, 129, 15],
+    "likes": 3,
+    "enregistrements": 1,
+    "commentaires": 0,
+    "interactions_total": 4,
+    "abonnes": "non exploitable (0 sur toute la periode, donnee a verifier)"
   },
-  "abonnes": 0,
-  "publications_total": 3,
-  "a_verifier": [
-    "abonnes_qhse.json affiche 0 abonné à toutes les dates (25/10 au 03/12) : capture possiblement défaillante, non interprétée."
+  "meilleur_post": {"date": "2026-10-27", "sujet": "Seveso seuil haut", "vues": 131, "reach": 129},
+  "lecture": [
+    "Echantillon de 3 posts : aucun test A/B concluant possible.",
+    "Le post Seveso (reglementaire, concret) est le plus vu ; le post ISO 9001 du 27/10 (17 vues) est le plus faible.",
+    "Aucun commentaire : le levier de question en fin de legende n'a pas encore ete teste."
+  ],
+  "anomalies": [
+    "abonnes_qhse.json : 0 abonne du 25/10 au 04/12, a verifier avant toute projection.",
+    "historique_qhse.json : titre et format_qhse vides pour 3 entrees sur 4 ; job qhse-20261122-0800 present deux fois."
+  ],
+  "recommandations": [
+    "Reprendre une cadence reguliere (aucune publication depuis le 22/11).",
+    "Continuer les sujets reglementaires concrets, avec une question au spectateur en fin de legende.",
+    "Renseigner titre et format dans l'historique pour permettre une comparaison future.",
+    "Verifier l'alimentation des abonnes avant de projeter une croissance."
+  ],
+  "conseils_demarrage": [
+    "Publier 2 a 3 reels par semaine pendant 4 semaines pour atteindre une base de 10 posts.",
+    "Tester un seul changement a la fois (sujet, accroche ou question finale).",
+    "Renseigner les donnees manquantes avant de lancer le test A/B."
   ]
 }
