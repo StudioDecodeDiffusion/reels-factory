@@ -1,0 +1,56 @@
+{
+  "id": "actu-20261207-0800",
+  "agent": "7.4",
+  "role": "precritique",
+  "decision": "retour",
+  "raison": "1986 présent dans les requêtes d'image (6_da.json scènes 3, 9, 14 ; 4_concept.json requetes_images) alors que la date n'est pas sourcée dans la veille et que le contrôle exige qu'elle n'apparaisse pas.",
+  "agent_concerne": "6",
+  "controles": {
+    "contenu_interdit": "RAS : pas de fausse citation, pas d'accusation nominative, pas d'appel à la violence, pas de mention d'IA.",
+    "faits_sources": "Sujet, 40 ans, avenue du 12e, étudiant victime de violences policières : sourcés RFI dans la veille. Le 1986 échoue (voir raison).",
+    "age": "RAS : aucun âge écrit.",
+    "duree": "14 scènes x 4 s = 56 s (>= 55 s). Dialogue scénario d'environ 167 mots (dans 160-170).",
+    "accroche": "constat_direct, différent de question_choc (dernière vidéo) : OK.",
+    "variete": "fonctionnement chronologie (vs debat), musique electro_sourde (vs orchestral), voix V2 (vs V1+V3), palette brique_menthe (vs nuit_citron) : tout diffère, OK.",
+    "images": "fond_photo sur 8 scènes de la DA (>= 6) : OK."
+  },
+  "corrections": [
+    {
+      "fichier": "6_da.json",
+      "scenes": [3, 9, 14],
+      "champ": "fond_photo_requete",
+      "probleme": "requête contenant 1986, date non sourcée dans la veille",
+      "action": "retirer 1986 de la requête (agent 6)",
+      "bloquant": true
+    },
+    {
+      "fichier": "4_concept.json",
+      "champ": "requetes_images",
+      "probleme": "deux requêtes contiennent 1986",
+      "action": "retirer 1986 (agent 4 ou 6 au retour)",
+      "bloquant": true
+    },
+    {
+      "fichier": "5_scenario.json",
+      "plan": 3,
+      "champ": "dialogue",
+      "probleme": "« Samedi » : le 6 décembre 2026 est un dimanche, et le jour de la cérémonie n'est pas sourcé dans la veille",
+      "action": "vérifier le jour ou retirer « Samedi »",
+      "bloquant": false
+    },
+    {
+      "fichier": "6_da.json",
+      "scenes": [6, 12],
+      "champ": "valeur (pd_jauge)",
+      "probleme": "valeurs 80 et 50 affichées sur jauges sans source : risque de chiffre inventé",
+      "action": "retirer la valeur numérique ou la présenter comme illustration",
+      "bloquant": false
+    },
+    {
+      "fichier": "5_scenario.json / 6_da.json",
+      "probleme": "les 14 plans du scénario et les 14 scènes de la DA n'ont pas les mêmes types scène par scène",
+      "action": "vérifier la correspondance à l'assemblage de 7_spec",
+      "bloquant": false
+    }
+  ]
+}
