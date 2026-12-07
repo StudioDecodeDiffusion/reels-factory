@@ -1,30 +1,58 @@
 {
-  "date": "2026-12-05",
-  "source": "state/stats_actu.json (maj 2026-12-04, 29 publications), state/abonnes_actu.json (jusqu'au 2026-12-04), state/historique_actu.json (47 entrées, dernière le 19/11), state/feedback_cm_actu.json (agent 9, 2026-12-04)",
+  "date": "2026-12-07",
+  "compte": "actu",
+  "source_donnees": "state/stats_actu.json (maj 2026-12-06, 29 posts 17/10 au 19/11), state/abonnes_actu.json (jusqu'au 06/12), state/historique_actu.json. Suivi public instrack.app non consulté (accès refusé par l'outil).",
   "classement": [
-    "1156 vues (18/10, 20 interactions) : « Macron au concert de Céline Dion, 550 000 manifestants »",
-    "348 vues (17/10, 4 interactions) : « Contenu effrayant… ou pas ? » sur le 17 octobre",
-    "244 vues (24/10, 5 interactions) : citation du ministre de l'Intérieur « nous avons perdu le contrôle »",
-    "26 vues (09/11, 0 interaction) : publication la plus faible des 3 dernières semaines",
-    "55 vues (19/11, 0 interaction) : dernière publication visible"
+    {
+      "date": "2026-10-18",
+      "vues": 1156,
+      "interactions": 20,
+      "sujet": "Macron au concert de Céline Dion vs 550 000 à 800 000 manifestants"
+    },
+    {
+      "date": "2026-10-17",
+      "vues": 348,
+      "interactions": 4,
+      "sujet": "Contenu effrayant : vidéo TikTok et manifestation du 17 octobre"
+    },
+    {
+      "date": "2026-10-24",
+      "vues": 244,
+      "interactions": 5,
+      "sujet": "« Oui, nous avons perdu le contrôle » : citation du ministre de l'Intérieur"
+    },
+    {
+      "date": "2026-11-19",
+      "vues": 55,
+      "interactions": 0,
+      "sujet": "Dernière publication : réformes de la droite, présidentielle 2027"
+    }
   ],
   "ce_qui_marche": [
-    "Les deux plus gros pics (1156 et 244 vues) reposent sur une citation directe ou un chiffre daté et précis.",
-    "Médiane sur 29 publications : 114 vues, moyenne 161 (4 664 vues cumulées)."
+    "Un fait précis et daté en accroche (chiffre, citation, événement) : les 3 meilleures vidéos en ont un",
+    "Interactions présentes sur 17 posts sur 29 (55 au total), mais surtout sur les posts d'octobre"
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune publication visible depuis le 19/11 (16 jours au 05/12). Compteur bloqué à 29 publications. Cause non identifiée dans les fichiers lus.",
-    "Engagement quasi nul : 55 interactions au total sur 29 publications, 12 publications sans aucune interaction ; 2 interactions sur les 10 dernières.",
-    "Croissance nulle : 7 abonnés, inchangés depuis le 26/10 (abonnes_actu.json).",
-    "Dernières 10 publications : moyenne 103 vues contre 161 pour l'ensemble du compte."
+    "Aucune publication visible depuis le 19/11 (18 jours au 07/12) ; compteur bloqué à 29 posts",
+    "Abonnés figés à 7 depuis le 26/10",
+    "Médiane de 114 vues, 12 posts sur 29 sous 110 vues ; posts de novembre entre 26 et 121 vues",
+    "Format « oui ou non ? » (21/10, 24/10, 22/10) : 76 à 133 vues, pas de hausse nette par rapport à la médiane"
   ],
   "enseignements": [
-    "Reprendre un rythme de publication régulier avant de tester un format : aucun test A/B ne peut être lu sans publications.",
-    "Garder en tête de vidéo un chiffre sourcé ou une citation datée, comme les deux meilleurs pics.",
-    "Ne pas généraliser la règle au 348 vues : sa légende tronquée ne montre pas de chiffre sourcé, sa source de performance reste à vérifier."
+    "Reprendre une cadence régulière (lundi et jeudi 08 h) avant de tirer des conclusions de format : l'échantillon est petit et daté d'octobre",
+    "Mettre un fait daté et chiffré en première seconde de chaque vidéo, comme sur les 3 meilleurs posts",
+    "Ne pas s'appuyer sur un seul pic (1156 vues) pour projeter : la médiane (114) est le repère fiable"
   ],
-  "limites": [
-    "Les 2 commentaires comptés par Instagram sur le 18/10 n'ont pas été récupérés (commentaires vides) : aucun contenu à classer.",
-    "Aucune note du propriétaire en attente pour l'agent 3 sur ce compte."
-  ]
+  "test": "Publier la prochaine vidéo avec une accroche chiffrée et datée, et la comparer à la médiane de 114 vues et à 55 vues (dernier post) à J+7",
+  "etat_publication": {
+    "entree_historique_2026_12_07": "job actu-20261207-0800 présent deux fois, titre null ; cause non établie. Titre null ne prouve pas un échec : l'entrée du 04/11 a aussi titre null alors qu'un post existe le 05/11 dans les stats"
+  },
+  "reperes_projection": {
+    "vues_mediane": 114,
+    "vues_moyenne": 161,
+    "meilleure": 1156,
+    "minimum": 26,
+    "note": "Échantillon de 29 posts, meilleure valeur isolée ; projeter autour de 100 à 120 vues tant que la cadence n'est pas revenue"
+  },
+  "fiabilite": "Données de stats présentes et cohérentes (abonnés et posts figés depuis 19/11). Source externe non consultée."
 }
