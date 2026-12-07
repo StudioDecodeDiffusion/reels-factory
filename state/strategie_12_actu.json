@@ -1,49 +1,50 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "compte": "actu",
   "type": "strategie_complete_lundi",
   "etat": {
     "abonnes": 7,
-    "abonnes_evolution": "stables depuis le 26/10",
+    "abonnes_evolution": "figés depuis le 26/10 (state/abonnes_actu.json, jusqu'au 06/12)",
     "videos_total": 29,
-    "mediane_vues_29": 114,
-    "moyenne_vues_29": 161,
-    "moyenne_vues_10": 103,
-    "interactions_taux_10": "0,19 % (2 interactions)",
-    "derniere_video": "19/11 : 55 vues, 0 interaction",
+    "periode_stats": "17/10 au 19/11 (state/stats_actu.json, maj 06/12)",
+    "mediane_vues": 114,
+    "moyenne_vues": 161,
+    "minimum_vues": 26,
     "pic": "18/10 : 1 156 vues, 20 interactions",
-    "production": "aucune video actu depuis le 19/11, aucune fiche dans state/attente apres le 19/11 (a verifier)",
-    "source": "state/feedback_cm_actu.json et travail/rapport8_actu.json, donnees GitHub du 29/11 21 h 40 UTC",
-    "instrack": "non consulte (acces refuse)"
+    "derniere_video": "19/11 : 55 vues, 0 interaction (18 jours sans publication visible au 07/12)",
+    "entree_historique": "actu-20261207-0800 présente deux fois, titre null ; cause non établie",
+    "instrack": "non consulté (accès refusé par l'outil)",
+    "fiabilite": "chiffres de stats cohérents entre sources ; chiffre d'abonnés à vérifier avant toute décision irréversible"
   },
   "sources_revenus": [
     {
       "source": "programmes Meta (bonus, abonnements, cadeaux)",
-      "statut": "non evalue : seuils et conditions non verifies dans cette session"
+      "statut": "non évalué : seuils et conditions non vérifiés dans cette session"
     },
     {
-      "source": "partenariats de marque, affiliation, produits numeriques, dons",
-      "statut": "non evalue : aucune donnee sourcee disponible"
+      "source": "partenariats de marque, affiliation, produits numériques, dons",
+      "statut": "non évalué : aucune donnée sourcée disponible"
     }
   ],
   "plan_action": [
-    {"date": "30/11", "action": "Manager : verifier que la file de production actu tourne (aucune fiche apres le 19/11)"},
-    {"date": "01/12", "action": "Produire 2 a 3 videos actu : chiffre sourcé en premiere phrase, question ouverte en fin de legende (test agent 9)"},
-    {"date": "02/12", "action": "Comparer vues et commentaires des videos test a la mediane (114 vues) ; agent 3 indique les formats qui retiennent"},
-    {"date": "04/12", "action": "Objectif propose (non sourcé) : chaque video test depasse la mediane de 114 vues"},
-    {"date": "11/12", "action": "Bilan de la semaine et decision sur la suite des sources de revenus"}
+    {"date": "07/12", "action": "Manager : vérifier pourquoi aucune vidéo actu n'est visible depuis le 19/11 et la cause de l'entrée historique actu-20261207-0800 sans titre"},
+    {"date": "07/12", "action": "Manager : confirmer le nombre d'abonnés par une seconde source avant de décider sur la base des 7 abonnés"},
+    {"date": "à décider par le Manager", "action": "Reprendre une cadence régulière (lundi et jeudi 08 h, proposition de l'agent 3) avec une accroche chiffrée et datée en première seconde"},
+    {"date": "14/12", "action": "Comparer la prochaine vidéo (J+7) à la médiane de 114 vues et à 55 vues (dernier post) ; pas de conclusion de format avant ce bilan"}
   ],
   "risques": [
-    "Production interrompue : aucune publication depuis 11 jours, pas de croissance attendue (7 abonnes stables)",
-    "Actualite politique et contenu IA : regles Meta a relire avant toute source de revenu (non verifiees ici)",
-    "Aucune statistique externe (CPM, prix de Reel sponsorise, seuils) retenue : non sourcee dans ce rapport"
+    "Cadence interrompue : aucune publication visible depuis le 19/11 ; pas de croissance attendue tant qu'elle ne reprend pas",
+    "Chiffre d'abonnés non vérifié : ne pas fonder de décision irréversible dessus",
+    "Échantillon petit (29 posts, dont 3 au-dessus de 240 vues) : ne pas projeter sur le pic de 1 156 vues",
+    "Actualité politique et contenu IA : règles Meta à relire avant toute source de revenu (non vérifiées ici)",
+    "Aucune statistique externe (CPM, prix de Reel sponsorisé, seuils de programmes) retenue : non sourcée"
   ],
   "questions_agents": {
-    "agent_3": "Quels formats actu ont le meilleur ratio vues/interactions sur les 29 videos ?",
-    "agent_9": "Confirmer que les 2 commentaires du 18/10 ont ete lus et que le fichier de commentaires du 29/11 est bien vide"
+    "agent_3": "Quels formats actu ont le meilleur ratio vues/interactions sur les 29 vidéos ?",
+    "agent_9": "Confirmer la cause de l'entrée historique actu-20261207-0800 sans titre"
   },
   "anomalies": [
-    "Pas de fiche actu dans state/attente apres le 19/11 : production a verifier",
-    "Statistiques externes et conditions des programmes non recherchees dans cette session : sections non remplies, aucun chiffre invente"
+    "Entrée historique actu-20261207-0800 (x2) : titre null, cause non établie ; titre null ne prouve pas un échec",
+    "Statistiques externes et conditions des programmes non recherchées : sections non remplies, aucun chiffre inventé"
   ]
 }
