@@ -1,0 +1,389 @@
+{
+  "id": "actu-20261207-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#1A0F14",
+    "texte": "#F6EEE6",
+    "accent": "#E4572E",
+    "accent2": "#7FD6C2",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "brique_menthe",
+    "palette": [
+      "#1A0F14",
+      "#3A1E26",
+      "#E4572E",
+      "#7FD6C2",
+      "#F6EEE6",
+      "#FFB400"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "classique",
+      "mascotte": "detective"
+    }
+  },
+  "variete": {
+    "accroche": "constat_direct",
+    "trend": "Hommage Malik Oussekine",
+    "fonctionnement": "chronologie",
+    "mise_en_page": "plein_ecran",
+    "musique": "electro_sourde",
+    "voix": "V2",
+    "palette": "brique_menthe"
+  },
+  "voix_override": {},
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "14": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "5": [
+      "pop"
+    ],
+    "7": [
+      "pop"
+    ],
+    "9": [
+      "pop"
+    ],
+    "11": [
+      "pop"
+    ],
+    "13": [
+      "pop"
+    ]
+  },
+  "musique": {
+    "genre": "electro_sourde",
+    "volume": 0.4
+  },
+  "titre_miniature": "40 ans après, une avenue pour Malik Oussekine",
+  "mots_choc": "une avenue",
+  "surtitre_miniature": "Paris · 6 décembre 2026",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Une avenue, pas de réponses",
+      "mot_fort": "avenue",
+      "prompt": "a street sign on a Paris avenue, pixel art, side view, single object",
+      "fond_photo": "https://s.rfi.fr/media/display/091b0162-f1a2-11f1-9563-7347ce762d59/w:1280/p:16x9/AFP-20261206-D9ML9Y9-v1-HighRes-FrancePoliticsAnniversaryOussekine.jpg",
+      "fond_photo_requete": "Malik Oussekine hommage Paris 6 décembre 2026 avenue 12e",
+      "title": "40 ans après, une avenue",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "40 ans après, une avenue pour Malik Oussekine. Voilà la réponse de Paris.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 2,
+      "type": "pd_chiffre",
+      "titre": "40 ans après",
+      "mot_fort": "40 ans",
+      "valeur": 40,
+      "suffixe": " ans",
+      "legende": "Après la mort de Malik Oussekine",
+      "source": "RFI, 06/12/2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Quarante ans. Quarante ans pour que son nom arrive enfin sur une plaque de rue.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "n": 3,
+      "type": "pd_objet",
+      "titre": "Une avenue du 12e",
+      "mot_fort": "avenue",
+      "prompt": "a Paris street name plate, pixel art, side view, single object",
+      "etiquette": "Plaque",
+      "fond_photo": "https://s.rfi.fr/media/display/8313ddba-d120-11ec-89e3-005056bf30b7/w:1280/p:16x9/000_329P2U4.jpg",
+      "fond_photo_requete": "Malik Oussekine étudiant manifestation 1986 Paris",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Samedi, Paris rend hommage à Malik Oussekine, étudiant victime de violences policières.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "titre": "Du deuil à la plaque",
+      "mot_fort": "plaque",
+      "de": {
+        "label": "Mémoire",
+        "prompt": "a candle, pixel art, side view, single object"
+      },
+      "vers": {
+        "label": "Plaque",
+        "prompt": "a street sign, pixel art, side view, single object"
+      },
+      "montant": "hommage",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Une avenue du douzième arrondissement porte désormais son nom.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 5,
+      "type": "pd_versus",
+      "titre": "Un nom, des questions",
+      "mot_fort": "questions",
+      "de": {
+        "label": "Hommage",
+        "prompt": "a flower bouquet, pixel art, side view, single object"
+      },
+      "vers": {
+        "label": "Réponses",
+        "prompt": "a question mark, pixel art, side view, single object"
+      },
+      "verdict": "Le geste ne suffit pas",
+      "fond_photo": "https://i.la-croix.com/1400x933/622x457/2026/12/06/2606788-une-participante-rend-hommage-a-malik-oussekine-lo.jpg",
+      "fond_photo_requete": "hommage Malik Oussekine participante cérémonie Paris 2026",
+      "gauche": {
+        "label": "Hommage",
+        "prompt": "a flower bouquet, pixel art, side view, single object"
+      },
+      "droite": {
+        "label": "Réponses",
+        "prompt": "a question mark, pixel art, side view, single object"
+      },
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "RFI le résume sans détour : un étudiant, victime de la violence policière.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 6,
+      "type": "pd_jauge",
+      "titre": "Mémoire d'étudiant",
+      "mot_fort": "étudiant",
+      "niveau": "élevé",
+      "etiquette": "Mémoire",
+      "legende": "Un étudiant, victime de violences policières",
+      "valeur": 80,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un étudiant meurt, des décennies passent, puis son nom arrive sur une avenue.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 7,
+      "type": "pd_tampon",
+      "titre": "Violences policières",
+      "mot_fort": "violences",
+      "tampon": "JAMAIS OUBLIÉ",
+      "prompt": "a lone student backpack on a pavement, pixel art, side view, single object",
+      "fond_photo": "https://s.rfi.fr/media/display/091b0162-f1a2-11f1-9563-7347ce762d59/w:1280/p:16x9/AFP-20261206-D9ML9Y9-v1-HighRes-FrancePoliticsAnniversaryOussekine.jpg",
+      "fond_photo_requete": "Malik Oussekine hommage Paris 6 décembre 2026 avenue 12e",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Paris a rendu hommage publiquement. Les discours ont été prononcés. Les questions, elles, restent.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 8,
+      "type": "pd_objet",
+      "titre": "Dix sources, un hommage",
+      "mot_fort": "hommage",
+      "prompt": "a stack of newspapers, pixel art, side view, single object",
+      "etiquette": "Presse",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Une plaque, c'est visible. Des réponses, c'est plus rare.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 9,
+      "type": "pd_flux",
+      "titre": "Des gens, un souvenir",
+      "mot_fort": "souvenir",
+      "de": {
+        "label": "Jeunes",
+        "prompt": "a small student crowd silhouette, pixel art, side view, single object"
+      },
+      "vers": {
+        "label": "Mémoire",
+        "prompt": "a candle, pixel art, side view, single object"
+      },
+      "montant": "souvenir",
+      "fond_photo": "https://s.rfi.fr/media/display/8313ddba-d120-11ec-89e3-005056bf30b7/w:1280/p:16x9/000_329P2U4.jpg",
+      "fond_photo_requete": "Malik Oussekine étudiant manifestation 1986 Paris",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le geste est symbolique. Un symbole ne protège aucun étudiant en manifestation.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 10,
+      "type": "pd_chiffre",
+      "titre": "40 ans d'attente",
+      "mot_fort": "attente",
+      "valeur": 40,
+      "suffixe": " ans",
+      "legende": "Entre la mort et la rue à son nom",
+      "source": "RFI, 06/12/2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pour les jeunes d'aujourd'hui, ce nom reste un avertissement qu'on n'oublie pas.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 11,
+      "type": "pd_versus",
+      "titre": "Discours ou actes ?",
+      "mot_fort": "actes",
+      "de": {
+        "label": "Discours",
+        "prompt": "a speech podium, pixel art, side view, single object"
+      },
+      "vers": {
+        "label": "Actes",
+        "prompt": "a signed document, pixel art, side view, single object"
+      },
+      "verdict": "À vous de juger",
+      "fond_photo": "https://i.la-croix.com/1400x933/622x457/2026/12/06/2606788-une-participante-rend-hommage-a-malik-oussekine-lo.jpg",
+      "fond_photo_requete": "hommage Malik Oussekine participante cérémonie Paris 2026",
+      "gauche": {
+        "label": "Discours",
+        "prompt": "a speech podium, pixel art, side view, single object"
+      },
+      "droite": {
+        "label": "Actes",
+        "prompt": "a signed document, pixel art, side view, single object"
+      },
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Nommer une avenue, ce n'est pas réparer. C'est commémorer.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 12,
+      "type": "pd_jauge",
+      "titre": "Colère des jeunes",
+      "mot_fort": "colère",
+      "niveau": "moyen",
+      "etiquette": "Attente de réponses",
+      "legende": "Sans accuser personne : poser la question",
+      "valeur": 50,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Honorer une victime, c'est bien. Regarder en face les violences policières, c'est mieux.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 13,
+      "type": "pd_objet",
+      "titre": "Un nom sur un mur",
+      "mot_fort": "nom",
+      "prompt": "a wall plaque with a name, pixel art, side view, single object",
+      "etiquette": "Hommage",
+      "fond_photo": "https://s.rfi.fr/media/display/091b0162-f1a2-11f1-9563-7347ce762d59/w:1280/p:16x9/AFP-20261206-D9ML9Y9-v1-HighRes-FrancePoliticsAnniversaryOussekine.jpg",
+      "fond_photo_requete": "Malik Oussekine hommage Paris 6 décembre 2026 avenue 12e",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La mémoire oblige à regarder ce qui se passe encore aujourd'hui.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 14,
+      "type": "quiz",
+      "titre": "Et maintenant ?",
+      "mot_fort": "maintenant",
+      "question": "Une avenue suffit-elle à réparer ?",
+      "prompt": "a street sign with a question mark, pixel art, side view, single object",
+      "fond_photo": "https://s.rfi.fr/media/display/8313ddba-d120-11ec-89e3-005056bf30b7/w:1280/p:16x9/000_329P2U4.jpg",
+      "fond_photo_requete": "Malik Oussekine étudiant manifestation 1986 Paris",
+      "options": [
+        "Oui, c'est suffisant",
+        "Non, il faut des réponses"
+      ],
+      "bonne": 1,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Une avenue suffit-elle à solder quarante ans d'attente ?",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.5
+    }
+  ]
+}
