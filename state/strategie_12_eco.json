@@ -1,35 +1,98 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "compte": "eco",
   "type": "complete",
   "ou_on_en_est": {
-    "videos": 7,
-    "periode": "25/10 au 27/11",
-    "vues_cumulees": 804,
-    "vues_moyenne": 115,
-    "vues_meilleure": {"sujet": "Dette publique", "vues": 203, "date": "27/10"},
-    "vues_pire": {"sujet": "Dépenses de l'État", "vues": 24, "date": "24/11"},
-    "interactions": {"total": 8, "taux_pct": 1.0, "jaime": 5, "enregistrements": 2, "partages": 0, "commentaires": 0},
-    "abonnes": "non fiable (affiché à 0 sur toute la période)",
-    "source": "state/rapport_3_eco.json et travail/rapport8_eco.json (données GitHub du 29/11 21 h 41 UTC)"
+    "videos": 9,
+    "periode": "25/10 au 04/12",
+    "vues_cumulees": 842,
+    "vues_moyenne": 94,
+    "vues_mediane": 94,
+    "vues_meilleure": {
+      "sujet": "Dette publique (2 882 Md€)",
+      "vues": 203,
+      "date": "27/10"
+    },
+    "vues_pire": {
+      "sujet": "Devine à qui la France doit sa dette",
+      "vues": 8,
+      "date": "04/12",
+      "recul": "moins de 72 h"
+    },
+    "interactions": {
+      "total": 8,
+      "jaime": 5,
+      "enregistrements": 2,
+      "partages": 0,
+      "commentaires": 0,
+      "taux_pct": 1.0,
+      "remarque": "le total (8) n'égale pas la somme des colonnes (7) : écart d'1 à vérifier"
+    },
+    "abonnes": "non fiable (compteur à 0 sur toute la période, state/abonnes_eco.json)",
+    "source": "state/stats_eco.json (maj 06/12 21:47 UTC), somme des 9 publications recalculée le 07/12"
   },
-  "sources_de_revenus": [
-    {"source": "Programmes de monétisation Instagram/Meta (bonus, abonnements, cadeaux)", "conditions": "Seuils d'accès non vérifiés dans cette session : à confirmer sur la page officielle avant toute décision", "eligibilite_fr": "à vérifier", "compatibilite_actu_ia": "à vérifier (règles Meta sur le contenu IA et l'actualité)"},
-    {"source": "Partenariats directs avec des marques", "conditions": "Audience et régularité requises, pas de seuil vérifié", "eligibilite_fr": "à vérifier", "compatibilite_actu_ia": "à vérifier (compte finances publiques : risque de conflit d'intérêt à examiner)"},
-    {"source": "Reprise des vidéos sur TikTok / YouTube Shorts", "conditions": "Programmes et seuils non vérifiés", "eligibilite_fr": "à vérifier", "compatibilite_actu_ia": "à vérifier"},
-    {"source": "Produits numériques ou affiliation", "conditions": "Pas de condition de plateforme ; dépend de l'audience", "eligibilite_fr": "oui en principe", "compatibilite_actu_ia": "à vérifier pour les liens et mentions commerciales"}
+  "corrections_chiffres": [
+    "Portée totale : 842 vues (somme des 9 publications de state/stats_eco.json). Les valeurs 813 (agent 9) et 786 (agent 3) sont fausses.",
+    "Semaine du 30/11 au 06/12 : deux publications (01/12 : 30 vues ; 04/12 : 8 vues)."
   ],
   "statistiques_generales": {
-    "statut": "non incluses",
-    "raison": "Aucun chiffre de revenu, CPM ou RPM n'a pu être vérifié auprès d'une source primaire (la page officielle Meta n'a pas été consultée : accès refusé). Les résultats de recherche trouvés sont des blogs non vérifiés : retirés par précaution."
+    "statut": "partielles : vues et interactions vérifiées sur l'API ; revenus non inclus",
+    "vues": "842 au total, moyenne 94, médiane 94, meilleure 203, dernière 8 (moins de 72 h)",
+    "interactions": "8 au total (5 j'aime, 2 enregistrements, 0 partage, 0 commentaire)",
+    "revenus": "Aucun chiffre de revenu, CPM ou RPM vérifié auprès d'une source primaire : non inclus. Page officielle Meta non consultée dans cette session."
   },
+  "sources_de_revenus": [
+    {
+      "source": "Programmes de monétisation Instagram/Meta",
+      "conditions": "Seuils non vérifiés",
+      "eligibilite_fr": "à vérifier",
+      "compatibilite_actu_ia": "à vérifier"
+    },
+    {
+      "source": "Partenariats directs avec des marques",
+      "conditions": "Audience et régularité requises, aucun seuil vérifié",
+      "eligibilite_fr": "à vérifier",
+      "compatibilite_actu_ia": "à examiner : compte finances publiques, risque de conflit d'intérêt"
+    },
+    {
+      "source": "Reprise sur TikTok / YouTube Shorts",
+      "conditions": "Programmes et seuils non vérifiés",
+      "eligibilite_fr": "à vérifier",
+      "compatibilite_actu_ia": "à vérifier"
+    },
+    {
+      "source": "Produits numériques ou affiliation",
+      "conditions": "Pas de condition de plateforme ; dépend de l'audience (9 publications, trop tôt)",
+      "eligibilite_fr": "oui en principe",
+      "compatibilite_actu_ia": "à vérifier pour liens et mentions commerciales"
+    }
+  ],
   "plan_action": [
-    {"date": "30/11", "action": "Vérifier la planification Instagram du compte eco et l'absence de doublon (créneau du 27/10 à 07 h 10 et 07 h 11 UTC)", "qui": "propriétaire"},
-    {"date": "02/12", "action": "Répondre dans chaque vidéo à une question ouverte en fin de vidéo (test sur les 2 prochaines publications)", "qui": "agents 4, 5, 8"},
-    {"date": "02/12", "action": "Garder le fil finances publiques : chiffre officiel dès la première phrase", "qui": "agents 4, 5, 6"},
-    {"date": "07/12", "action": "Relever le compteur d'abonnés et corriger la donnée à 0 dans les statistiques", "qui": "agent 3, propriétaire"},
-    {"date": "07/12", "action": "Lire la page officielle des programmes Meta et noter les seuils réels d'éligibilité en France", "qui": "agent 10 (recherche), propriétaire (validation)"},
-    {"date": "14/12", "action": "Bilan de la semaine : vues par vidéo, taux d'interaction, réponses au test de question", "qui": "agents 3 et 9"}
+    {
+      "date": "07/12",
+      "action": "Relever le compteur d'abonnés via l'API et corriger la donnée à 0",
+      "qui": "agent 3, propriétaire"
+    },
+    {
+      "date": "07/12",
+      "action": "Vérifier l'écart d'une interaction sur « Brut et net de ton salaire » (27/10)",
+      "qui": "agent 3"
+    },
+    {
+      "date": "07/12",
+      "action": "Lire la page officielle des programmes Meta et noter les seuils réels en France",
+      "qui": "agent 10 (recherche), propriétaire (validation)"
+    },
+    {
+      "date": "08/12 à 14/12",
+      "action": "Test de la semaine : un titre chiffré direct contre un titre « devinez », avec question ouverte en fin de vidéo",
+      "qui": "agents 4, 5, 8"
+    },
+    {
+      "date": "14/12",
+      "action": "Bilan : vues par vidéo, interactions, commentaires au test",
+      "qui": "agents 3 et 9"
+    }
   ],
   "objectifs_chiffres": {
     "statut": "objectifs proposés par l'agent 10, pas des constats",
@@ -39,21 +102,45 @@
     "publications_cible_par_semaine": 2
   },
   "ameliorations_videos": [
-    "Chiffre officiel dès la première phrase (formats finances publiques)",
-    "Question ouverte en fin de vidéo",
-    "Publication régulière : au moins 2 vidéos par semaine, sans trou de plus de 7 jours"
+    "Sujets chiffrés, sourcés, courts (dette, déficit, niches fiscales, inflation)",
+    "Question ouverte précise en fin de vidéo",
+    "Au moins 2 publications par semaine, sans trou de plus de 7 jours (trou actuel du 03/11 au 24/11)"
   ],
   "risques": [
-    {"risque": "Règles Meta sur le contenu fait par IA et sur l'actualité politique", "niveau": "élevé", "action": "Vérifier les règles en vigueur avant toute demande de monétisation"},
-    {"risque": "Droits d'auteur sur les images et extraits repris", "niveau": "moyen", "action": "Sources et images libres de droits, mentions visibles"},
-    {"risque": "Neutralité perçue sur les finances publiques (image de marque)", "niveau": "moyen", "action": "Chiffres officiels cités avec leur source"},
-    {"risque": "Échantillon de 7 vidéos seulement : conclusions fragiles", "niveau": "moyen", "action": "Attendre 4 semaines de données avant de changer la ligne éditoriale"}
+    {
+      "risque": "Règles Meta sur le contenu fait par IA et sur l'actualité politique",
+      "niveau": "élevé",
+      "action": "Vérifier les règles en vigueur avant toute demande de monétisation"
+    },
+    {
+      "risque": "Données d'audience peu fiables (abonnés à 0, écart d'une interaction)",
+      "niveau": "élevé",
+      "action": "Corriger l'API avant toute décision chiffrée"
+    },
+    {
+      "risque": "Droits d'auteur sur images et extraits",
+      "niveau": "moyen",
+      "action": "Sources et images libres de droits, mentions visibles"
+    },
+    {
+      "risque": "Neutralité perçue sur les finances publiques",
+      "niveau": "moyen",
+      "action": "Chiffres officiels cités avec leur source"
+    },
+    {
+      "risque": "Échantillon de 9 publications seulement",
+      "niveau": "moyen",
+      "action": "Attendre 4 semaines de données avant de changer la ligne éditoriale"
+    }
   ],
   "anomalies": [
     "Compteur d'abonnés à 0 : donnée non fiable",
-    "Mise à jour de 16 h absente des données du 29/11",
-    "Date du 24/11 à confirmer au regard du trou de publication (03/11 au 24/11)",
-    "Page officielle Meta non consultée (accès refusé) : aucune statistique de revenus incluse"
+    "Total d'interactions (8) différent de la somme des colonnes (7)",
+    "Revenus non vérifiés : aucune statistique de revenu incluse"
   ],
-  "notes_agents": {"agent_3": "Aucune question en attente", "agent_9": "Aucune question en attente"}
+  "notes_agents": {
+    "agent_3": "Aucune question en attente",
+    "agent_9": "Aucune question en attente",
+    "notes_agent_10": "aucune en attente"
+  }
 }
