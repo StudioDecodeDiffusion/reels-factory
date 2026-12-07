@@ -1,39 +1,29 @@
 {
-  "date": "2026-12-05",
-  "compte": "qhse",
-  "agent": 3,
-  "sources": ["state/feedback_cm_qhse.json", "state/stats_qhse.json", "state/abonnes_qhse.json", "state/historique_qhse.json"],
-  "chiffres": {
-    "publications": 3,
-    "dernier_post": "2026-11-22",
-    "vues_total": 256,
-    "vues_moyenne": 85,
-    "reach_par_post": [95, 129, 15],
-    "likes": 3,
-    "enregistrements": 1,
-    "commentaires": 0,
-    "interactions_total": 4,
-    "abonnes": "non exploitable (0 sur toute la periode, donnee a verifier)"
-  },
-  "meilleur_post": {"date": "2026-10-27", "sujet": "Seveso seuil haut", "vues": 131, "reach": 129},
-  "lecture": [
-    "Echantillon de 3 posts : aucun test A/B concluant possible.",
-    "Le post Seveso (reglementaire, concret) est le plus vu ; le post ISO 9001 du 27/10 (17 vues) est le plus faible.",
-    "Aucun commentaire : le levier de question en fin de legende n'a pas encore ete teste."
+  "date": "2026-12-07",
+  "classement": [
+    "1. Seveso seuil haut (27/10) : 131 vues, reach 129, 2 interactions",
+    "2. EN 9100 clause 8.1.4 (22/11) : 108 vues, reach 95, 2 interactions dont 1 enregistrement",
+    "3. ISO 9001 chiffre du million de certificats (27/10) : 17 vues, reach 15, 0 interaction",
+    "4. Qualiopi 7 critères (6/12) : 10 vues, reach 9, 0 interaction"
   ],
-  "anomalies": [
-    "abonnes_qhse.json : 0 abonne du 25/10 au 04/12, a verifier avant toute projection.",
-    "historique_qhse.json : titre et format_qhse vides pour 3 entrees sur 4 ; job qhse-20261122-0800 present deux fois."
+  "ce_qui_marche": [
+    "Sujet normatif ou réglementaire précis, avec la référence du texte (Seveso III seuil haut ; EN 9100 clause 8.1.4) : les 2 meilleurs posts font 239 vues sur 266 et portent les 4 interactions du compte"
   ],
-  "recommandations": [
-    "Reprendre une cadence reguliere (aucune publication depuis le 22/11).",
-    "Continuer les sujets reglementaires concrets, avec une question au spectateur en fin de legende.",
-    "Renseigner titre et format dans l'historique pour permettre une comparaison future.",
-    "Verifier l'alimentation des abonnes avant de projeter une croissance."
+  "ce_qui_ne_marche_pas": [
+    "Post Qualiopi du 6/12 : 10 vues, la plus faible des 4 (et non l'ISO 9001 à 17 vues)",
+    "Post ISO 9001 générique, chiffre sans clause ni article : 17 vues",
+    "Trou de publication : aucun post entre le 22/11 et le 6/12 (dimanche 29/11 manqué)",
+    "Heures hors créneau : les 4 posts sont sortis mardi 27/10 (x2), dimanche 22/11 vers 14 h et dimanche 6/12 vers 15 h (Paris), alors que le profil prévoit dimanche 08 h 00",
+    "Donnée non fiable : state/abonnes_qhse.json affiche 0 abonné du 25/10 au 6/12 alors que 4 posts sont publiés ; aucune conclusion tirée sur la croissance"
   ],
-  "conseils_demarrage": [
-    "Publier 2 a 3 reels par semaine pendant 4 semaines pour atteindre une base de 10 posts.",
-    "Tester un seul changement a la fois (sujet, accroche ou question finale).",
-    "Renseigner les donnees manquantes avant de lancer le test A/B."
-  ]
+  "enseignements": [
+    "1. Partir d'une obligation ou d'une clause précise citée au texte (article, clause de la norme) : c'est le format des 2 meilleurs posts. Sur 4 posts seulement, à confirmer avant d'en faire une règle",
+    "2. Éviter les posts généraux sans référence de texte : ils sont les deux plus faibles (17 et 10 vues)",
+    "3. Tenir la cadence hebdomadaire sur le créneau du profil : 4 posts au total, aucun en 14 jours, et des heures qui ne suivent pas le créneau"
+  ],
+  "test": "Dimanche 13/12 à 08 h 00 (créneau du profil) : une vidéo réglementaire avec référence précise de texte. Comparer ses vues à 72 h à la médiane du compte (62,5). Lecture indicative sur un seul post.",
+  "reperes_projection": {
+    "vues_mediane": 62.5,
+    "meilleure": 131
+  }
 }

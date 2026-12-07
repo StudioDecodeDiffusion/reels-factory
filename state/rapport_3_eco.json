@@ -1,46 +1,39 @@
 {
-  "date": "2026-12-05",
-  "source": "state/stats_eco.json (maj 2026-12-04, 9 publications), state/abonnes_eco.json (0 partout, 25/10 au 04/12), state/feedback_cm_eco.json (agent 9, 2026-12-04), state/historique_eco.json (9 entrées)",
+  "date": "2026-12-07",
   "classement": [
-    {"date": "2026-10-27", "vues": 203, "interactions": 2, "sujet": "Dette publique 2 882 milliards d'euros"},
-    {"date": "2026-11-03", "vues": 172, "interactions": 2, "sujet": "Niches fiscales, environ 88 milliards d'euros par an"},
-    {"date": "2026-10-25", "vues": 131, "interactions": 1, "sujet": "Fonderie de Bretagne, liquidation (244 salariés)"},
-    {"date": "2026-10-30", "vues": 115, "interactions": 0, "sujet": "Déficit du budget 2026 de l'État"},
-    {"date": "2026-10-27", "vues": 94, "interactions": 3, "sujet": "Brut et net du salaire"},
-    {"date": "2026-11-27", "vues": 65, "interactions": 0, "sujet": "Inflation à 3,4 %"},
-    {"date": "2026-12-01", "vues": 30, "interactions": 0, "sujet": "Plafond de 1 000 € sur l'abattement des retraités"},
-    {"date": "2026-11-24", "vues": 24, "interactions": 0, "sujet": "Devinette : dépenses de l'État (règle d'or)"},
-    {"date": "2026-12-04", "vues": 1, "interactions": 0, "sujet": "Dette : 58,4 % détenue par des non-résidents (6 h après publication, à ne pas juger)"}
+    "203 vues : « À qui la France doit-elle 2 882 milliards d'euros ? » (27/10)",
+    "172 vues : « Niches fiscales, environ 88 Md€ par an » (03/11)",
+    "131 vues : « Fonderie de Bretagne, 244 salariés en liquidation » (25/10)",
+    "115 vues : « Budget 2026, environ 135 Md€ de déficit » (30/10)",
+    "94 vues : « Brut et net de ton salaire » (27/10)",
+    "65 vues : « Inflation à 3,4 % » (27/11)",
+    "30 vues : « Plafond de 1 000 € sur l'abattement des retraités » (01/12)",
+    "24 vues : « Devinez : que fait l'État quand il dépense plus qu'il ne gagne ? » (24/11)",
+    "8 vues : « Devine à qui la France doit sa dette » (04/12, moins de 72 h de recul)"
   ],
   "ce_qui_marche": [
-    "Les deux vidéos les plus vues (203 et 172 vues) ouvrent sur un montant précis.",
-    "Les sujets de finances publiques (dette, niches fiscales, budget) sont en tête : 203, 172, 115 vues (indicatif, échantillon de 9)."
+    "Sujets chiffrés (dette, niches fiscales, déficit) : 115 à 203 vues, ce sont les 4 meilleures vidéos.",
+    "Le sujet « dette détenue par l'étranger » est le plus performant (203 vues sur 27/10)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Engagement faible : 8 interactions pour 9 publications, 0 commentaire, 0 partage (environ 1,0 % de la portée cumulée de 778).",
-    "Tendance récente plus faible : moyenne de 32 vues sur les 3 dernières (65, 30, 1) contre 123 sur les 6 précédentes (indicatif ; la vidéo du 04/12 n'est pas jugeable).",
-    "Aucun abonné enregistré sur toute la période (25/10 au 04/12) : donnée à vérifier, non interprétée.",
-    "La devinette « règle d'or » (24 vues) reste un cas isolé."
+    "Engagement quasi nul : 8 interactions pour 842 vues (environ 1 %), 0 commentaire, 0 partage.",
+    "Titres en « devinez / devine » : 8 et 24 vues. Deux cas seulement, pas de conclusion ferme.",
+    "Compteur d'abonnés à 0 sur 43 jours : donnée non fiable en l'état (à vérifier côté API), ne pas en tirer de conclusion."
   ],
   "enseignements": [
-    "Mettre un chiffre précis dans le titre ou les 3 premières secondes.",
-    "Éviter l'accroche-devinette sauf si elle porte un chiffre concret.",
-    "Terminer chaque vidéo par une question précise : 0 commentaire à ce jour (source agent 9)."
+    "Garder les sujets chiffrés courts et sourcés (dette, déficit, niches fiscales, inflation) : ce sont eux qui dépassent la moyenne.",
+    "Terminer chaque vidéo par une question ouverte précise : aucune interaction de commentaire à ce jour.",
+    "Ne rien conclure sur une seule vidéo : 9 publications seulement, la médiane (94 vues) sert de référence."
   ],
-  "test": "Une vidéo avec chiffre dans le titre, sur un sujet de dette ou de budget de l'État, au créneau habituel, comparée à la médiane de 94 vues. La vidéo du 04/12 pourra être lue à partir du 06/12.",
+  "test": "Deux vidéos au même niveau de sujet : un titre chiffré direct contre un titre « devinez », avec question ouverte en fin de vidéo. Mesure à 72 h : vues, enregistrements, commentaires.",
   "reperes_projection": {
     "vues_mediane": 94,
-    "vues_moyenne": 93,
-    "meilleure": 203,
-    "plus_faible": 1,
-    "derniere": 1,
-    "moyenne_3_dernieres": 32
+    "meilleure": 203
   },
-  "abonnes": 0,
-  "publications_total": 9,
-  "a_verifier": [
-    "abonnes_eco.json affiche 0 abonné à toutes les dates (25/10 au 04/12) : à vérifier (collecte ou source) avant toute conclusion sur la croissance.",
-    "Échantillon de 9 vidéos seulement : conclusions indicatives.",
-    "Le total de 835 vues et la médiane de 94 sont recalculés depuis stats_eco.json et concordent avec feedback_cm_eco.json."
+  "reserves": [
+    "Portée totale recalculée : 786 (et non 813 comme indiqué dans le rapport de l'agent 9).",
+    "Interactions : 8 selon le champ total_interactions, mais 7 si l'on additionne j'aime (5) et enregistrements (2) ; écart de 1 sur la vidéo « Ton salaire brut » (27/10) à vérifier.",
+    "Semaine du 30/11 au 06/12 : deux vidéos (01/12 : 30 vues ; 04/12 : 8 vues), et non une seule comme indiqué par l'agent 9.",
+    "Pas de consultation de la source instrack.app dans cette session."
   ]
 }
