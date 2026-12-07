@@ -1391,5 +1391,82 @@
    "etape": "fin",
    "resultat": "vidéo déposée ; sujet Qualiopi marqué fait"
   }
+ ],
+ "actu-20261207-0800": [
+  {
+   "heure": "04:50",
+   "etape": "démarrage",
+   "resultat": "créneau actu 08h00, dossier créé"
+  },
+  {
+   "heure": "04:51",
+   "etape": "agent 4 concept",
+   "resultat": "OK : Malik Oussekine, 40 ans, avenue du 12e (veille RFI 06/12). 1986 non vérifié à confirmer"
+  },
+  {
+   "heure": "04:52",
+   "etape": "agents 5 et 6",
+   "resultat": "OK : 164 mots, 14 scènes ; DA brique_menthe, 8 scènes photo"
+  },
+  {
+   "heure": "04:52",
+   "etape": "valider 1",
+   "resultat": "erreurs renvoyées aux agents 5 et 6 (8 champs + tenues)"
+  },
+  {
+   "heure": "04:52",
+   "etape": "valider",
+   "resultat": "OK, 0 erreur après corrections"
+  },
+  {
+   "heure": "04:53",
+   "etape": "pré-critique retour 1",
+   "resultat": "retour : 1986 et samedi corrigés (agents 5 et 6)"
+  },
+  {
+   "heure": "04:54",
+   "etape": "pré-critique",
+   "resultat": "GO (passe 2)"
+  },
+  {
+   "heure": "04:54",
+   "etape": "check",
+   "resultat": "OK"
+  },
+  {
+   "heure": "04:55",
+   "etape": "render",
+   "resultat": "CalledProcessError: npx remotion render (exit 1) - npm error could not determine executable to run ; proxy 403 sur bing/duckduckgo/s.rfi.fr (recherche d'images de fond)"
+  },
+  {
+   "heure": "04:55",
+   "etape": "frames",
+   "resultat": "erreur d'usage : frames exige spec et video ; video.mp4 absent (rendu en échec)"
+  },
+  {
+   "heure": "04:55",
+   "etape": "caption",
+   "resultat": "OK (avec --profile actu, requis par la commande)"
+  },
+  {
+   "heure": "04:55",
+   "etape": "story",
+   "resultat": "FileNotFoundError: travail/actu-20261207-0800/video_scene0.png (image issue du rendu absente)"
+  },
+  {
+   "heure": "05:03",
+   "etape": "render",
+   "resultat": "OK : video.mp4 rendu (dépendances npm installées)"
+  },
+  {
+   "heure": "05:03",
+   "etape": "frames, story",
+   "resultat": "planche apercu.png OK ; story OK"
+  },
+  {
+   "heure": "05:12",
+   "etape": "régénération voix",
+   "resultat": "voix_override V2 Pierre ; rendu, planche et story refaits"
+  }
  ]
 }
