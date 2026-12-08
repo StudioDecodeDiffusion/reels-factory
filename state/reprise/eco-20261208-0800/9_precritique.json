@@ -1,0 +1,29 @@
+{
+  "id": "eco-20261208-0800",
+  "agent": "7.4 pre-critique",
+  "decision": "go",
+  "bloquants": [],
+  "non_bloquants": [
+    "Scene 9 (quiz « La hausse ralentit ? ») : bonne = 1 (« Non ») alors que la bonne réponse est « Oui ». Fait faux à l'écran : corriger bonne = 0 dans le scénario ou la spec (agent 8). Non bloquant selon la règle.",
+    "Palette identique à la dernière vidéo (papier_journal, 04/12) : écart de variété non respecté. Défaut de style, non bloquant.",
+    "Source « Observatoire de l'Europe » dans la légende : absente du dossier, non vérifiée. A retirer ou sourcer. Non bloquant."
+  ],
+  "corrections": [
+    {
+      "scene": 9,
+      "champ": "bonne",
+      "actuel": 1,
+      "attendu": 0,
+      "raison": "Question « La hausse des prix ralentit-elle ? » : la réponse exacte est « Oui » (inflation 2,9 % contre 3,4 % le mois précédent, selon l'Insee)."
+    }
+  ],
+  "verifications": {
+    "chiffre_2_9_pct": "confirmé : Insee (novembre 2026, 2,9 % sur un an ; Ouest-France). Le 2,0 % de la veille du dossier est un autre chiffre, non utilisé, correct.",
+    "contenu_interdit": "aucun (pas de personne réelle, pas de deepfake, pas de citation, pas de mention d'IA).",
+    "duree": "14 scènes x 4 s = 56 s, au-dessus du minimum de 55 s.",
+    "dialogue_mots": "environ 165 mots, dans la fourchette 160-170.",
+    "coherence_derniere_video": "accroche chiffre_geant (vs devinette), fonctionnement vrai_faux (vs enquete), musique piano_lent (vs orchestral), voix V1 (vs V3) : différents. Palette identique (écart noté en non bloquant).",
+    "photos": "8 scènes sur 14 avec fond_photo_requete (minimum 6). Aucune URL de la veille utilisée (les URL du dossier concernent d'autres sujets).",
+    "voix": "narrateur présent (voix_override.narrateur) ; dialogues non vides. Piste audio absente du rendu de contrôle attendue (rendu muet, 04/11)."
+  }
+}
