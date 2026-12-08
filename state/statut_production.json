@@ -1480,5 +1480,37 @@
    "etape": "creneau",
    "resultat": "AUCUN : arrêt, pas de vidéo à produire à cette heure"
   }
+ ],
+ "eco-20261208-0800": [
+  {
+   "heure": "04:50",
+   "etape": "démarrage",
+   "resultat": "créneau eco 08 h 00, dossier créé"
+  },
+  {
+   "heure": "04:51",
+   "etape": "étape 4 concept",
+   "resultat": "OK : inflation 2,9 % nov. (Insee), 4_concept.json écrit"
+  },
+  {
+   "heure": "04:52",
+   "etape": "étapes 5 et 6 + valider",
+   "resultat": "OK : scénario 161 mots, DA plein_ecran (pancartes refusé), valider 0 erreur, 14 scènes 62 s"
+  },
+  {
+   "heure": "04:53",
+   "etape": "étape 7 pré-critique",
+   "resultat": "GO (pas de bloquant ; quiz scène 9 bonne réponse à vérifier ; source Observatoire à retirer)"
+  },
+  {
+   "heure": "04:53",
+   "etape": "check",
+   "resultat": "OK"
+  },
+  {
+   "heure": "04:58",
+   "etape": "render",
+   "resultat": "Échec deux fois : npx remotion render code 1 (npm error could not determine executable, puis échec après npm ci dans video/). frames, caption, story non lancés."
+  }
  ]
 }
