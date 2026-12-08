@@ -1,0 +1,200 @@
+{
+ "plans": [
+  {
+   "type": "bigstat",
+   "duree_s": 4.0,
+   "texte_ecran": "2,9 % SUR UN AN",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "L'inflation ralentit. Vos prix restent hauts.",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "pd_chiffre",
+   "duree_s": 4.0,
+   "texte_ecran": "NOVEMBRE 2026 · INSEE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Selon l'Insee, l'inflation tombe à 2,9 % sur un an, en novembre.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "duree_s": 4.0,
+   "texte_ecran": "VRAI OU FAUX ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Vrai ou faux : avec 2,9 %, les prix baissent ? Faux.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "HAUSSE SUR UN AN",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "L'inflation mesure une hausse des prix sur un an, pas un niveau.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_jauge",
+   "duree_s": 4.0,
+   "texte_ecran": "NIVEAU DES PRIX",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Un ralentissement ne fait pas redescendre les prix.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_versus",
+   "duree_s": 4.0,
+   "texte_ecran": "NIVEAU TOUJOURS HAUT",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Le niveau reste haut, même quand la hausse ralentit.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "L'ÉNERGIE BAISSE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Ce recul touche l'énergie, dont les prix baissent en novembre.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_tampon",
+   "duree_s": 4.0,
+   "texte_ecran": "HAUSSE · NIVEAU",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Inflation : la hausse ralentit. Niveau des prix : il reste plus haut.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_chiffre",
+   "duree_s": 4.0,
+   "texte_ecran": "PANIER DE COURSES",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Un an plus tôt, le même panier de courses coûtait moins cher.",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "duree_s": 4.0,
+   "texte_ecran": "3 QUESTIONS",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Trois questions simples avant de lire un chiffre d'inflation.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "duree_s": 4.0,
+   "texte_ecran": "À VÉRIFIER",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Quelle période ? Quelle hausse ? Quel niveau de prix, au final ?",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "pd_tampon",
+   "duree_s": 4.0,
+   "texte_ecran": "PAS UNE BAISSE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Un ralentissement reste une hausse. Pas une baisse de prix.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_chiffre",
+   "duree_s": 4.0,
+   "texte_ecran": "2,9 % SUR UN AN",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Le chiffre à retenir : 2,9 % sur un an, en novembre 2026.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "duree_s": 4.0,
+   "texte_ecran": "VOUS, VOS COURSES ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Et vous, vos prix ont-ils baissé cette année, sur vos courses ?",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "duree_s": 4.0,
+   "texte_ecran": "À RETENIR",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Retenez ceci : la hausse ralentit, les prix restent hauts.",
+     "expression": "sourire"
+    }
+   ]
+  }
+ ],
+ "legende": "L'inflation ralentit à 2,9 % sur un an : pourquoi vos prix restent hauts ?\n\nUn ralentissement n'est pas une baisse. Le niveau des prix reste plus haut qu'avant. Le recul de novembre touche l'énergie, dont les prix baissent.\n\nVrai ou faux : la hausse ralentit, donc vos courses baissent ? 👇\n\nEnvoie-la à quelqu'un qui surveille son caddie ! 📤\n\nSources : Insee (via Ouest-France), Observatoire de l'Europe",
+ "hashtags": [
+  "#economie",
+  "#Insee",
+  "#inflation",
+  "#pouvoirdachat",
+  "#décodeléco"
+ ],
+ "variete": {
+  "accroche": "chiffre_geant",
+  "fonctionnement": "vrai_faux",
+  "musique": "piano_lent",
+  "voix": "V1",
+  "mise_en_page": "pancartes",
+  "palette": "papier_journal"
+ }
+}

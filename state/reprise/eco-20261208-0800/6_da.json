@@ -1,0 +1,297 @@
+{
+  "id": "eco-20261208-0800",
+  "compte": "eco",
+  "theme": {
+    "fond": "#F3EBDD",
+    "texte": "#1B1B1B",
+    "accent": "#B3261E",
+    "accent2": "#1F4E79",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_journal",
+    "palette": [
+      "#F3EBDD",
+      "#E4D8C2",
+      "#1B1B1B",
+      "#B3261E",
+      "#1F4E79",
+      "#6B6B6B"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "economie"
+    }
+  },
+  "variete": {
+    "accroche": "chiffre_geant",
+    "trend": "aucune (sujet de la file ; veille hors périmètre)",
+    "fonctionnement": "vrai_faux",
+    "mise_en_page": "pancartes",
+    "musique": "piano_lent",
+    "voix": "V1",
+    "palette": "papier_journal"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte_effet": "aucun"
+  },
+  "musique": {
+    "genre": "piano_lent",
+    "volume": 0.35,
+    "ambiance_globale": "curieux",
+    "ambiance_par_scene": {
+      "1": "curieux",
+      "2": "curieux",
+      "3": "curieux",
+      "4": "curieux",
+      "5": "curieux",
+      "6": "tension",
+      "7": "tension",
+      "8": "tension",
+      "9": "tension",
+      "10": "tension",
+      "11": "curieux",
+      "12": "curieux",
+      "13": "curieux",
+      "14": "curieux"
+    }
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "type": "bigstat",
+      "duree_s": 4.0,
+      "titre": "Inflation : 2,9 %",
+      "mot_fort": "2,9 %",
+      "prompt": "a large price tag with a downward arrow, pixel art, single object",
+      "fond_photo_requete": "Insee indice des prix à la consommation novembre 2026",
+      "energie": 3,
+      "value": "2,9 %",
+      "label": "Hausse des prix sur un an, novembre 2026"
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Les prix restent hauts",
+      "mot_fort": "restent hauts",
+      "prompt": "a shopping basket with price tags, pixel art, single object",
+      "etiquette": "Caddie",
+      "fond_photo_requete": "caddie courses prix hausse France 2026",
+      "energie": 2
+    },
+    {
+      "n": 3,
+      "type": "pd_chiffre",
+      "duree_s": 4.0,
+      "titre": "Ce que mesure l'Insee",
+      "mot_fort": "mesure",
+      "valeur": 2.9,
+      "suffixe": " %",
+      "legende": "Hausse sur un an, pas une baisse",
+      "source": "Insee via Ouest-France",
+      "energie": 2
+    },
+    {
+      "n": 4,
+      "type": "pd_jauge",
+      "duree_s": 4.0,
+      "titre": "Niveau ≠ vitesse",
+      "mot_fort": "vitesse",
+      "niveau": "élevé",
+      "etiquette": "Niveau des prix",
+      "legende": "La vitesse de la hausse ralentit",
+      "energie": 2,
+      "valeur": "élevé"
+    },
+    {
+      "n": 5,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "L'énergie baisse",
+      "mot_fort": "énergie",
+      "de": {
+        "label": "Énergie",
+        "prompt": "a fuel pump nozzle, pixel art, single object"
+      },
+      "vers": {
+        "label": "Facture",
+        "prompt": "a paper utility bill, pixel art, single object"
+      },
+      "montant": "baisse",
+      "fond_photo_requete": "prix de l'énergie baisse France novembre 2026 facture",
+      "energie": 3
+    },
+    {
+      "n": 6,
+      "type": "pd_versus",
+      "duree_s": 4.0,
+      "titre": "Énergie contre reste",
+      "mot_fort": "reste",
+      "verdict": "Le niveau reste haut",
+      "fond_photo_requete": "ralentissement inflation France novembre 2026 pompe carburant",
+      "energie": 2,
+      "gauche": {
+        "label": "Énergie",
+        "prompt": "a fuel pump, pixel art, single object"
+      },
+      "droite": {
+        "label": "Reste du panier",
+        "prompt": "a grocery bag, pixel art, single object"
+      }
+    },
+    {
+      "n": 7,
+      "type": "quiz",
+      "duree_s": 4.0,
+      "titre": "Les prix baissent ?",
+      "mot_fort": "baissent",
+      "question": "Les prix baissent-ils en novembre ?",
+      "prompt": "a price tag with a question mark, pixel art, single object",
+      "energie": 3,
+      "options": [
+        "Oui",
+        "Non"
+      ],
+      "bonne": 1
+    },
+    {
+      "n": 8,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Pas une baisse",
+      "mot_fort": "Pas une baisse",
+      "tampon": "FAUX",
+      "prompt": "a rubber stamp on a paper price tag, pixel art, single object",
+      "energie": 3
+    },
+    {
+      "n": 9,
+      "type": "quiz",
+      "duree_s": 4.0,
+      "titre": "La hausse ralentit ?",
+      "mot_fort": "ralentit",
+      "question": "La hausse des prix ralentit-elle ?",
+      "prompt": "a downward slope on a paper chart, pixel art, single object",
+      "energie": 3,
+      "options": [
+        "Oui",
+        "Non"
+      ],
+      "bonne": 1
+    },
+    {
+      "n": 10,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Hausse plus lente",
+      "mot_fort": "plus lente",
+      "tampon": "VRAI",
+      "prompt": "a rubber stamp on a paper chart, pixel art, single object",
+      "energie": 3
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Le ticket reste cher",
+      "mot_fort": "reste cher",
+      "prompt": "a receipt with stacked coins, pixel art, single object",
+      "etiquette": "Ticket de caisse",
+      "fond_photo_requete": "inflation France 2026 supermarché prix étiquettes",
+      "energie": 2
+    },
+    {
+      "n": 12,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "Hausse lente, niveau haut",
+      "mot_fort": "niveau haut",
+      "de": {
+        "label": "Hausse plus lente",
+        "prompt": "a slow arrow pointing upward, pixel art, single object"
+      },
+      "vers": {
+        "label": "Prix hauts",
+        "prompt": "a high price tag, pixel art, single object"
+      },
+      "montant": "niveau",
+      "fond_photo_requete": "ralentissement inflation France novembre 2026 pompe carburant",
+      "energie": 2
+    },
+    {
+      "n": 13,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Source : l'Insee",
+      "mot_fort": "Insee",
+      "prompt": "a paper bar chart with a magnifying glass, pixel art, single object",
+      "etiquette": "Insee",
+      "fond_photo_requete": "Insee statistiques inflation France 2026 bureau Paris",
+      "energie": 2
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "duree_s": 4.0,
+      "titre": "Et votre panier ?",
+      "mot_fort": "panier",
+      "prompt": "a shopping cart with a question mark, pixel art, single object",
+      "fond_photo_requete": "caddie courses prix hausse France 2026",
+      "energie": 3,
+      "text": "Votre panier a-t-il baissé ?",
+      "cta": "Dites-le en commentaire"
+    }
+  ],
+  "consignes_animation": "Rythme : un plan toutes les 4 s, 14 scènes, durée 56 s, un plan par plan du scénario dans le même ordre. Titres 3 à 5 mots, mot_fort en accent rouge #B3261E ; étiquettes courtes. Scènes 5 et 6 : flux et versus animés. Scènes 7 à 10 : quiz vrai/faux avec tampon. Scène 4 : jauge qualitative, sans chiffre. Fond papier crème : texte encre #1B1B1B partout. Pas de personne réelle, pas de visage. Pas de chiffre autre que 2,9 %.",
+  "evolution_charte": "aucune (palette papier_journal pour cette vidéo seulement)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA eco-20261208-0800 (inflation 2,9 %) : style pancartes, palette papier_journal, musique piano_lent, voix V1. 14 scènes de 4 s, 56 s. Seul chiffre affiché : 2,9 % (Insee). Le 2,0 % de la veille automatique n'est pas utilisé. Photos : pas d'URL du sujet dans la veille, requêtes seules sur 6 scènes."
+}
