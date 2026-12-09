@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "compte": "actu",
-  "source_donnees": "state/stats_actu.json (maj 2026-12-06, 29 posts 17/10 au 19/11), state/abonnes_actu.json (jusqu'au 06/12), state/historique_actu.json. Suivi public instrack.app non consulté (accès refusé par l'outil).",
+  "source_donnees": "state/stats_actu.json (maj 2026-12-09, 30 posts du 17/10 au 07/12), state/abonnes_actu.json (jusqu'au 09/12 : 7 abonnés), state/feedback_cm_actu.json (agent 9 : aucun commentaire). Suivi public instrack.app non consulté : chiffres non recoupés.",
   "classement": [
     {
       "date": "2026-10-18",
       "vues": 1156,
       "interactions": 20,
-      "sujet": "Macron au concert de Céline Dion vs 550 000 à 800 000 manifestants"
+      "sujet": "vidéo du 18/10 (cas isolé, ~10 fois la médiane)"
     },
     {
       "date": "2026-10-17",
       "vues": 348,
       "interactions": 4,
-      "sujet": "Contenu effrayant : vidéo TikTok et manifestation du 17 octobre"
+      "sujet": "« Contenu effrayant… ou pas ? » (TikTok et manifestation du 17/10)"
     },
     {
       "date": "2026-10-24",
       "vues": 244,
       "interactions": 5,
-      "sujet": "« Oui, nous avons perdu le contrôle » : citation du ministre de l'Intérieur"
+      "sujet": "post du 24/10"
     },
     {
-      "date": "2026-11-19",
-      "vues": 55,
+      "date": "2026-10-20",
+      "vues": 158,
+      "interactions": 5,
+      "sujet": "post du 20/10"
+    },
+    {
+      "date": "2026-12-07",
+      "vues": 37,
       "interactions": 0,
-      "sujet": "Dernière publication : réformes de la droite, présidentielle 2027"
+      "sujet": "Malik Oussekine : avenue à Paris (dernier post)"
     }
   ],
   "ce_qui_marche": [
-    "Un fait précis et daté en accroche (chiffre, citation, événement) : les 3 meilleures vidéos en ont un",
-    "Interactions : 16 posts sur 25 d'octobre en ont eu, contre 1 seul sur les 4 posts de novembre"
+    "Un pic net le 18/10 : 1156 vues et 20 interactions, seul post au-dessus de 350 vues.",
+    "Régularité des posts du 19/10 au 29/10 : la plupart entre 105 et 135 vues."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune publication visible depuis le 19/11 (18 jours au 07/12) ; compteur bloqué à 29 posts",
-    "Abonnés figés à 7 depuis le 26/10",
-    "Médiane de 114 vues ; 8 posts sur 29 sous 110 vues ; posts de novembre entre 26 et 121 vues",
-    "Format « oui ou non ? » (21/10, 24/10, 22/10) : 76 à 133 vues, pas de hausse nette par rapport à la médiane"
+    "Plus de publication entre le 19/11 et le 07/12 (18 jours) ; les 3 derniers posts font 113, 55 et 37 vues (médiane 114 sur 30 posts).",
+    "Interactions quasi nulles : 55 au total sur 30 posts (moins de 2 par post), 0 commentaire, 0 partage, 0 enregistrement sur les derniers posts.",
+    "Audience stable à 7 abonnés depuis le 26/10 : pas de croissance mesurée."
   ],
   "enseignements": [
-    "Reprendre une cadence régulière (lundi et jeudi 08 h) avant de tirer des conclusions de format : l'échantillon est petit et daté d'octobre",
-    "Mettre un fait daté et chiffré en première seconde de chaque vidéo, comme sur les 3 meilleurs posts",
-    "Ne pas s'appuyer sur un seul pic (1156 vues) pour projeter : la médiane (114) est le repère fiable"
+    "Reprendre un rythme régulier : c'est le facteur le plus clair dans les données, la baisse récente suit l'arrêt des publications (cause non vérifiée).",
+    "Ne pas projeter le pic du 18/10 : c'est un cas isolé ; une vidéo typique tourne autour de 110 à 130 vues.",
+    "Chercher les interactions : une question ouverte en fin de vidéo pourrait faire monter commentaires et enregistrements, à vérifier."
   ],
-  "test": "Publier la prochaine vidéo avec une accroche chiffrée et datée, et la comparer à la médiane de 114 vues et à 55 vues (dernier post) à J+7",
-  "etat_publication": {
-    "entree_historique_2026_12_07": "job actu-20261207-0800 présent deux fois, titre null ; cause non établie. Titre null ne prouve pas un échec : l'entrée du 04/11 a aussi titre null alors qu'un post existe le 05/11 dans les stats"
-  },
+  "test": "Pendant une semaine, 2 vidéos avec une question ouverte en fin de vidéo et 2 sans, publiées à la même heure ; comparer vues et interactions à 48 h avec la médiane de 114 vues.",
   "reperes_projection": {
     "vues_mediane": 114,
-    "vues_moyenne": 161,
+    "moyenne_10_dernieres": 93,
     "meilleure": 1156,
-    "minimum": 26,
-    "note": "Échantillon de 29 posts, meilleure valeur isolée ; projeter autour de 100 à 120 vues tant que la cadence n'est pas revenue"
-  },
-  "fiabilite": "Données de stats présentes et cohérentes (abonnés et posts figés depuis 19/11). Source externe non consultée."
+    "fourchette_typique": "30 à 135 vues"
+  }
 }
