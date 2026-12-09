@@ -1,0 +1,196 @@
+{
+ "plans": [
+  {
+   "type": "hook",
+   "duree_s": 4.0,
+   "texte_ecran": "MARCHER SANS TOMBER ?",
+   "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+   "fond_photo_requete": "robot humanoïde Chine présentation 2026",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Un robot peut-il marcher sans jamais tomber ? La réponse est non.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "MARCHER = TOMBER + RATTRAPER",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Marcher, c'est tomber vers l'avant, puis se rattraper. Chaque pas rattrape une chute qui commence.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "1. LES CAPTEURS",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "D'abord, des capteurs mesurent son inclinaison, en permanence. Sans eux, il ne saurait jamais qu'il penche.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_jauge",
+   "duree_s": 4.0,
+   "texte_ecran": "PENCHE-T-IL ?",
+   "fond_photo_requete": "capteurs d'équilibre robot bipède laboratoire",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Ils sentent quand le corps penche, même un peu.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "2. LES MOTEURS",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Ensuite, des moteurs aux articulations bougent les jambes. Chaque moteur corrige un angle précis.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "HANCHE · GENOU · CHEVILLE",
+   "fond_photo_requete": "robot humanoïde articulations moteurs gros plan",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Hanche, genou, cheville : chaque articulation compte. Les chevilles stabilisent le pied au sol.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "LA BOUCLE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Et là, une boucle tourne à chaque pas. Mesurer, décider, bouger, puis mesurer encore.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_versus",
+   "duree_s": 4.0,
+   "texte_ecran": "VOULU ≠ RÉEL",
+   "fond_photo_requete": "robot bipède marche démonstration laboratoire",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Elle compare la position voulue à la position réelle.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_tampon",
+   "duree_s": 4.0,
+   "texte_ecran": "RÉÉQUILIBRAGE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Si l'écart grandit, un pied recule ou avance. Le corps retrouve alors son aplomb.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "PAS PLUS LOIN",
+   "fond_photo_requete": "robot humanoïde Chine tournée presse décembre 2026",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Quand il penche trop, il pose le pied plus loin.",
+     "expression": "choc"
+    }
+   ]
+  },
+  {
+   "type": "pd_flux",
+   "duree_s": 4.0,
+   "texte_ecran": "CORRECTION CONTINUE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Il corrige encore, à chaque nouveau pas. Et recommence aussitôt.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_jauge",
+   "duree_s": 4.0,
+   "texte_ecran": "ÉQUILIBRE DYNAMIQUE",
+   "fond_photo_requete": "robot humanoïde marche équilibre 2026",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Un robot qui marche n'est jamais vraiment immobile.",
+     "expression": "neutre"
+    }
+   ]
+  },
+  {
+   "type": "pd_objet",
+   "duree_s": 4.0,
+   "texte_ecran": "COMME NOUS",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Un humain fait pareil sans y penser. Ses muscles corrigent sans cesse.",
+     "expression": "sourire"
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "duree_s": 4.0,
+   "texte_ecran": "VOUS LE SAVIEZ ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Marcher, c'est donc une chute rattrapée. Vous le saviez ?",
+     "expression": "sourire"
+    }
+   ]
+  }
+ ],
+ "legende": "Un robot qui marche tombe à chaque pas, puis se rattrape.\n\nAprès la présentation d'un grand robot humanoïde en Chine, voici le principe général. Des capteurs sentent l'inclinaison, des moteurs bougent les articulations, une boucle corrige à chaque pas.\n\nSavez-vous pourquoi nous ne tombons pas à chaque pas ? 👇\n\nEnvoyez-la à quelqu'un qui découvre la robotique ! 📤\n\nSources : Futura-Sciences",
+ "hashtags": [
+  "#science",
+  "#robothumanoide",
+  "#robotique",
+  "#robotchine",
+  "#décodelasciensesimplement"
+ ],
+ "variete": {
+  "accroche": "question_choc",
+  "fonctionnement": "explication_mecanisme",
+  "mise_en_page": "jt",
+  "musique": "synthwave",
+  "voix": "V1+V3",
+  "palette": "nuit_neon",
+  "trend": "aucune (sujet de la file)"
+ }
+}

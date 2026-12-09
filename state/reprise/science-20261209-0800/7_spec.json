@@ -1,0 +1,373 @@
+{
+  "id": "science-20261209-0800",
+  "compte": "science",
+  "theme": {
+    "fond": "#0A0E1F",
+    "texte": "#E8F7FF",
+    "accent": "#FF2E9A",
+    "accent2": "#2EF2FF",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "nuit_neon",
+    "palette": [
+      "#0A0E1F",
+      "#1A1F3D",
+      "#2EF2FF",
+      "#FF2E9A",
+      "#E8F7FF",
+      "#B388FF"
+    ],
+    "mise_en_page": "jt",
+    "titre": "DÉCODÉ SCIENCE · ROBOTS HUMANOÏDES",
+    "tenues": {
+      "narrateur": "science",
+      "mascotte": "detective"
+    }
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "aucune (sujet de la file)",
+    "fonctionnement": "explication_mecanisme",
+    "mise_en_page": "jt",
+    "musique": "synthwave",
+    "voix": "V1+V3",
+    "palette": "nuit_neon"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "synthwave",
+    "volume": 0.4
+  },
+  "titre_miniature": "Comment un robot humanoïde tient debout",
+  "mots_choc": "tient debout",
+  "surtitre_miniature": "Décodé Science · 9 déc. 2026",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Il tombe à chaque pas",
+      "title": "Il tombe à chaque pas",
+      "mot_fort": "tombe",
+      "prompt": "a humanoid robot leaning forward mid-step, pixel art, side view, single object",
+      "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+      "fond_photo_requete": "robot humanoïde marche équilibre 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un robot peut-il marcher sans jamais tomber ? La réponse est non.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "titre": "Un seul pied au sol",
+      "mot_fort": "seul",
+      "prompt": "a humanoid robot standing on one foot, pixel art, side view, single object",
+      "etiquette": "Appui",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Marcher, c'est tomber vers l'avant, puis se rattraper. Chaque pas rattrape une chute qui commence.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "n": 3,
+      "type": "pd_flux",
+      "titre": "Il sent l'inclinaison",
+      "mot_fort": "inclinaison",
+      "de": {
+        "label": "Capteurs",
+        "prompt": "a small gyroscope sensor chip, pixel art, single object"
+      },
+      "vers": {
+        "label": "Moteurs",
+        "prompt": "a robot knee joint servo motor, pixel art, single object"
+      },
+      "montant": "info",
+      "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+      "fond_photo_requete": "capteurs d'équilibre robot bipède laboratoire",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "D'abord, des capteurs mesurent son inclinaison, en permanence. Sans eux, il ne saurait jamais qu'il penche.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 7.3
+    },
+    {
+      "n": 4,
+      "type": "pd_objet",
+      "titre": "Le capteur d'inertie",
+      "mot_fort": "inertie",
+      "prompt": "a tiny inertial sensor chip with three axis arrows, pixel art, single object",
+      "etiquette": "Centrale",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ils sentent quand le corps penche, même un peu.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 5,
+      "type": "pd_jauge",
+      "titre": "Dérive détectée",
+      "mot_fort": "Dérive",
+      "niveau": "élevé",
+      "valeur": 70,
+      "etiquette": "Inclinaison",
+      "legende": "Le corps penche : il faut réagir",
+      "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+      "fond_photo_requete": "robot humanoïde Chine présentation 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ensuite, des moteurs aux articulations bougent les jambes. Chaque moteur corrige un angle précis.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 6,
+      "type": "pd_flux",
+      "titre": "Le moteur corrige",
+      "mot_fort": "corrige",
+      "de": {
+        "label": "Erreur",
+        "prompt": "a tilted arrow indicator, pixel art, single object"
+      },
+      "vers": {
+        "label": "Correction",
+        "prompt": "a robot ankle joint motor, pixel art, single object"
+      },
+      "montant": "correction",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Hanche, genou, cheville : chaque articulation compte. Les chevilles stabilisent le pied au sol.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 7,
+      "type": "pd_versus",
+      "titre": "Pas une statue",
+      "mot_fort": "statue",
+      "gauche": {
+        "label": "Statue",
+        "prompt": "a robot statue standing perfectly still, pixel art, single object"
+      },
+      "droite": {
+        "label": "Robot",
+        "prompt": "a robot with motion lines adjusting its balance, pixel art, single object"
+      },
+      "verdict": "Il rééquilibre sans cesse",
+      "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+      "fond_photo_requete": "robot bipède marche démonstration laboratoire",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Et là, une boucle tourne à chaque pas. Mesurer, décider, bouger, puis mesurer encore.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 8,
+      "type": "pd_objet",
+      "titre": "Le centre de gravité",
+      "mot_fort": "gravité",
+      "prompt": "a humanoid robot torso with a glowing dot marking its center of gravity, pixel art, single object",
+      "etiquette": "Centre",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Elle compare la position voulue à la position réelle.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 9,
+      "type": "pd_flux",
+      "titre": "Le pied anticipe",
+      "mot_fort": "anticipe",
+      "de": {
+        "label": "Pied",
+        "prompt": "a robot foot planted on the ground, pixel art, single object"
+      },
+      "vers": {
+        "label": "Pas suivant",
+        "prompt": "a robot foot lifted for the next step, pixel art, single object"
+      },
+      "montant": "appui",
+      "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+      "fond_photo_requete": "robot humanoïde articulations moteurs gros plan",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Si l'écart grandit, un pied recule ou avance. Le corps retrouve alors son aplomb.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 10,
+      "type": "pd_jauge",
+      "titre": "Corriger sans arrêt",
+      "mot_fort": "sans arrêt",
+      "niveau": "élevé",
+      "valeur": 90,
+      "etiquette": "Boucle",
+      "legende": "Mesure, calcul, correction, en boucle",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Quand il penche trop, il pose le pied plus loin.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 11,
+      "type": "pd_tampon",
+      "titre": "Équilibre dynamique",
+      "mot_fort": "dynamique",
+      "tampon": "ÉQUILIBRE",
+      "prompt": "a humanoid robot standing firmly on a glowing platform, pixel art, side view, single object",
+      "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+      "fond_photo_requete": "robot humanoïde Chine tournée presse décembre 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Il corrige encore, à chaque nouveau pas. Et recommence aussitôt.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "titre": "Une chute maîtrisée",
+      "mot_fort": "maîtrisée",
+      "prompt": "a humanoid robot mid-stride with controlled falling motion lines, pixel art, side view, single object",
+      "etiquette": "Pas",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un robot qui marche n'est jamais vraiment immobile.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 13,
+      "type": "pd_objet",
+      "titre": "Capteurs et moteurs",
+      "mot_fort": "moteurs",
+      "prompt": "a humanoid robot ankle with a motor and a sensor, pixel art, single object",
+      "etiquette": "Articulations",
+      "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg",
+      "fond_photo_requete": "capteurs d'équilibre robot bipède laboratoire",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un humain fait pareil sans y penser. Ses muscles corrigent sans cesse.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 14,
+      "type": "quiz",
+      "titre": "Vous le saviez ?",
+      "mot_fort": "saviez",
+      "question": "Qu'est-ce qui garde un robot debout ?",
+      "options": [
+        "Un poids dans le dos",
+        "Des capteurs et des moteurs qui corrigent en continu",
+        "Des roues sous les pieds"
+      ],
+      "bonne": 1,
+      "prompt": "a humanoid robot with a question mark above its head, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Marcher, c'est donc une chute rattrapée. Vous le saviez ?",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.9
+    }
+  ]
+}

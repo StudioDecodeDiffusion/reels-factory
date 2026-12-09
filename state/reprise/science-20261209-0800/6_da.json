@@ -1,0 +1,61 @@
+{
+  "id": "science-20261209-0800",
+  "compte": "science",
+  "theme": {
+    "fond": "#0A0E1F",
+    "texte": "#E8F7FF",
+    "accent": "#FF2E9A",
+    "accent2": "#2EF2FF",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "nuit_neon",
+    "palette": ["#0A0E1F", "#1A1F3D", "#2EF2FF", "#FF2E9A", "#E8F7FF", "#B388FF"],
+    "mise_en_page": "jt",
+    "titre": "DÉCODÉ SCIENCE · ROBOTS HUMANOÏDES",
+    "tenues": {"narrateur": "science", "mascotte": "detective"}
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "aucune (sujet de la file)",
+    "fonctionnement": "explication_mecanisme",
+    "mise_en_page": "jt",
+    "musique": "synthwave",
+    "voix": "V1+V3",
+    "palette": "nuit_neon"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0",
+    "mascotte_effet": "aucun"
+  },
+  "musique": {
+    "genre": "synthwave",
+    "volume": 0.4,
+    "ambiance_globale": "curieux",
+    "ambiance_par_scene": {"1": "curieux", "2": "curieux", "3": "curieux", "4": "curieux", "5": "tension", "6": "tension", "7": "tension", "8": "curieux", "9": "curieux", "10": "tension", "11": "tension", "12": "curieux", "13": "curieux", "14": "joyeux"}
+  },
+  "sfx": {"1": ["impact"], "2": ["whoosh"], "3": ["pop"], "4": ["whoosh"], "5": ["pop"], "6": ["whoosh"], "7": ["pop"], "8": ["whoosh"], "9": ["pop"], "10": ["whoosh"], "11": ["pop"], "12": ["whoosh"], "13": ["pop"], "14": ["ding"]},
+  "scenes": [
+    {"n": 1, "type": "hook", "duree_s": 4.0, "titre": "Il tombe à chaque pas", "title": "Il tombe à chaque pas", "mot_fort": "tombe", "prompt": "a humanoid robot leaning forward mid-step, pixel art, side view, single object", "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg", "fond_photo_requete": "robot humanoïde marche équilibre 2026"},
+    {"n": 2, "type": "pd_objet", "duree_s": 4.0, "titre": "Un seul pied au sol", "mot_fort": "seul", "prompt": "a humanoid robot standing on one foot, pixel art, side view, single object", "etiquette": "Appui"},
+    {"n": 3, "type": "pd_flux", "duree_s": 4.0, "titre": "Il sent l'inclinaison", "mot_fort": "inclinaison", "de": {"label": "Capteurs", "prompt": "a small gyroscope sensor chip, pixel art, single object"}, "vers": {"label": "Moteurs", "prompt": "a robot knee joint servo motor, pixel art, single object"}, "montant": "info", "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg", "fond_photo_requete": "capteurs d'équilibre robot bipède laboratoire"},
+    {"n": 4, "type": "pd_objet", "duree_s": 4.0, "titre": "Le capteur d'inertie", "mot_fort": "inertie", "prompt": "a tiny inertial sensor chip with three axis arrows, pixel art, single object", "etiquette": "Centrale"},
+    {"n": 5, "type": "pd_jauge", "duree_s": 4.0, "titre": "Dérive détectée", "mot_fort": "Dérive", "niveau": "élevé", "valeur": 70, "etiquette": "Inclinaison", "legende": "Le corps penche : il faut réagir", "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg", "fond_photo_requete": "robot humanoïde Chine présentation 2026"},
+    {"n": 6, "type": "pd_flux", "duree_s": 4.0, "titre": "Le moteur corrige", "mot_fort": "corrige", "de": {"label": "Erreur", "prompt": "a tilted arrow indicator, pixel art, single object"}, "vers": {"label": "Correction", "prompt": "a robot ankle joint motor, pixel art, single object"}, "montant": "correction"},
+    {"n": 7, "type": "pd_versus", "duree_s": 4.0, "titre": "Pas une statue", "mot_fort": "statue", "gauche": {"label": "Statue", "prompt": "a robot statue standing perfectly still, pixel art, single object"}, "droite": {"label": "Robot", "prompt": "a robot with motion lines adjusting its balance, pixel art, single object"}, "verdict": "Il rééquilibre sans cesse", "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg", "fond_photo_requete": "robot bipède marche démonstration laboratoire"},
+    {"n": 8, "type": "pd_objet", "duree_s": 4.0, "titre": "Le centre de gravité", "mot_fort": "gravité", "prompt": "a humanoid robot torso with a glowing dot marking its center of gravity, pixel art, single object", "etiquette": "Centre"},
+    {"n": 9, "type": "pd_flux", "duree_s": 4.0, "titre": "Le pied anticipe", "mot_fort": "anticipe", "de": {"label": "Pied", "prompt": "a robot foot planted on the ground, pixel art, single object"}, "vers": {"label": "Pas suivant", "prompt": "a robot foot lifted for the next step, pixel art, single object"}, "montant": "appui", "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg", "fond_photo_requete": "robot humanoïde articulations moteurs gros plan"},
+    {"n": 10, "type": "pd_jauge", "duree_s": 4.0, "titre": "Corriger sans arrêt", "mot_fort": "sans arrêt", "niveau": "élevé", "valeur": 90, "etiquette": "Boucle", "legende": "Mesure, calcul, correction, en boucle"},
+    {"n": 11, "type": "pd_tampon", "duree_s": 4.0, "titre": "Équilibre dynamique", "mot_fort": "dynamique", "tampon": "ÉQUILIBRE", "prompt": "a humanoid robot standing firmly on a glowing platform, pixel art, side view, single object", "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg", "fond_photo_requete": "robot humanoïde Chine tournée presse décembre 2026"},
+    {"n": 12, "type": "pd_objet", "duree_s": 4.0, "titre": "Une chute maîtrisée", "mot_fort": "maîtrisée", "prompt": "a humanoid robot mid-stride with controlled falling motion lines, pixel art, side view, single object", "etiquette": "Pas"},
+    {"n": 13, "type": "pd_objet", "duree_s": 4.0, "titre": "Capteurs et moteurs", "mot_fort": "moteurs", "prompt": "a humanoid robot ankle with a motor and a sensor, pixel art, single object", "etiquette": "Articulations", "fond_photo": "https://cdn8.futura-sciences.com/a1280/images/robotchine2.jpg", "fond_photo_requete": "capteurs d'équilibre robot bipède laboratoire"},
+    {"n": 14, "type": "quiz", "duree_s": 4.0, "titre": "Vous le saviez ?", "mot_fort": "saviez", "question": "Qu'est-ce qui garde un robot debout ?", "options": ["Un poids dans le dos", "Des capteurs et des moteurs qui corrigent en continu", "Des roues sous les pieds"], "bonne": 1, "prompt": "a humanoid robot with a question mark above its head, pixel art, single object"}
+  ],
+  "consignes_animation": "Rythme : un plan toutes les 4 s, 14 scènes, durée 56 s, un plan par plan du scénario dans le même ordre. Titres 3 à 5 mots, mot_fort en accent magenta #FF2E9A ; étiquettes courtes. Photo réelle du sujet en fond (assombrie) sur les scènes 1, 3, 5, 7, 9, 11, 13, avec un visuel pixel animé au premier plan. Scène 5 : jauge d'inclinaison. Scènes 3, 6 et 9 : flux animé entre deux étiquettes. Scène 7 : versus avec verdict. Scène 10 : jauge qualitative, sans chiffre affiché. Fond nuit : texte bleu clair #E8F7FF partout, cyan #2EF2FF en accent 2. Pas de personne réelle identifiable. Mascotte Déco en tenue détective seulement sur la scène 14.",
+  "evolution_charte": "aucune (palette nuit_neon pour cette vidéo seulement)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA science-20261209-0800 (robot humanoïde : comment il tient debout) : 14 scènes, mise en page jt, palette nuit_neon, musique synthwave, voix V1+V3, style pixeldoc. Photo réelle de la veille (robotchine2) sur 7 scènes sur 14, requêtes précises sur les autres. Scènes animées pd_flux (3, 6, 9), pd_jauge (5, 10), pd_versus (7). Aucun chiffre propre au robot : la page source n'a pas pu être lue."
+}
