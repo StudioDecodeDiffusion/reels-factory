@@ -1,39 +1,42 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "compte": "science",
-  "avertissement": "Données incohérentes : 0 abonné et 0 like sur 6 semaines, stats figées depuis le 06/12 21 h 47 UTC, aucune publication depuis le 18/11. Aucune conclusion thématique ni d'engagement n'est tirée de ces chiffres.",
   "classement": [
-    "1. Robot canard (27/10) : 120 vues, portée 115, 1 enregistrement",
-    "2. Pompes (18/11) : 110 vues, portée 100, 0 interaction",
-    "3. Dalle béton (11/11) : 108 vues, portée 106",
-    "4. Tacoma Narrows (28/10) : 119 vues, portée 104",
-    "5. Avion 575 t (27/10) : 101 vues, portée 96",
-    "6. Moteur électrique (04/11) : 30 vues, portée 25"
+    {
+      "video": "robot canard",
+      "date": "27/10",
+      "vues": 120,
+      "accroche": "question"
+    },
+    {
+      "video": "moteur électrique",
+      "date": "04/11",
+      "vues": 30,
+      "accroche": "question"
+    },
+    {
+      "video": "dernière vidéo",
+      "date": "18/11",
+      "vues": 110,
+      "portee": 100
+    }
   ],
   "ce_qui_marche": [
-    "5 vidéos sur 6 entre 101 et 120 vues : le cœur de l'audience est stable (chiffre brut, non interprété)"
+    "Vidéo robot canard : 120 vues, la plus vue du compte"
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune publication depuis le 18/11 : les créneaux du mercredi 25/11 et du 02/12 n'ont rien produit",
-    "0 like, 0 commentaire, 0 partage et 0 abonné sur toute la période : indicateur à vérifier avant toute lecture d'engagement",
-    "Une seule vidéo à 30 vues (moteur électrique, 04/11) : écart non expliqué"
+    "Aucune vidéo publiée depuis le 18/11 (21 jours)",
+    "0 abonné à chaque relevé depuis le 25/10",
+    "Vidéo moteur électrique : 30 vues, la moins vue"
   ],
   "enseignements": [
-    "Aucun enseignement actionnable à ce stade : les données d'engagement ne sont pas fiables",
-    "Les deux vidéos extrêmes (120 et 30 vues) ont toutes deux une accroche en question : la forme de l'accroche n'explique pas l'écart"
+    "Pas assez de vidéos pour conclure sur un thème (6 vidéos).",
+    "Les deux vidéos extrêmes ont toutes deux une accroche en question : ne pas tester la forme de l'accroche.",
+    "0 like et 0 abonné sur 6 semaines : vérifier la capture avant de conclure sur l'engagement."
   ],
-  "verifications": [
-    "Vérifier la capture des abonnés et des likes (API Instagram, tâche de statistiques) : pourquoi 0 depuis le 25/10 ?",
-    "Vérifier pourquoi les statistiques n'ont pas été mises à jour depuis le 06/12 21 h 47 UTC",
-    "Vérifier pourquoi la publication du mercredi n'a pas eu lieu depuis le 18/11"
-  ],
-  "test": "Aucun test A/B lancé. Préalable : relancer une publication et valider la capture. Ensuite, ne tester qu'une seule variable à la fois (heure ou sujet, pas l'accroche).",
+  "test": "Tester une variable autre que l'accroche (sujet ou heure de publication) sur la prochaine vidéo.",
   "reperes_projection": {
     "vues_mediane": 109,
-    "meilleure": 120,
-    "pire": 30,
-    "fiabilite": "faible : 6 vidéos, engagement non vérifié",
-    "source": "state/stats_science.json, maj 06/12 21 h 47 UTC"
-  },
-  "notes_lues": []
+    "meilleure": 120
+  }
 }
