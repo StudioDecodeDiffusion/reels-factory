@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-08",
-  "bilan": "Compte QHSE : 4 vidéos au total, aucune nouvelle publication depuis le 6/12. Cumul 267 vues (et non 266 : correction du bilan du 7/12), moyenne 66,75 par vidéo, médiane 62,5. Aucun commentaire. Abonnés à 0 sur toute la période (25/10 au 8/12) : donnée toujours non fiable, aucune conclusion sur la croissance. Fichier stats mis à jour le 8/12 à 03 h 29 UTC, pas de relevé 16 h visible.",
+  "date": "2026-12-09",
+  "bilan": "Compte QHSE : 4 vidéos au total, aucune nouvelle publication depuis le 6/12. Cumul 267 vues, moyenne 66,75 par vidéo, médiane 62,5 (inchangés par rapport au 8/12). Meilleure vidéo : 131 vues (27/10, Seveso seuil haut). Dernière (6/12, Qualiopi) : 11 vues, 0 like, 0 commentaire. Aucun commentaire sur toute la période. Abonnés à 0 sur les 46 relevés (25/10 au 9/12) : donnée toujours non fiable, aucune conclusion sur la croissance. Fichier stats du 9/12 à 00 h 40 UTC, pas de relevé de 16 h visible.",
   "audience": {
     "questions": [],
     "demandes": [],
     "critiques": []
   },
   "recommandations": [
-    "Agent 3 : le test du dimanche 13/12 à 08 h 00 reste valable (vidéo réglementaire avec référence précise de texte, comparée à la médiane de 62,5 vues à 72 h). Lecture indicative sur un seul post.",
+    "Agent 3 : une seule vidéo sur 4 dépasse 100 vues ; ne pas tirer de règle sur un échantillon de 4 posts. Garder le test du dimanche 13/12 à 08 h 00 (vidéo réglementaire avec référence précise de texte) et le comparer à la médiane de 62,5 vues à 72 h.",
     "Agent 2 : aucun commentaire sur 4 vidéos ; tester une question simple en fin de légende pour susciter des réponses.",
-    "Agent 3 et 2 : tenir la cadence du dimanche 08 h 00 sans trou (profil qhse), une vidéo par semaine au minimum ; aucun post depuis le 6/12.",
-    "Données : vérifier l'alimentation de state/abonnes_qhse.json et de state/stats_qhse.json (relevé de 16 h absent) avant toute décision."
+    "Agent 3 et 2 : reprendre la cadence hebdomadaire du dimanche 08 h 00 (profil qhse) ; aucun post depuis le 6/12.",
+    "Données : state/abonnes_qhse.json reste à 0 et le relevé de 16 h est absent : vérifier l'alimentation par GitHub avant toute décision."
   ]
 }
