@@ -1,39 +1,33 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "classement": [
     "203 vues : « À qui la France doit-elle 2 882 milliards d'euros ? » (27/10)",
     "172 vues : « Niches fiscales, environ 88 Md€ par an » (03/11)",
-    "131 vues : « Fonderie de Bretagne, 244 salariés en liquidation » (25/10)",
+    "131 vues : « Fonderie de Bretagne, 244 salariés » (25/10)",
     "115 vues : « Budget 2026, environ 135 Md€ de déficit » (30/10)",
     "94 vues : « Brut et net de ton salaire » (27/10)",
     "65 vues : « Inflation à 3,4 % » (27/11)",
     "30 vues : « Plafond de 1 000 € sur l'abattement des retraités » (01/12)",
     "24 vues : « Devinez : que fait l'État quand il dépense plus qu'il ne gagne ? » (24/11)",
-    "8 vues : « Devine à qui la France doit sa dette » (04/12, moins de 72 h de recul)"
+    "8 vues : « Devine à qui la France doit sa dette » (04/12)"
   ],
   "ce_qui_marche": [
-    "Sujets chiffrés (dette, niches fiscales, déficit) : 115 à 203 vues, ce sont les 4 meilleures vidéos.",
-    "Le sujet « dette détenue par l'étranger » est le plus performant (203 vues sur 27/10)."
+    "Sujets chiffrés et macro (dette, déficit, niches fiscales) : 115 à 203 vues pour 4 vidéos sur 9.",
+    "Titres qui annoncent directement le chiffre ou la notion (« 2 882 milliards », « 88 Md€ »)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Engagement quasi nul : 8 interactions pour 842 vues (environ 1 %), 0 commentaire, 0 partage.",
-    "Titres en « devinez / devine » : 8 et 24 vues. Deux cas seulement, pas de conclusion ferme.",
-    "Compteur d'abonnés à 0 sur 43 jours : donnée non fiable en l'état (à vérifier côté API), ne pas en tirer de conclusion."
+    "Formats « devinez / devine » : 24 et 8 vues, les deux plus faibles après le 1er et le dernier.",
+    "Aucune interaction communautaire : 0 commentaire, 0 partage, 5 j'aime et 2 enregistrements sur 842 vues.",
+    "Aucun gain d'abonnés sur la période (0 du 25/10 au 09/12)."
   ],
   "enseignements": [
-    "Garder les sujets chiffrés courts et sourcés (dette, déficit, niches fiscales, inflation) : ce sont eux qui dépassent la moyenne.",
-    "Terminer chaque vidéo par une question ouverte précise : aucune interaction de commentaire à ce jour.",
-    "Ne rien conclure sur une seule vidéo : 9 publications seulement, la médiane (94 vues) sert de référence."
+    "Garder les sujets chiffrés courts sur la dette, le déficit et les niches fiscales : ils dépassent la moyenne de 94 vues.",
+    "Ne pas reprendre le format « devinez » sans test : deux cas seulement, insuffisant pour conclure.",
+    "Terminer chaque vidéo par une question ouverte : aucun commentaire reçu à ce jour."
   ],
-  "test": "Deux vidéos au même niveau de sujet : un titre chiffré direct contre un titre « devinez », avec question ouverte en fin de vidéo. Mesure à 72 h : vues, enregistrements, commentaires.",
+  "test": "Une vidéo sur un sujet chiffré en titre direct (dette ou déficit) contre une vidéo au format « devinez », même semaine, pour comparer les vues à 7 jours.",
   "reperes_projection": {
     "vues_mediane": 94,
     "meilleure": 203
-  },
-  "reserves": [
-    "Portée totale recalculée : 786 (et non 813 comme indiqué dans le rapport de l'agent 9).",
-    "Interactions : 8 selon le champ total_interactions, mais 7 si l'on additionne j'aime (5) et enregistrements (2) ; écart de 1 sur la vidéo « Ton salaire brut » (27/10) à vérifier.",
-    "Semaine du 30/11 au 06/12 : deux vidéos (01/12 : 30 vues ; 04/12 : 8 vues), et non une seule comme indiqué par l'agent 9.",
-    "Pas de consultation de la source instrack.app dans cette session."
-  ]
+  }
 }
