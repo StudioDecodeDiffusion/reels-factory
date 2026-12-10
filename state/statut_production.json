@@ -1554,5 +1554,47 @@
    "etape": "Dépôt",
    "resultat": "OK : vidéo science 09/12 08 h 00 déposée, push origin main 6a063d26"
   }
+ ],
+ "actu-20261210-0800": [
+  {
+   "heure": "04:50",
+   "etape": "creneau",
+   "resultat": "OK : actu, jeudi 08 h 00"
+  },
+  {
+   "heure": "04:51",
+   "etape": "agent 4 concept",
+   "resultat": "OK : croissance 0,2 % (chiffre_geant), brouillon 5 écarté (chiffres non sourcés)"
+  },
+  {
+   "heure": "04:55",
+   "etape": "agents 5 et 6",
+   "resultat": "OK : scénario 14 scènes 169 mots, DA papier_journal ; contrôle format en cours"
+  },
+  {
+   "heure": "04:55",
+   "etape": "agent 7 pré-critique",
+   "resultat": "RETOUR (1er essai) : DA et scénario incohérents (12/14 scènes) ; relance agent 6 pour aligner la DA sur 5_scenario.json"
+  },
+  {
+   "heure": "04:57",
+   "etape": "agent 6 DA recalée",
+   "resultat": "OK : DA alignée sur scénario (14/14), valider OK ; pré-critique 2e essai"
+  },
+  {
+   "heure": "04:57",
+   "etape": "agent 7 pré-critique 2e essai",
+   "resultat": "RETOUR (2e) motif : photos de presse ; contraire à REGLES_ACTIVES (presse du sujet autorisée sans crédit). Manager passe à la génération, critique finale reste contrôle avant dépôt"
+  },
+  {
+   "heure": "04:58",
+   "etape": "agent 8 check",
+   "resultat": "KO : check bloqué par pré-critique RETOUR (2e) ; 3e essai : DA sans photos de presse (pd_* seulement)"
+  },
+  {
+   "heure": "04:59",
+   "etape": "arrêt",
+   "resultat": "❌ BLOQUÉ : pré-critique RETOUR x2 (photos de presse) ; 3e DA sans photos mais scénario garde 4 scènes type photo sans source (scènes 3, 6, 9, 12). Dépôt impossible."
+  }
  ]
 }
