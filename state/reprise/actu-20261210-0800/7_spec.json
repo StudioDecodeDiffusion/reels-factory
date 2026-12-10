@@ -44,6 +44,9 @@
     "1": [
       "impact"
     ],
+    "14": [
+      "ding"
+    ],
     "2": [
       "pop"
     ],
@@ -79,9 +82,6 @@
     ],
     "13": [
       "whoosh"
-    ],
-    "14": [
-      "ding"
     ]
   },
   "musique": {
@@ -94,13 +94,15 @@
   "scenes": [
     {
       "n": 1,
-      "type": "hook",
-      "titre": "Croissance 0,2 % : qui paie ?",
-      "mot_fort": "0,2 %",
-      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "type": "bigstat",
+      "titre": "0,2 %",
+      "texte_ecran": "0,2 %",
+      "mot_fort": "0,2",
       "fond_photo_requete": "prévision croissance France 0,2 % 2026 gouvernement décembre 2026",
-      "prompt": "a French government building with a large red percentage sign, pixel art, side view, single object",
-      "title": "Croissance 0,2 % : qui paie ?",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "value": "0,2 %",
+      "label": "Prévision de croissance 2026",
+      "source": "L'Express, 9 déc. 2026",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -112,13 +114,16 @@
     },
     {
       "n": 2,
-      "type": "pd_chiffre",
-      "titre": "0,2 % en 2026",
-      "mot_fort": "0,2 %",
-      "valeur": 0.2,
+      "type": "counter",
+      "titre": "0,5 % EN 2027",
+      "texte_ecran": "0,5 % EN 2027",
+      "mot_fort": "0,5",
+      "to": 0.5,
+      "label": "Prévision pour 2027",
       "suffixe": " %",
-      "legende": "Prévision de croissance abaissée",
+      "legende": "Prévision pour 2027",
       "source": "L'Express, 9 déc. 2026",
+      "prompt": "a single stack of euro coins, pixel art, single object",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -131,11 +136,14 @@
     {
       "n": 3,
       "type": "photo",
-      "titre": "Déficit « incontrôlable »",
-      "mot_fort": "incontrôlable",
-      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
-      "fond_photo_requete": "déficit public France 2026 ministre des Finances Bercy",
-      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "titre": "PRÉVISION REVUE À LA BAISSE",
+      "texte_ecran": "PRÉVISION REVUE À LA BAISSE",
+      "mot_fort": "PRÉVISION",
+      "fond_photo_requete": "INSEE croissance France fin 2026 chiffres",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "src": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "legende": "Le gouvernement revoit sa prévision",
+      "prompt": "a downward arrow on a newspaper page, pixel art, single object",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -147,18 +155,15 @@
     },
     {
       "n": 4,
-      "type": "pd_flux",
-      "titre": "La croissance s'arrête",
-      "mot_fort": "s'arrête",
-      "de": {
-        "label": "Croissance",
-        "prompt": "a rising green bar chart, pixel art, single object"
-      },
-      "vers": {
-        "label": "Déficit",
-        "prompt": "a red warning triangle, pixel art, single object"
-      },
-      "montant": "euros",
+      "type": "pd_chiffre",
+      "titre": "CROISSANCE QUASI NULLE",
+      "texte_ecran": "CROISSANCE QUASI NULLE",
+      "mot_fort": "CROISSANCE",
+      "valeur": 0.2,
+      "suffixe": " %",
+      "legende": "Croissance 2026",
+      "source": "L'Express, 9 déc. 2026",
+      "prompt": "a rising bar chart, pixel art, single object",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -170,12 +175,19 @@
     },
     {
       "n": 5,
-      "type": "photo",
-      "titre": "Zone à risque",
-      "mot_fort": "zone à risque",
-      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
-      "fond_photo_requete": "France zone à risque déficit public décembre 2026",
-      "src": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "type": "checklist",
+      "titre": "DÉFICIT « INCONTRÔLABLE »",
+      "texte_ecran": "DÉFICIT « INCONTRÔLABLE »",
+      "mot_fort": "DÉFICIT",
+      "fond_photo_requete": "déficit public France 2026 ministre des Finances Bercy",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "title": "DÉFICIT « INCONTRÔLABLE »",
+      "items": [
+        {
+          "texte": "Titre du Figaro, 9 déc. 2026 : déficit « incontrôlable »",
+          "etat": "vrai"
+        }
+      ],
       "dialogue": [
         {
           "qui": "narrateur",
@@ -187,13 +199,14 @@
     },
     {
       "n": 6,
-      "type": "pd_jauge",
-      "titre": "Déficit : niveau élevé",
-      "mot_fort": "élevé",
-      "niveau": "élevé",
-      "etiquette": "Déficit",
-      "legende": "Qualifié d'« incontrôlable » par Le Figaro",
-      "valeur": "élevé",
+      "type": "photo",
+      "titre": "FRANCE « EN ZONE À RISQUE »",
+      "texte_ecran": "FRANCE « EN ZONE À RISQUE »",
+      "mot_fort": "FRANCE",
+      "fond_photo_requete": "INSEE croissance France fin 2026 chiffres",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "legende": "Zone à risque selon Le Figaro",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -205,12 +218,23 @@
     },
     {
       "n": 7,
-      "type": "photo",
-      "titre": "Qui encaisse le choc ?",
-      "mot_fort": "encaisse",
-      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
-      "fond_photo_requete": "Bercy ministère de l'Économie et des Finances Paris bâtiment",
-      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "type": "bars",
+      "titre": "2026 : 0,2 % · 2027 : 0,5 %",
+      "texte_ecran": "2026 : 0,2 % · 2027 : 0,5 %",
+      "mot_fort": "2026",
+      "title": "2026 : 0,2 % · 2027 : 0,5 %",
+      "items": [
+        {
+          "label": "2026",
+          "value": 0.2
+        },
+        {
+          "label": "2027",
+          "value": 0.5
+        }
+      ],
+      "suffixe": " %",
+      "unite": "%",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -222,12 +246,15 @@
     },
     {
       "n": 8,
-      "type": "pd_versus",
-      "titre": "Croissance contre déficit",
-      "mot_fort": "déficit",
-      "verdict": "Zone à risque",
-      "gauche": "Croissance",
-      "droite": "Déficit",
+      "type": "pd_jauge",
+      "titre": "ZONE À RISQUE",
+      "texte_ecran": "ZONE À RISQUE",
+      "mot_fort": "ZONE",
+      "valeur": 80,
+      "niveau": "élevé",
+      "etiquette": "Zone à risque",
+      "legende": "Déficit qualifié d'« incontrôlable » (Le Figaro)",
+      "prompt": "a pressure gauge in the red zone, pixel art, single object",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -240,11 +267,13 @@
     {
       "n": 9,
       "type": "photo",
-      "titre": "Le gouvernement recule",
-      "mot_fort": "recule",
+      "titre": "ET LES GENS, ALORS ?",
+      "texte_ecran": "ET LES GENS, ALORS ?",
+      "mot_fort": "ET",
+      "fond_photo_requete": "hausse du coût de la vie France 2026 courses supermarché",
       "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
-      "fond_photo_requete": "prévision croissance France 0,2 % 2026 gouvernement décembre 2026",
       "src": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "legende": "Le quotidien compte",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -256,11 +285,21 @@
     },
     {
       "n": 10,
-      "type": "pd_objet",
-      "titre": "Qui paie la facture ?",
-      "mot_fort": "paie",
-      "prompt": "a stack of euro coins on a table, pixel art, single object",
-      "etiquette": "Facture",
+      "type": "pd_versus",
+      "titre": "LE PAYS / LE QUOTIDIEN",
+      "texte_ecran": "LE PAYS / LE QUOTIDIEN",
+      "mot_fort": "LE",
+      "gauche": {
+        "label": "Le pays",
+        "valeur": "0,2 %",
+        "prompt": "a national economy bar chart, pixel art, single object"
+      },
+      "droite": {
+        "label": "Le quotidien",
+        "valeur": "chaque euro",
+        "prompt": "a shopping basket with groceries, pixel art, single object"
+      },
+      "verdict": "Le chiffre parle de l'économie",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -272,12 +311,17 @@
     },
     {
       "n": 11,
-      "type": "photo",
-      "titre": "2027 : 0,5 %",
-      "mot_fort": "0,5 %",
+      "type": "kinetic",
+      "titre": "UN DIXIÈME DE POINT",
+      "texte_ecran": "UN DIXIÈME DE POINT",
+      "mot_fort": "UN",
+      "fond_photo_requete": "Assemblée nationale projet de loi finances 2027 débat décembre 2026",
       "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
-      "fond_photo_requete": "INSEE croissance France 2027 prévision décembre 2026",
-      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "lines": [
+        "Un dixième de point",
+        "Des emplois",
+        "Des salaires"
+      ],
       "dialogue": [
         {
           "qui": "narrateur",
@@ -289,11 +333,15 @@
     },
     {
       "n": 12,
-      "type": "pd_tampon",
-      "titre": "Prévision revue à la baisse",
-      "mot_fort": "baisse",
-      "tampon": "À LA BAISSE",
-      "prompt": "a downward arrow on a newspaper page, pixel art, side view, single object",
+      "type": "photo",
+      "titre": "LE BUDGET 2027",
+      "texte_ecran": "LE BUDGET 2027",
+      "mot_fort": "LE",
+      "fond_photo_requete": "Bercy ministère de l'Économie et des Finances Paris bâtiment",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "legende": "Le budget 2027 reste à construire",
+      "prompt": "a closed ledger book on a wooden desk, pixel art, single object",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -305,12 +353,18 @@
     },
     {
       "n": 13,
-      "type": "photo",
-      "titre": "Les gens d'abord",
-      "mot_fort": "gens",
-      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
-      "fond_photo_requete": "hausse du coût de la vie France 2026 courses supermarché",
-      "src": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "type": "quiz",
+      "titre": "VOUS EN PENSEZ QUOI ?",
+      "texte_ecran": "VOUS EN PENSEZ QUOI ?",
+      "mot_fort": "VOUS",
+      "question": "Quand la croissance stagne, qui doit payer la facture ?",
+      "options": [
+        "Les entreprises",
+        "Les ménages",
+        "L'État"
+      ],
+      "bonne": null,
+      "revelation": "Les réponses sont dans les commentaires",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -323,11 +377,12 @@
     {
       "n": 14,
       "type": "outro",
-      "titre": "Qui paie la facture ?",
-      "mot_fort": "paie",
-      "text": "Qui paie la facture de 0,2 % ?",
+      "titre": "À SUIVRE",
+      "texte_ecran": "À SUIVRE",
+      "mot_fort": "À",
+      "text": "Partagez cette vidéo à quelqu'un qui compte chaque euro.",
       "cta": "Votre réponse en commentaire 👇",
-      "prompt": "a question mark over a stack of coins, pixel art, single object",
+      "prompt": "a folded newspaper under an arm, pixel art, single object",
       "dialogue": [
         {
           "qui": "narrateur",
