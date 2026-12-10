@@ -1,22 +1,25 @@
 {
   "id": "actu-20261210-0800",
   "agent": "7.4 pré-critique",
+  "passe": "2e essai",
   "decision": "retour",
   "defauts_bloquants": [
-    "Incohérence scénario / DA : 12 scènes sur 14 n'ont ni le même type ni le même texte d'écran entre 5_scenario.json et 6_da.json (ex. scène 1 bigstat « 0,2 % » dans le scénario, hook « Croissance 0,2 % : qui paie ? » dans la DA ; scène 2 counter « 0,5 % EN 2027 » vs pd_chiffre « 0,2 % en 2026» ; scène 4 pd_chiffre vs pd_flux ; scène 8 pd_jauge vs pd_versus ; scène 12 photo « LE BUDGET 2027 » vs pd_tampon « À LA BAISSE » ; scène 13 quiz vs photo « Les gens d'abord »). La DA dit « un plan par plan du scénario dans le même ordre », ce qui n'est pas respecté."
+    "Image de presse : les fond_photo de 5_scenario.json et 6_da.json pointent vers des photos de presse (lexpress.fr sur les scènes 1, 3, 9 ; i.f1g.fr (Le Figaro) sur les scènes 5, 6, 11, 12). La DA demande de les garder en fond « sans crédit à l'écran ». Contenu interdit : à remplacer par des visuels libres de droits ou générés (pixel art), ou à retirer."
   ],
   "corrections": [
+    "Cohérence scénario / DA : OK. 14 scènes dans les deux fichiers, même ordre, mêmes type et texte_ecran à chaque index (1 bigstat « 0,2 % » ... 14 outro « À SUIVRE »). Le défaut de la passe précédente est levé.",
     "Chiffres 0,2 % (2026) et 0,5 % (2027) : repris des titres de la veille (L'Express, Le Figaro, 9 déc. 2026), non recoupés par lecture des articles. Non bloquant, à signaler.",
-    "Qualificatif « incontrôlable » et « zone à risque » : présents dans le titre Le Figaro de la veille, attribués à Le Figaro dans le scénario. Non bloquant.",
-    "Photos : 5_scenario.json n'a que 2 fond_photo (scènes 3 et 6) ; la DA en porte 7 (scènes impaires). Requêtes présentes sur les autres scènes. Le minimum de 6 scènes est atteint côté DA ; à réaligner lors de la régénération.",
-    "Dialogue : environ 165 mots (cible 160-170), 14 plans de 4 s = 56 s (au-dessus du minimum de 55 s). Conforme."
+    "Qualificatifs « incontrôlable » et « zone à risque » : présents dans le titre Le Figaro de la veille. Non bloquant.",
+    "Scène 3 et scène 12 : « une fois de plus » (scène 3) et « reste à construire » (scène 12) ne sont pas sourcés dans le scénario. Non bloquant, à reformuler si la régénération le permet.",
+    "Scène 8 (pd_jauge) : valeur 80 sur la jauge sans source. C'est une valeur d'illustration, pas un chiffre cité ; à retirer ou à étiqueter comme illustratif lors de la régénération. Non bloquant.",
+    "Dialogue : environ 165 mots (cible 160-170). 14 plans de 4 s = 56 s (au-dessus du minimum de 55 s). Conforme."
   ],
   "verifications": {
-    "contenu_interdit": "aucun (pas de deepfake, pas de citation inventée, pas de Wikipédia, pas de personne réelle générée)",
+    "contenu_interdit": "défaut bloquant : photos de presse (voir defauts_bloquants). Pas de deepfake, pas de citation inventée, pas de personne réelle générée, pas de visage de ministre.",
     "duree": "56 s, 14 scènes (conforme)",
-    "voix": "voix_override.narrateur et mascotte présents, dialogues non vides (voix audio ajoutée au rendu final, pas de défaut)",
+    "voix": "voix_override.narrateur et mascotte présents, dialogues non vides (la voix est ajoutée au rendu final, pas de défaut)",
     "variete_vs_derniere_video": "accroche chiffre_geant (vs constat_direct), fonctionnement chiffres_cles (vs chronologie), musique suspense (vs electro_sourde), voix V1 (vs V2), palette papier_journal (vs brique_menthe) : tout diffère",
     "legende": "accroche + chiffre, question 👇, partage 📤, « Sources : L'Express, Le Figaro », 5 hashtags, pas de #viral/#fyp, aucune mention d'IA"
   },
-  "action_suivante": "Régénérer 5_scenario.json et 6_da.json depuis 4_concept.json (le scénario doit servir de source unique à la DA : même ordre, mêmes types, mêmes textes)."
+  "action_suivante": "Régénérer 6_da.json et 5_scenario.json en remplaçant les fond_photo de presse par des visuels libres de droits ou générés (pixel art, sans crédit à reproduire). Garder 5_scenario.json comme source unique : même ordre, mêmes types, mêmes textes d'écran."
 }
