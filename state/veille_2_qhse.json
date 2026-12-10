@@ -1,18 +1,64 @@
 {
-  "date": "2026-12-05",
-  "compte": "qhse",
-  "sources": {
-    "veille_brute": "state/veille_brute.json (maj 2026-12-05 14:33 UTC ; ESA et L'Usine Nouvelle en erreur)",
-    "sons": "non vérifiés aujourd'hui (pas de recherche approfondie)",
-    "communaute": "state/feedback_cm_qhse.json (agent 9, bilan du 2026-12-04)"
+ "date": "2026-12-10",
+ "compte": "qhse",
+ "sources": {
+  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
+  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
+ },
+ "formats": [
+  "Série numérotée (ISO 45001, épisode 1) : format de la rotation COURS",
+  "Veille réglementaire : un texte, ce qui change, pour qui, quand (format de la rotation VEILLE)"
+ ],
+ "accroches_types": [
+  "« Ce qui change pour votre document unique ? » (à vérifier dans le texte officiel avant publication)",
+  "« Épisode 1 : le cadre de l'ISO 45001 en 60 secondes » (série en cours)"
+ ],
+ "sujets_qui_buzzent": [
+  {
+   "sujet": "La prévention rapporte gros ! - Santé & Sécurité au Travail | Portail de la Sécurité et de la Santé au Travail",
+   "signal": "score 6.3 ; 4 articles ; 3 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
   },
-  "formats": ["Fiche courte sur une obligation ou un chiffre officiel, source citée (agent 9, 2026-12-04)"],
-  "accroches_types": ["Les CSE et la santé au travail : ce que dit le bilan de la Dares (Google News, 2026-12-05)"],
-  "sujets_qui_buzzent": [
-    {"sujet": "Les CSE face aux difficultés pour exercer leurs missions de santé et sécurité (Dares)", "signal": "5 articles ; 5 sources", "source": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUlUxVjN5VlNtZUxqeUFXbGxlS1BLclFWNDJzSXRjemwyVW5EOGc2X0ZkSWFuS2ZjZkdGS0VzWHlyQ090YnFaeThLZDZqeEwta3FOZl9KNkhxS0tkbEdpZmJDd3djQkFkd3h1NERTMVI0NGNqdjBqMFVsS1FaRmRzQ0xsU04wUVZNd2FRakhaaWVrX3BYOXlaSDVxanJoaE5iN0VMV0pSb1ZPUGstcmZsODl2UWQyc2FZVVZhRVZkM3ZHRC0ya2c5OV9yZ05EWl9rTGt3ZzB4dFpPbElJd2w3MVZmWjh5RDg1ZGp4Y0stSVRKY2ZDandUMUJRNjBHMmcyNGtGb2dXcEFOZUxKd0lVei1iZUxDbzdLM0dKLUNGa29VNHJV?oc=5 (2026-12-05)"},
-    {"sujet": "Quelles politiques pour accompagner la décarbonation de l'industrie ?", "signal": "2 articles ; The Conversation", "source": "https://theconversation.com/quelles-politiques-pour-accompagner-la-decarbonation-de-lindustrie-296956 (2026-12-05)"}
-  ],
-  "communaute": "Compte à 0 abonné ; 3 vidéos, dernière le 22/11 ; 0 commentaire (agent 9, 2026-12-04).",
-  "a_eviter": ["Cas individuels de droit (arrêt maladie, subrogation) : renvoyer au texte officiel, pas de conseil personnalisé (profil)", "Récits d'accidents choquants, victimes nommées (profil)"],
-  "tendances_tiktok_sons": []
+  {
+   "sujet": "Analyse des accidents du travail. Ce qu'il faut retenir - Mettre en oeuvre la prévention",
+   "signal": "score 5.2 ; 3 articles ; 2 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  },
+  {
+   "sujet": "Evaluation des risques dans l'industrie : des outils pour vous aider",
+   "signal": "score 4.8 ; 2 articles ; 2 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  }
+ ],
+ "sons": [
+  {
+   "nom": "Who You Share It With",
+   "artiste": "Layup",
+   "signal": "1,1 million de Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond sobre pour un cours en épisode numéroté (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "Easy",
+   "artiste": "Commodores",
+   "signal": "142 000 Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond discret pour une veille réglementaire (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "Three Hand Jack",
+   "artiste": "artiste non indiqué",
+   "signal": "188 000 Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond rythmé pour une liste de 3 points (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  }
+ ],
+ "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "a_eviter": [
+  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
+  "Aucune fausse citation, aucun chiffre sans source datée"
+ ],
+ "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
 }

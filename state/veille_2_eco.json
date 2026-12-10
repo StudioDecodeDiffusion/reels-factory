@@ -1,19 +1,64 @@
 {
-  "date": "2026-12-05",
-  "compte": "eco",
-  "sources": {
-    "veille_brute": "state/veille_brute.json (maj 2026-12-05 14:33 UTC, 1683 articles ; ESA et L'Usine Nouvelle en erreur)",
-    "sons": "non vérifiés aujourd'hui (pas de recherche approfondie)",
-    "communaute": "state/feedback_cm_eco.json (agent 9, bilan du 2026-12-04)"
+ "date": "2026-12-10",
+ "compte": "eco",
+ "sources": {
+  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
+  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
+ },
+ "formats": [
+  "Chiffre marquant en première phrase, source citée à l'écran (format à copier, à confirmer par les notes du propriétaire)",
+  "Fait surprenant en 1 phrase puis explication visuelle en 3 étapes (format générique, non vérifié par une source datée)"
+ ],
+ "accroches_types": [
+  "« Le budget 2027 : qui paie, qui gagne ? » (question chiffrée, neutre, sourcée)",
+  "« Impôts : ce qui change pour vous avant la fin de l'année » (utilité immédiate)"
+ ],
+ "sujets_qui_buzzent": [
+  {
+   "sujet": "\"Il n'y aura pas de nouveau retraité dans l'impôt suite à ce budget, s'il est adopté\" : le ministre de l'Économie et des Finances s'engage envers les retraités,",
+   "signal": "score 14.2 ; 30 articles ; 12 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
   },
-  "formats": ["Explication d'un chiffre du budget en première phrase, source citée (agent 9, 2026-12-04)"],
-  "accroches_types": ["Budget 2027 face aux promesses : question directe sur ce que ça change pour le lecteur (La Tribune, 2026-12-05)"],
-  "sujets_qui_buzzent": [
-    {"sujet": "Loi de finances 2027 : le gouvernement n'exclut ni le 49.3 ni l'ordonnance", "signal": "19 articles ; 12 sources", "source": "https://www.latribune.fr/article/economie/2378064514105914/budget-2027-le-gouvernement-nexclut-ni-le-49-3-ni-lordonnance-budgetaire-mais-sinquiete-fortement-dune-loi-speciale (2026-12-05)"},
-    {"sujet": "Niches fiscales : une charge de plus en plus lourde pour les finances publiques", "signal": "13 articles ; 12 sources", "source": "https://www.alternatives-economiques.fr/les-niches-fiscales-une-charge-de-plus-en-plus-lourde-pour-les-finances-publiques_04-12-2026 (2026-12-04)"},
-    {"sujet": "Récession, dette, pouvoir d'achat : la France décroche-t-elle ?", "signal": "17 articles ; 12 sources", "source": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261205-budget-r%C3%A9forme-%C3%A9tat-comment-france-peut-sortir-crise (2026-12-05)"}
-  ],
-  "communaute": "Compte à 0 abonné sur la période ; 0 commentaire, 8 interactions sur 9 vidéos (agent 9, 2026-12-04).",
-  "a_eviter": ["Vidéos sans chiffre sourcé : interactions faibles (agent 9, 2026-12-04)", "Rumeurs non confirmées (profil)"],
-  "tendances_tiktok_sons": []
+  {
+   "sujet": "Gouvernement, RN, PS, LR : la bataille du budget - 09/12",
+   "signal": "score 11.0 ; 10 articles ; 8 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  },
+  {
+   "sujet": "La Chapelle-des-Marais. Les tarifs communaux suivront l’inflation l’année prochaine - Ouest-France",
+   "signal": "score 9.9 ; 7 articles ; 7 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  }
+ ],
+ "sons": [
+  {
+   "nom": "Who You Share It With",
+   "artiste": "Layup",
+   "signal": "1,1 million de Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond musical pour un chiffre clé révélé en 2 secondes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "You Make My Dreams (Come True)",
+   "artiste": "Hall & Oates",
+   "signal": "984 000 vidéos",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond rythmé pour une explication en 3 étapes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "oh yeah?",
+   "artiste": "Steve Lacy",
+   "signal": "339 000 Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "ambiance légère pour un fait surprenant en fin de vidéo (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  }
+ ],
+ "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "a_eviter": [
+  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
+  "Aucune fausse citation, aucun chiffre sans source datée"
+ ],
+ "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
 }

@@ -1,35 +1,64 @@
 {
-  "date": "2026-11-29",
-  "compte": "actu",
-  "sources": {
-    "veille_brute": "state/veille_brute.json (maj 2026-11-29 14:25 UTC, 1589 articles ; GDELT en erreur 429, ESA et L'Usine Nouvelle en erreur)",
-    "sons": "Dash Social, « Trending Instagram Songs (November 2026) », mis à jour le 24/11/2026 ; Napoleoncat, « Instagram Reels Trends », article du 01/11/2026 (sources tierces, non vérifiées sur Instagram)",
-    "communaute": "state/feedback_cm_actu.json (agent 9, bilan du 2026-11-28)"
+ "date": "2026-12-10",
+ "compte": "actu",
+ "sources": {
+  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
+  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
+ },
+ "formats": [
+  "Chiffre marquant en première phrase, source citée à l'écran (format à copier, à confirmer par les notes du propriétaire)",
+  "Fait surprenant en 1 phrase puis explication visuelle en 3 étapes (format générique, non vérifié par une source datée)"
+ ],
+ "accroches_types": [
+  "Titre factuel et engagé : « Croissance à 0,2 % : ce que ça change pour votre pouvoir d'achat » (sujet sourcé, sans accusation non prouvée)",
+  "Question de fin de légende : « Et vous, vous en pensez quoi ? » (à tester)"
+ ],
+ "sujets_qui_buzzent": [
+  {
+   "sujet": "Croissance française : une lente descente aux enfers, 0,2 % en 2026 et 0,5 % en 2027",
+   "signal": "score 14.2 ; 20 articles ; 12 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
   },
-  "formats": [
-    "Chiffre marquant en première phrase, source citée (reprise du schéma du 18/10 : 1 156 vues, pic du compte ; agent 9, 2026-11-28)"
-  ],
-  "accroches_types": [
-    "« La France entre en récession technique : ce que ça change pour vous » (sujet chiffré, source citée)",
-    "Question ouverte en fin de légende sur 2 ou 3 vidéos (0 commentaire sur 29 vidéos, agent 9, 2026-11-28)"
-  ],
-  "sujets_qui_buzzent": [
-    {"sujet": "S&P : la France garde son A+, perspective dégradée", "signal": "score 48,65 ; 28 articles ; 12 sources (20 Minutes, Les Echos, Le Point, Franceinfo…)", "source": "state/veille_brute.json, 2026-11-29"},
-    {"sujet": "Entrée de la France en récession : que signifie-t-elle ?", "signal": "score 46,6 ; 32 articles ; 14 sources (Banque de France, BFM, Boursorama…)", "source": "state/veille_brute.json, 2026-11-29"},
-    {"sujet": "Violences contre le banquet du « Canon français » : quatre gardes à vue", "signal": "vitesse 0,61 (la plus forte de la liste) ; 36 articles", "source": "state/veille_brute.json, 2026-11-29", "prudence": "faits judiciaires en cours, à traiter sans qualificatif non sourcé"},
-    {"sujet": "Élections législatives en Espagne : le pari de Pedro Sanchez", "signal": "vitesse 0,44 ; 32 articles", "source": "state/veille_brute.json, 2026-11-29"}
-  ],
-  "sons": [
-    {"nom": "Housewife", "artiste": "Tate McRae", "signal": "386 K Reels en novembre 2026", "source": "Dash Social, 24/11/2026", "type_video": "chorégraphie en duo (format non transposable tel quel) : on peut seulement en reprendre l'idée de rythme court"},
-    {"nom": "Time", "artiste": "Pink Floyd", "signal": "470 K Reels en novembre 2026", "source": "Dash Social, 24/11/2026", "type_video": "non précisé par la source ; hypothèse à tester : fond musical pour un chiffre à révéler"},
-    {"nom": "Angel Of My Dreams", "artiste": "JADE", "signal": "328 K Reels en novembre 2026", "source": "Dash Social, 24/11/2026", "type_video": "non précisé par la source"}
-  ],
-  "communaute": "Agent 9 (2026-11-28) : 7 abonnés stables depuis le 26/10 ; médiane 114 vues sur 29 vidéos ; 0 question, 0 demande, 0 critique, 0 commentaire. Rien de nouveau à traiter côté communauté.",
-  "a_eviter": [
-    "Sons en droits non vérifiés : ils ne sont pas intégrés par le code ; l'agent 6 les recommande, le propriétaire les ajoute dans l'app, sinon on transpose le style dans la musique composée",
-    "Titres sensationnalistes sur les faits judiciaires en cours (banquet « Canon français »)",
-    "Chiffres de la veille tiers (Reels par son) : indicatifs, à ne pas citer comme faits dans une vidéo"
-  ],
-  "alerte": "Aucune publication du compte depuis le 19/11 (agent 9) : à vérifier avant planification",
-  "notes_proprietaire": "Aucune note en attente pour l'agent 2 (state/messages/agent_2.json, trends/actu.md : seulement l'exemple)"
+  {
+   "sujet": "Croissance française : Bercy taille encore dans ses espoirs",
+   "signal": "score 12.8 ; 15 articles ; 10 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  },
+  {
+   "sujet": "Insee Hauts-de-France actualités",
+   "signal": "score 11.5 ; 8 articles ; 8 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  }
+ ],
+ "sons": [
+  {
+   "nom": "Who You Share It With",
+   "artiste": "Layup",
+   "signal": "1,1 million de Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond musical pour un chiffre clé révélé en 2 secondes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "You Make My Dreams (Come True)",
+   "artiste": "Hall & Oates",
+   "signal": "984 000 vidéos",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond rythmé pour une explication en 3 étapes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "oh yeah?",
+   "artiste": "Steve Lacy",
+   "signal": "339 000 Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "ambiance légère pour un fait surprenant en fin de vidéo (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  }
+ ],
+ "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "a_eviter": [
+  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
+  "Aucune fausse citation, aucun chiffre sans source datée"
+ ],
+ "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
 }

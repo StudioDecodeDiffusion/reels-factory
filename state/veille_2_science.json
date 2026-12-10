@@ -1,17 +1,64 @@
 {
-  "date": "2026-12-05",
-  "compte": "science",
-  "sources": {
-    "veille_brute": "state/veille_brute.json (maj 2026-12-05 14:33 UTC ; peu d'articles scientifiques dans le top du compte)",
-    "sons": "non vérifiés aujourd'hui (pas de recherche approfondie)",
-    "communaute": "state/feedback_cm_science.json (agent 9, bilan du 2026-12-05)"
+ "date": "2026-12-10",
+ "compte": "science",
+ "sources": {
+  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
+  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
+ },
+ "formats": [
+  "Question en accroche, simulation animée, réponse en une phrase (format de la niche du compte)",
+  "Chiffre ou record surprenant en fin de vidéo (format générique, non vérifié)"
+ ],
+ "accroches_types": [
+  "« Pourquoi… ? » en 3 secondes sur une simulation (format de la niche)",
+  "« Le saviez-vous ? » suivi d'un fait sourcé (à tester)"
+ ],
+ "sujets_qui_buzzent": [
+  {
+   "sujet": "Robots humanoïdes, employés modèles ou apprentis maladroits ?",
+   "signal": "score 7.0 ; 4 articles ; 4 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
   },
-  "formats": ["Découverte récente expliquée en une image forte, source citée (agent 9, 2026-12-05)"],
-  "accroches_types": ["Course aux robots militaires : une démonstration qui inquiète (Futura Sciences, 2026-12-05)"],
-  "sujets_qui_buzzent": [
-    {"sujet": "Robots humanoïdes et « loups robots » armés : la course aux robots militaires", "signal": "9 articles ; 8 sources", "source": "https://www.futura-sciences.com/tech/actualites/guerre-futur-geant-chinois-armement-devoile-robots-humanoides-combat-loups-mecaniques-demonstration-inquieter-139909/ (2026-12-05)"}
-  ],
-  "communaute": "Compte à 0 abonné ; 6 vidéos, dernière le 18/11 ; 0 like, 0 commentaire (agent 9, 2026-12-05).",
-  "a_eviter": ["Conseils médicaux et pseudo-sciences (profil)", "Articles commerciaux sans découverte (ex. aspirateurs robots) : hors ligne du compte"],
-  "tendances_tiktok_sons": []
+  {
+   "sujet": "Electricité : les erreurs des uns, la facture des autres",
+   "signal": "score 7.8 ; 5 articles ; 5 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  },
+  {
+   "sujet": "La Chine présente un robot soldat humanoïde et des... robots loups",
+   "signal": "score 8.0 ; 6 articles ; 5 sources",
+   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
+  }
+ ],
+ "sons": [
+  {
+   "nom": "Deck The Halls (Jazz)",
+   "artiste": "Global Genius",
+   "signal": "971 000 Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "ambiance hivernale pour une simulation de flocons ou d'étoiles (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "white xmas",
+   "artiste": "Sabrina Carpenter",
+   "signal": "145 000 Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond léger pour une comparaison d'échelles (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  },
+  {
+   "nom": "Yellow",
+   "artiste": "Coldplay",
+   "signal": "65 000 Reels",
+   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
+   "type_video": "fond doux pour une explication de phénomène (hypothèse à tester ; la source ne précise pas le type de vidéo)"
+  }
+ ],
+ "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "a_eviter": [
+  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
+  "Aucune fausse citation, aucun chiffre sans source datée"
+ ],
+ "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
 }
