@@ -1,42 +1,95 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "compte": "science",
   "classement": [
     {
       "video": "robot canard",
       "date": "27/10",
       "vues": 120,
+      "portee": 115,
+      "accroche": "question",
+      "enregistrements": 1
+    },
+    {
+      "video": "pont Tacoma",
+      "date": "28/10",
+      "vues": 119,
+      "portee": 104,
+      "accroche": "affirmation"
+    },
+    {
+      "video": "pompes",
+      "date": "18/11",
+      "vues": 110,
+      "portee": 100,
+      "accroche": "affirmation"
+    },
+    {
+      "video": "dalle béton",
+      "date": "11/11",
+      "vues": 108,
+      "portee": 106,
+      "accroche": "question"
+    },
+    {
+      "video": "avion",
+      "date": "27/10",
+      "vues": 101,
+      "portee": 96,
       "accroche": "question"
     },
     {
       "video": "moteur électrique",
       "date": "04/11",
       "vues": 30,
+      "portee": 25,
       "accroche": "question"
     },
     {
-      "video": "dernière vidéo",
-      "date": "18/11",
-      "vues": 110,
-      "portee": 100
+      "video": "robot marcheur",
+      "date": "09/12",
+      "vues": 9,
+      "portee": 9,
+      "accroche": "affirmation",
+      "note": "10 h après publication, pas comparable"
     }
   ],
+  "chiffres": {
+    "videos_total": 7,
+    "base_comparaison": "6 vidéos mûres (27/10 au 18/11)",
+    "vues_moyenne_6": 98,
+    "vues_mediane_6": 109,
+    "portee_moyenne_7": 79,
+    "abonnes_releves": 0,
+    "likes": 0,
+    "commentaires": 0,
+    "partages": 0,
+    "enregistrements": 1
+  },
   "ce_qui_marche": [
-    "Vidéo robot canard : 120 vues, la plus vue du compte"
+    "Robot canard (27/10) : 120 vues, la plus vue du compte, avec 1 enregistrement",
+    "Six vidéos sur sept entre 101 et 120 vues : régularité du niveau, sans pic"
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune vidéo publiée depuis le 18/11 (21 jours)",
-    "0 abonné à chaque relevé depuis le 25/10",
-    "Vidéo moteur électrique : 30 vues, la moins vue"
+    "Moteur électrique (04/11) : 30 vues, la moins vue",
+    "Aucune publication entre le 18/11 et le 09/12 (21 jours)",
+    "0 abonné à chaque relevé depuis le 25/10, 0 like sur 7 vidéos : capture à vérifier"
   ],
+  "observation_accroche": "Accroche question : 4 vidéos, 30 à 120 vues (moyenne 90). Accroche affirmation : 2 vidéos mûres (119, 110). Échantillon trop petit pour conclure.",
   "enseignements": [
-    "Pas assez de vidéos pour conclure sur un thème (6 vidéos).",
-    "Les deux vidéos extrêmes ont toutes deux une accroche en question : ne pas tester la forme de l'accroche.",
-    "0 like et 0 abonné sur 6 semaines : vérifier la capture avant de conclure sur l'engagement."
+    "Pas assez de recul pour conclure sur un thème ni sur l'accroche (6 vidéos mûres).",
+    "La vidéo du 09/12 (9 vues à 10 h) n'est pas comparable avant 48 h.",
+    "Les données d'engagement (abonnés, likes) sont probablement incomplètes : à vérifier avant toute conclusion."
   ],
-  "test": "Tester une variable autre que l'accroche (sujet ou heure de publication) sur la prochaine vidéo.",
-  "reperes_projection": {
-    "vues_mediane": 109,
-    "meilleure": 120
-  }
+  "test": "Tester une seule variable sur la prochaine vidéo, le sujet ou l'heure de publication, jamais l'accroche seule.",
+  "reperes": {
+    "vues_mediane_6": 109,
+    "meilleure": 120,
+    "pas_une_projection": true
+  },
+  "conseils_demarrage": [
+    "Vérifier la capture des abonnés et des likes avant de décider.",
+    "Publier à rythme régulier : 21 jours sans vidéo ont cassé la série.",
+    "Une seule variable par test, avec au moins 48 h de recul avant de comparer."
+  ]
 }

@@ -1,58 +1,33 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "compte": "actu",
-  "source_donnees": "state/stats_actu.json (maj 2026-12-09, 30 posts du 17/10 au 07/12), state/abonnes_actu.json (jusqu'au 09/12 : 7 abonnés), state/feedback_cm_actu.json (agent 9 : aucun commentaire). Suivi public instrack.app non consulté : chiffres non recoupés.",
+  "source_donnees": "state/stats_actu.json (maj 2026-12-10, 30 posts du 17/10 au 07/12), state/abonnes_actu.json (jusqu'au 10/12 : 7 abonnés), state/feedback_cm_actu.json (agent 9 : aucun commentaire à classer).",
   "classement": [
-    {
-      "date": "2026-10-18",
-      "vues": 1156,
-      "interactions": 20,
-      "sujet": "vidéo du 18/10 (cas isolé, ~10 fois la médiane)"
-    },
-    {
-      "date": "2026-10-17",
-      "vues": 348,
-      "interactions": 4,
-      "sujet": "« Contenu effrayant… ou pas ? » (TikTok et manifestation du 17/10)"
-    },
-    {
-      "date": "2026-10-24",
-      "vues": 244,
-      "interactions": 5,
-      "sujet": "post du 24/10"
-    },
-    {
-      "date": "2026-10-20",
-      "vues": 158,
-      "interactions": 5,
-      "sujet": "post du 20/10"
-    },
-    {
-      "date": "2026-12-07",
-      "vues": 37,
-      "interactions": 0,
-      "sujet": "Malik Oussekine : avenue à Paris (dernier post)"
-    }
+    {"date": "2026-10-18", "vues": 1156, "interactions": 20, "sujet": "vidéo du 18/10 (cas isolé, environ 10 fois la médiane)"},
+    {"date": "2026-10-17", "vues": 348, "interactions": 4, "sujet": "« Contenu effrayant… ou pas ? » (TikTok et manifestation du 17/10)"},
+    {"date": "2026-10-24", "vues": 244, "interactions": 5, "sujet": "« Oui, nous avons perdu le contrôle » (24/10)"},
+    {"date": "2026-10-20", "vues": 158, "interactions": 5, "sujet": "couvre-feux et libertés (20/10)"},
+    {"date": "2026-12-07", "vues": 37, "interactions": 0, "sujet": "Malik Oussekine : avenue à Paris (dernier post)"}
   ],
   "ce_qui_marche": [
     "Un pic net le 18/10 : 1156 vues et 20 interactions, seul post au-dessus de 350 vues.",
-    "Régularité des posts du 19/10 au 29/10 : la plupart entre 105 et 135 vues."
+    "La plupart des posts du 19/10 au 29/10 tournent entre 105 et 135 vues."
   ],
   "ce_qui_ne_marche_pas": [
-    "Plus de publication entre le 19/11 et le 07/12 (18 jours) ; les 3 derniers posts font 113, 55 et 37 vues (médiane 114 sur 30 posts).",
-    "Interactions quasi nulles : 55 au total sur 30 posts (moins de 2 par post), 0 commentaire, 0 partage, 0 enregistrement sur les derniers posts.",
-    "Audience stable à 7 abonnés depuis le 26/10 : pas de croissance mesurée."
+    "Aucune publication entre le 19/11 et le 07/12 (18 jours) ; les 3 derniers posts font 37, 55 et 113 vues.",
+    "Interactions quasi nulles : 55 au total sur 30 posts (1,8 par post en moyenne), dont 2 commentaires et 0 partage.",
+    "Audience stable à 7 abonnés depuis le 26/10 : aucune croissance mesurée."
   ],
   "enseignements": [
-    "Reprendre un rythme régulier : c'est le facteur le plus clair dans les données, la baisse récente suit l'arrêt des publications (cause non vérifiée).",
-    "Ne pas projeter le pic du 18/10 : c'est un cas isolé ; une vidéo typique tourne autour de 110 à 130 vues.",
-    "Chercher les interactions : une question ouverte en fin de vidéo pourrait faire monter commentaires et enregistrements, à vérifier."
+    "Reprendre un rythme régulier : c'est le point le plus clair dans les données. La baisse récente coïncide avec l'arrêt des publications (cause non vérifiée).",
+    "Ne pas projeter le pic du 18/10 : c'est un cas isolé. Une vidéo typique tourne autour de 105 à 135 vues (médiane 114, moyenne des 10 dernières 93).",
+    "Chercher les interactions : les commentaires sont presque absents (2 sur 30 posts). Une question ouverte en fin de vidéo reste une hypothèse à tester."
   ],
   "test": "Pendant une semaine, 2 vidéos avec une question ouverte en fin de vidéo et 2 sans, publiées à la même heure ; comparer vues et interactions à 48 h avec la médiane de 114 vues.",
   "reperes_projection": {
     "vues_mediane": 114,
     "moyenne_10_dernieres": 93,
     "meilleure": 1156,
-    "fourchette_typique": "30 à 135 vues"
+    "fourchette_typique": "105 à 135 vues (posts du 19/10 au 29/10)"
   }
 }
