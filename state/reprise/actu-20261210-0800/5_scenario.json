@@ -1,168 +1,196 @@
 {
  "plans": [
   {
-   "type": "hook",
-   "duree_s": 4.3,
-   "texte_ecran": "70 milliards pour les actionnaires",
+   "type": "bigstat",
+   "duree_s": 4.0,
+   "texte_ecran": "0,2 %",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "Soixante-dix milliards d'euros. C'est le pactole historique versé cette année aux actionnaires du CAC quarante.",
-     "expression": "colere"
-    }
-   ]
-  },
-  {
-   "type": "fait",
-   "duree_s": 4.3,
-   "texte_ecran": "Nouveau record absolu en France",
-   "dialogue": [
-    {
-     "qui": "narrateur",
-     "texte": "Un record absolu qui dépasse tous les sommets jamais atteints dans notre pays.",
+     "texte": "La croissance tombe à 0,2 % en 2026. Quasiment rien, pour la plupart d'entre nous.",
      "expression": "choc"
     }
-   ]
+   ],
+   "fond_photo_requete": "prévision croissance France 0,2 % 2026 gouvernement décembre 2026"
   },
   {
-   "type": "versus",
-   "duree_s": 4.3,
-   "texte_ecran": "Pendant ce temps à Bercy",
+   "type": "counter",
+   "duree_s": 4.0,
+   "texte_ecran": "0,5 % EN 2027",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "Et au même moment, que décide le pouvoir pour boucler son budget ?",
-     "expression": "sarcasme"
+     "texte": "En 2027, la prévision passe à 0,5 %. Presque rien, là aussi.",
+     "expression": "neutre"
     }
    ]
   },
   {
-   "type": "chiffre",
-   "duree_s": 4.3,
-   "texte_ecran": "10 milliards de coupes budgétaires",
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "PRÉVISION REVUE À LA BAISSE",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "Dix milliards d'euros de coupes sèches, imposées par décret, sans aucun vote citoyen.",
-     "expression": "colere"
+     "texte": "Le gouvernement revoit sa prévision à la baisse, une fois de plus.",
+     "expression": "neutre"
+    }
+   ],
+   "fond_photo_requete": "INSEE croissance France fin 2026 chiffres",
+   "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054"
+  },
+  {
+   "type": "pd_chiffre",
+   "duree_s": 4.0,
+   "texte_ecran": "CROISSANCE QUASI NULLE",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Une croissance quasi nulle : presque rien de plus à partager entre nous.",
+     "expression": "neutre"
     }
    ]
   },
   {
-   "type": "fait",
-   "duree_s": 4.3,
-   "texte_ecran": "Écoles et hôpitaux sacrifiés",
+   "type": "checklist",
+   "duree_s": 4.0,
+   "texte_ecran": "DÉFICIT « INCONTRÔLABLE »",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "Ce sont nos écoles, nos transports et nos hôpitaux qui trinquent directement.",
-     "expression": "triste"
-    }
-   ]
-  },
-  {
-   "type": "versus",
-   "duree_s": 4.3,
-   "texte_ecran": "Deux poids deux mesures intolérable",
-   "dialogue": [
-    {
-     "qui": "narrateur",
-     "texte": "Pendant qu'on sacrifie les services publics, les géants privés encaissent le jackpot.",
-     "expression": "degout"
-    }
-   ]
-  },
-  {
-   "type": "chiffre",
-   "duree_s": 4.3,
-   "texte_ecran": "160 milliards d'aides sans contrôle",
-   "dialogue": [
-    {
-     "qui": "narrateur",
-     "texte": "L'État leur verse plus de cent soixante milliards d'euros d'aides chaque année.",
+     "texte": "Le Figaro parle d'un déficit « incontrôlable ». Le mot est fort.",
      "expression": "choc"
     }
-   ]
+   ],
+   "fond_photo_requete": "déficit public France 2026 ministre des Finances Bercy",
+   "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg"
   },
   {
-   "type": "fait",
-   "duree_s": 4.3,
-   "texte_ecran": "Aucune contrepartie pour les salaires",
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "FRANCE « EN ZONE À RISQUE »",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "Tout cet argent part vers la finance, sans la moindre condition d'embauche ni de salaire.",
-     "expression": "colere"
+     "texte": "Le même titre place la France « en zone à risque ».",
+     "expression": "choc"
+    }
+   ],
+   "fond_photo_requete": "INSEE croissance France fin 2026 chiffres"
+  },
+  {
+   "type": "bars",
+   "duree_s": 4.0,
+   "texte_ecran": "2026 : 0,2 % · 2027 : 0,5 %",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Deux années, deux prévisions basses : 0,2 % puis 0,5 %.",
+     "expression": "neutre"
     }
    ]
   },
   {
-   "type": "fait",
-   "duree_s": 4.3,
-   "texte_ecran": "9 millions de personnes précaires",
+   "type": "pd_jauge",
+   "duree_s": 4.0,
+   "texte_ecran": "ZONE À RISQUE",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "Résultat : neuf millions de personnes vivent aujourd'hui sous le seuil de pauvreté.",
-     "expression": "triste"
+     "texte": "Une croissance à peine positive, et un déficit jugé incontrôlable.",
+     "expression": "neutre"
     }
    ]
   },
   {
-   "type": "versus",
-   "duree_s": 4.3,
-   "texte_ecran": "Le mythe des caisses vides",
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "ET LES GENS, ALORS ?",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "On vous martèle que les caisses sont vides pour justifier cette austérité.",
-     "expression": "sarcasme"
+     "texte": "Et ceux qui vivent déjà serrés, que deviennent-ils ? Pour eux, chaque euro compte déjà.",
+     "expression": null
+    }
+   ],
+   "fond_photo_requete": "hausse du coût de la vie France 2026 courses supermarché"
+  },
+  {
+   "type": "pd_versus",
+   "duree_s": 4.0,
+   "texte_ecran": "LE PAYS / LE QUOTIDIEN",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Le chiffre parle de l'économie. Le quotidien, lui, parle de nous.",
+     "expression": "neutre"
     }
    ]
   },
   {
-   "type": "fait",
-   "duree_s": 4.3,
-   "texte_ecran": "Le travail paie la rente",
+   "type": "kinetic",
+   "duree_s": 4.0,
+   "texte_ecran": "UN DIXIÈME DE POINT",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "La réalité est simple : la richesse produite par les travailleurs enrichit les rentiers.",
-     "expression": "colere"
+     "texte": "Derrière chaque dixième de point, il y a des emplois. Et des salaires.",
+     "expression": "neutre"
+    }
+   ],
+   "fond_photo_requete": "Assemblée nationale projet de loi finances 2027 débat décembre 2026"
+  },
+  {
+   "type": "photo",
+   "duree_s": 4.0,
+   "texte_ecran": "LE BUDGET 2027",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Le budget 2027 reste à construire. Les arbitrages sont encore ouverts.",
+     "expression": null
+    }
+   ],
+   "fond_photo_requete": "Bercy ministère de l'Économie et des Finances Paris bâtiment"
+  },
+  {
+   "type": "quiz",
+   "duree_s": 4.0,
+   "texte_ecran": "VOUS EN PENSEZ QUOI ?",
+   "dialogue": [
+    {
+     "qui": "narrateur",
+     "texte": "Quand la croissance stagne, qui doit payer la facture ? Dites-le en commentaire.",
+     "expression": "sourire"
     }
    ]
   },
   {
-   "type": "chute",
-   "duree_s": 4.3,
-   "texte_ecran": "L'argent est bien là",
+   "type": "outro",
+   "duree_s": 4.0,
+   "texte_ecran": "À SUIVRE",
    "dialogue": [
     {
      "qui": "narrateur",
-     "texte": "L'argent existe, il suffit d'aller le chercher là où il s'accumule.",
-     "expression": "pense"
-    }
-   ]
-  },
-  {
-   "type": "question",
-   "duree_s": 4.3,
-   "texte_ecran": "Faut-il bloquer les superprofits ?",
-   "dialogue": [
-    {
-     "qui": "narrateur",
-     "texte": "Faut-il taxer massivement ces dividendes records pour financer nos hôpitaux publics ?",
+     "texte": "Partagez cette vidéo à quelqu'un qui compte chaque euro.",
      "expression": "neutre"
     }
    ]
   }
  ],
- "legende": "70 milliards d'euros pour les actionnaires : le braquage légal du CAC 40.\n\nAlors que le gouvernement impose 10 milliards de coupes d'austérité dans l'école et la santé, les multinationales françaises n'ont jamais autant rémunéré la rente financière. Plus de 160 milliards d'argent public leur sont pourtant versés chaque année sans aucune condition sur l'emploi ou les salaires.\n\nFaut-il interdire les dividendes tant que l'hôpital public manque de lits ? 👇\nEnvoie-la à quelqu'un qui croit encore que l'État n'a plus un centime 📤\nSources : Lettre Vernimmen 2024, Décret n° 2024-124 (annulations de crédits), Rapport Clingendael / Université de Lille (aides publiques aux entreprises)",
+ "legende": "La croissance tombe à 0,2 % en 2026. Qui va payer la facture ?\n\nLe gouvernement abaisse sa prévision : 0,2 % pour 2026, 0,5 % pour 2027. Le Figaro parle d'un déficit « incontrôlable ».\n\nEt vous, qui doit payer selon vous ? 👇\n\nEnvoyez-la à quelqu'un qui compte chaque euro 📤\n\nSources : L'Express, Le Figaro",
  "hashtags": [
-  "#justicefiscale",
-  "#cac40",
-  "#bercy",
-  "#austerite",
-  "#decodeactu"
- ]
+  "#économie",
+  "#France",
+  "#Gouvernement",
+  "#croissance2026",
+  "#actu"
+ ],
+ "variete": {
+  "accroche": "chiffre_geant",
+  "fonctionnement": "chiffres_cles",
+  "musique": "suspense",
+  "voix": "V1",
+  "palette": "papier_journal"
+ }
 }

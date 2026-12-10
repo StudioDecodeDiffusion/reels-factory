@@ -1,0 +1,261 @@
+{
+  "id": "actu-20261210-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#F4EEDF",
+    "texte": "#1A1A1A",
+    "accent": "#C0392B",
+    "accent2": "#1F3A5F",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_journal",
+    "palette": [
+      "#F4EEDF",
+      "#E2D6BC",
+      "#C0392B",
+      "#1F3A5F",
+      "#1A1A1A",
+      "#7A8B3A"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "economie",
+      "mascotte": "ouvrier"
+    }
+  },
+  "variete": {
+    "accroche": "chiffre_geant",
+    "trend": "aucune (sujet de la file ; veille hors périmètre)",
+    "fonctionnement": "chiffres_cles",
+    "mise_en_page": "plein_ecran",
+    "musique": "suspense",
+    "voix": "V1",
+    "palette": "papier_journal"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0",
+    "mascotte_effet": "aucun"
+  },
+  "musique": {
+    "genre": "suspense",
+    "volume": 0.4,
+    "ambiance_globale": "tendu",
+    "ambiance_par_scene": {
+      "1": "tension",
+      "2": "tension",
+      "3": "tension",
+      "4": "tension",
+      "5": "tension",
+      "6": "tension",
+      "7": "tension",
+      "8": "tension",
+      "9": "tension",
+      "10": "tension",
+      "11": "tension",
+      "12": "tension",
+      "13": "tension",
+      "14": "curieux"
+    }
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "pop"
+    ],
+    "3": [
+      "whoosh"
+    ],
+    "4": [
+      "pop"
+    ],
+    "5": [
+      "whoosh"
+    ],
+    "6": [
+      "pop"
+    ],
+    "7": [
+      "whoosh"
+    ],
+    "8": [
+      "pop"
+    ],
+    "9": [
+      "whoosh"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "whoosh"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "whoosh"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "duree_s": 4.0,
+      "titre": "Croissance 0,2 % : qui paie ?",
+      "mot_fort": "0,2 %",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "fond_photo_requete": "prévision croissance France 0,2 % 2026 gouvernement décembre 2026",
+      "prompt": "a French government building with a large red percentage sign, pixel art, side view, single object",
+      "title": "Croissance 0,2 % : qui paie ?"
+    },
+    {
+      "n": 2,
+      "type": "pd_chiffre",
+      "duree_s": 4.0,
+      "titre": "0,2 % en 2026",
+      "mot_fort": "0,2 %",
+      "valeur": 0.2,
+      "suffixe": " %",
+      "legende": "Prévision de croissance abaissée",
+      "source": "L'Express, 9 déc. 2026"
+    },
+    {
+      "n": 3,
+      "type": "photo",
+      "duree_s": 4.0,
+      "titre": "Déficit « incontrôlable »",
+      "mot_fort": "incontrôlable",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "fond_photo_requete": "déficit public France 2026 ministre des Finances Bercy",
+      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg"
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "La croissance s'arrête",
+      "mot_fort": "s'arrête",
+      "de": {
+        "label": "Croissance",
+        "prompt": "a rising green bar chart, pixel art, single object"
+      },
+      "vers": {
+        "label": "Déficit",
+        "prompt": "a red warning triangle, pixel art, single object"
+      },
+      "montant": "euros"
+    },
+    {
+      "n": 5,
+      "type": "photo",
+      "duree_s": 4.0,
+      "titre": "Zone à risque",
+      "mot_fort": "zone à risque",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "fond_photo_requete": "France zone à risque déficit public décembre 2026",
+      "src": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054"
+    },
+    {
+      "n": 6,
+      "type": "pd_jauge",
+      "duree_s": 4.0,
+      "titre": "Déficit : niveau élevé",
+      "mot_fort": "élevé",
+      "niveau": "élevé",
+      "etiquette": "Déficit",
+      "legende": "Qualifié d'« incontrôlable » par Le Figaro",
+      "valeur": "élevé"
+    },
+    {
+      "n": 7,
+      "type": "photo",
+      "duree_s": 4.0,
+      "titre": "Qui encaisse le choc ?",
+      "mot_fort": "encaisse",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "fond_photo_requete": "Bercy ministère de l'Économie et des Finances Paris bâtiment",
+      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg"
+    },
+    {
+      "n": 8,
+      "type": "pd_versus",
+      "duree_s": 4.0,
+      "titre": "Croissance contre déficit",
+      "mot_fort": "déficit",
+      "verdict": "Zone à risque",
+      "gauche": "Croissance",
+      "droite": "Déficit"
+    },
+    {
+      "n": 9,
+      "type": "photo",
+      "duree_s": 4.0,
+      "titre": "Le gouvernement recule",
+      "mot_fort": "recule",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "fond_photo_requete": "prévision croissance France 0,2 % 2026 gouvernement décembre 2026",
+      "src": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054"
+    },
+    {
+      "n": 10,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Qui paie la facture ?",
+      "mot_fort": "paie",
+      "prompt": "a stack of euro coins on a table, pixel art, single object",
+      "etiquette": "Facture"
+    },
+    {
+      "n": 11,
+      "type": "photo",
+      "duree_s": 4.0,
+      "titre": "2027 : 0,5 %",
+      "mot_fort": "0,5 %",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg",
+      "fond_photo_requete": "INSEE croissance France 2027 prévision décembre 2026",
+      "src": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/09/98c714ef02393bffe4e421b224fc84ba206ecedbbd8e858afc3d85a5597b16af.jpg"
+    },
+    {
+      "n": 12,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Prévision revue à la baisse",
+      "mot_fort": "baisse",
+      "tampon": "À LA BAISSE",
+      "prompt": "a downward arrow on a newspaper page, pixel art, side view, single object"
+    },
+    {
+      "n": 13,
+      "type": "photo",
+      "duree_s": 4.0,
+      "titre": "Les gens d'abord",
+      "mot_fort": "gens",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054",
+      "fond_photo_requete": "hausse du coût de la vie France 2026 courses supermarché",
+      "src": "https://www.lexpress.fr/resizer/v2/5ZVXWMEKXBGULORWYZGQVATJWU.JPG?auth=2ba6174703bef026c9a3808cf57d65daa854e8a185b96d496236c9741af871b9&width=1200&height=630&quality=85&focal=1838%2C1054"
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "duree_s": 4.0,
+      "titre": "Qui paie la facture ?",
+      "mot_fort": "paie",
+      "text": "Qui paie la facture de 0,2 % ?",
+      "cta": "Votre réponse en commentaire 👇",
+      "prompt": "a question mark over a stack of coins, pixel art, single object"
+    }
+  ],
+  "consignes_animation": "Rythme : un plan toutes les 4 s, 14 scènes, durée 56 s, un plan par plan du scénario dans le même ordre. Titres 3 à 5 mots, mot_fort en accent rouge #C0392B ; étiquettes courtes. Fond papier journal : texte noir #1A1A1A partout. Scènes impaires en photo réelle assombrie (fond_photo, avec fond_photo_requete) ; scènes paires en pd_* animées (flux, jauge, versus, tampon, objet). Pas de personne réelle générée, pas de visage de ministre. Mascotte reporter seulement sur la scène 14.",
+  "evolution_charte": "aucune (palette papier_journal pour cette vidéo seulement)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA de actu-20261210-0800 (croissance 0,2 %) : 14 scènes de 4 s, palette papier_journal, style pixeldoc, voix V1, musique suspense. Photos réelles sur 7 scènes impaires (2 URLs de la veille, alternées, plus une requête précise par scène). Aucun chiffre hors dossier : 0,2 % (2026) et 0,5 % (2027) repris des titres L'Express et Le Figaro du 9 déc. 2026."
+}
