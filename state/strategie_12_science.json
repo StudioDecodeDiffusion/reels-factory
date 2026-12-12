@@ -12,18 +12,46 @@
     "detail": "Aucune fourchette de revenu, de CPM/RPM ou de tarif de contenu de marque retenue : aucune source verifiee. Seuls les repères internes de state/stats_science.json sont utilises."
   },
   "sources_de_revenu": [
-    {"source": "Programmes de monetisation Meta (bonus, abonnements, cadeaux)", "statut": "eligibilite non verifiee", "a_faire": "lire les conditions sur la page officielle Meta, avec date, une fois la capture validee"},
-    {"source": "Contenus de marque / partenariats", "statut": "premature : pas d'audience mesuree", "a_faire": "attendre une audience stable"},
-    {"source": "Reprise sur TikTok / YouTube Shorts", "statut": "non etudie", "a_faire": "ne pas lancer avant la reprise de la publication sur Instagram"}
+    {
+      "source": "Programmes de monetisation Meta (bonus, abonnements, cadeaux)",
+      "statut": "eligibilite non verifiee",
+      "a_faire": "lire les conditions sur la page officielle Meta, avec date, une fois la capture validee"
+    },
+    {
+      "source": "Contenus de marque / partenariats",
+      "statut": "premature : pas d'audience mesuree",
+      "a_faire": "attendre une audience stable"
+    },
+    {
+      "source": "Reprise sur TikTok / YouTube Shorts",
+      "statut": "non etudie",
+      "a_faire": "ne pas lancer avant la reprise de la publication sur Instagram"
+    }
   ],
   "signaux": [
     "Mecanique et ingenierie (ponts, avions, robots, beton) : 101 a 120 vues sur 5 reels. Tendance sur peu de donnees."
   ],
   "plan_action": [
-    {"quand": "aujourd'hui", "qui": "agent 9, avec le proprietaire pour l'acces", "action": "Verifier la capture : abonnes et likes a 0 depuis le 25/10, stats figees depuis le 06/12 21 h 47 UTC. Tant que ce n'est pas fait, aucun chiffre d'engagement n'est retenu."},
-    {"quand": "aujourd'hui", "qui": "Manager", "action": "Decider de la reprise : un reel pour le prochain mercredi, uniquement apres la verification ci-dessus. Pas de rattrapage des 25/11 et 02/12."},
-    {"quand": "cette semaine", "qui": "agent 3", "action": "Garder la mecanique et l'ingenierie comme axe, sans conclusion. Retester un sujet moteur avant de trancher."},
-    {"quand": "sous 2 semaines", "qui": "agent 10 avec le proprietaire", "action": "Verifier les conditions des programmes sur les pages officielles, avec date, et dire si le compte est eligible. Presenter le resultat avant tout objectif de revenu."}
+    {
+      "quand": "aujourd'hui",
+      "qui": "agent 9, avec le proprietaire pour l'acces",
+      "action": "Verifier la capture : abonnes et likes a 0 depuis le 25/10, stats figees depuis le 06/12 21 h 47 UTC. Tant que ce n'est pas fait, aucun chiffre d'engagement n'est retenu."
+    },
+    {
+      "quand": "aujourd'hui",
+      "qui": "Manager",
+      "action": "Decider de la reprise : un reel pour le prochain mercredi, uniquement apres la verification ci-dessus. Pas de rattrapage des 25/11 et 02/12."
+    },
+    {
+      "quand": "cette semaine",
+      "qui": "agent 3",
+      "action": "Garder la mecanique et l'ingenierie comme axe, sans conclusion. Retester un sujet moteur avant de trancher."
+    },
+    {
+      "quand": "sous 2 semaines",
+      "qui": "agent 10 avec le proprietaire",
+      "action": "Verifier les conditions des programmes sur les pages officielles, avec date, et dire si le compte est eligible. Presenter le resultat avant tout objectif de revenu."
+    }
   ],
   "test": "Aucun test A/B. Prealable : publication reprise et capture validee. Ensuite, une seule variable a la fois (heure ou sujet). L'accroche en question n'est pas un facteur etabli.",
   "objectifs": "Aucun objectif chiffre de revenu ou d'abonnes : la base de mesure n'est pas fiable.",
@@ -37,5 +65,26 @@
     "agent_9": "Pourquoi les abonnes et les likes restent-ils a 0 depuis le 25/10, et pourquoi les stats ne sont-elles plus mises a jour depuis le 06/12 21 h 47 UTC ? La tache de statistiques tourne-t-elle ?",
     "agent_3": "Un reel est-il bloque en file pour le 25/11 ou le 02/12 ? La portee de 100 du 18/11 est-elle la derniere mesure disponible ?"
   },
-  "fiabilite": "Faible : 6 reels, abonnes et likes non exploitables, aucune statistique externe sourcee."
+  "fiabilite": "Faible : 6 reels, abonnes et likes non exploitables, aucune statistique externe sourcee.",
+  "date_maj_resume": "2026-12-12",
+  "resume_du_jour": {
+    "date": "2026-12-12",
+    "type": "resume_quotidien",
+    "etat": {
+      "abonnes": 0,
+      "abonnes_depuis": "25/10",
+      "publications": 7,
+      "mediane_vues": 108,
+      "derniere": "09/12 : 10 vues, 0 interaction",
+      "interactions_total": 1,
+      "vues_total": 598
+    },
+    "ce_qui_a_bouge": "Publication du 09/12 (10 vues) : le plus faible du compte. Toujours 0 abonné.",
+    "actions_du_jour": [
+      "Agents 4 et 5 : 2 démonstrations physiques (format du 27/10 et du 11/11) et 1 vidéo avec question en fin de légende (test de l'agent 3).",
+      "Agent 9 : proposer une question en fin de légende pour obtenir un premier commentaire (aucun reçu à ce jour).",
+      "Manager : décider d'une cadence, 21 jours sans publication entre le 18/11 et le 09/12."
+    ],
+    "source": "state/stats_science.json, state/abonnes_science.json, state/rapport_3_science.json, travail/rapport8_science.json"
+  }
 }

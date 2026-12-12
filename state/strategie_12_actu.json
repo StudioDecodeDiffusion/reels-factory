@@ -27,10 +27,22 @@
     }
   ],
   "plan_action": [
-    {"date": "07/12", "action": "Manager : vérifier pourquoi aucune vidéo actu n'est visible depuis le 19/11 et la cause de l'entrée historique actu-20261207-0800 sans titre"},
-    {"date": "07/12", "action": "Manager : confirmer le nombre d'abonnés par une seconde source avant de décider sur la base des 7 abonnés"},
-    {"date": "à décider par le Manager", "action": "Reprendre une cadence régulière (lundi et jeudi 08 h, proposition de l'agent 3) avec une accroche chiffrée et datée en première seconde"},
-    {"date": "14/12", "action": "Comparer la prochaine vidéo (J+7) à la médiane de 114 vues et à 55 vues (dernier post) ; pas de conclusion de format avant ce bilan"}
+    {
+      "date": "07/12",
+      "action": "Manager : vérifier pourquoi aucune vidéo actu n'est visible depuis le 19/11 et la cause de l'entrée historique actu-20261207-0800 sans titre"
+    },
+    {
+      "date": "07/12",
+      "action": "Manager : confirmer le nombre d'abonnés par une seconde source avant de décider sur la base des 7 abonnés"
+    },
+    {
+      "date": "à décider par le Manager",
+      "action": "Reprendre une cadence régulière (lundi et jeudi 08 h, proposition de l'agent 3) avec une accroche chiffrée et datée en première seconde"
+    },
+    {
+      "date": "14/12",
+      "action": "Comparer la prochaine vidéo (J+7) à la médiane de 114 vues et à 55 vues (dernier post) ; pas de conclusion de format avant ce bilan"
+    }
   ],
   "risques": [
     "Cadence interrompue : aucune publication visible depuis le 19/11 ; pas de croissance attendue tant qu'elle ne reprend pas",
@@ -46,5 +58,24 @@
   "anomalies": [
     "Entrée historique actu-20261207-0800 (x2) : titre null, cause non établie ; titre null ne prouve pas un échec",
     "Statistiques externes et conditions des programmes non recherchées : sections non remplies, aucun chiffre inventé"
-  ]
+  ],
+  "date_maj_resume": "2026-12-12",
+  "resume_du_jour": {
+    "date": "2026-12-12",
+    "type": "resume_quotidien",
+    "etat": {
+      "abonnes": 7,
+      "abonnes_depuis": "26/10",
+      "publications": 30,
+      "mediane_vues": 114,
+      "derniere": "07/12 : 37 vues, 0 interaction"
+    },
+    "ce_qui_a_bouge": "Publication du 07/12 (37 vues, 0 interaction) : premier post depuis le 19/11. Abonnés toujours à 7.",
+    "actions_du_jour": [
+      "Manager : fixer un créneau fixe pour les 3 prochaines vidéos (test de l'agent 3) pour relancer le rythme.",
+      "Agents 4 à 8 : prochaine vidéo avec accroche chiffrée et datée, comparée à la médiane de 114 vues à 48 h.",
+      "Agent 9 : confirmer la cause de l'entrée historique actu-20261207-0800 sans titre (question en attente)."
+    ],
+    "source": "state/stats_actu.json, state/abonnes_actu.json, state/rapport_3_actu.json, travail/rapport8_actu.json"
+  }
 }

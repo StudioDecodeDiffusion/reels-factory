@@ -50,7 +50,7 @@
     "vues_mediane": 62.5,
     "meilleure": 131
   },
-  "date_maj_resume": "2026-12-07",
+  "date_maj_resume": "2026-12-12",
   "dernier_resume": {
     "date": "2026-12-07",
     "type": "strategie_complete (lundi)",
@@ -61,5 +61,24 @@
       "Agent 3 : bilan du test a 72 h face a la mediane 62,5."
     ],
     "sources": "state/rapport_3_qhse.json, travail/rapport8_qhse.json, travail/rapport3_qhse.md"
+  },
+  "resume_du_jour": {
+    "date": "2026-12-12",
+    "type": "resume_quotidien",
+    "etat": {
+      "abonnes": 0,
+      "abonnes_depuis": "25/10",
+      "publications": 4,
+      "mediane_vues": 62.5,
+      "derniere": "06/12 : 11 vues, 0 interaction",
+      "interactions_total": 4
+    },
+    "ce_qui_a_bouge": "Rien depuis le 06/12 (publication du 06/12 : 11 vues). Toujours 0 abonné.",
+    "actions_du_jour": [
+      "Manager : prévoir une publication cette semaine, aucune depuis le 06/12.",
+      "Agents 4 et 5 : partir d'un cas concret d'entreprise (modèle Seveso du 27/10, 131 vues) plutôt que d'une liste de chiffres.",
+      "Agent 9 : ajouter une question en fin de légende pour obtenir un premier commentaire."
+    ],
+    "source": "state/stats_qhse.json, state/abonnes_qhse.json, state/rapport_3_qhse.json, travail/rapport8_qhse.json"
   }
 }
