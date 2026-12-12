@@ -1,33 +1,63 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "compte": "actu",
-  "source_donnees": "state/stats_actu.json (maj 2026-12-10, 30 posts du 17/10 au 07/12), state/abonnes_actu.json (jusqu'au 10/12 : 7 abonnés), state/feedback_cm_actu.json (agent 9 : aucun commentaire à classer).",
+  "source_donnees": "state/stats_actu.json (maj 2026-12-12, 30 posts du 17/10 au 07/12, par post), state/suivi_actu.json (relevés quotidiens), state/abonnes_actu.json (7 abonnés depuis le 26/10), state/feedback_cm_actu.json (agent 9 : aucun commentaire).",
   "classement": [
-    {"date": "2026-10-18", "vues": 1156, "interactions": 20, "sujet": "vidéo du 18/10 (cas isolé, environ 10 fois la médiane)"},
-    {"date": "2026-10-17", "vues": 348, "interactions": 4, "sujet": "« Contenu effrayant… ou pas ? » (TikTok et manifestation du 17/10)"},
-    {"date": "2026-10-24", "vues": 244, "interactions": 5, "sujet": "« Oui, nous avons perdu le contrôle » (24/10)"},
-    {"date": "2026-10-20", "vues": 158, "interactions": 5, "sujet": "couvre-feux et libertés (20/10)"},
-    {"date": "2026-12-07", "vues": 37, "interactions": 0, "sujet": "Malik Oussekine : avenue à Paris (dernier post)"}
+    {
+      "date": "2026-10-18",
+      "vues": 1156,
+      "interactions": 20,
+      "sujet": "« Macron au concert de Céline Dion / 550 000 manifestants » (cas isolé)"
+    },
+    {
+      "date": "2026-10-17",
+      "vues": 348,
+      "interactions": 4,
+      "sujet": "« Contenu effrayant… ou pas ? » (17/10)"
+    },
+    {
+      "date": "2026-10-24",
+      "vues": 244,
+      "interactions": 5,
+      "sujet": "« Oui, nous avons perdu le contrôle » (24/10)"
+    },
+    {
+      "date": "2026-10-20",
+      "vues": 158,
+      "interactions": 5,
+      "sujet": "couvre-feux et manifs encadrées (20/10)"
+    },
+    {
+      "date": "2026-12-07",
+      "vues": 37,
+      "interactions": 0,
+      "sujet": "Malik Oussekine, avenue à Paris (dernier post, 33 comptes atteints)"
+    }
   ],
   "ce_qui_marche": [
-    "Un pic net le 18/10 : 1156 vues et 20 interactions, seul post au-dessus de 350 vues.",
-    "La plupart des posts du 19/10 au 29/10 tournent entre 105 et 135 vues."
+    "Le 18/10 est un pic isolé : 1 156 vues et 20 interactions, seul post au-dessus de 350 vues. Hors ce post, la moyenne est d'environ 122 vues.",
+    "Régularité : 24 posts sur 30 se situent entre 76 et 191 vues (médiane 114, quartiles 107 et 132)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune publication entre le 19/11 et le 07/12 (18 jours) ; les 3 derniers posts font 37, 55 et 113 vues.",
-    "Interactions quasi nulles : 55 au total sur 30 posts (1,8 par post en moyenne), dont 2 commentaires et 0 partage.",
-    "Audience stable à 7 abonnés depuis le 26/10 : aucune croissance mesurée."
+    "Aucune publication du 19/11 au 07/12 (18 jours, le trou le plus long du compte). Le dernier post (07/12) fait 37 vues et 0 interaction.",
+    "Interactions quasi nulles : 55 au total sur 30 posts, dont 2 commentaires et 0 partage ; 13 posts sur 30 à zéro interaction.",
+    "Abonnés stables à 7 depuis le 26/10 (4 le 18/10, 6 le 25/10) : aucune croissance mesurée sur 47 jours."
   ],
   "enseignements": [
-    "Reprendre un rythme régulier : c'est le point le plus clair dans les données. La baisse récente coïncide avec l'arrêt des publications (cause non vérifiée).",
-    "Ne pas projeter le pic du 18/10 : c'est un cas isolé. Une vidéo typique tourne autour de 105 à 135 vues (médiane 114, moyenne des 10 dernières 93).",
-    "Chercher les interactions : les commentaires sont presque absents (2 sur 30 posts). Une question ouverte en fin de vidéo reste une hypothèse à tester."
+    "Reprendre un rythme régulier : c'est le point le plus net des données (trou de 18 jours). Le lien entre rythme et vues n'est pas démontré par ce compte.",
+    "Ne pas projeter le 18/10 : une vidéo typique tourne autour de 114 vues (médiane).",
+    "Aucun format, question ou tranche horaire ne se distingue nettement sur 30 posts : avec « ? » dans la légende, médiane 112 (n=16) contre 120 sans (n=14) ; tranches horaires entre 112 et 129. Pas de règle à en tirer pour l'instant."
   ],
-  "test": "Pendant une semaine, 2 vidéos avec une question ouverte en fin de vidéo et 2 sans, publiées à la même heure ; comparer vues et interactions à 48 h avec la médiane de 114 vues.",
+  "test": "Cette semaine : publier 3 vidéos à heure fixe (même créneau) pour rétablir un rythme, puis comparer leurs vues à 48 h à la médiane de 114. Les vues se stabilisent en 1 à 2 jours dans le suivi, donc 48 h suffisent.",
   "reperes_projection": {
     "vues_mediane": 114,
     "moyenne_10_dernieres": 93,
+    "mediane_10_dernieres": 112.5,
+    "fourchette_typique": "107 à 132 vues (quartiles, 30 posts)",
     "meilleure": 1156,
-    "fourchette_typique": "105 à 135 vues (posts du 19/10 au 29/10)"
-  }
+    "meilleure_note": "cas isolé du 18/10, ne pas projeter"
+  },
+  "corrections": [
+    "Le rapport 3 du 10/12 disait que les posts du 19/10 au 29/10 tournaient entre 105 et 135 vues : faux (86 et 79 sortent de cette fourchette). Corrigé ici."
+  ]
 }
