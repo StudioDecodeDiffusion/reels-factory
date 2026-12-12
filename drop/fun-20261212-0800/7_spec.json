@@ -1,0 +1,358 @@
+{
+  "id": "fun-20261212-0800",
+  "compte": "fun",
+  "theme": {
+    "fond": "#FFF4D6",
+    "texte": "#1A1A2E",
+    "accent": "#FF5C35",
+    "accent2": "#2EC4B6",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "soleil_pop",
+    "palette": [
+      "#FFF4D6",
+      "#FFE3A8",
+      "#FF5C35",
+      "#2EC4B6",
+      "#1A1A2E",
+      "#7B2CBF"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "fete",
+      "mascotte": "classique"
+    }
+  },
+  "variete": {
+    "accroche": "contre_intuitif",
+    "trend": "aucune (sujet de la veille fun ; pas de trend Instagram)",
+    "fonctionnement": "vrai_faux",
+    "mise_en_page": "plein_ecran",
+    "musique": "funk",
+    "voix": "V1+V3",
+    "palette": "soleil_pop"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.7&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.1&expr=0.9&rythme=1.0",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "funk",
+    "volume": 0.5
+  },
+  "titre_miniature": "Le robot majordome arrive : préparez vos chaussettes",
+  "mots_choc": [
+    "Déferlante humanoïde",
+    "Futur majordome"
+  ],
+  "surtitre_miniature": "Robots humanoïdes · Décembre 2026",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Majordome 2026 ?",
+      "mot_fort": "majordome",
+      "prompt": "a cheerful humanoid robot waving in a living room, pixel art, single object",
+      "fond_photo_requete": "robot humanoïde domestique maison salon 2026",
+      "title": "Majordome 2026 ?",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "On nous promet un majordome humanoïde. Reste à savoir s'il plie les chaussettes.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "titre": "Plier les chaussettes",
+      "mot_fort": "chaussettes",
+      "prompt": "a pair of rolled-up socks, pixel art, single object",
+      "etiquette": "Chaussettes",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La déferlante humanoïde est en marche dans les usines, et ça avance.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 3,
+      "type": "bigstat",
+      "titre": "Bientôt chez vous",
+      "mot_fort": "chez vous",
+      "value": "Bientôt",
+      "label": "dans les foyers",
+      "fond_photo_requete": "robot humanoïde Optimus Tesla démonstration 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les entrepôts suivent le même mouvement, selon la veille du jour.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "titre": "De l'usine au salon",
+      "mot_fort": "salon",
+      "de": {
+        "label": "Usine",
+        "prompt": "a small factory building, pixel art, single object"
+      },
+      "vers": {
+        "label": "Salon",
+        "prompt": "a cozy armchair, pixel art, single object"
+      },
+      "montant": "robots",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Six articles parlent du sujet ce même 12 décembre 2026.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 5,
+      "type": "kinetic",
+      "titre": "Le clip promo",
+      "mot_fort": "promo",
+      "lines": [
+        "Il pivote, il sourit",
+        "Il tient la pose"
+      ],
+      "fond_photo_requete": "robot humanoïde Optimus Tesla démonstration 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Après les usines, les foyers sont annoncés comme la prochaine étape.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 6,
+      "type": "pd_versus",
+      "titre": "Clip contre chaussettes",
+      "mot_fort": "chaussettes",
+      "gauche": {
+        "label": "Clip",
+        "prompt": "a glowing film clapperboard, pixel art, single object"
+      },
+      "droite": {
+        "label": "Chaussettes",
+        "prompt": "a pair of rolled-up socks, pixel art, single object"
+      },
+      "verdict": "Le clip gagne",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Dans ton salon, le robot passe de la démo à la corvée.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 7,
+      "type": "checklist",
+      "titre": "Les corvées",
+      "mot_fort": "corvées",
+      "items": [
+        "Plier le linge",
+        "Ranger la vaisselle",
+        "Sortir la poubelle"
+      ],
+      "fond_photo_requete": "robot humanoïde assistant ménage linge 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Dans les clips, il marche fièrement. Chez toi, il cherche la prise.",
+          "expression": "rire"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 8,
+      "type": "pd_jauge",
+      "titre": "La démo, c'est facile",
+      "mot_fort": "facile",
+      "etiquette": "Démo",
+      "legende": "Le salon, c'est une autre affaire",
+      "valeur": 50,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Vrai ou faux : il va vider le lave-vaisselle sans rien casser, juré ?",
+          "expression": "pense"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 9,
+      "type": "pd_flux",
+      "titre": "La pince hésite",
+      "mot_fort": "hésite",
+      "de": {
+        "label": "Pince",
+        "prompt": "a robot gripper claw, pixel art, single object"
+      },
+      "vers": {
+        "label": "Chaussette",
+        "prompt": "a pair of rolled-up socks, pixel art, single object"
+      },
+      "montant": "précision",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Côté corvées, la jauge reste très haute, et personne ne le conteste.",
+          "expression": "sarcasme"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 10,
+      "type": "kinetic",
+      "titre": "Qui range qui ?",
+      "mot_fort": "range",
+      "lines": [
+        "Le robot range la table",
+        "Vous rangez le robot"
+      ],
+      "fond_photo_requete": "robot humanoïde salon technologie Paris 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Plier tes chaussettes ? Là, c'est la vraie prouesse, avoue.",
+          "expression": "rire"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 11,
+      "type": "pd_tampon",
+      "titre": "Encore en test",
+      "mot_fort": "test",
+      "tampon": "EN TEST",
+      "prompt": "a humanoid robot arm folding a sock, pixel art, side view, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le linge sale attendra, le temps que le robot apprenne à plier.",
+          "expression": "clin"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "titre": "Il trouve la prise",
+      "mot_fort": "prise",
+      "prompt": "a wall power socket, pixel art, single object",
+      "etiquette": "Prise",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Rassure-toi : il n'est pas encore dans ton salon, ni dans ta cuisine.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 13,
+      "type": "hook",
+      "titre": "Le robot, en vrai",
+      "mot_fort": "en vrai",
+      "prompt": "a humanoid robot standing confused in a messy room, pixel art, single object",
+      "fond_photo_requete": "robot humanoïde assistant ménage linge 2026",
+      "title": "Le robot, en vrai",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Alors, tu lui confies tes corvées, ou tu gardes ton aspirateur, avoue ?",
+          "expression": "pense"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "titre": "Vous le prendriez ?",
+      "mot_fort": "prendriez",
+      "text": "Un majordome qui plie les chaussettes, on signe ?",
+      "cta": "Envoyez-le à celui qui plie mal 📤",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Tu confierais tes chaussettes à un robot humanoïde ? Dis-le-nous en commentaire.",
+          "expression": "clin"
+        }
+      ],
+      "duration": 5.7
+    }
+  ]
+}

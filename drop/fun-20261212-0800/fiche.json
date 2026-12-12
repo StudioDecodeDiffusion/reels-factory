@@ -1,0 +1,36 @@
+{
+  "id": "fun-20261212-0800",
+  "profil": "fun",
+  "statut": "a_valider",
+  "titre": "Robots humanoïdes à la maison : entre promesses de science-fiction et corvées réelles",
+  "son_tendance": null,
+  "publication_le": "2026-12-12T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": null,
+  "legende": "On nous promet un majordome humanoïde : six articles sur le sujet ce 12 décembre 2026.\n\nLa déferlante humanoïde est en marche dans les usines et les entrepôts. Les foyers sont annoncés comme la prochaine étape, mais pas encore au salon.\n\nTu confierais tes chaussettes à un robot humanoïde ? 👇\nEnvoie-la à quelqu'un qui déteste plier son linge ! 📤\nSources : veille presse du 12 décembre 2026 (6 articles sur les robots humanoïdes)\n\n#robotique #robothumanoide #usine #domotique #diffusiondefun",
+  "sources": [
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcXZkWUJVQndrRGE5RzZ4VnZSSG9vX1hTbXFCQjBmMWc2QVdHV3lIbW16SE4wZU41Q1RxTzJJNUVlYlJMTFd3QUxCMnpVOTR0WnlGQUwyakZmQ0hHbXhodWxqaDZkWmVCTklXc0hPcnY1NEpLdFRqcjU2b2sxZXV5WTFOc2UxandBMmRSeGJvSTZvVUlaR1g0ekRFNlFVRkU5WS1VMjMzVU45dk14eWhLMDhuSGMtVXVrMWNFTV9ZQnJNeVhEdWVCaENZZDZldG5MdWVDOWY1OXVBV3F0a1R2bg?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcnRwUHVPb1U2dU9kd2dvVkZDNlpDX3A5SnZkalZMYy1JSklIcUQzeFloRi1SQmpQdFNUNUk2MWdPekEzSnRSRnBkWUUyZFNIMUNKVUdjdS1RRER4eDhSR0lJcV9Hcm5ZR3NvQThPaE9IaW52dEd4MDFFQi1tcjdxcGRsY0pvUm10LVU2TnlfaG05d01MbVN4cktDcnpfMWVfM3BkWkx2cXktbV96TGRLTW9FSERmUzcyS3Aw?oc=5"
+  ],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "decision": "publiable",
+    "motifs": [
+      "Aucun défaut bloquant : pas de visage réel, pas de contenu interdit, pas de mention d'IA, planche lisible sur les 8 images (titres et sous-titres visibles, aucun débordement de texte hors cadre).",
+      "Non bloquant (finition) : sous-titres gris sur bandeau gris, peu contrastés (« plie les chaussettes », « mouvement, selon la veille du », « 2026. », « fièrement… »), à remonter en blanc ou orange sur le bandeau.",
+      "Non bloquant (finition) : les images 1, 3, 5 et 7 de la planche n'ont qu'un titre sur fond vide ; probablement l'animation pd_* pas encore apparue à cet instant. A vérifier dans video.mp4 à la lecture.",
+      "Non bloquant (finition) : sur l'image 4, l'étiquette « ROBOT » chevauche le haut du bandeau de sous-titres.",
+      "Non bloquant (finition) : titre de la scène 1 « MAJORDOME 2026 ? » avec le « ? » seul à la ligne suivante.",
+      "Non bloquant (écart) : les titres de la planche ne correspondent pas à texte_ecran de 5_scenario.json (ex. « LES USINES D'ABORD » devient « DE L'USINE AU SALON », « LE CLIP PROMO » et « LA DÉMO, C'EST FACILE » absents du scénario). Les dialogues, eux, sont fidèles au scénario.",
+      "Non bloquant (images) : aucune photo réelle visible sur la planche (scènes photo, quiz et reaction en fond_photo_requete seulement). Six scènes sur quatorze sont prévues ; à vérifier au rendu GitHub, la planche ne permet pas de le confirmer.",
+      "Faits : les chiffres cités (6 articles, 12 décembre 2026) et l'annonce des foyers comme prochaine étape sont repris de la veille du jour (robots humanoïdes, 6 articles). Aucun fait faux relevé ; les touches humoristiques (lave-vaisselle, chaussettes) sont de la fiction assumée."
+    ]
+  },
+  "community": {},
+  "da_message": "DA fun : palette soleil_pop (crème, orange, turquoise), style pixeldoc, voix V1+V3, musique funk, mise en page plein écran (≠ chat). 14 scènes de 4 s, 6 scènes avec photo réelle recherchée (robots humanoïdes 2026, sans URL dans la veille), pd_flux animés en scènes 4 et 9.",
+  "cree": "2026-12-12T04:18:08+00:00"
+}
