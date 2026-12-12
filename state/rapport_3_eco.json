@@ -1,33 +1,62 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
+  "compte": "eco",
+  "source_donnees": "state/stats_eco.json (maj 2026-12-12, par post), state/suivi_eco.json (relevés quotidiens), state/abonnes_eco.json (0 abonné depuis le 25/10), state/feedback_cm_eco.json (agent 9 : aucun commentaire).",
   "classement": [
-    "203 vues : « À qui la France doit-elle 2 882 milliards d'euros ? » (27/10)",
-    "172 vues : « Niches fiscales, environ 88 Md€ par an » (03/11)",
-    "131 vues : « Fonderie de Bretagne, 244 salariés » (25/10)",
-    "115 vues : « Budget 2026, environ 135 Md€ de déficit » (30/10)",
-    "94 vues : « Brut et net de ton salaire » (27/10)",
-    "65 vues : « Inflation à 3,4 % » (27/11)",
-    "30 vues : « Plafond de 1 000 € sur l'abattement des retraités » (01/12)",
-    "24 vues : « Devinez : que fait l'État quand il dépense plus qu'il ne gagne ? » (24/11)",
-    "8 vues : « Devine à qui la France doit sa dette » (04/12, 6 jours seulement)"
+    {
+      "date": "2026-10-27",
+      "vues": 203,
+      "interactions": 2,
+      "sujet": "« À qui la France doit-elle 2 882 milliards ? »"
+    },
+    {
+      "date": "2026-11-03",
+      "vues": 172,
+      "interactions": 2,
+      "sujet": "niches fiscales, environ 88 Md€ par an"
+    },
+    {
+      "date": "2026-10-25",
+      "vues": 131,
+      "interactions": 1,
+      "sujet": "Fonderie de Bretagne, 244 salariés"
+    },
+    {
+      "date": "2026-10-30",
+      "vues": 115,
+      "interactions": 0,
+      "sujet": "budget 2026, environ 135 Md€ de déficit"
+    },
+    {
+      "date": "2026-12-04",
+      "vues": 8,
+      "interactions": 0,
+      "sujet": "« Devine à qui la France doit sa dette » (dernier post)"
+    }
   ],
   "ce_qui_marche": [
-    "Sujets chiffrés sur les finances publiques (dette, déficit, niches fiscales) : 115 à 203 vues pour 3 vidéos sur 9.",
-    "Titres qui annoncent directement le chiffre ou la notion (« 2 882 milliards », « 88 Md€ »)."
+    "Sujets chiffrés sur les finances publiques : 115 à 203 vues pour les 5 premiers posts chiffrés (25/10 au 03/11).",
+    "Hors les deux posts « devine(z) » : médiane 115 vues sur 7 posts."
   ],
   "ce_qui_ne_marche_pas": [
-    "Formats « devinez / devine » : 24 et 8 vues, les deux plus faibles après le 1er et le dernier.",
-    "Aucune interaction communautaire : 0 commentaire, 0 partage, 5 j'aime et 2 enregistrements sur 842 vues.",
-    "Abonnés : valeur 0 sur toute la période (25/10 au 10/12), donc pas de croissance mesurable ; le chiffre semble non renseigné plutôt que réellement nul."
+    "Les deux posts ouverts par « Devine(z) » (24/11 : 24 vues ; 04/12 : 8 vues) sont les plus faibles après le 01/12. Échantillon de 2 : à surveiller, pas une règle.",
+    "Aucune publication depuis le 04/12 (8 jours) ; 21 jours sans publication (03/11 au 24/11).",
+    "0 abonné depuis le 25/10 ; 8 interactions au total sur 9 posts."
   ],
   "enseignements": [
-    "Garder les sujets chiffrés courts sur la dette, le déficit et les niches fiscales : ils dépassent la moyenne de 94 vues.",
-    "Ne pas reprendre le format « devinez » sans test : deux cas seulement, insuffisant pour conclure.",
-    "Terminer chaque vidéo par une question ouverte : aucun commentaire reçu à ce jour."
+    "Les chiffres sur les finances publiques restent le meilleur terrain : 3 posts sur 4 au-dessus de 115 vues dans les 3 premières semaines.",
+    "Tester sans « Devine(z) » : les deux posts avec cette accroche sont les plus faibles de la fin de novembre.",
+    "Reprendre le rythme : 8 jours sans publication."
   ],
-  "test": "Une vidéo sur un sujet chiffré en titre direct (dette ou déficit) contre une vidéo au format « devinez », même semaine, pour comparer les vues à 7 jours.",
+  "test": "Cette semaine : 2 posts chiffrés (finances publiques) sans accroche « Devine », et 1 avec « Devine » ; comparer les vues à 48 h à la médiane de 94.",
   "reperes_projection": {
     "vues_mediane": 94,
-    "meilleure": 203
-  }
+    "moyenne": 93.6,
+    "fourchette_typique": "30 à 131 vues (quartiles, 9 posts)",
+    "meilleure": 203,
+    "meilleure_note": "dette du 27/10"
+  },
+  "corrections": [
+    "Rapport 9 : « 8 jours sans publication » et « une cause non vérifiée » : vérifiés, exacts. Aucune correction de chiffre."
+  ]
 }

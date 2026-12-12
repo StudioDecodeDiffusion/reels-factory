@@ -1,95 +1,68 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "compte": "science",
+  "source_donnees": "state/stats_science.json (maj 2026-12-12, par post), state/suivi_science.json (relevés quotidiens), state/abonnes_science.json (0 abonné depuis le 25/10), state/feedback_cm_science.json (agent 9 : aucun commentaire).",
   "classement": [
     {
-      "video": "robot canard",
-      "date": "27/10",
+      "date": "2026-10-27",
       "vues": 120,
-      "portee": 115,
-      "accroche": "question",
-      "enregistrements": 1
+      "interactions": 1,
+      "sujet": "robot canard qui tient sur 2 pattes"
     },
     {
-      "video": "pont Tacoma",
-      "date": "28/10",
-      "vues": 119,
-      "portee": 104,
-      "accroche": "affirmation"
-    },
-    {
-      "video": "pompes",
-      "date": "18/11",
-      "vues": 110,
-      "portee": 100,
-      "accroche": "affirmation"
-    },
-    {
-      "video": "dalle béton",
-      "date": "11/11",
-      "vues": 108,
-      "portee": 106,
-      "accroche": "question"
-    },
-    {
-      "video": "avion",
-      "date": "27/10",
+      "date": "2026-10-27",
       "vues": 101,
-      "portee": 96,
-      "accroche": "question"
+      "interactions": 0,
+      "sujet": "avion de 575 t qui ne tombe pas"
     },
     {
-      "video": "moteur électrique",
-      "date": "04/11",
-      "vues": 30,
-      "portee": 25,
-      "accroche": "question"
+      "date": "2026-10-28",
+      "vues": 119,
+      "interactions": 0,
+      "sujet": "pont de Tacoma Narrows (1940)"
     },
     {
-      "video": "robot marcheur",
-      "date": "09/12",
-      "vues": 9,
-      "portee": 9,
-      "accroche": "affirmation",
-      "note": "10 h après publication, pas comparable"
+      "date": "2026-11-11",
+      "vues": 108,
+      "interactions": 0,
+      "sujet": "dalle sans acier qui se fissure"
+    },
+    {
+      "date": "2026-11-18",
+      "vues": 110,
+      "interactions": 0,
+      "sujet": "trois pompes, cinq rounds"
+    },
+    {
+      "date": "2026-12-09",
+      "vues": 10,
+      "interactions": 0,
+      "sujet": "robot qui marche (dernier post, 3 jours)"
     }
   ],
-  "chiffres": {
-    "videos_total": 7,
-    "base_comparaison": "6 vidéos mûres (27/10 au 18/11)",
-    "vues_moyenne_6": 98,
-    "vues_mediane_6": 109,
-    "portee_moyenne_7": 79,
-    "abonnes_releves": 0,
-    "likes": 0,
-    "commentaires": 0,
-    "partages": 0,
-    "enregistrements": 1
-  },
   "ce_qui_marche": [
-    "Robot canard (27/10) : 120 vues, la plus vue du compte, avec 1 enregistrement",
-    "Six vidéos sur sept entre 101 et 120 vues : régularité du niveau, sans pic"
+    "Quatre posts sur sept entre 101 et 120 vues : démonstrations physiques courtes (ponts, dalle, pompes, avion).",
+    "Les vues se stabilisent en 1 à 2 jours dans le suivi : le 10 vues du 09/12 est déjà proche du total."
   ],
   "ce_qui_ne_marche_pas": [
-    "Moteur électrique (04/11) : 30 vues, la moins vue",
-    "Aucune publication entre le 18/11 et le 09/12 (21 jours)",
-    "0 abonné à chaque relevé depuis le 25/10, 0 like sur 7 vidéos : capture à vérifier"
+    "Aucune interaction sauf 1 (enregistrement, 27/10) : 1 interaction sur 598 vues.",
+    "Aucun abonné depuis le lancement (25/10).",
+    "21 jours sans publication entre le 18/11 et le 09/12 ; le 04/11 (moteur sans essence) n'a fait que 30 vues."
   ],
-  "observation_accroche": "Accroche question : 4 vidéos, 30 à 120 vues (moyenne 90). Accroche affirmation : 2 vidéos mûres (119, 110). Échantillon trop petit pour conclure.",
   "enseignements": [
-    "Pas assez de recul pour conclure sur un thème ni sur l'accroche (6 vidéos mûres).",
-    "La vidéo du 09/12 (9 vues à 10 h) n'est pas comparable avant 48 h.",
-    "Les données d'engagement (abonnés, likes) sont probablement incomplètes : à vérifier avant toute conclusion."
+    "Garder les démonstrations physiques de 60 à 120 vues comme base de sujets.",
+    "Le 09/12 (10 vues) est un signal faible mais déjà stabilisé : ne pas le juger sur 48 h, il est déjà au plus bas du compte.",
+    "Aucune question en fin de légende jusqu'ici : sans commentaire, impossible de mesurer l'engagement. Hypothèse à tester, pas une règle."
   ],
-  "test": "Tester une seule variable sur la prochaine vidéo, le sujet ou l'heure de publication, jamais l'accroche seule.",
-  "reperes": {
-    "vues_mediane_6": 109,
+  "test": "Cette semaine : 2 vidéos de démonstration physique (au format des 27/10 et 11/11) et 1 vidéo avec une question en fin de légende ; comparer les vues à 48 h à la médiane de 108.",
+  "reperes_projection": {
+    "vues_mediane": 108,
+    "moyenne": 85.4,
+    "fourchette_typique": "65 à 115 vues (quartiles, 7 posts)",
     "meilleure": 120,
-    "pas_une_projection": true
+    "meilleure_note": "robot canard du 27/10"
   },
-  "conseils_demarrage": [
-    "Vérifier la capture des abonnés et des likes avant de décider.",
-    "Publier à rythme régulier : 21 jours sans vidéo ont cassé la série.",
-    "Une seule variable par test, avec au moins 48 h de recul avant de comparer."
+  "corrections": [
+    "Le rapport 9 recommandait d'attendre 48 h avant de juger le post du 09/12 : les vues se stabilisent en 1 à 2 jours, donc inutile. Le post est un signal faible, pas une donnée à suivre."
   ]
 }
