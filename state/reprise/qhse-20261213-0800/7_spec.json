@@ -81,6 +81,9 @@
       "pop"
     ],
     "14": [
+      "whoosh"
+    ],
+    "15": [
       "ding"
     ]
   },
@@ -95,32 +98,53 @@
     {
       "n": 1,
       "type": "hook",
-      "titre": "Pas un papier à classer",
-      "title": "Pas un papier à classer",
-      "mot_fort": "papier",
-      "fond_photo_requete": "document unique d'évaluation des risques DUERP entreprise 2026",
+      "titre": "TON DUERP, À JOUR ?",
+      "title": "TON DUERP, À JOUR ?",
+      "mot_fort": "JOUR",
       "prompt": "a closed document binder on a desk with a large question mark, pixel art, side view, single object",
       "dialogue": [
         {
           "qui": "narrateur",
           "texte": "Le DUERP n'est pas un papier à classer.",
           "expression": "neutre"
-        },
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 2,
+      "type": "photo",
+      "titre": "MIS À JOUR QUAND ?",
+      "title": "MIS À JOUR QUAND ?",
+      "mot_fort": "QUAND",
+      "fond_photo_requete": "document unique d'évaluation des risques DUERP entreprise 2026",
+      "src": "",
+      "dialogue": [
         {
           "qui": "narrateur",
           "texte": "Ton DUERP, tu l'as mis à jour quand la dernière fois ?",
           "expression": "choc"
         }
       ],
-      "duration": 9.2
+      "duration": 5.7
     },
     {
-      "n": 2,
-      "type": "pd_objet",
-      "titre": "Le mythe du classeur",
-      "mot_fort": "classeur",
-      "prompt": "a closed filing binder on a shelf, pixel art, side view, single object",
-      "etiquette": "Classeur",
+      "n": 3,
+      "type": "pd_versus",
+      "titre": "MYTHE : UN PAPIER",
+      "title": "MYTHE : UN PAPIER",
+      "mot_fort": "MYTHE",
+      "de": {
+        "label": "Classeur",
+        "prompt": "a closed filing binder, pixel art, single object"
+      },
+      "vers": {
+        "label": "Rangé",
+        "prompt": "a dusty filing cabinet closed with a red cross, pixel art, single object"
+      },
+      "gauche": "Mythe",
+      "droite": "Un papier",
+      "verdict": "Faux",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -131,20 +155,22 @@
       "duration": 5.7
     },
     {
-      "n": 3,
-      "type": "pd_flux",
-      "titre": "Le risque devient document",
-      "mot_fort": "document",
-      "fond_photo_requete": "évaluation des risques professionnels salariés atelier 2026",
+      "n": 4,
+      "type": "pd_versus",
+      "titre": "RÉALITÉ : À METTRE À JOUR",
+      "title": "RÉALITÉ : À METTRE À JOUR",
+      "mot_fort": "RÉALITÉ",
       "de": {
-        "label": "Risques",
-        "prompt": "a warning triangle icon, pixel art, single object"
+        "label": "Classeur",
+        "prompt": "a closed filing binder, pixel art, single object"
       },
       "vers": {
-        "label": "DUERP",
-        "prompt": "an open document with a checklist, pixel art, single object"
+        "label": "Mise à jour",
+        "prompt": "an open document with a green refresh arrow, pixel art, single object"
       },
-      "montant": "évaluation",
+      "gauche": "Mythe",
+      "droite": "Réalité",
+      "verdict": "Vrai : à mettre à jour",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -155,12 +181,13 @@
       "duration": 5.7
     },
     {
-      "n": 4,
-      "type": "pd_tampon",
-      "titre": "Transcrire chaque risque",
-      "mot_fort": "transcrire",
-      "tampon": "TRANSCRIT",
-      "prompt": "a worker's checklist with each line ticked, pixel art, side view, single object",
+      "n": 5,
+      "type": "photo",
+      "titre": "R4121-1 : LA RÈGLE",
+      "title": "R4121-1 : LA RÈGLE",
+      "mot_fort": "RÈGLE",
+      "fond_photo_requete": "DUERP mise à jour prévention risques PME 2026",
+      "src": "",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -171,15 +198,13 @@
       "duration": 5.3
     },
     {
-      "n": 5,
-      "type": "pd_jauge",
-      "titre": "Une obligation continue",
-      "mot_fort": "continue",
-      "fond_photo_requete": "DUERP mise à jour prévention risques PME 2026",
-      "valeur": null,
-      "niveau": "permanent",
-      "etiquette": "Mise à jour",
-      "legende": "Dès qu'un risque change",
+      "n": 6,
+      "type": "photo",
+      "titre": "TRANSCRIRE L'ÉVALUATION",
+      "title": "TRANSCRIRE L'ÉVALUATION",
+      "mot_fort": "TRANSCRIRE",
+      "fond_photo_requete": "évaluation des risques professionnels salariés atelier 2026",
+      "src": "",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -190,19 +215,13 @@
       "duration": 5.7
     },
     {
-      "n": 6,
-      "type": "pd_flux",
-      "titre": "Le travail change, le DUERP suit",
-      "mot_fort": "suit",
-      "de": {
-        "label": "Poste modifié",
-        "prompt": "a worker's station with a moved tool, pixel art, single object"
-      },
-      "vers": {
-        "label": "DUERP révisé",
-        "prompt": "an updated document with a pen, pixel art, single object"
-      },
-      "montant": "mise à jour",
+      "n": 7,
+      "type": "pd_objet",
+      "titre": "UN SEUL DOCUMENT",
+      "title": "UN SEUL DOCUMENT",
+      "mot_fort": "DOCUMENT",
+      "prompt": "a single open document on a desk, pixel art, side view, single object",
+      "etiquette": "Document unique",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -213,13 +232,20 @@
       "duration": 4.5
     },
     {
-      "n": 7,
-      "type": "pd_objet",
-      "titre": "Un atelier, des risques",
-      "mot_fort": "atelier",
-      "fond_photo_requete": "INRS prévention risques professionnels évaluation terrain 2026",
-      "prompt": "a factory workshop bench with safety tools, pixel art, side view, single object",
-      "etiquette": "Atelier",
+      "n": 8,
+      "type": "pd_flux",
+      "titre": "3 TEMPS, 1 DOCUMENT",
+      "title": "3 TEMPS, 1 DOCUMENT",
+      "mot_fort": "DOCUMENT",
+      "de": {
+        "label": "Évaluer",
+        "prompt": "a magnifying glass over a document, pixel art, single object"
+      },
+      "vers": {
+        "label": "Document",
+        "prompt": "an open document with a checklist, pixel art, single object"
+      },
+      "montant": "3 temps",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -230,21 +256,14 @@
       "duration": 5.7
     },
     {
-      "n": 8,
-      "type": "pd_versus",
-      "titre": "Classer ou agir ?",
-      "mot_fort": "agir",
-      "de": {
-        "label": "Classeur",
-        "prompt": "a closed filing binder, pixel art, single object"
-      },
-      "vers": {
-        "label": "Prévention",
-        "prompt": "a green shield icon, pixel art, single object"
-      },
-      "gauche": "Classeur",
-      "droite": "Prévention",
-      "verdict": "La prévention compte",
+      "n": 9,
+      "type": "pd_objet",
+      "titre": "LA VIE DE L'ENTREPRISE",
+      "title": "LA VIE DE L'ENTREPRISE",
+      "mot_fort": "VIE",
+      "prompt": "a clipboard with a document and a heartbeat line, pixel art, side view, single object",
+      "etiquette": "Vie de l'entreprise",
+      "legende": "Le document suit l'entreprise",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -255,15 +274,13 @@
       "duration": 4.9
     },
     {
-      "n": 9,
-      "type": "pd_jauge",
-      "titre": "Ni trop tard, ni jamais",
-      "mot_fort": "jamais",
-      "fond_photo_requete": "ministère du Travail prévention risques professionnels 2026",
-      "valeur": null,
-      "niveau": "régulier",
-      "etiquette": "Rythme",
-      "legende": "Le texte impose une mise à jour",
+      "n": 10,
+      "type": "photo",
+      "titre": "NOUVEAU POSTE, RISQUE NEUF",
+      "title": "NOUVEAU POSTE, RISQUE NEUF",
+      "mot_fort": "NEUF",
+      "fond_photo_requete": "INRS prévention risques professionnels évaluation terrain 2026",
+      "src": "",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -274,12 +291,13 @@
       "duration": 5.7
     },
     {
-      "n": 10,
+      "n": 11,
       "type": "pd_tampon",
-      "titre": "Le texte : R4121-1",
-      "mot_fort": "R4121-1",
-      "tampon": "R4121-1",
-      "prompt": "an open law book with a bookmark, pixel art, side view, single object",
+      "titre": "DATE DU DUERP ?",
+      "title": "DATE DU DUERP ?",
+      "mot_fort": "DATE",
+      "tampon": "À VÉRIFIER",
+      "prompt": "a dated document with a stamp, pixel art, side view, single object",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -290,20 +308,13 @@
       "duration": 5.3
     },
     {
-      "n": 11,
-      "type": "pd_flux",
-      "titre": "De l'évaluation au plan",
-      "mot_fort": "plan",
+      "n": 12,
+      "type": "photo",
+      "titre": "PAS UN CLASSEUR",
+      "title": "PAS UN CLASSEUR",
+      "mot_fort": "CLASSEUR",
       "fond_photo_requete": "risques professionnels document unique bureau classeur 2026",
-      "de": {
-        "label": "Évaluation",
-        "prompt": "a magnifying glass over a document, pixel art, single object"
-      },
-      "vers": {
-        "label": "Plan d'action",
-        "prompt": "a checklist with arrows, pixel art, single object"
-      },
-      "montant": "suivi",
+      "src": "",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -314,12 +325,13 @@
       "duration": 5.7
     },
     {
-      "n": 12,
-      "type": "pd_objet",
-      "titre": "Pas un simple classement",
-      "mot_fort": "classement",
-      "prompt": "a dusty filing cabinet closed with a red cross on it, pixel art, side view, single object",
-      "etiquette": "Classement",
+      "n": 13,
+      "type": "photo",
+      "titre": "REPÈRES OFFICIELS",
+      "title": "REPÈRES OFFICIELS",
+      "mot_fort": "REPÈRES",
+      "fond_photo_requete": "ministère du Travail prévention risques professionnels 2026",
+      "src": "",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -330,13 +342,14 @@
       "duration": 5.7
     },
     {
-      "n": 13,
-      "type": "pd_objet",
-      "titre": "Un document vivant",
-      "mot_fort": "vivant",
-      "fond_photo_requete": "document unique d'évaluation des risques DUERP entreprise 2026",
-      "prompt": "an open document with a green refresh arrow, pixel art, side view, single object",
-      "etiquette": "Mise à jour",
+      "n": 14,
+      "type": "pd_chiffre",
+      "titre": "R4121-1",
+      "title": "R4121-1",
+      "mot_fort": "R4121-1",
+      "valeur": null,
+      "legende": "Article du Code du travail",
+      "source": "Code du travail (R4121-1)",
       "dialogue": [
         {
           "qui": "narrateur",
@@ -347,18 +360,14 @@
       "duration": 5.3
     },
     {
-      "n": 14,
-      "type": "quiz",
-      "titre": "Vous le saviez ?",
-      "mot_fort": "saviez",
-      "question": "Quand mettre à jour le DUERP ?",
-      "options": [
-        "Dès qu'un risque change",
-        "Une seule fois, à la création",
-        "Jamais après la signature"
-      ],
-      "bonne": 0,
-      "prompt": "a question mark over an open document, pixel art, single object",
+      "n": 15,
+      "type": "outro",
+      "titre": "VOTRE DATE ?",
+      "title": "VOTRE DATE ?",
+      "mot_fort": "DATE",
+      "prompt": "an open document with a question mark, pixel art, single object",
+      "text": "Quand avez-vous mis à jour le vôtre ?",
+      "cta": "Dites-le en commentaire",
       "dialogue": [
         {
           "qui": "narrateur",

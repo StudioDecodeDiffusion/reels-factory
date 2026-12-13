@@ -1,0 +1,44 @@
+{
+  "id": "qhse-20261213-0800",
+  "agent": "7.4",
+  "passage": 2,
+  "decision": "go",
+  "motif": "Scénario et DA cohérents plan par plan (15 plans / 15 scènes, mêmes types, mêmes titres, durée 4 s chacun). Référence R4121-1 présente et correcte. Durée 60 s (≥ 55 s). Quiz retiré des deux fichiers. Aucun défaut bloquant.",
+  "verifications": {
+    "coherence_plan_par_plan": "ok : 15 plans scénario = 15 scènes DA, même ordre, même type, même titre (texte_ecran = titre)",
+    "duree": "ok : 15 x 4.0 s = 60 s (seuil 55 s)",
+    "reference_R4121-1": "ok : scène 5 (règle), scène 14 (référence seule, aucun chiffre affiché), légende et source",
+    "contenu_juridique": "ok : R4121-1 impose à l'employeur de transcrire et mettre à jour le document unique (cohérent avec scènes 4, 5, 6 et légende)",
+    "quiz": "ok : absent du scénario et de la DA",
+    "voix": "ok : voix_override.narrateur et mascotte présents ; dialogues narrateur non vides (la mascotte n'a pas de réplique dans le scénario, sans effet bloquant)",
+    "photos": "ok : scènes 2, 5, 6, 10, 12, 13 en requête seule, sans URL ni visage"
+  },
+  "corrections": [
+    {
+      "plan": 9,
+      "type": "fait_a_corriger",
+      "constat": "« Le document suit la vie de l'entreprise, pas un calendrier. » est trop absolu : le texte prévoit aussi une mise à jour annuelle dans les entreprises d'au moins 11 salariés (R4121-2, à vérifier avant publication).",
+      "proposition": "« Le document suit la vie de l'entreprise : il se met à jour à chaque changement de risque. »",
+      "bloquant": false
+    },
+    {
+      "plan": 10,
+      "type": "fond",
+      "constat": "« Nouveau poste, nouveau produit » : le produit n'est pas un risque type du DUERP ; formulation à préciser (équipement, procédé ou poste).",
+      "proposition": "« Nouveau poste, nouveau procédé : le risque change, le document doit suivre. »",
+      "bloquant": false
+    },
+    {
+      "plan": 7,
+      "type": "finition",
+      "constat": "Dialogue « Ce document unique regroupe les risques identifiés » : le document ne regroupe pas les risques, il les transcrit.",
+      "proposition": "« Ce document unique transcrit les risques identifiés dans l'entreprise. »",
+      "bloquant": false
+    }
+  ],
+  "verifie_avant_publication": [
+    "Vérifier le numéro R4121-2 et la règle de mise à jour annuelle (11 salariés) avant publication.",
+    "Les photos de fond (plans 2, 5, 6, 10, 12, 13) restent à trouver par l'agent 8 avec droits d'usage ; aucune image de presse ni personne identifiable."
+  ],
+  "message_au_manager": "7.4 passage 2 : GO. Cohérence plan par plan, R4121-1 et durée 60 s validés. Trois corrections non bloquantes (plan 9 à corriger en priorité)."
+}
