@@ -1,0 +1,60 @@
+{
+  "id": "qhse-20261213-0800",
+  "compte": "qhse",
+  "theme": {
+    "fond": "#F4EFE3",
+    "texte": "#1E1B16",
+    "accent": "#B5462E",
+    "accent2": "#2F6B5E",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_jour",
+    "palette": ["#F4EFE3", "#E6DCC8", "#B5462E", "#2F6B5E", "#1E1B16", "#6B6358"],
+    "mise_en_page": "jt",
+    "tenues": {"narrateur": "science", "mascotte": "detective"}
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "aucune (sujet de la file ; veille hors périmètre)",
+    "fonctionnement": "mythe_realite",
+    "mise_en_page": "jt",
+    "musique": "orchestral",
+    "voix": "V4+V2",
+    "palette": "papier_jour"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?ref=jessica&exag=0.7&cfg=0.35",
+    "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte_effet": "aucun"
+  },
+  "musique": {
+    "genre": "orchestral",
+    "volume": 0.4,
+    "ambiance_globale": "curieux",
+    "ambiance_par_scene": {"1": "tension", "2": "curieux", "3": "curieux", "4": "curieux", "5": "curieux", "6": "curieux", "7": "curieux", "8": "curieux", "9": "curieux", "10": "curieux", "11": "curieux", "12": "curieux", "13": "curieux", "14": "joyeux"}
+  },
+  "sfx": {"1": ["impact"], "2": ["whoosh"], "3": ["pop"], "4": ["whoosh"], "5": ["pop"], "6": ["whoosh"], "7": ["pop"], "8": ["whoosh"], "9": ["pop"], "10": ["whoosh"], "11": ["pop"], "12": ["whoosh"], "13": ["pop"], "14": ["ding"]},
+  "scenes": [
+    {"n": 1, "type": "hook", "duree_s": 4.0, "titre": "Pas un papier à classer", "title": "Pas un papier à classer", "mot_fort": "papier", "fond_photo_requete": "document unique d'évaluation des risques DUERP entreprise 2026", "prompt": "a closed document binder on a desk with a large question mark, pixel art, side view, single object"},
+    {"n": 2, "type": "pd_objet", "duree_s": 4.0, "titre": "Le mythe du classeur", "mot_fort": "classeur", "prompt": "a closed filing binder on a shelf, pixel art, side view, single object", "etiquette": "Classeur"},
+    {"n": 3, "type": "pd_flux", "duree_s": 4.0, "titre": "Le risque devient document", "mot_fort": "document", "fond_photo_requete": "évaluation des risques professionnels salariés atelier 2026", "de": {"label": "Risques", "prompt": "a warning triangle icon, pixel art, single object"}, "vers": {"label": "DUERP", "prompt": "an open document with a checklist, pixel art, single object"}, "montant": "évaluation"},
+    {"n": 4, "type": "pd_tampon", "duree_s": 4.0, "titre": "Transcrire chaque risque", "mot_fort": "transcrire", "tampon": "TRANSCRIT", "prompt": "a worker's checklist with each line ticked, pixel art, side view, single object"},
+    {"n": 5, "type": "pd_jauge", "duree_s": 4.0, "titre": "Une obligation continue", "mot_fort": "continue", "fond_photo_requete": "DUERP mise à jour prévention risques PME 2026", "valeur": null, "niveau": "permanent", "etiquette": "Mise à jour", "legende": "Dès qu'un risque change"},
+    {"n": 6, "type": "pd_flux", "duree_s": 4.0, "titre": "Le travail change, le DUERP suit", "mot_fort": "suit", "de": {"label": "Poste modifié", "prompt": "a worker's station with a moved tool, pixel art, single object"}, "vers": {"label": "DUERP révisé", "prompt": "an updated document with a pen, pixel art, single object"}, "montant": "mise à jour"},
+    {"n": 7, "type": "pd_objet", "duree_s": 4.0, "titre": "Un atelier, des risques", "mot_fort": "atelier", "fond_photo_requete": "INRS prévention risques professionnels évaluation terrain 2026", "prompt": "a factory workshop bench with safety tools, pixel art, side view, single object", "etiquette": "Atelier"},
+    {"n": 8, "type": "pd_versus", "duree_s": 4.0, "titre": "Classer ou agir ?", "mot_fort": "agir", "de": {"label": "Classeur", "prompt": "a closed filing binder, pixel art, single object"}, "vers": {"label": "Prévention", "prompt": "a green shield icon, pixel art, single object"}, "gauche": "Classeur", "droite": "Prévention", "verdict": "La prévention compte"},
+    {"n": 9, "type": "pd_jauge", "duree_s": 4.0, "titre": "Ni trop tard, ni jamais", "mot_fort": "jamais", "fond_photo_requete": "ministère du Travail prévention risques professionnels 2026", "valeur": null, "niveau": "régulier", "etiquette": "Rythme", "legende": "Le texte impose une mise à jour"},
+    {"n": 10, "type": "pd_tampon", "duree_s": 4.0, "titre": "Le texte : R4121-1", "mot_fort": "R4121-1", "tampon": "R4121-1", "prompt": "an open law book with a bookmark, pixel art, side view, single object"},
+    {"n": 11, "type": "pd_flux", "duree_s": 4.0, "titre": "De l'évaluation au plan", "mot_fort": "plan", "fond_photo_requete": "risques professionnels document unique bureau classeur 2026", "de": {"label": "Évaluation", "prompt": "a magnifying glass over a document, pixel art, single object"}, "vers": {"label": "Plan d'action", "prompt": "a checklist with arrows, pixel art, single object"}, "montant": "suivi"},
+    {"n": 12, "type": "pd_objet", "duree_s": 4.0, "titre": "Pas un simple classement", "mot_fort": "classement", "prompt": "a dusty filing cabinet closed with a red cross on it, pixel art, side view, single object", "etiquette": "Classement"},
+    {"n": 13, "type": "pd_objet", "duree_s": 4.0, "titre": "Un document vivant", "mot_fort": "vivant", "fond_photo_requete": "document unique d'évaluation des risques DUERP entreprise 2026", "prompt": "an open document with a green refresh arrow, pixel art, side view, single object", "etiquette": "Mise à jour"},
+    {"n": 14, "type": "quiz", "duree_s": 4.0, "titre": "Vous le saviez ?", "mot_fort": "saviez", "question": "Quand mettre à jour le DUERP ?", "options": ["Dès qu'un risque change", "Une seule fois, à la création", "Jamais après la signature"], "bonne": 0, "prompt": "a question mark over an open document, pixel art, single object"}
+  ],
+  "consignes_animation": "Rythme : un plan toutes les 4 s, 14 scènes, durée 56 s, un plan par plan du scénario dans le même ordre. Titres 3 à 5 mots, mot_fort en accent rouge #B5462E ; étiquettes courtes. Fond papier crème : texte encre #1E1B16 partout. Scènes avec fond_photo_requete (1, 3, 5, 7, 9, 11, 13) : photo réelle assombrie en fond, pd_* animé au premier plan. Scène 4 : tampon animé. Scène 6 : flux animé. Scène 8 : versus avec verdict. Scènes 5 et 9 : jauge qualitative, sans chiffre. Pas de personne réelle, pas de visage. Mascotte en tenue détective seulement sur la scène 14.",
+  "evolution_charte": "aucune (palette papier_jour pour cette vidéo seulement)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA qhse-20261213-0800 (DUERP, article R4121-1) : style pixeldoc, palette papier_jour (dernière vidéo en bleu_nuit), mise en page jt, musique orchestral, voix V4+V2, accroche question_choc, fonctionnement mythe_realite. 14 scènes de 4 s, 7 scènes avec photo réelle recherchée (fond_photo_requete, sans URL car le concept n'en contient pas). Aucun chiffre affiché ; la seule référence affichée est l'article R4121-1."
+}
