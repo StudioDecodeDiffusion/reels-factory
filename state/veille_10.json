@@ -1,6 +1,6 @@
 {
- "semaine": "2026-S48",
- "date": "2026-11-29",
+ "semaine": "2026-S50",
+ "date": "2026-12-13",
  "comptes": [
   {
    "nom": "AntifakenewsAI (Thomas Huchon)",
@@ -149,9 +149,14 @@
  "idees": [
   "Série numérotée « Décodé, épisode N » : Lou et Déco comme personnages récurrents d'un feuilleton de l'actu (même générique de 1 s, numéro d'épisode en bandeau) — les séries à personnages récurrents surperforment les posts isolés (Anijam 10/10/2026, estimation).",
   "« Vrai ou faux JT ? » hebdomadaire : décrire (sans la diffuser) une fausse vidéo IA virale, montrer ses 3 indices de trucage, ce qui est établi, sources à l'écran — on retourne la mécanique « FLASH » des faux JT contre eux.",
-  "Barre « loading » de l'info : une jauge 0→100 % en haut de l'écran qui avance à chaque fait sourcé, coupes calées sur le beat ; la jauge donne une raison de rester jusqu'à 100 %."
+  "Barre « loading » de l'info : une jauge 0→100 % en haut de l'écran qui avance à chaque fait sourcé, coupes calées sur le beat ; la jauge donne une raison de rester jusqu'à 100 %.",
+  {
+   "idee": "Vérifier que chaque vidéo Décodé reste stylisée (pixel art) ; si un personnage devient réaliste, ajouter la mention IA avant publication.",
+   "source": "TechCrunch 02/12/2026 ; Siècle Digital 03/12/2026",
+   "agent": "6 et 7"
+  }
  ],
- "position_decode": "Toujours quasi seuls sur l'actu française expliquée par IA et transparents sur ce qui est indexé. Cette semaine, Instagram impose une étiquette « Profil généré par IA » aux comptes qui montrent une personne générée : Décodé doit vérifier que ses personnages animés (pixel art, non réalistes) n'entrent pas dans ce cadre, et l'afficher si besoin. Notre différence reste le format animé, le dialogue Lou/Déco et les sources visibles.",
+ "position_decode": "Toujours quasi seuls sur l'actu française expliquée par IA et transparents sur ce qui est indexé. Cette semaine, Instagram impose une étiquette « Profil généré par IA » aux comptes qui montrent une personne générée : Décodé doit vérifier que ses personnages animés (pixel art, non réalistes) n'entrent pas dans ce cadre, et l'afficher si besoin. Notre différence reste le format animé, le dialogue Lou/Déco et les sources visibles. Mise à jour 13/12/2026 : Instagram (TechCrunch, 02/12/2026 ; Siècle Digital, 03/12/2026) limite la portée et les recommandations des contenus réalistes générés par IA non étiquetés ; les styles clairement stylisés (dessins animés, art numérique) sont exemptés. Décodé (pixel art, animé) n'est pas concerné a priori : garder la mention IA si un visage réaliste apparaît. Étiquette volontaire « Créateur IA » testée depuis mai 2026 (Siècle Digital, 05/05/2026).",
  "a_reprendre_style": [
   "Personnages persistants : Lou et Déco restent à l'écran d'une scène à l'autre (pas de nouvelle entrée par le bas à chaque scène) ; seule l'expression change. Aujourd'hui le Duo est remonté dans chaque Sequence (dialogue.tsx, entree=2/6) → saut visible à chaque coupe.",
   "Transition par recouvrement de 6 à 10 images : la scène sortante continue (glisse/zoom de sortie) pendant que la suivante entre, au lieu d'une coupe sèche suivie de la dissolution pixel de l'ancienne couleur seule (TransitionPixel 12 images).",
@@ -235,7 +240,7 @@
   "20/10/2026 : Instagram impose le label « Profil généré par IA » aux comptes qui mettent en scène un personnage entièrement IA ; les profils qui refusent de se signaler peuvent voir leur portée réduite (source : Les Actus du Net, 20/10/2026, https://www.lesactusdunet.com/2026/10/20/instagram-va-retrograder-les-faux-humains-qui-refusent-davouer-quils-sont-generes-par-ia/).",
   "23/10/2026 : comptes Instagram « générés par IA » qui volent des sketchs de comédiens pour devenir viraux ; aucun nom ni chiffre donné ; enquête en cours (source : BFM TV, reprise sur titrespresse.com, https://www.titrespresse.com/26225142603/ia-instagram-tendance)."
  ],
- "a_decortiquer_note": "2026-12-10 : recherche web (2 requêtes) : aucune URL de vidéo directe vérifiable d'un compte d'actu IA francophone qui perce. Résultats = articles génériques (outils, algorithme, « faux Conan » IA sans compte d'actu identifié). Aucun lien inventé ; pages Instagram non accessibles sans connexion (interdit). Besoin : liens directs du propriétaire.",
+ "a_decortiquer_note": "13/12/2026 : aucune vidéo précise vérifiable pour laboscope, belltakesocial ou phyzolof (aucun résultat indexé, Instagram non consultable sans connexion, interdite). Liste laissée vide plutôt que d'inventer un lien. À renseigner par le propriétaire (lien d'une vidéo publique) ou par une prochaine recherche indexée.",
  "nouvelles_sources": [
   {
    "date": "2026-09-01",
