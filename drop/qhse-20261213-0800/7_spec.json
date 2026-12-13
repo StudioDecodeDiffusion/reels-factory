@@ -1,0 +1,381 @@
+{
+  "id": "qhse-20261213-0800",
+  "compte": "qhse",
+  "theme": {
+    "fond": "#F4EFE3",
+    "texte": "#1E1B16",
+    "accent": "#B5462E",
+    "accent2": "#2F6B5E",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_jour",
+    "palette": [
+      "#F4EFE3",
+      "#E6DCC8",
+      "#B5462E",
+      "#2F6B5E",
+      "#1E1B16",
+      "#6B6358"
+    ],
+    "mise_en_page": "jt",
+    "tenues": {
+      "narrateur": "science",
+      "mascotte": "detective"
+    }
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "aucune (sujet de la file ; veille hors périmètre)",
+    "fonctionnement": "mythe_realite",
+    "mise_en_page": "jt",
+    "musique": "orchestral",
+    "voix": "V4+V2",
+    "palette": "papier_jour"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?ref=jessica&exag=0.7&cfg=0.35",
+    "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "whoosh"
+    ],
+    "15": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "orchestral",
+    "volume": 0.4
+  },
+  "titre_miniature": "Le DUERP n'est pas un papier à classer",
+  "mots_choc": "pas un papier",
+  "surtitre_miniature": "Employeur · en continu",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "TON DUERP, À JOUR ?",
+      "title": "TON DUERP, À JOUR ?",
+      "mot_fort": "JOUR",
+      "prompt": "a closed document binder on a desk with a large question mark, pixel art, side view, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le DUERP n'est pas un papier à classer.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 2,
+      "type": "photo",
+      "titre": "MIS À JOUR QUAND ?",
+      "title": "MIS À JOUR QUAND ?",
+      "mot_fort": "QUAND",
+      "fond_photo_requete": "document unique d'évaluation des risques DUERP entreprise 2026",
+      "src": "",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ton DUERP, tu l'as mis à jour quand la dernière fois ?",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 3,
+      "type": "pd_versus",
+      "titre": "MYTHE : UN PAPIER",
+      "title": "MYTHE : UN PAPIER",
+      "mot_fort": "MYTHE",
+      "de": {
+        "label": "Classeur",
+        "prompt": "a closed filing binder, pixel art, single object"
+      },
+      "vers": {
+        "label": "Rangé",
+        "prompt": "a dusty filing cabinet closed with a red cross, pixel art, single object"
+      },
+      "gauche": "Mythe",
+      "droite": "Un papier",
+      "verdict": "Faux",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Mythe : on rédige le DUERP une fois, puis on le range.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 4,
+      "type": "pd_versus",
+      "titre": "RÉALITÉ : À METTRE À JOUR",
+      "title": "RÉALITÉ : À METTRE À JOUR",
+      "mot_fort": "RÉALITÉ",
+      "de": {
+        "label": "Classeur",
+        "prompt": "a closed filing binder, pixel art, single object"
+      },
+      "vers": {
+        "label": "Mise à jour",
+        "prompt": "an open document with a green refresh arrow, pixel art, single object"
+      },
+      "gauche": "Mythe",
+      "droite": "Réalité",
+      "verdict": "Vrai : à mettre à jour",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Réalité : le texte impose de transcrire, puis de mettre à jour.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 5,
+      "type": "photo",
+      "titre": "R4121-1 : LA RÈGLE",
+      "title": "R4121-1 : LA RÈGLE",
+      "mot_fort": "RÈGLE",
+      "fond_photo_requete": "DUERP mise à jour prévention risques PME 2026",
+      "src": "",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "L'article R4121-1 du Code du travail fixe la règle pour l'employeur.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 6,
+      "type": "photo",
+      "titre": "TRANSCRIRE L'ÉVALUATION",
+      "title": "TRANSCRIRE L'ÉVALUATION",
+      "mot_fort": "TRANSCRIRE",
+      "fond_photo_requete": "évaluation des risques professionnels salariés atelier 2026",
+      "src": "",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Il transcrit les résultats de son évaluation des risques pour les salariés.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 7,
+      "type": "pd_objet",
+      "titre": "UN SEUL DOCUMENT",
+      "title": "UN SEUL DOCUMENT",
+      "mot_fort": "DOCUMENT",
+      "prompt": "a single open document on a desk, pixel art, side view, single object",
+      "etiquette": "Document unique",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce document unique regroupe les risques identifiés dans l'entreprise.",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 8,
+      "type": "pd_flux",
+      "titre": "3 TEMPS, 1 DOCUMENT",
+      "title": "3 TEMPS, 1 DOCUMENT",
+      "mot_fort": "DOCUMENT",
+      "de": {
+        "label": "Évaluer",
+        "prompt": "a magnifying glass over a document, pixel art, single object"
+      },
+      "vers": {
+        "label": "Document",
+        "prompt": "an open document with a checklist, pixel art, single object"
+      },
+      "montant": "3 temps",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Évaluer, transcrire, puis mettre à jour : trois temps, un seul document.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 9,
+      "type": "pd_objet",
+      "titre": "LA VIE DE L'ENTREPRISE",
+      "title": "LA VIE DE L'ENTREPRISE",
+      "mot_fort": "VIE",
+      "prompt": "a clipboard with a document and a heartbeat line, pixel art, side view, single object",
+      "etiquette": "Vie de l'entreprise",
+      "legende": "Le document suit l'entreprise",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le document suit la vie de l'entreprise, pas un calendrier.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 10,
+      "type": "photo",
+      "titre": "NOUVEAU POSTE, RISQUE NEUF",
+      "title": "NOUVEAU POSTE, RISQUE NEUF",
+      "mot_fort": "NEUF",
+      "fond_photo_requete": "INRS prévention risques professionnels évaluation terrain 2026",
+      "src": "",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Nouveau poste, nouveau produit : le risque change, le document doit suivre.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 11,
+      "type": "pd_tampon",
+      "titre": "DATE DU DUERP ?",
+      "title": "DATE DU DUERP ?",
+      "mot_fort": "DATE",
+      "tampon": "À VÉRIFIER",
+      "prompt": "a dated document with a stamp, pixel art, side view, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Si vous hésitez sur la date, vérifiez le document dès aujourd'hui.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 12,
+      "type": "photo",
+      "titre": "PAS UN CLASSEUR",
+      "title": "PAS UN CLASSEUR",
+      "mot_fort": "CLASSEUR",
+      "fond_photo_requete": "risques professionnels document unique bureau classeur 2026",
+      "src": "",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le DUERP n'est pas un papier à classer, il vit avec l'entreprise.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 13,
+      "type": "photo",
+      "titre": "REPÈRES OFFICIELS",
+      "title": "REPÈRES OFFICIELS",
+      "mot_fort": "REPÈRES",
+      "fond_photo_requete": "ministère du Travail prévention risques professionnels 2026",
+      "src": "",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "L'INRS et le ministère du Travail publient des repères pour bien démarrer.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 14,
+      "type": "pd_chiffre",
+      "titre": "R4121-1",
+      "title": "R4121-1",
+      "mot_fort": "R4121-1",
+      "valeur": null,
+      "legende": "Article du Code du travail",
+      "source": "Code du travail (R4121-1)",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Retenez la référence exacte : article R4121-1 du Code du travail.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 15,
+      "type": "outro",
+      "titre": "VOTRE DATE ?",
+      "title": "VOTRE DATE ?",
+      "mot_fort": "DATE",
+      "prompt": "an open document with a question mark, pixel art, single object",
+      "text": "Quand avez-vous mis à jour le vôtre ?",
+      "cta": "Dites-le en commentaire",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Et vous, quand avez-vous mis à jour le vôtre ? Dites-le en commentaire.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.1
+    }
+  ]
+}
