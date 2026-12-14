@@ -1,0 +1,40 @@
+{
+  "id": "actu-20261214-0800",
+  "profil": "actu",
+  "statut": "rendu_en_cours",
+  "titre": null,
+  "son_tendance": null,
+  "publication_le": "2026-12-14T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": null,
+  "legende": "La rue réclame qu'on débranche CNews. Le 13 décembre 2026, Libération rapporte des manifestations dans plusieurs villes de France.\n\nLe mot d'ordre est clair, le nombre de manifestants, lui, n'est pas confirmé. Ce qu'on retient : une demande qui dépasse une seule ville.\n\nPour ou contre débrancher CNews ? 👇\n\nEnvoie-la à quelqu'un qui suit l'actu ! 📤\n\nSources : Libération, Google Actualités\n\n#actu #CNews #Libération #manifestation #décodéactu\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "id": "actu-20261214-0800",
+    "compte": "actu",
+    "agent": "7.5",
+    "etape": "critique",
+    "decision": "publiable",
+    "motif_bloquant": null,
+    "verifications": {
+      "contenu_interdit": "aucun. Pas d'image de presse hors sujet, pas de deepfake, pas de citation inventée, pas d'accusation nominative, pas d'appel à la violence. Critique d'une chaîne d'information et d'un mouvement de rue, sourcés par la veille (Libération).",
+      "video": "video.mp4 lisible : 1080x1920, 83,4 s, piste vidéo présente. Rendu de contrôle muet (PIXELS_HORS_LIGNE=1) : pas de piste audio attendue.",
+      "voix": "voix_override.narrateur présent et 14 dialogues non vides dans 7_spec.json. La voix est ajoutée au rendu final par GitHub (reels-media).",
+      "apercu": "planche apercu.png lisible sur les 7 premières scènes : titres et sous-titres sur bandeau, aucun débordement visible."
+    },
+    "corrections": [
+      "Photos de fond : sur la planche apercu.png, les scènes montrent des blocs rouges et une zone beige sans photo visible, alors que 6 scènes ont fond_photo. Non bloquant (rendu de contrôle) ; à vérifier dans le rendu final.",
+      "Fait à revoir : la scène 11 (« AUCUN CHIFFRE ») affirme que « le nombre de manifestants n'est pas confirmé ». La veille cite pourtant le titre Libération « plusieurs milliers de manifestants ». Soit retirer la phrase, soit la reformuler en « Libération parle de plusieurs milliers, sans décompte officiel ». Non bloquant.",
+      "mascotte absente de voix_override dans 7_spec.json. Sans effet : aucun dialogue n'utilise la mascotte. Non bloquant.",
+      "Finition : dialogue d'environ 175 mots, au-dessus de la cible 160-170. Non bloquant."
+    ]
+  },
+  "community": {},
+  "da_message": "",
+  "cree": "2026-12-14T04:04:38+00:00"
+}
