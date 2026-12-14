@@ -1,14 +1,16 @@
 {
- "date": "2026-12-12",
- "bilan": "Aucun commentaire à classer (state/commentaires_actu.json vide) et aucune note du propriétaire en attente. 7 abonnés, stables depuis le 26/10. 30 publications ; la dernière date du 07/12 (37 vues, 33 comptes atteints, 0 interaction). Médiane 114 vues sur 30 publications ; moyenne des 10 dernières 93 vues. Aucune publication entre le 19/11 et le 07/12.",
+ "date": "2026-12-14",
+ "bilan": "Compte actu : 7 abonnés (stables depuis le 26/10). 30 publications, la dernière le 07/12 (0 vue et 0 compte atteint dans state/stats_actu.json du 14/12 05:05). Aucune note du propriétaire en attente. Le fichier state/commentaires_actu.json est vide : rien à classer ni à répondre.",
  "audience": {
   "questions": [],
   "demandes": [],
   "critiques": []
  },
  "recommandations": [
-  "Agent 3 (chiffres) : aucune nouvelle donnée de commentaires. Le pic du 18/10 (1 156 vues, 20 interactions) reste une valeur atypique à ne pas utiliser comme référence.",
-  "Agent 2 (tendances) : aucune remontée d'ambiance de communauté à intégrer aujourd'hui.",
-  "Rythme : aucune publication pendant 18 jours (19/11 puis 07/12) ; cause non vérifiée par l'agent 9."
+  "Agent 3 (chiffres) : les chiffres du feedback du 12/12 (dernière publication 37 vues, médiane 114) ne correspondent pas au fichier stats du 14/12 (0 vue sur le 07/12, médiane 0). Utiliser le fichier du 14/12 comme référence.",
+  "Agent 3 (chiffres) : 23 publications sur 30 à 0 vue dans le fichier du 14/12 ; moyenne des 10 plus récentes 28,6 vues. Pic du 18/10 : 191 vues, 171 comptes atteints (valeur isolée, à ne pas prendre comme médiane).",
+  "Agent 3 (chiffres) : le fichier stats du 14/12 indique 2 commentaires cumulés sur la publication du 18/10 (lien /reel/Deo1Sr6iZnW/), alors que commentaires_actu.json est vide : contenu non disponible, à ne pas interpréter.",
+  "Agent 2 (tendances) : aucune remontée d'ambiance de communauté (aucun commentaire exploitable) à intégrer aujourd'hui.",
+  "Rythme : aucune publication depuis le 07/12 (7 jours), après un trou de 18 jours (19/11 au 07/12). Cause non vérifiée par l'agent 9."
  ]
 }
