@@ -1,84 +1,127 @@
 {
-  "date": "2026-12-07",
-  "type": "strategie_complete (lundi)",
+  "date": "2026-12-14",
+  "type": "strategie_complete (lundi) + resume_quotidien",
   "compte": "qhse",
-  "sources": "state/rapport_3_qhse.json, travail/rapport8_qhse.json, travail/rapport3_qhse.md (chiffres des agents 9 et 3, sans recherche web)",
-  "statut": "audience faible (4 publications), abonnes non fiables, aucun revenu constate",
-  "ou_on_en_est": "4 publications (2 le 27/10, 1 le 22/11, 1 le 06/12), 266 vues cumulees, mediane 62,5, moyenne 67, 4 interactions (3 j'aime, 1 enregistrement), 0 commentaire. Aucun post entre le 22/11 et le 06/12.",
-  "statistiques_generales": {
-    "publications": 4,
-    "vues_cumulees": 266,
-    "vues_mediane": 62.5,
-    "vues_moyenne": 67,
-    "vues_min_max": "10 a 131",
-    "meilleure": "Seveso seuil haut (27/10) : 131 vues, reach 129, 2 interactions",
-    "plus_faible": "Qualiopi 7 criteres (06/12) : 10 vues, reach 9, 0 interaction",
-    "posts_reglementaires_precis": "2 posts (Seveso, EN 9100 clause 8.1.4) : 239 vues sur 266 et les 4 interactions",
-    "posts_generaux": "2 posts (ISO 9001 chiffre du million, Qualiopi) : 27 vues au total",
-    "heures_de_sortie": "27/10 (x2, mardi), 22/11 vers 14 h (dimanche), 06/12 vers 15 h (dimanche), heure de Paris : hors du creneau dimanche 08 h 00",
+  "sources": [
+    "state/rapport_3_qhse.json (agent 3, 14/12)",
+    "travail/rapport8_qhse.json (agent 9, 14/12)",
+    "state/strategie_12_qhse.json (version du 12/12, remplacee)",
+    "state/suivi_qhse.json et state/stats_qhse.json (cites par l'agent 3)"
+  ],
+  "recherche_externe": "Aucune. Aucun seuil de monetisation, aucune remuneration constatee ni statistique de createurs n'est cite ici : pas de source verifiee dans cette session. A faire avant toute decision de revenu.",
+  "prudence": [
+    "Le releve du 14/12 est incomplet (vues et portee a 0) : aucune decision ne repose sur ce releve seul.",
+    "stats_qhse.json donne 0 vue pour le Seveso (27/10, portee 129) et l'EN 9100 (22/11) ; suivi_qhse.json donne 131 et 108 vues. Retenu : suivi, a recouper.",
+    "Echantillon : 5 publications, 0 abonne depuis le 25/10. Pas de tendance etablie."
+  ],
+  "ou_on_en_est": {
+    "publications": 5,
+    "abonnes": 0,
+    "abonnes_depuis": "25/10",
     "commentaires": 0,
-    "abonnes": "0 du 25/10 au 06/12 : non fiable, aucune conclusion de croissance",
+    "interactions_total": 4,
+    "vues_mediane": 17,
+    "vues_moyenne": 55.4,
+    "vues_min_max": "10 a 131",
+    "meilleure": "Seveso seuil haut (27/10) : 131 vues (suivi_qhse.json)",
+    "derniere": "DUERP (13/12) : 10 vues au releve du 13/12, a confirmer",
     "revenus": "aucun revenu constate"
   },
+  "ce_qui_a_bouge": [
+    "Mediane revue de 62,5 (4 posts) a 17 (5 posts) : l'ancienne reference n'est plus valable.",
+    "Un post du 13/12 existe (le rapport precedent disait « aucune publication depuis le 06/12 »).",
+    "Les deux posts nommant une norme ou un site precis restent les meilleurs (131 et 108 vues), stables depuis fin octobre / novembre."
+  ],
+  "statistiques_generales": {
+    "statut": "Donnees internes uniquement. Les fourchettes de revenus par palier d'abonnes, les CPM et les prix de Reels sponsorises ne sont pas sourcees dans cette session : elles sont omises plutot qu'estimees.",
+    "suivi_public": "Le suivi public mentionne dans la mission (instrack.app) n'a pas ete consulte : aucune donnee externe n'est ajoutee."
+  },
   "sources_de_revenus": {
-    "statut": "aucune source activable a ce stade",
-    "pistes_a_verifier": [
-      "Programmes de monetisation Meta : conditions d'acces non verifiees dans cette session, aucun seuil avance",
-      "Contenus de marque ou partenariats : seulement apres une audience stable et verifiee",
-      "Reprise sur d'autres plateformes : a evaluer apres une serie de posts de test"
+    "statut": "Aucune source activable a ce stade.",
+    "pistes": [
+      {
+        "piste": "Programmes de monetisation Meta",
+        "conditions": "non verifiees ici (seuils a lire sur la page officielle)",
+        "eligibilite_france": "non verifiee",
+        "compatibilite": "a verifier : contenu original, regles sur l'IA et l'actualite"
+      },
+      {
+        "piste": "Partenariats de marque / contenus sponsorises",
+        "conditions": "audience stable et verifiee requise : non atteinte",
+        "compatibilite": "compte QSE : possible a terme, a verifier"
+      },
+      {
+        "piste": "Affiliation et produits numeriques",
+        "conditions": "non etudie",
+        "compatibilite": "non evaluee"
+      },
+      {
+        "piste": "Reprise sur TikTok / YouTube Shorts",
+        "conditions": "non verifiees",
+        "compatibilite": "non evaluee"
+      }
     ]
   },
   "plan_action": [
-    "Dim. 13/12 08 h 00 (creneau du profil) : une video reglementaire avec reference precise du texte (agents 4 a 6, pipeline normal). C'est le test de la semaine.",
-    "Avant le 14/12, agent 9 : expliquer les sorties hors creneau (14 h et 15 h constates) et l'etat du compteur d'abonnes ; ne plus utiliser les abonnes comme indicateur tant que la valeur n'est pas fiable.",
-    "Avant le 14/12, agent 3 : bilan du test a 72 h face a la mediane de 62,5 vues. Lecture indicative sur un seul post, aucune conclusion de croissance.",
-    "Cadence : tenir au moins 1 post par semaine sur le creneau dimanche 08 h 00 ; aucun post general sans reference de texte tant que le test n'est pas lu.",
-    "Hors agent 10 (proprietaire ou technique) : verifier la chaine de publication qui sort les posts hors creneau."
+    {
+      "quand": "Lundi 14/12",
+      "qui": "Proprietaire / agent 3",
+      "action": "Relire stats_qhse.json (Seveso, EN 9100) et recouper avec suivi_qhse.json avant tout classement. Refaire le releve du 14/12."
+    },
+    {
+      "quand": "Cette semaine",
+      "qui": "Agents 4 et 5",
+      "action": "Deux posts sur le modele Seveso (une usine ou une norme precise, cas concret) et un post en liste de chiffres : test de l'agent 3."
+    },
+    {
+      "quand": "Cette semaine",
+      "qui": "Agent 3",
+      "action": "Comparer les vues a 48 h a la mediane de 17 vues (5 posts). Lecture indicative seulement."
+    },
+    {
+      "quand": "Cette semaine",
+      "qui": "Agent 9 et proprietaire",
+      "action": "Reprendre un rythme regulier : objectif interne d'au moins 1 post par semaine (proposition, pas un seuil externe)."
+    },
+    {
+      "quand": "Cette semaine",
+      "qui": "Agent 9",
+      "action": "Terminer les legendes par une question pour obtenir un premier commentaire (0 commentaire a ce jour)."
+    },
+    {
+      "quand": "Dans 2 semaines (environ 28/12)",
+      "qui": "Agent 10",
+      "action": "Bilan du test : comparer les deux modeles sur au moins 4 posts. Pas de conclusion avant."
+    },
+    {
+      "quand": "Avant toute piste de revenu",
+      "qui": "Agent 10 (recherche)",
+      "action": "Verifier sur les pages officielles les conditions des programmes de monetisation et les regles sur le contenu IA, avec date et source, avant d'ecrire un chiffre."
+    }
+  ],
+  "objectifs_internes": [
+    "Mediane superieure a 17 vues sur 4 posts consecutifs (proposition de l'agent 10, a revoir apres le test).",
+    "Au moins 1 abonne sur les 4 prochaines semaines (le compteur est a 0 depuis le 25/10 : a confirmer)."
   ],
   "risques": [
-    "4 publications seulement : chiffres indicatifs, aucune conclusion d'audience solide.",
+    "Decider sur 5 posts et un releve incomplet : la prudence doit rester la regle.",
     "Compteur d'abonnes a 0 : erreur de suivi probable, a confirmer.",
-    "Le post Qualiopi du 06/12 : on ne sait pas s'il citait un article precis ; ne pas en tirer de regle avant verification.",
+    "Regles Meta sur le contenu IA et l'actualite : non verifiees ici.",
     "Droits sur les normes (ISO, EN) : citer sans reproduire le texte.",
-    "Ne pas nommer une entreprise reelle sans source."
+    "Ne nommer aucune entreprise reelle sans source."
   ],
   "questions_agents": {
-    "agent_9": "Pourquoi les 4 posts sont-ils sortis hors du dimanche 08 h 00 (27/10 mardi, 22/11 et 06/12 vers 14-15 h) ? Le job qhse-20261027-1200 est-il bien le bon ?",
-    "agent_3": "Le compteur d'abonnes peut-il etre recoupe avec les vues et les enregistrements ? Le post Qualiopi du 06/12 citait-il un article precis ?"
+    "agent_3": "Le Seveso et l'EN 9100 ont-ils ete mesures a 48 h dans le meme releve ? Le releve du 14/12 sera-t-il complet demain ?",
+    "agent_9": "Le post du 13/12 a-t-il recu des commentaires ou des enregistrements depuis ? Quelle est la cause des sorties hors creneau constatees ?"
   },
-  "reperes_projection": {
-    "vues_mediane": 62.5,
-    "meilleure": 131
-  },
-  "date_maj_resume": "2026-12-12",
-  "dernier_resume": {
-    "date": "2026-12-07",
-    "type": "strategie_complete (lundi)",
-    "ou_on_en_est": "4 publications, 266 vues, mediane 62,5, 4 interactions. Abonnes non fiables. Aucun revenu.",
+  "notes_lues": "Aucune note en attente pour l'agent 10 (rien a marquer comme lu).",
+  "resume_quotidien": {
+    "ou_on_en_est": "5 publications, 0 abonne, mediane 17 vues, 0 commentaire, aucun revenu.",
+    "ce_qui_a_bouge": "Un post du 13/12 (10 vues). Mediane revue a la baisse (62,5 -> 17).",
     "actions_du_jour": [
-      "Dim. 13/12 08 h 00 : video reglementaire avec reference precise (test).",
-      "Agent 9 : expliquer les sorties hors creneau et l'etat du compteur d'abonnes.",
-      "Agent 3 : bilan du test a 72 h face a la mediane 62,5."
-    ],
-    "sources": "state/rapport_3_qhse.json, travail/rapport8_qhse.json, travail/rapport3_qhse.md"
-  },
-  "resume_du_jour": {
-    "date": "2026-12-12",
-    "type": "resume_quotidien",
-    "etat": {
-      "abonnes": 0,
-      "abonnes_depuis": "25/10",
-      "publications": 4,
-      "mediane_vues": 62.5,
-      "derniere": "06/12 : 11 vues, 0 interaction",
-      "interactions_total": 4
-    },
-    "ce_qui_a_bouge": "Rien depuis le 06/12 (publication du 06/12 : 11 vues). Toujours 0 abonné.",
-    "actions_du_jour": [
-      "Manager : prévoir une publication cette semaine, aucune depuis le 06/12.",
-      "Agents 4 et 5 : partir d'un cas concret d'entreprise (modèle Seveso du 27/10, 131 vues) plutôt que d'une liste de chiffres.",
-      "Agent 9 : ajouter une question en fin de légende pour obtenir un premier commentaire."
-    ],
-    "source": "state/stats_qhse.json, state/abonnes_qhse.json, state/rapport_3_qhse.json, travail/rapport8_qhse.json"
+      "Relire stats_qhse.json avant tout classement.",
+      "Tester 2 posts Seveso et 1 liste de chiffres cette semaine.",
+      "Viser au moins 1 post par semaine."
+    ]
   }
 }
