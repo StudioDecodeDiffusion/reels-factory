@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-14",
   "compte": "science",
-  "source_donnees": "state/stats_science.json (maj 2026-12-12, par post), state/suivi_science.json (relevés quotidiens), state/abonnes_science.json (0 abonné depuis le 25/10), state/feedback_cm_science.json (agent 9 : aucun commentaire).",
+  "source_donnees": "state/suivi_science.json (relevés quotidiens par post : chiffre retenu = maximum observé, les vues ne baissent pas), state/abonnes_science.json (0 abonné du 25/10 au 14/12, 7 publications), state/stats_science.json (maj 2026-12-14 : valeurs à 0 jugées comme des relevés manquants), state/feedback_cm_science.json (agent 9 : 0 commentaire).",
+  "bilan": "7 publications, 0 abonné depuis le 25/10. Vues par post entre 10 et 120 (médiane 108, moyenne 85,4, total 598). 1 interaction (1 enregistrement) sur 598 vues.",
   "classement": [
     {
       "date": "2026-10-27",
@@ -10,22 +11,10 @@
       "sujet": "robot canard qui tient sur 2 pattes"
     },
     {
-      "date": "2026-10-27",
-      "vues": 101,
-      "interactions": 0,
-      "sujet": "avion de 575 t qui ne tombe pas"
-    },
-    {
       "date": "2026-10-28",
       "vues": 119,
       "interactions": 0,
       "sujet": "pont de Tacoma Narrows (1940)"
-    },
-    {
-      "date": "2026-11-11",
-      "vues": 108,
-      "interactions": 0,
-      "sujet": "dalle sans acier qui se fissure"
     },
     {
       "date": "2026-11-18",
@@ -34,35 +23,59 @@
       "sujet": "trois pompes, cinq rounds"
     },
     {
+      "date": "2026-11-11",
+      "vues": 108,
+      "interactions": 0,
+      "sujet": "dalle sans acier qui se fissure"
+    },
+    {
+      "date": "2026-10-27",
+      "vues": 101,
+      "interactions": 0,
+      "sujet": "avion de 575 t qui ne tombe pas"
+    },
+    {
+      "date": "2026-11-04",
+      "vues": 30,
+      "interactions": 0,
+      "sujet": "moteur sans essence (Mondial de l'auto)"
+    },
+    {
       "date": "2026-12-09",
       "vues": 10,
       "interactions": 0,
-      "sujet": "robot qui marche (dernier post, 3 jours)"
+      "sujet": "robot humanoide qui tient debout"
     }
   ],
   "ce_qui_marche": [
-    "Cinq posts sur sept entre 101 et 120 vues : démonstrations physiques courtes (ponts, dalle, pompes, avion).",
-    "Les vues se stabilisent en 1 à 2 jours dans le suivi : le 10 vues du 09/12 est déjà proche du total."
+    "Cinq posts sur sept entre 101 et 120 vues : demonstrations physiques courtes (ponts, dalle, pompes, avion, robot canard).",
+    "Les vues se stabilisent en 1 a 2 jours pour 5 posts sur 7 (ex. dalle 108 le jour 1, pompes 109 puis 110)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Aucune interaction sauf 1 (enregistrement, 27/10) : 1 interaction sur 598 vues.",
-    "Aucun abonné depuis le lancement (25/10).",
-    "21 jours sans publication entre le 18/11 et le 09/12 ; le 04/11 (moteur sans essence) n'a fait que 30 vues."
+    "1 interaction sur 598 vues ; 0 abonne sur toute la periode.",
+    "21 jours sans publication entre le 18/11 et le 09/12.",
+    "Les 2 posts d'actualite purs (moteur 30 vues, robot humanoide 10 vues) sont sous la mediane. Le robot canard, lui aussi d'actualite, fait 120 : l'actualite seule ne suffit pas (n = 7, hypothese)."
+  ],
+  "ecarts": [
+    "Post du 09/12 : stats_science.json l'affiche a 0, mais suivi_science.json donne 9 (9/12), 9 (10/12), 10 (11/12). Le retour du 12/12 (10 vues) est juste. Le 0 est un releve manquant, pas un vrai zero.",
+    "5 autres posts ont aussi 0 dans stats_science.json alors que leur maximum suivi est positif (canard 120, pont 119, avion 101, moteur 30, dalle 108). Ne pas lire stats_science.json seul.",
+    "Le compte @decodeactu (instrack.app) n'a pas ete utilise : ce n'est pas le compte science."
   ],
   "enseignements": [
-    "Garder les démonstrations physiques de 60 à 120 vues comme base de sujets.",
-    "Le 09/12 (10 vues) est un signal faible mais déjà stabilisé : ne pas le juger sur 48 h, il est déjà au plus bas du compte.",
-    "Aucune question en fin de légende jusqu'ici : sans commentaire, impossible de mesurer l'engagement. Hypothèse à tester, pas une règle."
+    "Garder les demonstrations physiques de 100 a 120 vues comme base de sujets.",
+    "Ne pas juger le post du 09/12 sur 48 h : il est deja a son plus bas (10 vues) et les vues sont stables.",
+    "Aucune question en fin de legende jusqu'ici : sans commentaire, l'engagement reste non mesurable. Hypothese a tester."
   ],
-  "test": "Cette semaine : 2 vidéos de démonstration physique (au format des 27/10 et 11/11) et 1 vidéo avec une question en fin de légende ; comparer les vues à 48 h à la médiane de 108.",
+  "test": "Cette semaine : 2 demonstrations physiques (format des 27/10 et 11/11) et 1 video avec une question en fin de legende. Comparer les vues a 48 h a la mediane de 108.",
   "reperes_projection": {
     "vues_mediane": 108,
     "moyenne": 85.4,
-    "fourchette_typique": "65 à 115 vues (quartiles, 7 posts)",
+    "fourchette_typique": "101 a 120 vues sur 5 posts de demonstration ; 10 a 30 pour les 2 posts d'actualite",
     "meilleure": 120,
     "meilleure_note": "robot canard du 27/10"
   },
   "corrections": [
-    "Le rapport 9 recommandait d'attendre 48 h avant de juger le post du 09/12 : les vues se stabilisent en 1 à 2 jours, donc inutile. Le post est un signal faible, pas une donnée à suivre."
+    "Le rapport 9 recommandait d'attendre 48 h pour le post du 09/12 : inutile, il est stable a 10 vues.",
+    "Le 0 de stats_science.json (14/12) n'est pas une baisse : un releve manquant."
   ]
 }
