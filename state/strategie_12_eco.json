@@ -1,23 +1,30 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "compte": "eco",
   "type": "complete",
+  "sources": [
+    "state/rapport_3_eco.json (agent 3, relevé complet du 13/12 corrigé)",
+    "travail/rapport8_eco.json (agent 9, corrigé par l'agent 3 : médiane 0 et total 124 écartés)",
+    "state/stats_eco.json (maj 14/12 05:07 UTC, partiel : 7 posts sur 9 à 0 vue, NON utilisé pour les vues)",
+    "state/abonnes_eco.json (0 abonné depuis le 25/10)",
+    "state/strategie_12_eco.json du 12/12 (ancien plan, repris ici)"
+  ],
+  "avertissement_releve": "Le relevé du 14/12 est incomplet : ne pas le lire comme de vraies vues. Aucune décision de stratégie ne repose sur ce seul relevé.",
   "ou_on_en_est": {
-    "videos": 9,
-    "periode": "25/10 au 04/12",
+    "publications": 9,
+    "periode": "27/10 au 04/12",
+    "derniere_publication": "04/12 : « Devine à qui la France doit sa dette », 8 vues (dix jours sans publication au 14/12)",
     "vues_cumulees": 842,
-    "vues_moyenne": 94,
+    "vues_moyenne": 93.6,
     "vues_mediane": 94,
-    "vues_meilleure": {
-      "sujet": "Dette publique (2 882 Md€)",
+    "fourchette_typique": "27 à 152 vues (quartiles)",
+    "vues_min": 8,
+    "vues_max": 203,
+    "meilleure": {
+      "sujet": "« À qui la France doit-elle 2 882 milliards ? » (sans « Devine »)",
       "vues": 203,
-      "date": "27/10"
-    },
-    "vues_pire": {
-      "sujet": "Devine à qui la France doit sa dette",
-      "vues": 8,
-      "date": "04/12",
-      "recul": "moins de 72 h"
+      "date": "27/10",
+      "remarque": "le relevé stats_eco.json donne 94 pour ce post : écart à vérifier par l'agent 3"
     },
     "interactions": {
       "total": 8,
@@ -25,97 +32,127 @@
       "enregistrements": 2,
       "partages": 0,
       "commentaires": 0,
-      "taux_pct": 1.0,
-      "remarque": "le total (8) n'égale pas la somme des colonnes (7) : écart d'1 à vérifier"
+      "remarque": "écart d'une interaction avec la somme des colonnes non résolu"
     },
-    "abonnes": "non fiable (compteur à 0 sur toute la période, state/abonnes_eco.json)",
-    "source": "state/stats_eco.json (maj 06/12 21:47 UTC), somme des 9 publications recalculée le 07/12"
+    "abonnes": "0 depuis le 25/10 : compteur API non fiable, ne sert pas de base de calcul",
+    "date_des_chiffres": "relevé complet du 13/12 (agent 3)"
   },
-  "corrections_chiffres": [
-    "Portée totale : 842 vues (somme des 9 publications de state/stats_eco.json). Les valeurs 813 (agent 9) et 786 (agent 3) sont fausses.",
-    "Semaine du 30/11 au 06/12 : deux publications (01/12 : 30 vues ; 04/12 : 8 vues)."
+  "ce_qui_a_bouge": [
+    "Depuis le 12/12 : aucune nouvelle publication, donc aucun nouveau chiffre de vues réel.",
+    "Le test « Devine » / sans « Devine » prévu du 08/12 au 14/12 n'a pas pu avoir lieu : aucune publication depuis le 04/12.",
+    "Le relevé du 14/12 est partiel (7 posts sur 9 à 0 vue) : écarté."
   ],
   "statistiques_generales": {
-    "statut": "partielles : vues et interactions vérifiées sur l'API ; revenus non inclus",
-    "vues": "842 au total, moyenne 94, médiane 94, meilleure 203, dernière 8 (moins de 72 h)",
-    "interactions": "8 au total (5 j'aime, 2 enregistrements, 0 partage, 0 commentaire)",
-    "revenus": "Aucun chiffre de revenu, CPM ou RPM vérifié auprès d'une source primaire : non inclus. Page officielle Meta non consultée dans cette session."
+    "statut": "audience et vues vérifiées sur le relevé du 13/12 ; aucun chiffre de revenus",
+    "revenus": "Aucun chiffre de revenu, CPM, RPM ni prix de Reel sponsorisé vérifié auprès d'une source primaire dans cette session : non inclus.",
+    "sources_non_consultees": "Page officielle des programmes Meta et suivi public instrack non consultés aujourd'hui (action du 07/12 toujours ouverte)."
   },
   "sources_de_revenus": [
     {
       "source": "Programmes de monétisation Instagram/Meta",
       "conditions": "Seuils non vérifiés",
       "eligibilite_fr": "à vérifier",
-      "compatibilite_actu_ia": "à vérifier"
+      "compatibilite_actu_ia": "à vérifier (règles sur le contenu IA et l'actualité politique)",
+      "statut": "bloquée : aucun seuil vérifié, compte à 0 abonné"
     },
     {
       "source": "Partenariats directs avec des marques",
       "conditions": "Audience et régularité requises, aucun seuil vérifié",
       "eligibilite_fr": "à vérifier",
-      "compatibilite_actu_ia": "à examiner : compte finances publiques, risque de conflit d'intérêt"
+      "compatibilite_actu_ia": "à examiner : compte finances publiques, risque de conflit d'intérêt",
+      "statut": "prématurée"
     },
     {
       "source": "Reprise sur TikTok / YouTube Shorts",
       "conditions": "Programmes et seuils non vérifiés",
       "eligibilite_fr": "à vérifier",
-      "compatibilite_actu_ia": "à vérifier"
+      "compatibilite_actu_ia": "à vérifier",
+      "statut": "à étudier après reprise du rythme"
     },
     {
       "source": "Produits numériques ou affiliation",
-      "conditions": "Pas de condition de plateforme ; dépend de l'audience (9 publications, trop tôt)",
+      "conditions": "Pas de condition de plateforme ; dépend de l'audience",
       "eligibilite_fr": "oui en principe",
-      "compatibilite_actu_ia": "à vérifier pour liens et mentions commerciales"
+      "compatibilite_actu_ia": "à vérifier pour liens et mentions commerciales",
+      "statut": "trop tôt : audience trop faible"
     }
   ],
   "plan_action": [
     {
-      "date": "07/12",
-      "action": "Relever le compteur d'abonnés via l'API et corriger la donnée à 0",
-      "qui": "agent 3, propriétaire"
+      "date": "14/12",
+      "action": "Relever dans l'application les vues et abonnés des 9 posts pour recouper le relevé API (le compteur à 0 et le relevé incomplet ne suffisent pas)",
+      "qui": "propriétaire"
     },
     {
-      "date": "07/12",
-      "action": "Vérifier l'écart d'une interaction sur « Brut et net de ton salaire » (27/10)",
+      "date": "14/12 à 15/12",
+      "action": "Relancer le relevé API complet et expliquer l'écart du 27/10 (203 dans le suivi, 94 dans stats_eco.json) ; corriger la source",
       "qui": "agent 3"
     },
     {
-      "date": "07/12",
-      "action": "Lire la page officielle des programmes Meta et noter les seuils réels en France",
+      "date": "Cette semaine (14/12 au 20/12)",
+      "action": "Chercher la cause de l'arrêt des publications depuis le 04/12 (production, validation, ou pipeline)",
+      "qui": "propriétaire, agent 9 pour le constat"
+    },
+    {
+      "date": "Cette semaine",
+      "action": "Produire 2 Reels sur les finances publiques, chiffres sourcés et datés, sans accroche « Devine » ; ajouter une question précise en fin de légende",
+      "qui": "agents 4, 5, 6, 8 ; agent 9 pour la question"
+    },
+    {
+      "date": "Cette semaine",
+      "action": "Test : relancer le test du 08/12 avec 1 Reel de plus au titre « Devine », en gardant les mêmes sujets pour comparer. Deux ou trois posts ne suffisent pas pour trancher.",
+      "qui": "agents 4, 5, 8 ; agent 3 pour la mesure"
+    },
+    {
+      "date": "Avant toute monétisation",
+      "action": "Lire les seuils et règles des programmes Meta sur la page officielle, puis noter la date de consultation et la source",
       "qui": "agent 10 (recherche), propriétaire (validation)"
     },
     {
-      "date": "08/12 à 14/12",
-      "action": "Test de la semaine : un titre chiffré direct contre un titre « devinez », avec question ouverte en fin de vidéo",
-      "qui": "agents 4, 5, 8"
+      "date": "21/12",
+      "action": "Bilan à 48 h par post : vues comparées à la médiane 94 et à la fourchette 27 à 152 ; interactions et commentaires",
+      "qui": "agents 3 et 9"
     },
     {
-      "date": "14/12",
-      "action": "Bilan : vues par vidéo, interactions, commentaires au test",
-      "qui": "agents 3 et 9"
+      "date": "Fin de mois",
+      "action": "Décider de la ligne éditoriale seulement après 4 semaines de données fiables (pas avant)",
+      "qui": "agent 10, propriétaire"
     }
   ],
   "objectifs_chiffres": {
-    "statut": "objectifs proposés par l'agent 10, pas des constats",
+    "statut": "objectifs proposés par l'agent 10, pas des constats ; à réviser après le bilan du 21/12",
     "vues_moyenne_cible_4_semaines": 150,
     "interactions_taux_cible_pct": 2.0,
     "commentaires_cible_par_video": 1,
-    "publications_cible_par_semaine": 2
+    "publications_cible_par_semaine": 2,
+    "abonnes": "pas d'objectif chiffré tant que le compteur API n'est pas fiable"
   },
   "ameliorations_videos": [
-    "Sujets chiffrés, sourcés, courts (dette, déficit, niches fiscales, inflation)",
-    "Question ouverte précise en fin de vidéo",
-    "Au moins 2 publications par semaine, sans trou de plus de 7 jours (trou actuel du 03/11 au 24/11)"
+    "Sujets chiffrés, sourcés, courts (dette, déficit, niches fiscales, inflation) : les 4 meilleurs posts en sont",
+    "Accroche chiffrée directe, sans « Devine » : les deux posts « Devine » sont les plus faibles (24 et 8 vues), échantillon de 2 seulement",
+    "Question ouverte précise en fin de vidéo ou de légende",
+    "Pas de trou de plus de 7 jours (trous actuels : 03/11 au 24/11, et depuis le 04/12)"
   ],
   "risques": [
     {
-      "risque": "Règles Meta sur le contenu fait par IA et sur l'actualité politique",
+      "risque": "Arrêt des publications depuis le 04/12 (10 jours) : cause inconnue",
+      "niveau": "élevé",
+      "action": "Trouver la cause avant de planifier la suite"
+    },
+    {
+      "risque": "Données d'audience peu fiables (abonnés à 0, relevé du 14/12 incomplet, écart du 27/10)",
+      "niveau": "élevé",
+      "action": "Corriger l'API avant toute décision chiffrée"
+    },
+    {
+      "risque": "Règles Meta sur le contenu fait par IA et sur l'actualité politique : non vérifiées",
       "niveau": "élevé",
       "action": "Vérifier les règles en vigueur avant toute demande de monétisation"
     },
     {
-      "risque": "Données d'audience peu fiables (abonnés à 0, écart d'une interaction)",
-      "niveau": "élevé",
-      "action": "Corriger l'API avant toute décision chiffrée"
+      "risque": "Conflit d'intérêt en cas de partenariat de marque sur un compte finances publiques",
+      "niveau": "moyen",
+      "action": "Ne pas accepter de partenariat sans revue de la ligne éditoriale"
     },
     {
       "risque": "Droits d'auteur sur images et extraits",
@@ -123,9 +160,9 @@
       "action": "Sources et images libres de droits, mentions visibles"
     },
     {
-      "risque": "Neutralité perçue sur les finances publiques",
+      "risque": "Neutralité perçue sur les finances publiques (sujet politique : programme RN cité)",
       "niveau": "moyen",
-      "action": "Chiffres officiels cités avec leur source"
+      "action": "Chiffres officiels cités avec leur source et leur date"
     },
     {
       "risque": "Échantillon de 9 publications seulement",
@@ -134,33 +171,39 @@
     }
   ],
   "anomalies": [
-    "Compteur d'abonnés à 0 : donnée non fiable",
-    "Total d'interactions (8) différent de la somme des colonnes (7)",
-    "Revenus non vérifiés : aucune statistique de revenu incluse"
+    "Relevé du 14/12 incomplet (7 posts sur 9 à 0 vue) : écarté",
+    "Compteur d'abonnés à 0 depuis le 25/10 : non fiable",
+    "Post du 27/10 : 203 vues (suivi) contre 94 (stats) : à expliquer",
+    "Total d'interactions (8) différent de la somme des colonnes (7) : à vérifier",
+    "Rapport de l'agent 9 du 14/12 (médiane 0, total 124) corrigé par l'agent 3 : médiane 94, total 842"
   ],
   "notes_agents": {
     "agent_3": "Aucune question en attente",
     "agent_9": "Aucune question en attente",
-    "notes_agent_10": "aucune en attente"
+    "agent_10": "Aucune note en attente"
   },
-  "date_maj_resume": "2026-12-12",
+  "questions_a_agent_3": [
+    "Expliquer l'écart du 27/10 (203 contre 94) et corriger la source de vues",
+    "Confirmer le relevé complet de l'API pour les 9 posts avant le 15/12"
+  ],
+  "date_maj_resume": "2026-12-14",
   "resume_du_jour": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "type": "resume_quotidien",
     "etat": {
       "abonnes": 0,
       "abonnes_depuis": "25/10",
       "publications": 9,
       "mediane_vues": 94,
-      "derniere": "04/12 : 8 vues, 0 interaction",
-      "meilleure": "27/10 : 203 vues"
+      "derniere": "04/12 : 8 vues",
+      "meilleure": "27/10 : 203 vues (suivi) / 94 (stats)"
     },
-    "ce_qui_a_bouge": "Rien depuis le 04/12 (8 vues). Toujours 0 abonné.",
+    "ce_qui_a_bouge": "Rien de nouveau depuis le 12/12 : aucune publication, relevé du 14/12 partiel (écarté).",
     "actions_du_jour": [
-      "Manager : reprendre un rythme, 8 jours sans publication.",
-      "Agents 4 et 5 : sujets chiffrés sur les finances publiques (4 posts à 115-203 vues entre le 25/10 et le 03/11), sans accroche « Devine ».",
-      "Agent 9 : ajouter une question en fin de légende pour obtenir un premier commentaire."
+      "Propriétaire : relever vues et abonnés dans l'application et chercher la cause de l'arrêt depuis le 04/12",
+      "Agents 4, 5, 6, 8 : préparer 2 Reels chiffrés sur les finances publiques, sans « Devine »",
+      "Agent 3 : relancer le relevé API complet et expliquer l'écart du 27/10"
     ],
-    "source": "state/stats_eco.json, state/abonnes_eco.json, state/rapport_3_eco.json, travail/rapport8_eco.json"
+    "source": "state/rapport_3_eco.json, travail/rapport8_eco.json, state/stats_eco.json (partiel), state/abonnes_eco.json"
   }
 }
