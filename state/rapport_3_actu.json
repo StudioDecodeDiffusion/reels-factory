@@ -1,63 +1,79 @@
 {
-  "date": "2026-12-12",
-  "compte": "actu",
-  "source_donnees": "state/stats_actu.json (maj 2026-12-12, 30 posts du 17/10 au 07/12, par post), state/suivi_actu.json (relevés quotidiens), state/abonnes_actu.json (7 abonnés depuis le 26/10), state/feedback_cm_actu.json (agent 9 : aucun commentaire).",
-  "classement": [
-    {
-      "date": "2026-10-18",
-      "vues": 1156,
-      "interactions": 20,
-      "sujet": "« Macron au concert de Céline Dion / 550 000 manifestants » (cas isolé)"
-    },
-    {
-      "date": "2026-10-17",
-      "vues": 348,
-      "interactions": 4,
-      "sujet": "« Contenu effrayant… ou pas ? » (17/10)"
-    },
-    {
-      "date": "2026-10-24",
-      "vues": 244,
-      "interactions": 5,
-      "sujet": "« Oui, nous avons perdu le contrôle » (24/10)"
-    },
-    {
-      "date": "2026-10-20",
-      "vues": 158,
-      "interactions": 5,
-      "sujet": "couvre-feux et manifs encadrées (20/10)"
-    },
-    {
-      "date": "2026-12-07",
-      "vues": 37,
-      "interactions": 0,
-      "sujet": "Malik Oussekine, avenue à Paris (dernier post, 33 comptes atteints)"
-    }
-  ],
-  "ce_qui_marche": [
-    "Le 18/10 est un pic isolé : 1 156 vues et 20 interactions, seul post au-dessus de 350 vues. Hors ce post, la moyenne est d'environ 122 vues.",
-    "Régularité : 24 posts sur 30 se situent entre 76 et 191 vues (médiane 114, quartiles 107 et 132)."
-  ],
-  "ce_qui_ne_marche_pas": [
-    "Aucune publication du 19/11 au 07/12 (18 jours, le trou le plus long du compte). Le dernier post (07/12) fait 37 vues et 0 interaction.",
-    "Interactions quasi nulles : 55 au total sur 30 posts, dont 2 commentaires et 0 partage ; 13 posts sur 30 à zéro interaction.",
-    "Abonnés stables à 7 depuis le 26/10 (4 le 18/10, 6 le 25/10) : aucune croissance mesurée sur 47 jours."
-  ],
-  "enseignements": [
-    "Reprendre un rythme régulier : c'est le point le plus net des données (trou de 18 jours). Le lien entre rythme et vues n'est pas démontré par ce compte.",
-    "Ne pas projeter le 18/10 : une vidéo typique tourne autour de 114 vues (médiane).",
-    "Aucun format, question ou tranche horaire ne se distingue nettement sur 30 posts : avec « ? » dans la légende, médiane 112 (n=16) contre 120 sans (n=14) ; tranches horaires entre 112 et 129. Pas de règle à en tirer pour l'instant."
-  ],
-  "test": "Cette semaine : publier 3 vidéos à heure fixe (même créneau) pour rétablir un rythme, puis comparer leurs vues à 48 h à la médiane de 114. Les vues se stabilisent en 1 à 2 jours dans le suivi, donc 48 h suffisent.",
-  "reperes_projection": {
-    "vues_mediane": 114,
-    "moyenne_10_dernieres": 93,
-    "mediane_10_dernieres": 112.5,
-    "fourchette_typique": "107 à 132 vues (quartiles, 30 posts)",
-    "meilleure": 1156,
-    "meilleure_note": "cas isolé du 18/10, ne pas projeter"
+ "date": "2026-12-14",
+ "compte": "actu",
+ "source_donnees": "state/stats_actu.json (maj 2026-12-14 05:05, 30 posts, référence). Recoupement : state/suivi_actu.json (relevés jusqu'au 13/12), state/abonnes_actu.json (7 abonnés depuis le 26/10), state/feedback_cm_actu.json, state/commentaires_actu.json et commentaires_vus_actu.json (vides). Notes agent 3 : aucune en attente.",
+ "classement": [
+  {
+   "date": "2026-10-18",
+   "vues": 191,
+   "reach": 171,
+   "interactions": 5,
+   "sujet": "« On ne parle que des casseurs… » (DeovxcBkRv_)"
   },
-  "corrections": [
-    "Le rapport 3 du 10/12 disait que les posts du 19/10 au 29/10 tournaient entre 105 et 135 vues : faux (86 et 79 sortent de cette fourchette). Corrigé ici."
-  ]
+  {
+   "date": "2026-10-20",
+   "vues": 158,
+   "interactions": 4,
+   "sujet": "couvre-feux, manifs « encadrées » (DetoG3RDRGR)"
+  },
+  {
+   "date": "2026-10-25",
+   "vues": 118,
+   "interactions": 0,
+   "sujet": "2 513 gardes à vue, Darmanin (De7PS5wCqiN)"
+  },
+  {
+   "date": "2026-10-21",
+   "vues": 114,
+   "interactions": 0,
+   "sujet": "Gel des pensions : oui ou non ? (DewzPEDkwDC)"
+  },
+  {
+   "date": "2026-11-16",
+   "vues": 113,
+   "interactions": 0,
+   "sujet": "« priorité nationale » et loyers (DfzBCOHmRcQ)"
+  },
+  {
+   "date": "2026-10-20",
+   "vues": 108,
+   "interactions": 0,
+   "sujet": "couvre-feu ados, IS (DeuORmrje2X)"
+  },
+  {
+   "date": "2026-11-19",
+   "vues": 55,
+   "interactions": 0,
+   "sujet": "Édouard Philippe, réformes (Df7Q_9Gk_wy)"
+  }
+ ],
+ "ce_qui_marche": [
+  "7 posts sur 30 ont des vues > 0 dans stats 14/12 (55 à 191 vues, médiane 114). Les 23 autres sont à 0 : voir écarts.",
+  "Meilleur post mesuré : 191 vues, 171 comptes atteints (18/10), cas isolé."
+ ],
+ "ce_qui_ne_marche_pas": [
+  "Aucune publication depuis le 07/12 (7 jours), après un trou de 18 jours (19/11 au 07/12). Cause non trouvée dans state/ (quota « économie » expiré le 23/10, publier_maintenant vide).",
+  "Interactions faibles : 45 likes, 2 commentaires, 0 partage, 3 enregistrements au total (stats 14/12).",
+  "Abonnés stables à 7 depuis le 26/10 : aucune croissance mesurée."
+ ],
+ "enseignements": [
+  "Rétablir un rythme régulier d'abord : c'est le seul point net des données (7 jours sans post, 18 jours de trou avant).",
+  "Projeter sur la médiane des 7 posts mesurés (114), jamais sur 1 156 (chiffre de suivi_actu.json, non confirmé par stats 14/12) ni sur 191 (pic isolé).",
+  "Collecte à vérifier avant toute conclusion format ou horaire : entre le relevé du 13/12 et la stats du 14/12, des compteurs cumulés baissent à 0 (impossible pour des vues cumulées). Aucun format, question ou horaire ne se distingue sur les données fiables."
+ ],
+ "test": "Cette semaine : 3 publications à heure fixe (même créneau), puis comparer leurs vues à 48 h à la médiane de référence 114 (n=7), une fois la collecte du 14/12 vérifiée. Le test A/B actu (test_ab_actu.json) reste sans gagnant déterminé.",
+ "ecarts": [
+  "Feedback agent 9 du 12/12 : « dernier post 37 vues, médiane 114 sur 30 ». Faux selon stats 14/12 : le post du 07/12 affiche 0 vue ; les 37 viennent de suivi_actu.json (relevés du 08/12 au 13/12). Médiane sur 30 posts = 0 ; 114 = médiane des 7 posts à vues > 0.",
+  "Rapport 12/12 : 1 156 vues pour le post du 18/10 (Deo1Sr6iZnW). Stats 14/12 : 0 vue, 17 likes, 2 commentaires. Relevé suivi 13/12 : 1 156. Écart non expliqué, non retenu comme repère.",
+  "Stats 14/12 : 2 commentaires sur le post du 18/10 (Deo1Sr6iZnW), mais commentaires_actu.json est vide et commentaires_vus_actu.json aussi : contenu indisponible, rien interprété.",
+  "Rythme : 7 jours sans publication (depuis le 07/12), cause inconnue. Non vérifié dans le code ni dans les fichiers d'état."
+ ],
+ "reperes_projection": {
+  "vues_mediane": 114,
+  "base": "médiane des 7 posts à vues > 0 (stats 14/12) ; médiane sur 30 posts = 0 ; à utiliser avec prudence",
+  "fourchette": "55 à 191 vues (n=7)",
+  "meilleure": 191,
+  "meilleure_note": "18/10, cas isolé, ne pas projeter"
+ },
+ "sources_chiffres": "vues, reach, likes, commentaires : state/stats_actu.json (14/12) ; abonnés : state/abonnes_actu.json ; relevés 08-13/12 : state/suivi_actu.json"
 }
