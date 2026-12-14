@@ -1,90 +1,122 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "type": "strategie_complete",
   "compte": "science",
-  "sources": "state/rapport_3_science.json (agent 3, 07/12), travail/rapport3_science.md, travail/rapport8_science.json (agent 9), state/stats_science.json (maj 06/12 21 h 47 UTC). Version du 30/11 remplacee. Aucune recherche externe dans cette session : aucun chiffre externe.",
-  "statut": "non exploitable pour chiffrer un revenu : pas de revenu, pas de programme verifie, abonnes et likes non fiables",
-  "ou_on_en_est": "6 reels (27/10 au 18/11), 588 vues cumulees, mediane 109, moyenne 98, pire 30, meilleur 120. Aucune publication depuis le 18/11 (19 jours au 07/12) : mercredis 25/11 et 02/12 vides. Stats figees depuis le 06/12 21 h 47 UTC. 0 abonne et 0 like depuis le 25/10 : donnees a verifier, aucune conclusion d'engagement.",
-  "cadence_observee": "6 reels entre le 27/10 et le 18/11, soit environ 2 par semaine, puis arret.",
-  "correction": "La version du 30/11 demandait de debloquer le reel du 25/11 : aucune publication de ce jour n'apparait dans les donnees. Mention retiree.",
+  "sources": [
+    "state/suivi_science.json (maximum observé par post, relayé par le rapport 3 du 14/12)",
+    "state/rapport_3_science.json (agent 3, 14/12)",
+    "travail/rapport8_science.json (agent 9, 14/12)",
+    "state/stats_science.json (maj 2026-12-14 05:10 UTC)",
+    "state/abonnes_science.json (0 abonné du 25/10 au 14/12, relevé non vérifié)",
+    "state/strategie_12_science.json précédent (07/12), remplacé"
+  ],
+  "aucune_recherche_externe": "Aucune recherche web ni source externe consultée dans cette session. Aucun chiffre externe n'est donné : seuils de programmes, CPM, tarifs de Reels sponsorisés sont à sourcer.",
+  "statut": "Faible : 7 publications, relevés de vues incomplets, abonnés non vérifiés. Pas de revenu, pas de programme vérifié, pas d'objectif de revenu.",
+  "ou_on_en_est": "7 publications entre le 27/10 et le 09/12. Vues retenues (maximum du suivi) : 120, 119, 110, 108, 101, 30, 10 ; total 598, médiane 108, moyenne 85,4. 1 interaction (un enregistrement) sur 598 vues. 0 abonné relevé du 25/10 au 14/12 : non vérifié, à ne pas lire comme un vrai zéro.",
+  "correction_ancienne_strategie": "Le 07/12 comptait 6 reels : il y en a 7 (publication du 09/12 incluse). La mention 'stats figées depuis le 06/12' est remplacée : la mise à jour du 14/12 existe, mais 5 posts sur 7 y affichent 0 vue.",
+  "ce_qui_a_bouge": "Publication du 09/12 : 10 vues au 12/12, le plus faible du compte, et 0 dans stats_science.json. 21 jours sans publication entre le 18/11 et le 09/12. Pas de commentaire reçu (rapport 9).",
+  "correction_rapport_3": "Le rapport 3 range la dalle sans acier (108 vues dans stats_science.json) parmi les posts à 0 : erreur. Les posts vraiment à 0 dans stats_science.json sont canard (120 au suivi), pont (119), avion (101), moteur (30) et le post du 09/12 (10). La phrase du rapport 9 'vues renseignées : 110 et 108' est exacte.",
   "statistiques_generales": {
-    "statut": "non sourcees a ce jour",
-    "detail": "Aucune fourchette de revenu, de CPM/RPM ou de tarif de contenu de marque retenue : aucune source verifiee. Seuls les repères internes de state/stats_science.json sont utilises."
+    "statut": "internes seulement",
+    "detail": "Vues, cadence et interactions : voir ou_on_en_est. Aucun repère externe (fourchettes par palier d'abonnés, CPM/RPM, tarif de Reel sponsorisé) n'est retenu : aucune source consultée aujourd'hui."
   },
+  "tendances_internes": [
+    "Démonstrations physiques courtes : 5 posts sur 7 entre 101 et 120 vues (canard, pont, pompes, dalle, avion).",
+    "Posts d'actualité sans démonstration : 30 et 10 vues. Le canard est aussi d'actualité et fait 120 : l'actualité seule n'explique pas la portée. Échantillon de 7 posts : hypothèse, pas conclusion.",
+    "Les vues se stabilisent en 1 à 2 jours (rapport 3)."
+  ],
   "sources_de_revenu": [
     {
-      "source": "Programmes de monetisation Meta (bonus, abonnements, cadeaux)",
-      "statut": "eligibilite non verifiee",
-      "a_faire": "lire les conditions sur la page officielle Meta, avec date, une fois la capture validee"
+      "source": "Programmes de monétisation Meta (bonus, abonnements, cadeaux)",
+      "statut": "éligibilité non vérifiée : aucun seuil sourcé",
+      "a_faire": "Lire les conditions sur la page officielle Meta, avec date et pays, avant tout objectif."
     },
     {
       "source": "Contenus de marque / partenariats",
-      "statut": "premature : pas d'audience mesuree",
-      "a_faire": "attendre une audience stable"
+      "statut": "prématuré : pas d'audience mesurée fiable",
+      "a_faire": "Attendre une audience stable et des relevés fiables."
     },
     {
       "source": "Reprise sur TikTok / YouTube Shorts",
-      "statut": "non etudie",
-      "a_faire": "ne pas lancer avant la reprise de la publication sur Instagram"
+      "statut": "non étudié",
+      "a_faire": "Ne pas lancer avant une cadence régulière sur Instagram."
+    },
+    {
+      "source": "Affiliation, produits numériques, dons",
+      "statut": "non étudié",
+      "a_faire": "Aucune action à ce stade."
     }
-  ],
-  "signaux": [
-    "Mecanique et ingenierie (ponts, avions, robots, beton) : 101 a 120 vues sur 5 reels. Tendance sur peu de donnees."
   ],
   "plan_action": [
     {
       "quand": "aujourd'hui",
-      "qui": "agent 9, avec le proprietaire pour l'acces",
-      "action": "Verifier la capture : abonnes et likes a 0 depuis le 25/10, stats figees depuis le 06/12 21 h 47 UTC. Tant que ce n'est pas fait, aucun chiffre d'engagement n'est retenu."
+      "qui": "agent 9 (accès du propriétaire si besoin)",
+      "action": "Rapprocher les 5 posts à 0 vue de stats_science.json avec state/suivi_science.json, puis corriger la source. Tant que ce n'est pas fait, aucun 0 n'est lu comme une vraie baisse."
     },
     {
       "quand": "aujourd'hui",
-      "qui": "Manager",
-      "action": "Decider de la reprise : un reel pour le prochain mercredi, uniquement apres la verification ci-dessus. Pas de rattrapage des 25/11 et 02/12."
+      "qui": "agent 3",
+      "action": "Corriger dans state/rapport_3_science.json le point sur la dalle (108 vues, pas 0)."
     },
     {
       "quand": "cette semaine",
-      "qui": "agent 3",
-      "action": "Garder la mecanique et l'ingenierie comme axe, sans conclusion. Retester un sujet moteur avant de trancher."
+      "qui": "Manager, agents 4 et 5",
+      "action": "Test de l'agent 3 : 2 démonstrations physiques (formats du 27/10 et du 11/11) et 1 vidéo avec question en fin de légende. Critère : vues à 48 h comparées à la médiane de 108."
+    },
+    {
+      "quand": "cette semaine",
+      "qui": "Manager",
+      "action": "Fixer une cadence pour 4 semaines. Proposition : 1 publication par semaine, pour sortir des 21 jours sans publication. Ce chiffre n'est pas tiré d'une donnée."
+    },
+    {
+      "quand": "cette semaine",
+      "qui": "agent 9",
+      "action": "Suivre les commentaires de la vidéo avec question. 0 commentaire reçu à ce jour."
     },
     {
       "quand": "sous 2 semaines",
-      "qui": "agent 10 avec le proprietaire",
-      "action": "Verifier les conditions des programmes sur les pages officielles, avec date, et dire si le compte est eligible. Presenter le resultat avant tout objectif de revenu."
+      "qui": "agent 10 avec le propriétaire",
+      "action": "Sourcer les conditions des programmes sur les pages officielles (date, pays), puis dire si le compte est éligible. Aucun objectif de revenu avant ce résultat."
+    },
+    {
+      "quand": "après 4 semaines",
+      "qui": "agent 10",
+      "action": "Bilan du test sur les vues à 48 h : garder ou abandonner le format démonstration physique. Pas de conclusion sur un seul post."
     }
   ],
-  "test": "Aucun test A/B. Prealable : publication reprise et capture validee. Ensuite, une seule variable a la fois (heure ou sujet). L'accroche en question n'est pas un facteur etabli.",
-  "objectifs": "Aucun objectif chiffre de revenu ou d'abonnes : la base de mesure n'est pas fiable.",
+  "objectifs": "Aucun objectif de revenu ni d'abonnés. Objectif de test seulement : vues à 48 h au moins égales à la médiane actuelle (108) sur les posts du test.",
+  "test": "Une seule variable à la fois (format, ou question en légende). Voir plan_action.",
   "risques": [
-    "Donnees de capture fausses : 0 abonne et 0 like, stats figees. Toute decision sur ces chiffres est bloquee.",
-    "Exactitude des faits : chaque affirmation scientifique a sourcer et dater.",
-    "Droits sur images et videos de ponts, robots et machines.",
-    "Regles Meta sur le contenu genere par IA et sur l'actualite : a verifier avant tout programme."
+    "Décision sur des relevés faux : 5 posts à 0 vue dans stats_science.json et 0 abonné non vérifié. Bloque toute lecture d'audience tant que la source n'est pas corrigée.",
+    "Échantillon de 7 posts : une corrélation entre format et portée n'est pas une cause.",
+    "Cadence : 21 jours sans publication (18/11 au 09/12). Une audience ne se construit pas sur ce rythme.",
+    "Exactitude des faits : chaque affirmation scientifique à sourcer et dater.",
+    "Droits sur images et vidéos (ponts, robots, machines).",
+    "Règles Meta sur le contenu généré par IA et sur l'actualité : non vérifiées, à contrôler avant tout programme."
   ],
   "questions_agents": {
-    "agent_9": "Pourquoi les abonnes et les likes restent-ils a 0 depuis le 25/10, et pourquoi les stats ne sont-elles plus mises a jour depuis le 06/12 21 h 47 UTC ? La tache de statistiques tourne-t-elle ?",
-    "agent_3": "Un reel est-il bloque en file pour le 25/11 ou le 02/12 ? La portee de 100 du 18/11 est-elle la derniere mesure disponible ?"
+    "agent_9": "Pourquoi 5 posts ont-ils 0 vue dans stats_science.json alors que suivi_science.json donne 120, 119, 101, 30 et 10 ? Pourquoi 0 abonné depuis le 25/10 ?",
+    "agent_3": "Peux-tu corriger le point sur la dalle (108 vues, pas 0) ? Le test (2 démonstrations + question en légende) est-il prêt pour cette semaine ?"
   },
-  "fiabilite": "Faible : 6 reels, abonnes et likes non exploitables, aucune statistique externe sourcee.",
-  "date_maj_resume": "2026-12-12",
+  "fiabilite": "Faible : 7 posts, relevés incomplets, abonnés non vérifiés, aucune source externe.",
   "resume_du_jour": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "type": "resume_quotidien",
     "etat": {
-      "abonnes": 0,
+      "abonnes": "0 relevé, non vérifié",
       "abonnes_depuis": "25/10",
       "publications": 7,
       "mediane_vues": 108,
-      "derniere": "09/12 : 10 vues, 0 interaction",
+      "derniere": "09/12 : 10 vues au 12/12, 0 dans stats_science.json",
       "interactions_total": 1,
       "vues_total": 598
     },
-    "ce_qui_a_bouge": "Publication du 09/12 (10 vues) : le plus faible du compte. Toujours 0 abonné.",
+    "ce_qui_a_bouge": "Pas de nouvelle publication ni de nouveau commentaire depuis le 09/12. Aucune note en attente pour l'agent 10.",
     "actions_du_jour": [
-      "Agents 4 et 5 : 2 démonstrations physiques (format du 27/10 et du 11/11) et 1 vidéo avec question en fin de légende (test de l'agent 3).",
-      "Agent 9 : proposer une question en fin de légende pour obtenir un premier commentaire (aucun reçu à ce jour).",
-      "Manager : décider d'une cadence, 21 jours sans publication entre le 18/11 et le 09/12."
+      "Agent 9 : rapprocher les 5 posts à 0 vue de stats_science.json avec suivi_science.json.",
+      "Agent 3 : corriger le point sur la dalle (108 vues, pas 0) dans son rapport.",
+      "Manager : lancer le test cette semaine (2 démonstrations physiques + 1 vidéo avec question en fin de légende) et fixer une cadence pour 4 semaines."
     ],
-    "source": "state/stats_science.json, state/abonnes_science.json, state/rapport_3_science.json, travail/rapport8_science.json"
+    "source": "state/suivi_science.json, state/stats_science.json, state/abonnes_science.json, state/rapport_3_science.json, travail/rapport8_science.json"
   }
 }
