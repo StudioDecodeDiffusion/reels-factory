@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "compte": "science",
-  "source_donnees": "state/suivi_science.json (relevés quotidiens par post : chiffre retenu = maximum observé, les vues ne baissent pas), state/abonnes_science.json (0 abonné du 25/10 au 14/12, 7 publications), state/stats_science.json (maj 2026-12-14 : valeurs à 0 jugées comme des relevés manquants), state/feedback_cm_science.json (agent 9 : 0 commentaire).",
-  "bilan": "7 publications, 0 abonné depuis le 25/10. Vues par post entre 10 et 120 (médiane 108, moyenne 85,4, total 598). 1 interaction (1 enregistrement) sur 598 vues.",
+  "source_donnees": "state/stats_science.json (maj 2026-12-15 11:21 UTC, 7 posts : chiffres de cette lecture), state/abonnes_science.json (relevés du 25/10 au 15/12), state/feedback_cm_science.json (agent 9 : 0 commentaire, 0 question, 0 critique). Aucune donnée inventée.",
+  "bilan": "7 publications, 598 vues au total, 85,4 vues en moyenne, médiane 108 (min 10, max 120). 1 enregistrement, 0 like, 0 commentaire, 0 partage. Abonnés relevés à 0 du 25/10 au 15/12.",
   "classement": [
     {
       "date": "2026-10-27",
@@ -44,38 +44,33 @@
       "date": "2026-12-09",
       "vues": 10,
       "interactions": 0,
-      "sujet": "robot humanoide qui tient debout"
+      "sujet": "robot humanoïde qui tient debout"
     }
   ],
   "ce_qui_marche": [
-    "Cinq posts sur sept entre 101 et 120 vues : demonstrations physiques courtes (ponts, dalle, pompes, avion, robot canard).",
-    "Les vues se stabilisent en 1 a 2 jours pour 5 posts sur 7 (ex. dalle 108 le jour 1, pompes 109 puis 110)."
+    "5 posts sur 7 entre 101 et 120 vues : démonstrations physiques courtes (canard, pont, pompes, dalle, avion).",
+    "Le seul enregistrement du compte est sur le robot canard (120 vues, le meilleur score)."
   ],
   "ce_qui_ne_marche_pas": [
-    "1 interaction sur 598 vues ; 0 abonne sur toute la periode.",
-    "21 jours sans publication entre le 18/11 et le 09/12.",
-    "Les 2 posts d'actualite purs (moteur 30 vues, robot humanoide 10 vues) sont sous la mediane. Le robot canard, lui aussi d'actualite, fait 120 : l'actualite seule ne suffit pas (n = 7, hypothese)."
+    "1 interaction sur 598 vues ; 0 abonné relevé sur toute la période.",
+    "Les 2 posts d'actualité (moteur 30 vues, robot humanoïde 10 vues) sont très en dessous de la médiane.",
+    "21 jours sans publication entre le 18/11 et le 09/12."
   ],
   "ecarts": [
-    "Post du 09/12 : stats_science.json l'affiche a 0, mais suivi_science.json donne 9 (9/12), 9 (10/12), 10 (11/12). Le retour du 12/12 (10 vues) est juste. Le 0 est un releve manquant, pas un vrai zero.",
-    "5 autres posts ont aussi 0 dans stats_science.json alors que leur maximum suivi est positif (canard 120, pont 119, avion 101, moteur 30, dalle 108). Ne pas lire stats_science.json seul.",
-    "Le suivi instrack.app (source du propriétaire) n'a pas ete utilise : ce n'est pas le compte science."
+    "Likes, commentaires et partages sont à 0 dans stats_science.json pour les 7 posts : à vérifier côté API avant de conclure sur l'engagement.",
+    "Abonnés à 0 sur 52 relevés : même remarque, à vérifier (cohérent avec les vues mais non tranché)."
   ],
   "enseignements": [
-    "Garder les demonstrations physiques de 100 a 120 vues comme base de sujets.",
-    "Ne pas juger le post du 09/12 sur 48 h : il est deja a son plus bas (10 vues) et les vues sont stables.",
-    "Aucune question en fin de legende jusqu'ici : sans commentaire, l'engagement reste non mesurable. Hypothese a tester."
+    "Garder les démonstrations physiques de 100 à 120 vues comme base de sujets.",
+    "Ne pas écarter l'actualité sur un seul post : l'actu a fait 10 et 30 vues, mais le canard (actu aussi) a fait 120. Échantillon de 7 posts, c'est une hypothèse.",
+    "Publier au moins une fois par semaine pour avoir des chiffres à comparer."
   ],
-  "test": "Cette semaine : 2 demonstrations physiques (format des 27/10 et 11/11) et 1 video avec une question en fin de legende. Comparer les vues a 48 h a la mediane de 108.",
+  "test": "Cette semaine : 2 démonstrations physiques de format court (comme 27/10 et 11/11), et vérifier que l'API remonte likes et abonnés. Comparer les vues à la médiane de 108.",
   "reperes_projection": {
     "vues_mediane": 108,
     "moyenne": 85.4,
-    "fourchette_typique": "101 a 120 vues sur 5 posts de demonstration ; 10 a 30 pour les 2 posts d'actualite",
+    "fourchette_typique": "101 à 120 vues pour les 5 démonstrations physiques ; 10 à 30 pour les 2 posts d'actualité",
     "meilleure": 120,
     "meilleure_note": "robot canard du 27/10"
-  },
-  "corrections": [
-    "Le rapport 9 recommandait d'attendre 48 h pour le post du 09/12 : inutile, il est stable a 10 vues.",
-    "Le 0 de stats_science.json (14/12) n'est pas une baisse : un releve manquant."
-  ]
+  }
 }
