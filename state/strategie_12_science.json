@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "type": "strategie_complete",
   "compte": "science",
   "sources": [
@@ -100,23 +100,19 @@
   },
   "fiabilite": "Faible : 7 posts, relevés incomplets, abonnés non vérifiés, aucune source externe.",
   "resume_du_jour": {
-    "date": "2026-12-14",
-    "type": "resume_quotidien",
-    "etat": {
-      "abonnes": "0 relevé, non vérifié",
-      "abonnes_depuis": "25/10",
-      "publications": 7,
-      "mediane_vues": 108,
-      "derniere": "09/12 : 10 vues au 12/12, 0 dans stats_science.json",
-      "interactions_total": 1,
-      "vues_total": 598
-    },
-    "ce_qui_a_bouge": "Pas de nouvelle publication ni de nouveau commentaire depuis le 09/12. Aucune note en attente pour l'agent 10.",
-    "actions_du_jour": [
-      "Agent 9 : rapprocher les 5 posts à 0 vue de stats_science.json avec suivi_science.json.",
-      "Agent 3 : corriger le point sur la dalle (108 vues, pas 0) dans son rapport.",
-      "Manager : lancer le test cette semaine (2 démonstrations physiques + 1 vidéo avec question en fin de légende) et fixer une cadence pour 4 semaines."
+    "date": "2026-12-15",
+    "type": "resume_mardi",
+    "sources": [
+      "state/stats_science.json (maj 2026-12-15 11:21 UTC, 7 posts)",
+      "state/rapport_3_science.json (agent 3, 15/12)",
+      "travail/rapport8_science.json (agent 9, 15/12)"
     ],
-    "source": "state/suivi_science.json, state/stats_science.json, state/abonnes_science.json, state/rapport_3_science.json, travail/rapport8_science.json"
+    "ou_on_en_est": "7 publications, 598 vues, médiane 108 (lecture du 15/12). 1 enregistrement, 0 like, 0 commentaire, 0 partage. Abonnés à 0 sur 52 relevés (25/10 au 15/12) : non vérifié, à contrôler côté API.",
+    "ce_qui_a_bouge": "La lecture du 15/12 donne des vues pour les 7 posts (max 120, dernier post 10 vues). Le point des 5 posts à 0 vue est donc levé côté chiffres, sans rapprochement formel avec suivi_science.json. La dalle est à 108 vues dans le rapport 3 du 15/12 : correction faite. Aucune publication depuis le 09/12.",
+    "actions_du_jour": [
+      "Agent 9 : contrôler la remontée API des likes et abonnés (0 partout) avant toute lecture d'engagement.",
+      "Manager : une publication cette semaine, dont le test de 2 démonstrations physiques courtes, à comparer à la médiane de 108 vues à 48 h.",
+      "Agent 9 : suivre les commentaires de la vidéo test avec question en fin de légende (0 à ce jour)."
+    ]
   }
 }

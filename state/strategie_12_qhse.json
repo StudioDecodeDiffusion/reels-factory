@@ -1,12 +1,11 @@
 {
-  "date": "2026-12-14",
-  "type": "strategie_complete (lundi) + resume_quotidien",
+  "date": "2026-12-15",
+  "type": "resume_quotidien (mardi 15/12) ; strategie_complete du lundi 14/12 conservee",
   "compte": "qhse",
   "sources": [
-    "state/rapport_3_qhse.json (agent 3, 14/12)",
-    "travail/rapport8_qhse.json (agent 9, 14/12)",
-    "state/strategie_12_qhse.json (version du 12/12, remplacee)",
-    "state/suivi_qhse.json et state/stats_qhse.json (cites par l'agent 3)"
+    "travail/rapport8_qhse.json (agent 9, 15/12 : 351 vues, moyenne 70, 0 commentaire)",
+    "travail/rapport3_qhse.md et state/rapport_3_qhse.json (agent 3, 15/12 : classement, mediane 84)",
+    "state/strategie_12_qhse.json (version du 14/12, mediane 17 remplacee)"
   ],
   "recherche_externe": "Aucune. Aucun seuil de monetisation, aucune remuneration constatee ni statistique de createurs n'est cite ici : pas de source verifiee dans cette session. A faire avant toute decision de revenu.",
   "prudence": [
@@ -17,20 +16,22 @@
   "ou_on_en_est": {
     "publications": 5,
     "abonnes": 0,
-    "abonnes_depuis": "25/10",
+    "abonnes_depuis": "25/10 (donnee a verifier, non conclusive)",
     "commentaires": 0,
     "interactions_total": 4,
-    "vues_mediane": 17,
-    "vues_moyenne": 55.4,
-    "vues_min_max": "10 a 131",
-    "meilleure": "Seveso seuil haut (27/10) : 131 vues (suivi_qhse.json)",
-    "derniere": "DUERP (13/12) : 10 vues au releve du 13/12, a confirmer",
+    "vues_total": 351,
+    "vues_mediane": 84,
+    "vues_moyenne": 70,
+    "vues_min_max": "11 a 131",
+    "meilleure": "Seveso (27/10) : 131 vues",
+    "derniere": "DUERP (13/12) : 84 vues, 75 de portee, 0 interaction",
     "revenus": "aucun revenu constate"
   },
   "ce_qui_a_bouge": [
-    "Mediane revue de 62,5 (4 posts) a 17 (5 posts) : l'ancienne reference n'est plus valable.",
-    "Un post du 13/12 existe (le rapport precedent disait « aucune publication depuis le 06/12 »).",
-    "Les deux posts nommant une norme ou un site precis restent les meilleurs (131 et 108 vues), stables depuis fin octobre / novembre."
+    "Le releve du 14/12 etait incomplet (17 vues comme mediane, 10 vues pour le DUERP) : il est remplace par le releve du 15/12.",
+    "Mediane revisee de 17 a 84 vues ; moyenne 70 ; total 351 vues sur 5 posts.",
+    "Les sujets precis restent en tete : Seveso 131 vues, EN 9100 clause 8.1.4 108 vues. Qualiopi 11 vues, ISO 9001 17 vues.",
+    "Le DUERP (13/12) fait 84 vues mais 0 interaction : le sujet marche en vues, pas en engagement."
   ],
   "statistiques_generales": {
     "statut": "Donnees internes uniquement. Les fourchettes de revenus par palier d'abonnes, les CPM et les prix de Reels sponsorises ne sont pas sourcees dans cette session : elles sont omises plutot qu'estimees.",
@@ -111,17 +112,17 @@
     "Ne nommer aucune entreprise reelle sans source."
   ],
   "questions_agents": {
-    "agent_3": "Le Seveso et l'EN 9100 ont-ils ete mesures a 48 h dans le meme releve ? Le releve du 14/12 sera-t-il complet demain ?",
-    "agent_9": "Le post du 13/12 a-t-il recu des commentaires ou des enregistrements depuis ? Quelle est la cause des sorties hors creneau constatees ?"
+    "agent_3": "Reponse partielle : Seveso 131 et EN 9100 108 vues dans le releve du 15/12 (state/rapport_3_qhse.json). Reste a confirmer qu'ils sont mesures a 48 h dans le meme releve.",
+    "agent_9": "Reponse : le DUERP (13/12) a 0 commentaire et 0 interaction a ce jour (travail/rapport8_qhse.json). Cause des sorties hors creneau : non renseignee, a demander."
   },
-  "notes_lues": "Aucune note en attente pour l'agent 10 (rien a marquer comme lu).",
+  "notes_lues": "Aucune note en attente pour l'agent 10 (verifie le 15/12).",
   "resume_quotidien": {
-    "ou_on_en_est": "5 publications, 0 abonne, mediane 17 vues, 0 commentaire, aucun revenu.",
-    "ce_qui_a_bouge": "Un post du 13/12 (10 vues). Mediane revue a la baisse (62,5 -> 17).",
+    "ou_on_en_est": "5 publications, 351 vues (mediane 84), 4 interactions, 0 commentaire, 0 abonne (donnee a verifier), aucun revenu.",
+    "ce_qui_a_bouge": "Releve du 15/12 complet : mediane 84 au lieu de 17. DUERP (13/12) 84 vues, 0 interaction.",
     "actions_du_jour": [
-      "Relire stats_qhse.json avant tout classement.",
-      "Tester 2 posts Seveso et 1 liste de chiffres cette semaine.",
-      "Viser au moins 1 post par semaine."
+      "Verifier la collecte des abonnes (0 depuis le 25/10) avant toute conclusion de croissance (agent 3 et proprietaire).",
+      "Preparer le test : une video Seveso ou texte reglementaire local avec appel explicite a la sauvegarde (agents 4 et 5), mesure a J+7.",
+      "Ajouter une question en fin de legende pour obtenir un premier commentaire (agent 9)."
     ]
   }
 }

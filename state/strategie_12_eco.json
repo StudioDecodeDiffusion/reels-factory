@@ -186,24 +186,25 @@
     "Expliquer l'écart du 27/10 (203 contre 94) et corriger la source de vues",
     "Confirmer le relevé complet de l'API pour les 9 posts avant le 15/12"
   ],
-  "date_maj_resume": "2026-12-14",
+  "date_maj_resume": "2026-12-15",
   "resume_du_jour": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "type": "resume_quotidien",
     "etat": {
       "abonnes": 0,
       "abonnes_depuis": "25/10",
       "publications": 9,
       "mediane_vues": 94,
-      "derniere": "04/12 : 8 vues",
-      "meilleure": "27/10 : 203 vues (suivi) / 94 (stats)"
+      "total_vues": 842,
+      "derniere": "04/12 : 8 vues (11 jours sans publication au 15/12)",
+      "meilleure": "27/10 : 203 vues (« À qui la France doit-elle », relevé du 15/12)"
     },
-    "ce_qui_a_bouge": "Rien de nouveau depuis le 12/12 : aucune publication, relevé du 14/12 partiel (écarté).",
+    "ce_qui_a_bouge": "Aucune nouvelle publication. Le relevé stats du 15/12 (9 posts) confirme la médiane 94 et le total 842. L'écart 203/94 du 27/10 vient de deux posts différents de ce jour-là.",
     "actions_du_jour": [
-      "Propriétaire : relever vues et abonnés dans l'application et chercher la cause de l'arrêt depuis le 04/12",
-      "Agents 4, 5, 6, 8 : préparer 2 Reels chiffrés sur les finances publiques, sans « Devine »",
-      "Agent 3 : relancer le relevé API complet et expliquer l'écart du 27/10"
+      "Propriétaire : chercher la cause de l'arrêt des publications depuis le 04/12 (production, validation ou pipeline)",
+      "Propriétaire : relever vues et abonnés dans l'application pour recouper l'API (0 abonné depuis le 25/10)",
+      "Agents 4, 5, 6, 8 : préparer les 2 Reels chiffrés sur l'argent public sans « Devine », pour le test à la reprise"
     ],
-    "source": "state/rapport_3_eco.json, travail/rapport8_eco.json, state/stats_eco.json (partiel), state/abonnes_eco.json"
+    "source": "travail/rapport3_eco.md et state/rapport_3_eco.json (15/12, stats_eco du 15/12 11:21 UTC), travail/rapport8_eco.json"
   }
 }
