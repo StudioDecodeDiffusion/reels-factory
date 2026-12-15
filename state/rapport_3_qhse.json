@@ -1,75 +1,26 @@
 {
-  "date": "2026-12-14",
-  "compte": "qhse",
-  "source_donnees": "state/suivi_qhse.json (relevés quotidiens du 25/10 au 14/12, valeur la plus haute relevée par post, retenue comme source principale), state/stats_qhse.json (maj 2026-12-14 05:08, relevé partiel : vues à 0 sur les posts 27/10 et 22/11), state/abonnes_qhse.json (0 abonné depuis le 25/10), state/feedback_cm_qhse.json (agent 9 : 0 commentaire).",
-  "ecarts": [
-    "Seveso (27/10) : stats_qhse.json donne 0 vue avec 129 de portée (une vue ne peut pas être inférieure à la portée). suivi_qhse.json donne 131 vues, stable du 28/10 au 13/12. Retenu : suivi (131).",
-    "EN 9100 (22/11) : stats_qhse.json donne 0 vue et 0 portée. suivi_qhse.json donne 108 vues (portée 95), stable du 22/11 au 13/12. Retenu : suivi (108).",
-    "Relevé du 14/12 incomplet dans les deux fichiers (vues et portée à 0, compte sans champ vues). Ignoré : une baisse de 131 à 0 n'est pas plausible.",
-    "Post du 13/12 : le rapport de l'agent 9 dit « sans données ». suivi_qhse.json donne 10 vues et 9 de portée au relevé du 13/12. Retenu : 10 vues, à confirmer au prochain relevé.",
-    "Rapport 9 : « Seveso et EN 9100 ont des likes et un enregistrement » est faux pour le Seveso (2 likes, 0 enregistrement). L'EN 9100 a 1 like et 1 enregistrement."
-  ],
+  "date": "2026-12-15",
   "classement": [
-    {
-      "date": "2026-10-27",
-      "vues": 131,
-      "portee": 129,
-      "interactions": 2,
-      "sujet": "Seveso seuil haut (2 likes, 0 enregistrement)"
-    },
-    {
-      "date": "2026-11-22",
-      "vues": 108,
-      "portee": 95,
-      "interactions": 2,
-      "sujet": "EN 9100 vs ISO 9001 (1 like, 1 enregistrement)"
-    },
-    {
-      "date": "2026-10-27",
-      "vues": 17,
-      "portee": 15,
-      "interactions": 0,
-      "sujet": "ISO 9001, plus d'un million de certificats (liste de chiffres)"
-    },
-    {
-      "date": "2026-12-06",
-      "vues": 11,
-      "portee": 10,
-      "interactions": 0,
-      "sujet": "7 critères Qualiopi, 32 indicateurs (liste)"
-    },
-    {
-      "date": "2026-12-13",
-      "vues": 10,
-      "portee": 9,
-      "interactions": 0,
-      "sujet": "DUERP, mise à jour (article R4121-1) : relevé du 13/12 seulement"
-    }
+    {"sujet": "Seveso (usine près de chez soi)", "date": "2026-10-27", "vues": 131, "interactions": 2},
+    {"sujet": "EN 9100 clause 8.1.4", "date": "2026-11-22", "vues": 108, "interactions": 2},
+    {"sujet": "DUERP (R4121-1)", "date": "2026-12-13", "vues": 84, "interactions": 0},
+    {"sujet": "ISO 9001 (certificats, classeurs)", "date": "2026-10-27", "vues": 17, "interactions": 0},
+    {"sujet": "Qualiopi (7 critères, 32 indicateurs)", "date": "2026-12-06", "vues": 11, "interactions": 0}
   ],
   "ce_qui_marche": [
-    "Les deux posts qui nomment une norme ou un site précis (Seveso, EN 9100) : 131 et 108 vues, stables depuis le 28/10 pour le Seveso et depuis le 22/11 pour l'EN 9100.",
-    "Seul signal de sauvegarde du compte : l'EN 9100 (1 enregistrement)."
+    "Sujets réglementaires précis avec un fait concret (Seveso, EN 9100 clause 8.1.4) : 131 et 108 vues",
+    "Seveso, meilleure vidéo : 131 vues, 129 portées, 2 likes"
   ],
   "ce_qui_ne_marche_pas": [
-    "Les trois posts les plus faibles (10 à 17 vues) sont des listes de chiffres ou un rappel réglementaire sans cas concret.",
-    "Aucun abonné depuis le 25/10 ; 4 interactions au total sur 5 posts ; 0 commentaire.",
-    "Rythme irrégulier : 26 jours sans publication (27/10 au 22/11), puis 14 jours (22/11 au 06/12) et 7 jours (06/12 au 13/12)."
+    "Interactions très faibles : 4 sur 351 vues (environ 1 %), dont 0 partage et 1 sauvegarde",
+    "Sujets génériques (Qualiopi, ISO 9001 chiffres) : 11 et 17 vues"
   ],
   "enseignements": [
-    "Partir d'un cas concret (une usine, une norme précise) : cohérent avec les 2 meilleurs posts. Le DUERP (10 vues), pourtant concret, contredit en partie l'hypothèse : à confirmer.",
-    "Publier davantage : le rythme reste le premier problème du compte.",
-    "Avec 5 posts dont 3 sous 20 vues, aucune tendance n'est établie : ne pas projeter au-delà de la fourchette."
+    "Les sujets qui s'appuient sur un texte ou un fait précis font mieux que les rappels généraux (tendance sur 5 vidéos seulement)",
+    "Les interactions restent le point faible : il faut une demande explicite de sauvegarde ou de partage",
+    "Les abonnés sont à 0 depuis le 25/10 : donnée non fiable à vérifier, aucune conclusion de croissance"
   ],
-  "test": "Cette semaine : 2 posts sur le modèle Seveso (cas concret) et 1 post en liste de chiffres. Comparer les vues à 48 h à la médiane de 17 vues (5 posts). Ancienne référence 62,5 retirée : elle reposait sur 4 posts, dont le 13/12 change la médiane.",
-  "reperes_projection": {
-    "vues_mediane": 17,
-    "moyenne": 55.4,
-    "fourchette_typique": "10 à 131 vues (5 posts : très peu de données)",
-    "meilleure": 131,
-    "meilleure_note": "Seveso du 27/10 (suivi_qhse.json)"
-  },
-  "corrections": [
-    "Médiane 62,5 (rapport précédent, 4 posts) remplacée par 17 (5 posts, avec le post du 13/12 à 10 vues).",
-    "Le rapport précédent disait « aucune publication depuis le 06/12 » : un post du 13/12 existe (10 vues)."
-  ]
+  "test": "Une vidéo sur une usine Seveso ou un texte réglementaire local, avec un appel explicite à la sauvegarde. Mesurer vues et sauvegardes à J+7.",
+  "reperes_projection": {"vues_mediane": 84, "meilleure": 131},
+  "notes_agent": "Aucune note en attente pour l'agent 3. Source : state/stats_qhse.json (maj 2026-12-15), state/feedback_cm_qhse.json, state/abonnes_qhse.json."
 }
