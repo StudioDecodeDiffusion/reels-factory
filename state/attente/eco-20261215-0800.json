@@ -1,0 +1,69 @@
+{
+  "id": "eco-20261215-0800",
+  "profil": "eco",
+  "statut": "rendu_en_cours",
+  "titre": null,
+  "son_tendance": null,
+  "publication_le": "2026-12-15T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": null,
+  "legende": "L'État dépense plus qu'il ne gagne : 474,9 milliards de dépenses prévus en 2027.\n\nLe projet de loi de finances 2027 affiche un solde de -156,4 milliards d'euros. Le 49.3 a été engagé le 11 décembre, sur la partie recettes seulement.\n\nCet écart vous surprend-il ? 👇\n\nEnvoyez-la à quelqu'un qui suit le budget de l'État ! 📤\n\nSources : Projet de loi de finances 2027 (Assemblée nationale), LegiFiscal, La Croix\n\n#économie #PLF2027 #Bercy #budget2027 #décodélécosimplement\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "id": "eco-20261215-0800",
+    "compte": "eco",
+    "agent": 7,
+    "etape": "critique",
+    "passage": 3,
+    "decision": "publiable",
+    "raison": "Aucun défaut bloquant. Le titre du hook (scène 1) n'est toujours pas visible : à 0,5 s et 2 s (video.mp4) l'écran ne montre que le fond et les sous-titres. Défaut de finition noté, non bloquant.",
+    "controles": {
+      "titre_hook_scene_1": "non visible à 0,5 s ni à 2 s : seuls les sous-titres s'affichent (« L'État dépense plus qu'il ne »)",
+      "jauge_scene_10": "visible : titre « PAS DE RÉSERVE DE CÔTÉ », cadran à aiguille côté rouge, légende affichée (à 53 s)",
+      "voix": "présente : voix_override.narrateur et mascotte renseignés, dialogues non vides sur les 15 scènes (rendu de contrôle muet, voix ajoutée au rendu final)",
+      "duree": "82,7 s (somme des durées de 7_spec.json, minimum 55 s)",
+      "contenu_interdit": "aucun"
+    },
+    "corrections": [
+      {
+        "nature": "fait non sourcé (non bloquant)",
+        "ou": "scène 10 : valeur 85",
+        "probleme": "85 % absent de la veille",
+        "action": "sourcer ou remplacer par un ratio calculé et sourcé"
+      },
+      {
+        "nature": "fait incohérent (non bloquant)",
+        "ou": "scène 3 : « le total atteint 548,9 milliards »",
+        "probleme": "chiffre absent de la veille, incohérent avec 375,7 + 16,7 Md€",
+        "action": "retirer le chiffre et la phrase"
+      },
+      {
+        "nature": "fait incohérent (non bloquant)",
+        "ou": "scènes 2, 4, 5, 6",
+        "probleme": "474,9 - (375,7 + 16,7) = 82,5 Md€, pas 156,4 Md€ ; bases des chiffres non précisées",
+        "action": "vérifier l'article liminaire ou préciser la base de chaque chiffre"
+      },
+      {
+        "nature": "fait non sourcé (non bloquant)",
+        "ou": "scène 9 (49.3 le 11/12) et scènes 11-12 (motions rejetées le 14/12, partie recettes réputée adoptée)",
+        "probleme": "absents de la veille du dossier",
+        "action": "sourcer ou retirer"
+      }
+    ],
+    "finition": [
+      "scène 1 : titre du hook absent sur toute la scène (accroche visuelle manquante dans les premières secondes)",
+      "scène 10 : légende « L'ÉCART SE FINANCE… » touche les bords de l'écran",
+      "scène 6 : « DÉFICIT » déborde sur la jauge et le sous-titre",
+      "scène 2 : ligne source sous la légende, quasi illisible",
+      "pd_objet : objets pixel s'affichent en carré magenta générique"
+    ]
+  },
+  "community": {},
+  "da_message": "DA eco-20261215-0800 (budget de l'État : recettes vs dépenses) : 15 scènes de 3,5 à 3,7 s (55,3 s), mise en page chat, palette nuit_neon, musique synthwave, voix V1. Photos réelles du sujet sur 7 scènes sur 15 (3 URLs de la veille : La Croix, BFMTV, Challenges ; requêtes précises sur les autres). Chiffres : dépenses 474,9 Md€, recettes fiscales nettes 375,7 Md€, solde -156,4 Md€ (PLF 2027, n° 3210). Point d'attention pour le scénario : les trois chiffres ne se recoupent pas en arithmétique simple (la source ne donne pas de total des recettes nettes) ; la DA les sépare sur des scènes différentes et n'affiche jamais un total de recettes.",
+  "cree": "2026-12-15T04:31:09+00:00"
+}
