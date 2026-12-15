@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "compte": "eco",
-  "source_donnees": "state/suivi_eco.json (relevé complet du 2026-12-13, vues par post ; relevé du 14/12 incomplet, écarté), state/stats_eco.json (maj 2026-12-14 05:07 UTC, partiel : 7 posts sur 9 à 0 vue), state/abonnes_eco.json (0 abonné depuis le 25/10, 9 publications, dernière le 04/12). Rapport 9 : travail/rapport8_eco.json (corrigé ici).",
+  "source_donnees": "state/stats_eco.json (maj 2026-12-15 11:21 UTC, 9 posts, vues et interactions par post), state/abonnes_eco.json (0 relevé du 25/10 au 15/12, à vérifier), state/feedback_cm_eco.json (bilan agent 9 du 15/12). Remplace le rapport du 14/12, fondé sur un relevé partiel.",
   "classement": [
     {
       "date": "2026-10-27",
       "vues": 203,
       "interactions": 2,
-      "sujet": "« À qui la France doit-elle 2 882 milliards ? » (accroche sans « Devine »)"
+      "sujet": "« À qui la France doit-elle 2 882 milliards ? » (sans « Devine »)"
     },
     {
       "date": "2026-11-03",
@@ -19,7 +19,7 @@
       "date": "2026-10-25",
       "vues": 131,
       "interactions": 1,
-      "sujet": "Fonderie de Bretagne, 244 salariés"
+      "sujet": "Fonderie de Bretagne, 244 salariés, argent public promis"
     },
     {
       "date": "2026-10-30",
@@ -31,7 +31,7 @@
       "date": "2026-10-27",
       "vues": 94,
       "interactions": 3,
-      "sujet": "ton salaire brut n'est jamais ton salaire net"
+      "sujet": "« Ton salaire brut n'est jamais ton salaire net »"
     },
     {
       "date": "2026-11-27",
@@ -43,47 +43,45 @@
       "date": "2026-12-01",
       "vues": 30,
       "interactions": 0,
-      "sujet": "plafond 1 000 € abattement retraités (programme RN)"
+      "sujet": "plafond de 1 000 € sur l'abattement des retraités (programme RN)"
     },
     {
       "date": "2026-11-24",
       "vues": 24,
       "interactions": 0,
-      "sujet": "« Devinez : que fait l'État… »"
+      "sujet": "« Devinez : que fait l'État… » (accroche « Devinez »)"
     },
     {
       "date": "2026-12-04",
       "vues": 8,
       "interactions": 0,
-      "sujet": "« Devine à qui la France doit sa dette »"
+      "sujet": "« Devine à qui la France doit sa dette » (accroche « Devine »)"
     }
   ],
   "ce_qui_marche": [
-    "Sujets chiffrés sur les finances publiques : 4 posts du 25/10 au 03/11 à 115-203 vues (131, 203, 115, 172).",
-    "Médiane 94 vues sur 9 posts, moyenne 93,6 (total 842 au relevé du 13/12)."
+    "Sujets chiffrés autour de l'argent public : les 4 meilleures vues (115 à 203) sont du 25/10 au 03/11.",
+    "Médiane 94 vues sur 9 posts, moyenne 93,6, total 842 vues, 786 comptes atteints."
   ],
   "ce_qui_ne_marche_pas": [
-    "Les deux accroches « Devine(z) » (24 et 8 vues) sont les deux plus faibles. Échantillon de 2 : à surveiller, pas une règle.",
-    "Même sujet de dette : 203 vues (27/10, « À qui… ») contre 8 (04/12, « Devine… »). Confondu avec la date et l'accroche.",
-    "Aucune publication depuis le 04/12 (10 jours au 14/12) ; trou de 21 jours du 03/11 au 24/11.",
-    "0 abonné depuis le 25/10 ; 9 posts, 8 interactions au total au 13/12 (hors ajustements)."
+    "Les deux accroches « Devine(z) » (24 et 8 vues) sont les plus faibles. Échantillon de 2 : à surveiller, pas une règle.",
+    "Aucune publication depuis le 04/12 (11 jours au 15/12) ; trou de 21 jours du 03/11 au 24/11. Cause non renseignée.",
+    "Interactions : 8 au total, soit environ 1 % des comptes atteints ; 0 commentaire.",
+    "Abonnés : 0 relevé depuis le 25/10. Chiffre à vérifier, il ne permet pas de conclure."
   ],
   "enseignements": [
-    "Le chiffre en accroche reste le meilleur terrain : les posts chiffrés des finances publiques dominent le classement.",
-    "Tester sans « Devine » : les deux posts avec cette accroche sont les plus faibles.",
-    "Reprendre le rythme : 10 jours sans publication."
+    "Les sujets chiffrés sur l'argent public sont le terrain le plus porteur de ce compte.",
+    "Tester sans « Devine » : les deux posts avec cette accroche sont les plus faibles (échantillon de 2).",
+    "Reprendre un rythme régulier : le compte est à 11 jours sans publication."
   ],
-  "test": "Cette semaine : 2 posts chiffrés (finances publiques) sans accroche « Devine », et 1 avec « Devine » ; comparer les vues à 48 h à la médiane de 94.",
+  "test": "Quand le rythme reprend : 2 posts chiffrés sur l'argent public sans « Devine », 1 avec ; comparer les vues à 48 h à la médiane de 94.",
   "reperes_projection": {
     "vues_mediane": 94,
     "moyenne": 93.6,
-    "fourchette_typique": "27 à 152 vues (quartiles, 9 posts ; min 8, max 203)",
+    "total": 842,
+    "fourchette_typique": "environ 27 à 152 vues (quartiles, 9 posts ; min 8, max 203)",
     "meilleure": 203,
-    "meilleure_note": "« À qui la France doit-elle » du 27/10"
+    "meilleure_note": "« À qui la France doit-elle » du 27/10",
+    "pire": 8
   },
-  "corrections": [
-    "Rapport 9 (travail/rapport8_eco.json) : « médiane 0 » et « 124 vues au total » viennent de stats_eco.json partiel (94 + 30 = 124). Corrigé : médiane 94, total 842 (relevé du 13/12).",
-    "Vues du 27/10 « dette » : 203 (suivi, 13/12), pas 0 ; vue du 04/12 : 8, pas 0. Les 0 du 14/12 sont un relevé incomplet (la ligne du 14/12 ne contient que total_interactions et abonnes).",
-    "Rapport précédent (13/12) : « fourchette 30 à 131 » remplacée par 27 à 152 (quartiles recalculés)."
-  ]
+  "tes_notes": "Aucune note en attente pour l'agent 3 (compte eco)."
 }
