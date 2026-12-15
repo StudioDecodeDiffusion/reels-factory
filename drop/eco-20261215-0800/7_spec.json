@@ -1,0 +1,405 @@
+{
+  "id": "eco-20261215-0800",
+  "compte": "eco",
+  "theme": {
+    "fond": "#0A0E24",
+    "texte": "#F2F7FF",
+    "accent": "#FF2BD6",
+    "accent2": "#21E6F0",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "nuit_neon",
+    "palette": [
+      "#0A0E24",
+      "#1B1046",
+      "#FF2BD6",
+      "#21E6F0",
+      "#F2F7FF",
+      "#FFD400"
+    ],
+    "mise_en_page": "jt",
+    "transition": "pixels",
+    "camera": "zoom",
+    "tenues": {
+      "narrateur": "economie",
+      "mascotte": "classique"
+    }
+  },
+  "variete": {
+    "accroche": "contre_intuitif",
+    "trend": "Budget 2027 : recettes vs dépenses",
+    "fonctionnement": "explication_mecanisme",
+    "mise_en_page": "chat",
+    "musique": "synthwave",
+    "voix": "V1",
+    "palette": "nuit_neon"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=1&vitesse=1.08",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "pop"
+    ],
+    "3": [
+      "whoosh"
+    ],
+    "4": [
+      "pop"
+    ],
+    "5": [
+      "whoosh"
+    ],
+    "6": [
+      "ding"
+    ],
+    "7": [
+      "whoosh"
+    ],
+    "8": [
+      "pop"
+    ],
+    "9": [
+      "whoosh"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "whoosh"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "ding"
+    ],
+    "14": [
+      "whoosh"
+    ],
+    "15": [
+      "pop"
+    ]
+  },
+  "musique": {
+    "genre": "synthwave",
+    "volume": 0.4
+  },
+  "titre_miniature": "Budget 2027 : ce que l'État encaisse et dépense",
+  "mots_choc": "Recettes vs dépenses",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "energie": 3,
+      "title": "L'État a de l'argent de côté ? Faux.",
+      "mot_fort": "Faux",
+      "prompt": "a government budget ledger with a red warning stamp, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "L'État dépense plus qu'il ne gagne. Vous pensiez le contraire ? Raté, vraiment.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 2,
+      "type": "pd_chiffre",
+      "energie": 2,
+      "titre": "Dépenses 2027 : 474,9 Md€",
+      "mot_fort": "474,9",
+      "valeur": 474.9,
+      "decimals": 1,
+      "suffixe": " Md€",
+      "legende": "Dépenses du budget général (projet de loi de finances 2027)",
+      "source": "PLF 2027, n° 3210, exposé des motifs",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/14/2613813-les-dernieres-motions-du-budget-2027-devraient-etr.jpg",
+      "fond_photo_requete": "budget de l'État 2027 Assemblée nationale 49.3 décembre 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le budget général prévoit 474,9 milliards d'euros de dépenses en 2027.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 3,
+      "type": "pd_flux",
+      "energie": 2,
+      "titre": "Ce qui rentre : les impôts",
+      "mot_fort": "impôts",
+      "de": {
+        "label": "Impôts",
+        "prompt": "a stack of euro coins, pixel art, single object"
+      },
+      "vers": {
+        "label": "Caisse de l'État",
+        "prompt": "a government treasury safe, pixel art, single object"
+      },
+      "montant": "argent",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Avec les prélèvements sur recettes, le total atteint 548,9 milliards d'euros.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 4,
+      "type": "pd_chiffre",
+      "energie": 3,
+      "titre": "Recettes fiscales : 375,7 Md€",
+      "mot_fort": "375,7",
+      "valeur": 375.7,
+      "decimals": 1,
+      "suffixe": " Md€",
+      "legende": "Recettes fiscales nettes 2027 (hors recettes non fiscales)",
+      "source": "PLF 2027, n° 3210",
+      "fond_photo_requete": "recettes fiscales État français 2027 impôts",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Côté recettes, impôts et taxes nets : 375,7 milliards prévus pour l'année 2027.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 5,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "Le trou se creuse",
+      "mot_fort": "trou",
+      "prompt": "a cracked piggy bank with an empty coin slot, pixel art, single object",
+      "etiquette": "Déficit",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ajoutez encore 16,7 milliards de recettes non fiscales, bien plus modestes.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 6,
+      "type": "pd_chiffre",
+      "energie": 3,
+      "titre": "Solde 2027 : déficit",
+      "mot_fort": "déficit",
+      "valeur": 156.4,
+      "decimals": 1,
+      "suffixe": " Md€ de déficit",
+      "legende": "Solde budgétaire 2027 : l'État dépense plus qu'il ne gagne",
+      "source": "PLF 2027, article liminaire",
+      "fond_photo": "https://www.challenges.fr/_ipx/f_jpg&enlarge_true&s_1200x630/cha/static/2026-12/66450.HR_2.jpg%3FVersionId=NUK3853WzlCuT_YfWULDKwHgujyXzYgN",
+      "fond_photo_requete": "projet de loi de finances 2027 Assemblée nationale Paris",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le solde budgétaire 2027 affiche moins 156,4 milliards d'euros, soit un déficit.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 7,
+      "type": "pd_versus",
+      "energie": 2,
+      "titre": "Encaisser ou dépenser ?",
+      "mot_fort": "dépenser",
+      "gauche": {
+        "label": "Dépenses",
+        "prompt": "a shopping cart full of public services, pixel art, single object"
+      },
+      "droite": {
+        "label": "Recettes",
+        "prompt": "a coin purse with falling coins, pixel art, single object"
+      },
+      "verdict": "Les deux se lisent ensemble",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Quand l'écart est négatif, l'État emprunte la différence auprès des marchés financiers.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 8,
+      "type": "pd_flux",
+      "energie": 3,
+      "titre": "Le déficit se finance",
+      "mot_fort": "finance",
+      "de": {
+        "label": "Écart",
+        "prompt": "an empty gap between two pillars, pixel art, single object"
+      },
+      "vers": {
+        "label": "Emprunt",
+        "prompt": "a stack of government bond certificates, pixel art, single object"
+      },
+      "montant": "dette",
+      "fond_photo_requete": "Bercy ministère des Finances budget 2027 décembre 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Cette somme s'ajoute chaque année au stock de dette déjà existant.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 9,
+      "type": "pd_tampon",
+      "energie": 2,
+      "titre": "L'écart part en dette",
+      "mot_fort": "dette",
+      "tampon": "EMPRUNT",
+      "prompt": "a government bond certificate on a desk, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le 49.3 a été engagé le 11 décembre 2026, sur les recettes.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 10,
+      "type": "pd_jauge",
+      "energie": 1,
+      "titre": "Pas de réserve de côté",
+      "mot_fort": "réserve",
+      "niveau": 0.85,
+      "valeur": 85,
+      "etiquette": "Emprunt",
+      "legende": "L'écart se finance par la dette, pas par une épargne",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Il ne couvre pas tout le projet de loi, seulement les recettes.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "energie": 3,
+      "titre": "Le budget, c'est voté",
+      "mot_fort": "voté",
+      "prompt": "a parliament ballot box, pixel art, single object",
+      "etiquette": "Vote",
+      "fond_photo_requete": "dépenses publiques France 2027 budget débat Assemblée",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les motions de censure ont été rejetées le 14 décembre 2026.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "Motions rejetées le 14/12",
+      "mot_fort": "rejetées",
+      "prompt": "a gavel on a parliament desk, pixel art, single object",
+      "etiquette": "Motions",
+      "fond_photo": "https://io-fsly-bfmtv.cdn.nextradiotv.com/F1Lif7xCtyPAwh2ohizHGEEkC4k=/0x0:1280x720/1280x0/images/Budget-Ca-va-nous-couter-cher-la-stabilite-du-gouvernement-explique-Olga-Givernet-deputee-Renaissance-2401726.jpg",
+      "fond_photo_requete": "motion de censure budget 2027 Assemblée nationale 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Résultat : la partie recettes du PLF 2027 est réputée adoptée, sans vote.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 13,
+      "type": "checklist",
+      "energie": 2,
+      "title": "Où en est le PLF 2027 ?",
+      "items": [
+        {
+          "texte": "49.3 engagé le 11/12 sur les recettes",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Motions de censure rejetées le 14/12",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Partie recettes réputée adoptée",
+          "etat": "vrai"
+        }
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce sont les chiffres officiels du texte, pas un jugement politique.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 14,
+      "type": "pd_objet",
+      "energie": 3,
+      "titre": "Qui paie ? Les contribuables",
+      "mot_fort": "paie",
+      "prompt": "a pile of coins next to a tax form, pixel art, single object",
+      "etiquette": "Impôts",
+      "fond_photo_requete": "impôts France contribuables 2027 recettes",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Cet écart vous surprend-il, ou vous semble-t-il normal ? Répondez oui ou non.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 15,
+      "type": "outro",
+      "energie": 1,
+      "text": "Recettes, dépenses, solde : tout est dans le budget",
+      "cta": "Abonne-toi pour la suite",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Suivez le compte pour les prochains chiffres.",
+          "expression": "content"
+        }
+      ],
+      "duration": 3.7
+    }
+  ]
+}
