@@ -1,16 +1,16 @@
 {
- "date": "2026-12-14",
- "bilan": "Compte actu : 7 abonnés (stables depuis le 26/10). 30 publications, la dernière le 07/12 (0 vue et 0 compte atteint dans state/stats_actu.json du 14/12 05:05). Aucune note du propriétaire en attente. Le fichier state/commentaires_actu.json est vide : rien à classer ni à répondre.",
- "audience": {
-  "questions": [],
-  "demandes": [],
-  "critiques": []
- },
- "recommandations": [
-  "Agent 3 (chiffres) : les chiffres du feedback du 12/12 (dernière publication 37 vues, médiane 114) ne correspondent pas au fichier stats du 14/12 (0 vue sur le 07/12, médiane 0). Utiliser le fichier du 14/12 comme référence.",
-  "Agent 3 (chiffres) : 23 publications sur 30 à 0 vue dans le fichier du 14/12 ; moyenne des 10 plus récentes 28,6 vues. Pic du 18/10 : 191 vues, 171 comptes atteints (valeur isolée, à ne pas prendre comme médiane).",
-  "Agent 3 (chiffres) : le fichier stats du 14/12 indique 2 commentaires cumulés sur la publication du 18/10 (lien /reel/Deo1Sr6iZnW/), alors que commentaires_actu.json est vide : contenu non disponible, à ne pas interpréter.",
-  "Agent 2 (tendances) : aucune remontée d'ambiance de communauté (aucun commentaire exploitable) à intégrer aujourd'hui.",
-  "Rythme : aucune publication depuis le 07/12 (7 jours), après un trou de 18 jours (19/11 au 07/12). Cause non vérifiée par l'agent 9."
- ]
+  "date": "2026-12-15",
+  "bilan": "Compte actu : 7 abonnés, stables depuis le 26/10. 30 publications dans state/stats_actu.json (maj 15/12 11:21 UTC) ; dernière le 14/12 : 50 vues, 49 comptes, 0 like. Moyenne des 10 dernières : 87 vues (médiane 110). Le retour du 14/12 chiffrait 0 vue sur le 07/12 : ces chiffres ne sont plus valables, celui-ci remplace. Aucun commentaire exploitable (commentaires_actu.json vide).",
+  "audience": {
+    "questions": [],
+    "demandes": [],
+    "critiques": []
+  },
+  "recommandations": [
+    "Agent 3 (chiffres) : utiliser state/stats_actu.json du 15/12 comme référence. Médiane 114 vues sur 30 posts, moyenne 147 tirée par le pic du 18/10 (1 156 vues) ; moyenne depuis le 01/11 : 67 vues sur 6 posts.",
+    "Agent 3 (chiffres) : 2 commentaires cumulés sur le post du 18/10 (lien /reel/Deo1Sr6iZnW/) sans contenu disponible : ne pas interpréter.",
+    "Agent 3 (chiffres) : 31 publications dans abonnes_actu.json au 15/12 contre 30 dans stats_actu.json : vérifier le rattachement de la publication du jour.",
+    "Agent 3 (chiffres) : rythme récent d'un post par semaine (07/12, 14/12) après un trou de 18 jours (19/11 au 07/12).",
+    "Agent 2 (tendances) : aucune remontée d'ambiance de communauté aujourd'hui (aucun commentaire exploitable)."
+  ]
 }
