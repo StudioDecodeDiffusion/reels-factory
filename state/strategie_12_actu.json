@@ -131,15 +131,20 @@
     ]
   },
   "resume_du_jour": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "type": "resume_quotidien",
-    "ou_on_en_est": "7 abonnés (stables depuis le 26/10), 30 posts dont 7 avec vues, médiane 114 vues (n=7), 7 jours sans publication.",
-    "ce_qui_a_bouge": "Aucune publication depuis le 07/12. Anomalie de collecte : compteurs cumulés à 0 entre le 13/12 et le 14/12. Feedback du 12/12 reconnu faux.",
+    "ou_on_en_est": "7 abonnés (stables depuis le 26/10), 30 posts dans stats_actu.json, médiane 113,5 vues (30 posts), 109,5 sur les 10 derniers.",
+    "ce_qui_a_bouge": "Dernière publication le 14/12 : 50 vues, 49 comptes, 0 like (rapport agent 3, 15/12). Écart à vérifier : abonnes_actu.json compte 31 publications, stats_actu.json en compte 30 (probablement celle du 15/12). Le test de 3 publications à 18 h 30 est proposé pour 7 jours.",
     "actions_du_jour": [
-      "Propriétaire : vérifier dans l'app le compteur de vues du post du 07/12 et l'abonné count.",
-      "Agent 3 : contrôler la collecte stats_actu.json (chute des compteurs à 0).",
-      "Manager : fixer le créneau des 3 prochaines publications (16/12 à 17/12)."
+      "Agent 3 : rattacher la 31e publication (abonnes 31 contre stats 30) et retrouver le contenu des 2 commentaires du 18/10.",
+      "Manager : tenir le créneau fixe de 18 h 30 pour les 3 publications du test (format inchangé).",
+      "Agent 10 : bilan J+2 des 3 publications, critère au moins 2 posts au-dessus de 114 vues ; aucune conclusion de format avant le 21/12."
     ],
-    "fichier_complet": "state/strategie_12_actu.json"
+    "fichier_complet": "state/strategie_12_actu.json",
+    "sources": [
+      "state/rapport_3_actu.json (15/12)",
+      "travail/rapport8_actu.json (agent 9, 15/12)",
+      "state/stats_actu.json (maj 15/12 11:21 UTC)"
+    ]
   }
 }
