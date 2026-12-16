@@ -1,0 +1,63 @@
+{
+  "agent": 6,
+  "id": "science-20261216-0800",
+  "compte": "science",
+  "theme": {
+    "fond": "#0B1F2A",
+    "texte": "#F4F1E8",
+    "accent": "#FFB400",
+    "accent2": "#4FD1C5",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "atelier_acier",
+    "palette": ["#0B1F2A", "#16384A", "#FFB400", "#4FD1C5", "#F4F1E8", "#E4572E"],
+    "note_palette": "atelier_acier demandé par le Manager : les couleurs hex ci-dessus sont celles de la base acier_ambre, à remplacer par les valeurs du catalogue (non lu, hors périmètre de cette passe)",
+    "mise_en_page": "duo",
+    "tenues": {"narrateur": "science", "mascotte": "detective"}
+  },
+  "variete": {
+    "accroche": "defi_pari",
+    "trend": "aucune (sujet de la file)",
+    "fonctionnement": "match_par_manches",
+    "mise_en_page": "match",
+    "musique": "percussion_industrielle",
+    "voix": "V2+V3",
+    "palette": "atelier_acier"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte_effet": "aigu"
+  },
+  "musique": {
+    "genre": "percussion_industrielle",
+    "volume": 0.4,
+    "ambiance_globale": "curieux",
+    "ambiance_par_scene": {"1": "curieux", "2": "curieux", "3": "curieux", "4": "curieux", "5": "tension", "6": "tension", "7": "tension", "8": "tension", "9": "curieux", "10": "tension", "11": "curieux", "12": "tension", "13": "curieux", "14": "joyeux"},
+    "energie": {"1": 3, "2": 2, "3": 3, "4": 2, "5": 3, "6": 2, "7": 3, "8": 3, "9": 2, "10": 3, "11": 2, "12": 3, "13": 2, "14": 3}
+  },
+  "sfx": {"1": ["impact"], "2": ["whoosh"], "3": ["pop"], "4": ["whoosh"], "5": ["pop"], "6": ["whoosh"], "7": ["pop"], "8": ["whoosh"], "9": ["pop"], "10": ["whoosh"], "11": ["pop"], "12": ["whoosh"], "13": ["pop"], "14": ["ding"]},
+  "scenes": [
+    {"n": 1, "type": "hook", "duree_s": 4.0, "titre": "Qui pompe le mieux ?", "title": "Qui pompe le mieux ?", "mot_fort": "mieux", "prompt": "three pump silhouettes facing a large question mark, pixel art, side view, single object", "fond_photo": "", "fond_photo_requete": "pompe à piston industrielle vue en coupe schéma"},
+    {"n": 2, "type": "pd_objet", "duree_s": 4.0, "titre": "Un volume enfermé", "mot_fort": "enfermé", "prompt": "a single piston pump cylinder with a piston, pixel art, side view, single object", "etiquette": "Piston"},
+    {"n": 3, "type": "pd_flux", "duree_s": 4.0, "titre": "Le liquide avance", "mot_fort": "avance", "de": {"label": "Entrée", "prompt": "a small water intake pipe, pixel art, single object"}, "vers": {"label": "Sortie", "prompt": "a water outlet pipe, pixel art, single object"}, "montant": "volume"},
+    {"n": 4, "type": "pd_objet", "duree_s": 4.0, "titre": "La vitesse pousse", "mot_fort": "vitesse", "prompt": "a single centrifugal pump impeller with curved blades, pixel art, side view, single object", "etiquette": "Centrifuge", "fond_photo": "", "fond_photo_requete": "pompe centrifuge roue à aubes rotor vue éclatée"},
+    {"n": 5, "type": "pd_versus", "duree_s": 4.0, "titre": "Débit : qui tient ?", "mot_fort": "tient", "de": {"label": "Piston", "prompt": "a piston pump cylinder, pixel art, single object"}, "vers": {"label": "Centrifuge", "prompt": "a centrifugal pump impeller, pixel art, single object"}, "gauche": "Piston", "droite": "Centrifuge", "verdict": "Fixe contre variable"},
+    {"n": 6, "type": "pd_objet", "duree_s": 4.0, "titre": "Deux roues, un piège", "mot_fort": "piège", "prompt": "two meshing gear wheels trapping liquid between their teeth, pixel art, side view, single object", "etiquette": "Engrenages", "fond_photo": "", "fond_photo_requete": "pompe à engrenages externes engrenage intérieur fonte"},
+    {"n": 7, "type": "pd_flux", "duree_s": 4.0, "titre": "Le liquide tourne", "mot_fort": "tourne", "de": {"label": "Entre les dents", "prompt": "a small gap between two gear teeth, pixel art, single object"}, "vers": {"label": "Sortie", "prompt": "a water outlet pipe, pixel art, single object"}, "montant": "liquide"},
+    {"n": 8, "type": "pd_jauge", "duree_s": 4.0, "titre": "Pression : qui monte ?", "mot_fort": "monte", "niveau": "élevé", "valeur": "élevé", "etiquette": "Piston, engrenages", "legende": "La centrifuge perd en pression quand la résistance augmente", "fond_photo": "", "fond_photo_requete": "pompe à piston haute pression installation industrielle"},
+    {"n": 9, "type": "pd_versus", "duree_s": 4.0, "titre": "Qui pour quoi ?", "mot_fort": "quoi", "de": {"label": "Eau, chauffage", "prompt": "a water droplet and a radiator, pixel art, single object"}, "vers": {"label": "Huile, visqueux", "prompt": "a drop of thick motor oil, pixel art, single object"}, "gauche": "Eau, chauffage", "droite": "Huile, visqueux", "verdict": "Tout dépend de la mission"},
+    {"n": 10, "type": "pd_tampon", "duree_s": 4.0, "titre": "Pas de gagnant absolu", "mot_fort": "absolu", "tampon": "MISSION", "prompt": "a stamped seal over a pump technical drawing, pixel art, single object"},
+    {"n": 11, "type": "pd_objet", "duree_s": 4.0, "titre": "Huile épaisse, ça passe", "mot_fort": "épaisse", "prompt": "a single gear pump with thick oil flowing through it, pixel art, side view, single object", "etiquette": "Engrenages", "fond_photo": "", "fond_photo_requete": "pompe à engrenages moteur huile démontée"},
+    {"n": 12, "type": "pd_flux", "duree_s": 4.0, "titre": "Dosage, haute pression", "mot_fort": "pression", "de": {"label": "Piston", "prompt": "a piston pump cylinder, pixel art, single object"}, "vers": {"label": "Sortie", "prompt": "a high pressure pipe outlet, pixel art, single object"}, "montant": "pression"},
+    {"n": 13, "type": "pd_objet", "duree_s": 4.0, "titre": "Eau de ville, chauffage", "mot_fort": "Eau", "prompt": "a single centrifugal pump in a building room, pixel art, side view, single object", "etiquette": "Centrifuge", "fond_photo": "", "fond_photo_requete": "pompe centrifuge eau bâtiment chantier"},
+    {"n": 14, "type": "quiz", "duree_s": 4.0, "titre": "À toi de deviner", "mot_fort": "deviner", "question": "Quelle pompe pour de l'huile ?", "options": ["Piston", "Centrifuge", "Engrenages"], "bonne": "Engrenages", "prompt": "a gear pump with a question mark, pixel art, single object"}
+  ],
+  "consignes_animation": "Rythme : 14 scènes de 4 s (56 s), une révélation ou un changement d'image toutes les 3 à 4 s. Titres 3 à 5 mots, mot_fort en accent jaune #FFB400 ; étiquettes courtes. Scènes pd_flux (3, 7, 12) : pièces qui circulent entre les deux étiquettes. Scène 5 et 9 : versus avec verdict. Scène 8 : jauge qualitative, sans chiffre. Scène 10 : tampon. Fond bleu acier : texte crème #F4F1E8 partout. Photos réelles en fond sur les scènes 1, 4, 6, 8, 11, 13 (fond_photo vide, requête précise), pd_* au premier plan. Aucun chiffre affiché : le concept n'en contient pas. Pas de personne réelle.",
+  "evolution_charte": "aucune (palette atelier_acier pour cette vidéo seulement)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA science-20261216-0800 (match pompes) : 14 scènes de 4 s, mise_en_page match, style pixeldoc, musique percussion_industrielle, voix V2+V3, 6 scènes avec requête photo (fond_photo vide). Points à réconcilier avant rendu : hex atelier_acier et libellés exacts du catalogue (non consultés)."
+}

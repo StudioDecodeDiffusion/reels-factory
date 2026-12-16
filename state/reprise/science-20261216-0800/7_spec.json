@@ -1,0 +1,385 @@
+{
+  "agent": 6,
+  "id": "science-20261216-0800",
+  "compte": "science",
+  "theme": {
+    "fond": "#0B1F2A",
+    "texte": "#F4F1E8",
+    "accent": "#FFB400",
+    "accent2": "#4FD1C5",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "atelier_acier",
+    "palette": [
+      "#0B1F2A",
+      "#16384A",
+      "#FFB400",
+      "#4FD1C5",
+      "#F4F1E8",
+      "#E4572E"
+    ],
+    "note_palette": "atelier_acier demandé par le Manager : les couleurs hex ci-dessus sont celles de la base acier_ambre, à remplacer par les valeurs du catalogue (non lu, hors périmètre de cette passe)",
+    "mise_en_page": "duo",
+    "tenues": {
+      "narrateur": "science",
+      "mascotte": "detective"
+    }
+  },
+  "variete": {
+    "accroche": "defi_pari",
+    "trend": "aucune (sujet de la file)",
+    "fonctionnement": "match_par_manches",
+    "mise_en_page": "match",
+    "musique": "percussion_industrielle",
+    "voix": "V2+V3",
+    "palette": "atelier_acier"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte_effet": "aigu"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "percussion_industrielle",
+    "volume": 0.4
+  },
+  "titre_miniature": "Piston, centrifuge ou engrenages : qui gagne ?",
+  "mots_choc": [
+    "Piston",
+    "Centrifuge",
+    "Engrenages"
+  ],
+  "surtitre_miniature": "Décodé · mécanique des fluides",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Qui pompe le mieux ?",
+      "title": "Qui pompe le mieux ?",
+      "mot_fort": "mieux",
+      "prompt": "three pump silhouettes facing a large question mark, pixel art, side view, single object",
+      "fond_photo": "",
+      "fond_photo_requete": "pompe à piston industrielle vue en coupe schéma",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Trois pompes, trois façons de pousser un liquide. Pari : tu ne devines pas laquelle est la bonne pour quoi.",
+          "expression": "content"
+        }
+      ],
+      "duration": 8.9
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "titre": "Un volume enfermé",
+      "mot_fort": "enfermé",
+      "prompt": "a single piston pump cylinder with a piston, pixel art, side view, single object",
+      "etiquette": "Piston",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Manche 1, le principe. Le piston enferme un volume fixe, puis le pousse à chaque course.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 7.3
+    },
+    {
+      "n": 3,
+      "type": "pd_flux",
+      "titre": "Le liquide avance",
+      "mot_fort": "avance",
+      "de": {
+        "label": "Entrée",
+        "prompt": "a small water intake pipe, pixel art, single object"
+      },
+      "vers": {
+        "label": "Sortie",
+        "prompt": "a water outlet pipe, pixel art, single object"
+      },
+      "montant": "volume",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La centrifuge fait tourner une roue à aubes. La vitesse se transforme en pression.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 4,
+      "type": "pd_objet",
+      "titre": "La vitesse pousse",
+      "mot_fort": "vitesse",
+      "prompt": "a single centrifugal pump impeller with curved blades, pixel art, side view, single object",
+      "etiquette": "Centrifuge",
+      "fond_photo": "",
+      "fond_photo_requete": "pompe centrifuge roue à aubes rotor vue éclatée",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les engrenages piègent le liquide entre leurs dents. Il avance, dent après dent.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 5,
+      "type": "pd_versus",
+      "titre": "Débit : qui tient ?",
+      "mot_fort": "tient",
+      "de": {
+        "label": "Piston",
+        "prompt": "a piston pump cylinder, pixel art, single object"
+      },
+      "vers": {
+        "label": "Centrifuge",
+        "prompt": "a centrifugal pump impeller, pixel art, single object"
+      },
+      "gauche": "Piston",
+      "droite": "Centrifuge",
+      "verdict": "Fixe contre variable",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Manche 2, le débit. Piston et engrenages donnent un volume presque fixe à chaque tour.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "n": 6,
+      "type": "pd_objet",
+      "titre": "Deux roues, un piège",
+      "mot_fort": "piège",
+      "prompt": "two meshing gear wheels trapping liquid between their teeth, pixel art, side view, single object",
+      "etiquette": "Engrenages",
+      "fond_photo": "",
+      "fond_photo_requete": "pompe à engrenages externes engrenage intérieur fonte",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "La centrifuge, elle, change de débit selon la résistance qu'elle rencontre.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 7,
+      "type": "pd_flux",
+      "titre": "Le liquide tourne",
+      "mot_fort": "tourne",
+      "de": {
+        "label": "Entre les dents",
+        "prompt": "a small gap between two gear teeth, pixel art, single object"
+      },
+      "vers": {
+        "label": "Sortie",
+        "prompt": "a water outlet pipe, pixel art, single object"
+      },
+      "montant": "liquide",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Manche 3, la pression. Piston et engrenages montent fort en pression.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 8,
+      "type": "pd_jauge",
+      "titre": "Pression : qui monte ?",
+      "mot_fort": "monte",
+      "niveau": "élevé",
+      "valeur": "élevé",
+      "etiquette": "Piston, engrenages",
+      "legende": "La centrifuge perd en pression quand la résistance augmente",
+      "fond_photo": "",
+      "fond_photo_requete": "pompe à piston haute pression installation industrielle",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "La centrifuge perd de son efficacité quand la résistance augmente.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 9,
+      "type": "pd_versus",
+      "titre": "Qui pour quoi ?",
+      "mot_fort": "quoi",
+      "de": {
+        "label": "Eau, chauffage",
+        "prompt": "a water droplet and a radiator, pixel art, single object"
+      },
+      "vers": {
+        "label": "Huile, visqueux",
+        "prompt": "a drop of thick motor oil, pixel art, single object"
+      },
+      "gauche": "Eau, chauffage",
+      "droite": "Huile, visqueux",
+      "verdict": "Tout dépend de la mission",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Manche 4, l'usage. L'eau de ville et le chauffage : en général, la centrifuge gagne.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "n": 10,
+      "type": "pd_tampon",
+      "titre": "Pas de gagnant absolu",
+      "mot_fort": "absolu",
+      "tampon": "MISSION",
+      "prompt": "a stamped seal over a pump technical drawing, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "L'huile moteur et les liquides visqueux vont aux engrenages.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "titre": "Huile épaisse, ça passe",
+      "mot_fort": "épaisse",
+      "prompt": "a single gear pump with thick oil flowing through it, pixel art, side view, single object",
+      "etiquette": "Engrenages",
+      "fond_photo": "",
+      "fond_photo_requete": "pompe à engrenages moteur huile démontée",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Dosage précis et haute pression : c'est le piston.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 12,
+      "type": "pd_flux",
+      "titre": "Dosage, haute pression",
+      "mot_fort": "pression",
+      "de": {
+        "label": "Piston",
+        "prompt": "a piston pump cylinder, pixel art, single object"
+      },
+      "vers": {
+        "label": "Sortie",
+        "prompt": "a high pressure pipe outlet, pixel art, single object"
+      },
+      "montant": "pression",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Verdict : pas de gagnant absolu. Tout dépend de la mission.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 13,
+      "type": "pd_objet",
+      "titre": "Eau de ville, chauffage",
+      "mot_fort": "Eau",
+      "prompt": "a single centrifugal pump in a building room, pixel art, side view, single object",
+      "etiquette": "Centrifuge",
+      "fond_photo": "",
+      "fond_photo_requete": "pompe centrifuge eau bâtiment chantier",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Et toi, quelle pompe aurais-tu choisie pour ton chauffage ?",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 14,
+      "type": "quiz",
+      "titre": "À toi de deviner",
+      "mot_fort": "deviner",
+      "question": "Quelle pompe pour de l'huile ?",
+      "options": [
+        "Piston",
+        "Centrifuge",
+        "Engrenages"
+      ],
+      "bonne": "Engrenages",
+      "prompt": "a gear pump with a question mark, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Abonne-toi pour une dose de science par jour.",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.1
+    }
+  ]
+}

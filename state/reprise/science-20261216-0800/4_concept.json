@@ -1,0 +1,50 @@
+{
+  "agent": 4,
+  "id": "science-20261216-0800",
+  "compte": "science",
+  "plateforme": "instagram",
+  "sujet": "Pompe à piston vs centrifuge vs à engrenages : le match",
+  "sujet_id_file": "pompes_match",
+  "angle": "comment ça marche + comparatif rigolo : trois pompes, trois principes physiques, un match en manches",
+  "titre_miniature": "Piston, centrifuge ou engrenages : qui gagne ?",
+  "mots_choc": ["Piston", "Centrifuge", "Engrenages"],
+  "surtitre_miniature": "Décodé · mécanique des fluides",
+  "accroche": "defi_pari",
+  "accroche_texte": "Trois pompes, trois façons de pousser un liquide. Pari : tu ne devines pas laquelle est la bonne pour quoi.",
+  "fonctionnement": "match_par_manches",
+  "fonctionnement_detail": "Chaque manche compare les trois pompes sur un critère et montre le mécanisme en pixeldoc : (1) principe : piston = volume fixe enfermé et poussé à chaque course ; centrifuge = roue à aubes qui accélère le liquide, la pression vient de la vitesse ; engrenages = deux roues qui emprisonnent le liquide entre leurs dents. (2) débit : le piston et les engrenages délivrent un volume quasi fixe par tour ou par course, la centrifuge débit variable selon la résistance. (3) pression : le piston et les engrenages montent en pression, la centrifuge perd de son efficacité quand la résistance augmente. (4) usage : eau de ville et chauffage = centrifuge ; huile moteur et liquides visqueux = engrenages ; dosage précis et haute pression = piston. Verdict : il n'y a pas de gagnant absolu, tout dépend de la mission.",
+  "mise_en_page": "match",
+  "musique": "percussion_industrielle",
+  "variete": {
+    "dernier_accroche": "question_choc",
+    "dernier_fonctionnement": "explication_mecanisme",
+    "dernier_musique": "synthwave",
+    "dernier_voix": "V1+V3",
+    "dernier_palette": "nuit_neon",
+    "nouveau_accroche": "defi_pari",
+    "nouveau_fonctionnement": "match_par_manches",
+    "nouveau_musique": "percussion_industrielle",
+    "nouveau_voix": "V2+V3",
+    "nouvelle_palette": "atelier_acier",
+    "differe_de_la_derniere_video": true,
+    "note": "catalogue CATALOGUE_VARIETE.md non consulté (lecture limitée au dossier et au profil) : libellés à réconcilier par le Manager si le catalogue utilise d'autres noms"
+  },
+  "voix": "V2+V3",
+  "palette": "atelier_acier",
+  "images": [],
+  "requetes_images": [
+    "pompe à piston industrielle vue en coupe schéma",
+    "pompe centrifuge roue à aubes rotor vue éclatée",
+    "pompe à engrenages externes engrenage intérieur fonte",
+    "pompe à piston haute pression installation industrielle",
+    "pompe centrifuge eau bâtiment chantier",
+    "pompe à engrenages moteur huile démontée"
+  ],
+  "sources": [
+    "Aucune URL dans la file (entrée pompes_match) ni dans la veille du dossier : sujet choisi sans source web citable",
+    "Principes physiques généraux (pompes volumétriques à piston et à engrenages, pompes centrifuges) : à faire confirmer par une référence citable (manuel d'ingénierie des fluides ou fiche constructeur) avant le rendu",
+    "Aucun chiffre retenu : le concept ne contient aucune statistique à vérifier"
+  ],
+  "a_verifier_avant_rendu": ["source citable pour les principes de fonctionnement", "exactitude des usages cités (eau de ville, huile moteur, dosage)"],
+  "veille_source_utilisee": "file state/file_sujets_science.json (entrée pompes_match, non faite) ; la veille du dossier ne proposait aucun sujet de mécanique « comment ça marche »"
+}
