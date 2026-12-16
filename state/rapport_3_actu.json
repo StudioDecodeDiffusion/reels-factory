@@ -1,16 +1,16 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "compte": "actu",
- "source_donnees": "state/stats_actu.json (maj 2026-12-15 11:21 UTC, 30 posts), state/abonnes_actu.json (7 abonnés depuis le 26/10), state/feedback_cm_actu.json (agent 9), state/test_ab_actu.json. Notes agent 3 : aucune en attente.",
- "ecart_a_verifier": "abonnes_actu.json compte 31 publications au 15/12 contre 30 dans stats_actu.json. La 31e est probablement celle du jour, absente de stats (maj 11:21 UTC). Non rattachée, non comptée ici.",
- "correction": "Le rapport du 14/12 disait que 7 posts seulement avaient des vues : faux. Les 30 posts ont des vues (26 à 1 156). Il disait aussi 45 likes ; stats du 15/12 donne 41 : compteurs qui baissent, collecte à vérifier.",
+ "source_donnees": "state/stats_actu.json (maj 2026-12-16 06:57 UTC, 30 posts), state/abonnes_actu.json (7 abonnés au 16/12), state/feedback_cm_actu.json (agent 9), state/test_ab_actu.json. Notes agent 3 : aucune en attente. Instrack non consulté aujourd'hui.",
+ "ecart_a_verifier": "abonnes_actu.json compte 31 publications au 15/12 et 16/12, stats_actu.json en compte 30 : la 31e (publication du 15/12) n'est pas encore dans les stats. Non comptée ici.",
+ "correction": "Le rapport du 15/12 indiquait une médiane de 113,5 et 41 likes : confirmé par les stats du 16/12 (41 likes, médiane 113,5 sur 30 posts).",
  "classement": [
   {
    "date": "2026-10-18",
    "vues": 1156,
    "reach": 1003,
    "interactions": 20,
-   "sujet": "Macron au concert de Céline Dion (Deo1Sr6iZnW), pic isolé"
+   "sujet": "Macron au concert de Céline Dion, pic isolé"
   },
   {
    "date": "2026-10-24",
@@ -34,44 +34,28 @@
    "sujet": "Couvre-feux, manifs « encadrées » (DetoG3RDRGR)"
   },
   {
-   "date": "2026-10-24",
-   "vues": 134,
-   "reach": 115,
+   "date": "2026-12-14",
+   "vues": 51,
+   "reach": 50,
    "interactions": 0,
-   "sujet": "Cinq infos de la semaine (De4wFkgEjfv)"
-  },
-  {
-   "date": "2026-10-18",
-   "vues": 133,
-   "reach": 121,
-   "interactions": 2,
-   "sujet": "FLASH SPÉCIAL, 550 000 ou 800 000 ? (DeocTD9jGCs)"
-  },
-  {
-   "date": "2026-10-24",
-   "vues": 133,
-   "reach": 117,
-   "interactions": 2,
-   "sujet": "Enquête indépendante (De4IrjoAfMV)"
+   "sujet": "Dernière publication : CNews (dernière du classement par date)"
   }
  ],
  "ce_qui_marche": [
-  "Les 22 posts du 18 au 25/10 : médiane 119 vues, 7 posts au-dessus de 130 vues.",
-  "Médiane des 30 posts : 113,5 vues. Moyenne 147, tirée par le 1 156 du 18/10.",
-  "Les 6 meilleurs posts hors pic (133 à 244 vues) datent tous du 18 au 24/10."
+  "Les 22 posts du 18 au 25/10 : médiane 119 vues, 7 au-dessus de 130 vues.",
+  "Les 3 meilleurs posts (1 156, 244, 191 vues) sont tous de la période du 18 au 24/10."
  ],
  "ce_qui_ne_marche_pas": [
-  "Depuis le 01/11 : 67 vues en moyenne sur 6 posts. Les 10 derniers : médiane 109,5 vues, moyenne 86,9.",
-  "Rythme : 22 posts en 8 jours (18 au 25/10), puis 8 posts en 49 jours (27/10 au 14/12), avec un trou de 18 jours (19/11 au 07/12).",
-  "Partages : 0 sur les 30 posts. Likes 41, enregistrements 3, commentaires 2 au total.",
-  "Abonnés : 4 au 18/10, 7 au 26/10, stables depuis 50 jours. Environ 0,7 abonné gagné pour 1 000 vues (3 abonnés pour 4 403 vues cumulées)."
+  "Depuis le 01/11 : 6 posts, 67 vues en moyenne ; les 3 derniers : 55, 37 et 51 vues.",
+  "Interactions quasi nulles : 41 likes, 2 commentaires, 3 enregistrements sur 30 posts ; 0 partage enregistré (collecte à vérifier).",
+  "Aucun commentaire reçu depuis la publication du 25/10 (agent 9)."
  ],
  "enseignements": [
-  "Le rythme est le signal le plus net : la période de publication dense (18 au 25/10) porte presque tous les meilleurs chiffres ; depuis, le compte publie peu et les vues baissent.",
-  "Le test A/B du 18/10 n'a pas de gagnant : state/test_ab_actu.json (gagnant = null) ; historique_actu.json ne relie pas les jobs aux posts. Le critère partages ne peut pas trancher, il est à 0 partout.",
-  "La conversion vue vers abonné est faible (environ 0,7 pour 1 000 vues) ; aucun format n'a fait décoller les abonnés depuis le 26/10."
+  "Le rythme est le signal le plus net : la période dense du 18 au 25/10 porte presque tous les meilleurs chiffres ; depuis, le compte publie peu et les vues baissent.",
+  "Le test A/B lancé le 18/10 (faux JT « FLASH SPÉCIAL » contre messagerie + quiz) n'a jamais été mesuré : state/historique_actu.json ne relie pas les jobs aux identifiants Instagram. Sans ce lien, aucun format n'est désigné gagnant.",
+  "Les sujets à forte actu nationale (manifs, budget) ont tiré les vues en octobre ; les sujets plus courts depuis novembre ne dépassent pas 60 vues sauf 113 (16/11, « priorité nationale »)."
  ],
- "test": "Pendant 7 jours : 3 publications fixes à 18 h 30, format inchangé, mesure à J+2 sur les vues. Critère : au moins 2 posts au-dessus de 114 vues.",
+ "test": "Relier chaque job à son identifiant Instagram pour mesurer le test A/B du 18/10. En attendant, 7 jours : 3 publications fixes à 18 h 30, format inchangé, mesure à J+2 sur les vues. Critère : au moins 2 posts au-dessus de 114 vues.",
  "reperes_projection": {
   "vues_mediane": 113.5,
   "vues_mediane_10_derniers": 109.5,
