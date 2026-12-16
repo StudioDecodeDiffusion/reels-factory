@@ -1,0 +1,50 @@
+{
+  "id": "science-20261216-0800",
+  "profil": "science",
+  "statut": "rendu_en_cours",
+  "titre": null,
+  "son_tendance": null,
+  "publication_le": "2026-12-16T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": "instagram",
+  "legende": "Trois pompes, trois façons de pousser un liquide.\n\nPiston, centrifuge ou engrenages : le principe change tout. Le débit, la pression et l'usage changent aussi, et il n'y a pas de gagnant absolu.\n\nQuelle pompe choisirais-tu pour ton chauffage ? 👇\n\nEnvoie ce match à quelqu'un qui bricole ! 📤\n\nSources : principes de la mécanique des fluides (pompes volumétriques et centrifuges)\n\n#science #ingénierie #pompecentrifuge #pompeàpiston #décodelasciensesimplement\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "agent": "7.5",
+    "id": "science-20261216-0800",
+    "phase": "critique",
+    "decision": "publiable",
+    "raison": "Aucun défaut bloquant : vidéo lisible et complète (14 scènes, cadres 8 à 14 vérifiés en plein format, 1 à 7 sur la planche apercu.png), voix présentes dans 7_spec.json, aucune mention d'IA, aucune image de presse ni personne réelle ; défauts de finition et légende à corriger avant le drop.",
+    "verifs": {
+      "textes_debordement": "defaut de finition : scène 08/14 « CENTRIFUGE : ELLE FLÉCHIT », le libellé sous la jauge « EFFICACITÉ QUI BAISSE QUAND LA RÉSISTANCE AUGMENTE » déborde à gauche et à droite du cadre (mots coupés) ; même libellé sur la planche apercu.png",
+      "lisibilite": "ok : titres et sous-titres lisibles sur les 14 scènes ; sous-titres sur bandeau ; scènes 11 et 12 : titre « DOSAGE ET HAUTE PRESSION » et « VERDICT : AUCUN GAGNANT » touchent les coins de cadre (finition)",
+      "photos": "ok : fond_photo_requete sur 6 scènes (2, 3, 4, 9, 10, 11), fond_photo vide ; photos absentes du rendu de contrôle hors ligne, comportement attendu (récupérées au rendu GitHub)",
+      "coherence_scenario": "ok : 14 scènes du rendu = 14 plans du 5_scenario.json, mêmes titres, mêmes dialogues ; quiz en 13 et outro en 14",
+      "contenu_interdit": "ok : aucune personne réelle, aucune citation, aucune image de presse dans le rendu, aucun deepfake",
+      "mention_ia": "ok : aucune mention d'IA dans la vidéo, la légende, la miniature ou les textes de 5_scenario.json et 7_spec.json",
+      "voix": "ok : voix_override contient narrateur et mascotte (rendu de contrôle silencieux, voix ajoutées au rendu final)",
+      "faits": "principes cohérents avec la mécanique des fluides : piston et engrenages à volume fixe par cycle, centrifuge à débit variable, piston pour le dosage et la haute pression. Simplifications à surveiller : « la centrifuge perd de son efficacité quand la résistance augmente » (vrai seulement hors point de meilleur rendement) et « en général, la centrifuge gagne » pour l'eau de ville et le chauffage. Aucune source citable à ce jour."
+    },
+    "corrections": [
+      "LEGENDE (bloquant au drop, non bloquant pour la décision) : legende.txt contient encore « Sources : à compléter avant publication (référence d'ingénierie des fluides ou fiche constructeur) ». Ce texte ne doit pas être publié : remplacer par une vraie référence avant tool drop.",
+      "Scène 08/14 : libellé de jauge trop long, déborde du cadre des deux côtés ; raccourcir ou passer sur deux lignes centrées.",
+      "Scène 13/14 « VOUS LE SAVIEZ ? » : aucune illustration au centre, seul le sous-titre porte la question ; finition seulement.",
+      "Scène 10/14 : le tag « HUILE » chevauche le bord haut du bandeau de sous-titre ; finition.",
+      "Sous-titre scène 12/14 : la phrase est coupée sur « de / la » et reprise en scène 13 ; finition.",
+      "Sujet : le champ « Sujet » du dossier est vide et aucun élément de la veille ne traite des pompes ; le sujet vient de la file, à tracer dans le journal.",
+      "Affirmations non sourcées : « la centrifuge perd de son efficacité quand la résistance augmente » et « en général, la centrifuge gagne » (eau de ville, chauffage) : à sourcer ou à nuancer, non bloquant.",
+      "Hashtag « #décodelasciensesimplement » : faute de frappe, le compte s'écrit « la science simplement » (finition).",
+      "Palette : 7_spec.json indique que les hex de « atelier_acier » sont ceux de la base acier_ambre (catalogue non lu) ; à réconcilier (finition).",
+      "Hook : « Pari : tu ne devines pas laquelle est la bonne pour quoi » : phrase bancale à reformuler (finition).",
+      "Sous-titre scène 11/14 : la phrase commence par un deux-points isolé (« : c'est le piston. ») après découpage ; finition."
+    ]
+  },
+  "community": {},
+  "da_message": "DA science-20261216-0800 (match pompes) alignée sur 5_scenario.json : 14 scènes de 4 s, mise_en_page duo, style pixeldoc, musique percussion_industrielle, voix V2+V3, 6 scènes avec requête photo (fond_photo vide). Points à réconcilier avant rendu : hex atelier_acier et libellés exacts du catalogue (non consultés).",
+  "cree": "2026-12-16T04:13:03+00:00"
+}
