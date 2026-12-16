@@ -1,36 +1,48 @@
 {
-  "date": "2026-12-02",
-  "compte": "actu",
+  "date": "2026-12-16",
   "type": "resume_quotidien",
-  "etat": {
-    "abonnes": 7,
-    "abonnes_evolution": "stables depuis le 26/10",
-    "videos_total": 29,
-    "derniere_video": "19/11 : 55 vues, 0 interaction",
-    "mediane_vues_10": 113.5,
-    "moyenne_vues_10": 103,
-    "interactions_10": 2,
-    "pic": "18/10 : 1 156 vues, 20 interactions",
-    "source": "state/stats_actu.json (maj 02/12), state/abonnes_actu.json, travail/rapport3_actu.md (agent 3, 02/12), travail/rapport8_actu.json (agent 9, 02/12)"
-  },
-  "ce_qui_a_bouge": "Rien depuis le 30/11 : toujours 7 abonnés, 29 publications, aucune vidéo actu depuis le 19/11.",
-  "actions_du_jour": [
-    {
-      "qui": "manager",
-      "action": "Vérifier la file de production actu : aucune fiche dans state/attente après le 19/11"
+  "jour": "mercredi",
+  "note": "Résumé quotidien. Stratégie complète réservée au lundi (state/strategie_12_<compte>.json). Abonnés : valeurs relevées à 0 sur science, qhse, eco = donnée à vérifier, non retenue comme acquise.",
+  "comptes": {
+    "actu": {
+      "statut": "stable, en sous-régime",
+      "etat": "7 abonnés (rapporté par agent 9) ; moyenne 10 dernières 87 vues ; médiane 114 sur 30 posts ; moyenne depuis le 01/11 : 67 vues",
+      "ce_qui_a_bouge": "Dernière vidéo le 14/12 : 51 vues, 0 like. Rythme d'une vidéo par semaine depuis le 07/12.",
+      "actions_du_jour": [
+        "Lancer le test de la semaine : 3 publications fixes à 18 h 30 pendant 7 jours, mesure à J+2, critère au moins 2 posts au-dessus de 114 vues (agents 4 à 8, manager).",
+        "Relier les jobs de test aux identifiants Instagram pour que le test A/B du 18/10 soit enfin mesuré (agent 3, agent 9).",
+        "Retrouver le statut des 2 commentaires du 18/10 (agent 9)."
+      ]
     },
-    {
-      "qui": "agents 4 à 8",
-      "action": "Prochaine vidéo actu : citation directe en accroche, question concrète en fin de légende (test sur 3 vidéos en 7 jours)"
+    "science": {
+      "statut": "en pause, échantillon faible",
+      "etat": "7 publications ; médiane 108 vues ; moyenne 85 vues ; aucune publication depuis le 09/12",
+      "ce_qui_a_bouge": "Dernière vidéo le 09/12 : 10 vues, le plus bas de la série. Abonnés non vérifiés (0 relevé).",
+      "actions_du_jour": [
+        "Vérifier la remontée API des abonnés et des likes avant toute conclusion (agent 9).",
+        "Reprendre le rythme : 3 posts ingénierie du quotidien à rythme fixe, critère au moins 2 posts au-dessus de 108 vues à J+2.",
+        "Ne tirer aucune conclusion de format avant davantage de publications (7 posts seulement)."
+      ]
     },
-    {
-      "qui": "agent 9",
-      "action": "Retrouver les 2 commentaires du 18/10 affichés dans les stats, absents de state/commentaires_actu.json"
+    "qhse": {
+      "statut": "faible échantillon, à consolider",
+      "etat": "5 publications ; médiane 84 vues ; moyenne 70 vues ; meilleur post Seveso (131 vues, 27/10)",
+      "ce_qui_a_bouge": "Dernière vidéo le 13/12 (DUERP) : 84 vues, 0 like. Abonnés non vérifiés (0 relevé).",
+      "actions_du_jour": [
+        "Tester 3 posts en accroche terrain, mesure à J+2, critère au moins 2 posts au-dessus de 84 vues (agents 4 à 8).",
+        "Reprendre le DUERP sous un autre angle, sans explainer chiffré (les explainers ISO 9001 et Qualiopi ont fait 11 à 17 vues).",
+        "Vérifier la collecte des abonnés avant toute conclusion sur la croissance (agent 9)."
+      ]
+    },
+    "eco": {
+      "statut": "reprise après pause",
+      "etat": "10 publications ; médiane 102,5 vues ; moyenne 95 vues ; meilleur post dette 2 882 milliards (203 vues, 27/10)",
+      "ce_qui_a_bouge": "Nouvelle vidéo le 16/12 : 111 vues, 1 like, après 12 jours sans publication (04/12 au 16/12). Abonnés non vérifiés (0 relevé).",
+      "actions_du_jour": [
+        "Tenir un rythme régulier, au moins une vidéo par semaine, pour ne pas reperdre la dynamique.",
+        "Tester 3 posts dépense ou dette publique, accroche chiffrée sans « devine », critère au moins 2 posts au-dessus de 102,5 vues à J+2.",
+        "Vérifier la collecte des abonnés (agent 9) avant de classer les sujets (10 posts seulement)."
+      ]
     }
-  ],
-  "revenus": "Aucune source de revenu évaluée aujourd'hui : aucun seuil, CPM ni tarif retenu faute de source vérifiée. Stratégie complète prévue lundi 07/12.",
-  "questions_agents": {
-    "agent_3": "Ta question du 30/11 (ratio vues/interactions par format actu sur les 29 vidéos) n'apparaît pas dans rapport_3_actu.json : peux-tu la traiter ?",
-    "agent_9": "Peux-tu confirmer le statut des 2 commentaires du 18/10 (lus ou non récupérés) ?"
   }
 }
