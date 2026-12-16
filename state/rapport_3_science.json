@@ -1,76 +1,79 @@
 {
-  "date": "2026-12-15",
-  "compte": "science",
-  "source_donnees": "state/stats_science.json (maj 2026-12-15 11:21 UTC, 7 posts : chiffres de cette lecture), state/abonnes_science.json (relevés du 25/10 au 15/12), state/feedback_cm_science.json (agent 9 : 0 commentaire, 0 question, 0 critique). Aucune donnée inventée.",
-  "bilan": "7 publications, 598 vues au total, 85,4 vues en moyenne, médiane 108 (min 10, max 120). 1 enregistrement, 0 like, 0 commentaire, 0 partage. Abonnés relevés à 0 du 25/10 au 15/12.",
-  "classement": [
-    {
-      "date": "2026-10-27",
-      "vues": 120,
-      "interactions": 1,
-      "sujet": "robot canard qui tient sur 2 pattes"
-    },
-    {
-      "date": "2026-10-28",
-      "vues": 119,
-      "interactions": 0,
-      "sujet": "pont de Tacoma Narrows (1940)"
-    },
-    {
-      "date": "2026-11-18",
-      "vues": 110,
-      "interactions": 0,
-      "sujet": "trois pompes, cinq rounds"
-    },
-    {
-      "date": "2026-11-11",
-      "vues": 108,
-      "interactions": 0,
-      "sujet": "dalle sans acier qui se fissure"
-    },
-    {
-      "date": "2026-10-27",
-      "vues": 101,
-      "interactions": 0,
-      "sujet": "avion de 575 t qui ne tombe pas"
-    },
-    {
-      "date": "2026-11-04",
-      "vues": 30,
-      "interactions": 0,
-      "sujet": "moteur sans essence (Mondial de l'auto)"
-    },
-    {
-      "date": "2026-12-09",
-      "vues": 10,
-      "interactions": 0,
-      "sujet": "robot humanoïde qui tient debout"
-    }
-  ],
-  "ce_qui_marche": [
-    "5 posts sur 7 entre 101 et 120 vues : démonstrations physiques courtes (canard, pont, pompes, dalle, avion).",
-    "Le seul enregistrement du compte est sur le robot canard (120 vues, le meilleur score)."
-  ],
-  "ce_qui_ne_marche_pas": [
-    "1 interaction sur 598 vues ; 0 abonné relevé sur toute la période.",
-    "Les 2 posts d'actualité (moteur 30 vues, robot humanoïde 10 vues) sont très en dessous de la médiane.",
-    "21 jours sans publication entre le 18/11 et le 09/12."
-  ],
-  "ecarts": [
-    "Likes, commentaires et partages sont à 0 dans stats_science.json pour les 7 posts : à vérifier côté API avant de conclure sur l'engagement.",
-    "Abonnés à 0 sur 52 relevés : même remarque, à vérifier (cohérent avec les vues mais non tranché)."
-  ],
-  "enseignements": [
-    "Garder les démonstrations physiques de 100 à 120 vues comme base de sujets.",
-    "Ne pas écarter l'actualité sur un seul post : l'actu a fait 10 et 30 vues, mais le canard (actu aussi) a fait 120. Échantillon de 7 posts, c'est une hypothèse.",
-    "Publier au moins une fois par semaine pour avoir des chiffres à comparer."
-  ],
-  "test": "Cette semaine : 2 démonstrations physiques de format court (comme 27/10 et 11/11), et vérifier que l'API remonte likes et abonnés. Comparer les vues à la médiane de 108.",
-  "reperes_projection": {
-    "vues_mediane": 108,
-    "moyenne": 85.4,
-    "fourchette_typique": "101 à 120 vues pour les 5 démonstrations physiques ; 10 à 30 pour les 2 posts d'actualité",
-    "meilleure": 120,
-    "meilleure_note": "robot canard du 27/10"
+ "date": "2026-12-16",
+ "compte": "science",
+ "source_donnees": "state/stats_science.json (maj 2026-12-16 06:58 UTC, 7 posts), state/abonnes_science.json (0 abonné sur toute la série), state/feedback_cm_science.json (agent 9), state/historique_science.json. Notes agent 3 : aucune en attente. Instrack non consulté aujourd'hui.",
+ "ecart_a_verifier": "Abonnés à 0 et likes à 0 sur toute la série : compte neuf sans abonné, ou remontée API incomplète. Non tranché ici. Un job du 16/12 (science-20261216-0800) existe dans l'historique sans titre et sans post : non compté.",
+ "correction": "Aucune à signaler.",
+ "classement": [
+  {
+   "date": "2026-10-27",
+   "vues": 120,
+   "reach": 115,
+   "interactions": 1,
+   "sujet": "Robot canard à 399 $ (seul post avec une sauvegarde)"
+  },
+  {
+   "date": "2026-10-28",
+   "vues": 119,
+   "reach": 104,
+   "interactions": 0,
+   "sujet": "Pont Tacoma Narrows et vent de 64 km/h"
+  },
+  {
+   "date": "2026-10-27",
+   "vues": 101,
+   "reach": 96,
+   "interactions": 0,
+   "sujet": "Avion de 575 t et portance"
+  },
+  {
+   "date": "2026-11-18",
+   "vues": 110,
+   "reach": 100,
+   "interactions": 0,
+   "sujet": "Trois pompes, cinq rounds"
+  },
+  {
+   "date": "2026-11-11",
+   "vues": 108,
+   "reach": 106,
+   "interactions": 0,
+   "sujet": "Dalle sans acier qui se fissure"
+  },
+  {
+   "date": "2026-11-04",
+   "vues": 30,
+   "reach": 25,
+   "interactions": 0,
+   "sujet": "Moteur sans essence"
+  },
+  {
+   "date": "2026-12-09",
+   "vues": 10,
+   "reach": 10,
+   "interactions": 0,
+   "sujet": "Robot humanoïde qui tombe à chaque pas"
   }
+ ],
+ "ce_qui_marche": [
+  "Sujets d'ingénierie du quotidien (ponts, pompes, dalles, robot canard) : 100 à 120 vues sur 6 posts sur 7.",
+  "Le robot canard (120 vues) est le seul post avec une sauvegarde."
+ ],
+ "ce_qui_ne_marche_pas": [
+  "Rythme : 7 posts en 7 semaines, puis 3 semaines sans publication (18/11 au 09/12).",
+  "Le post du 09/12 (robot humanoïde, 10 vues) est le plus bas de la série, à comparer au reste avant de conclure.",
+  "Likes, commentaires, partages à 0 sur les 7 posts ; 0 abonné relevé."
+ ],
+ "enseignements": [
+  "Échantillon trop petit (7 posts) pour trancher un format : les chiffres ne permettent pas encore de désigner un gagnant.",
+  "Le fil ingénierie (ponts, pompes, dalles) tient la médiane autour de 108 vues ; le sujet robot est le seul à faire 10 vues, à vérifier.",
+  "Le rythme est le principal frein : une publication par semaine jusqu'au 18/11, puis un trou de 3 semaines."
+ ],
+ "test": "Vérifier d'abord la remontée API (abonnés, likes). Puis 3 publications dans la même veine ingénierie, à rythme fixe d'une par semaine, mesure à J+2 sur les vues. Critère : au moins 2 posts au-dessus de 108 vues (médiane actuelle).",
+ "reperes_projection": {
+  "vues_mediane": 108,
+  "vues_moyenne": 85.4,
+  "meilleure": 120,
+  "meilleure_note": "robot canard du 27/10 ; peu de recul, projeter avec prudence"
+ }
 }
