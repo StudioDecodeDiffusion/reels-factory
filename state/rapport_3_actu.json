@@ -1,66 +1,28 @@
 {
- "date": "2026-12-16",
- "compte": "actu",
- "source_donnees": "state/stats_actu.json (maj 2026-12-16 06:57 UTC, 30 posts), state/abonnes_actu.json (7 abonnés au 16/12), state/feedback_cm_actu.json (agent 9), state/test_ab_actu.json. Notes agent 3 : aucune en attente. Instrack non consulté aujourd'hui.",
- "ecart_a_verifier": "abonnes_actu.json compte 31 publications au 15/12 et 16/12, stats_actu.json en compte 30 : la 31e (publication du 15/12) n'est pas encore dans les stats. Non comptée ici.",
- "correction": "Le rapport du 15/12 indiquait une médiane de 113,5 et 41 likes : confirmé par les stats du 16/12 (41 likes, médiane 113,5 sur 30 posts).",
- "classement": [
-  {
-   "date": "2026-10-18",
-   "vues": 1156,
-   "reach": 1003,
-   "interactions": 20,
-   "sujet": "Macron au concert de Céline Dion, pic isolé"
-  },
-  {
-   "date": "2026-10-24",
-   "vues": 244,
-   "reach": 225,
-   "interactions": 5,
-   "sujet": "« Oui, nous avons perdu le contrôle » (De4SjlaiLAP)"
-  },
-  {
-   "date": "2026-10-18",
-   "vues": 191,
-   "reach": 171,
-   "interactions": 5,
-   "sujet": "« On ne parle que des casseurs… » (DeovxcBkRv_)"
-  },
-  {
-   "date": "2026-10-20",
-   "vues": 158,
-   "reach": 141,
-   "interactions": 5,
-   "sujet": "Couvre-feux, manifs « encadrées » (DetoG3RDRGR)"
-  },
-  {
-   "date": "2026-12-14",
-   "vues": 51,
-   "reach": 50,
-   "interactions": 0,
-   "sujet": "Dernière publication : CNews (dernière du classement par date)"
+  "date": "2026-12-17",
+  "classement": [
+    "18/10 · 1 156 vues · 1 003 comptes · 17 likes · 2 commentaires",
+    "24/10 · 244 vues · 4 likes · 1 enregistrement",
+    "18/10 · 191 vues · 4 likes",
+    "20/10 · 158 vues · 2 likes · 2 enregistrements"
+  ],
+  "ce_qui_marche": [
+    "Les 4 posts au-dessus de 150 vues sont tous d'octobre (18/10, 18/10, 20/10, 24/10)",
+    "Le pic du 18/10 est le seul post avec des commentaires (2 sur 30 posts au total)"
+  ],
+  "ce_qui_ne_marche_pas": [
+    "Questions oui ou non en fin de légende : 5 posts, 0 commentaire, 111 vues en moyenne",
+    "Moyenne des 5 dernières publications : 74,6 vues, contre 113,5 de médiane sur 30",
+    "Engagement quasi nul : 39 likes au total sur 30 posts, 0 partage"
+  ],
+  "enseignements": [
+    "Une question en légende ne suffit pas à provoquer des commentaires (0 sur 5 posts)",
+    "Le pic du 18/10 (1 156 vues) est isolé : le même angle publié le 25/10 n'a fait que 130 vues ; cause non identifiée, pas de règle tirée",
+    "Les vues viennent de la portée, pas des interactions : 15 posts sur 30 ont au moins une interaction"
+  ],
+  "test": "Hypothèse : 3 posts d'affilée sur un sujet chiffré d'actualité avec une accroche de type « Vendredi soir : … » (format du 18/10). Critère : au moins 1 post au-dessus de 113,5 vues (médiane)",
+  "reperes_projection": {
+    "vues_mediane": 113.5,
+    "meilleure": 1156
   }
- ],
- "ce_qui_marche": [
-  "Les 22 posts du 18 au 25/10 : médiane 119 vues, 7 au-dessus de 130 vues.",
-  "Les 3 meilleurs posts (1 156, 244, 191 vues) sont tous de la période du 18 au 24/10."
- ],
- "ce_qui_ne_marche_pas": [
-  "Depuis le 01/11 : 6 posts, 67 vues en moyenne ; les 3 derniers : 55, 37 et 51 vues.",
-  "Interactions quasi nulles : 41 likes, 2 commentaires, 3 enregistrements sur 30 posts ; 0 partage enregistré (collecte à vérifier).",
-  "Aucun commentaire reçu depuis la publication du 25/10 (agent 9)."
- ],
- "enseignements": [
-  "Le rythme est le signal le plus net : la période dense du 18 au 25/10 porte presque tous les meilleurs chiffres ; depuis, le compte publie peu et les vues baissent.",
-  "Le test A/B lancé le 18/10 (faux JT « FLASH SPÉCIAL » contre messagerie + quiz) n'a jamais été mesuré : state/historique_actu.json ne relie pas les jobs aux identifiants Instagram. Sans ce lien, aucun format n'est désigné gagnant.",
-  "Les sujets d'actu nationale chaude ont tiré les vues en octobre ; depuis le 01/11, 2 posts sur 6 dépassent 110 vues (121 le 05/11, 113 le 16/11)."
- ],
- "test": "Relier chaque job à son identifiant Instagram pour mesurer le test A/B du 18/10. En attendant, 7 jours : 3 publications fixes à 18 h 30, format inchangé, mesure à J+2 sur les vues. Critère : au moins 2 posts au-dessus de 114 vues.",
- "reperes_projection": {
-  "vues_mediane": 113.5,
-  "vues_mediane_10_derniers": 109.5,
-  "vues_moyenne_depuis_01_11": 67,
-  "meilleure": 1156,
-  "meilleure_note": "pic isolé du 18/10, ne pas projeter dessus"
- }
 }
