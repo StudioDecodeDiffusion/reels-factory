@@ -1,8 +1,8 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "compte": "qhse",
- "source_donnees": "state/stats_qhse.json (maj 2026-12-16 06:58 UTC, 5 posts), state/abonnes_qhse.json (0 abonné sur toute la série), state/feedback_cm_qhse.json (agent 9), state/historique_qhse.json. Notes agent 3 : aucune en attente. Instrack non consulté aujourd'hui.",
- "ecart_a_verifier": "Abonnés à 0 sur toute la série : compte sans abonné ou remontée API incomplète, non tranché. historique_qhse.json contient chaque publication deux fois (22/11, 06/12, 13/12) : doublons non comptés ici, à nettoyer.",
+ "source_donnees": "state/stats_qhse.json (maj 2026-12-17 14:11 UTC, 5 posts), state/feedback_cm_qhse.json (agent 9, 17/12), state/historique_qhse.json. Notes agent 3 : aucune en attente. Instrack non consulté.",
+ "ecart_a_verifier": "Abonnés à 0 chaque jour depuis le 25/10 (state/abonnes_qhse.json) : compte sans abonné ou collecte incomplète, non tranché. Aucune conclusion sur la croissance. historique_qhse.json contient des doublons (22/11, 06/12, 13/12) : non comptés ici.",
  "correction": "Aucune à signaler.",
  "classement": [
   {
@@ -42,8 +42,8 @@
   }
  ],
  "ce_qui_marche": [
-  "Les deux meilleurs posts (131 et 108 vues) partent d'un angle concret ou d'une idée reçue : « près de chez toi », « c'est l'ISO 9001 ».",
-  "Le DUERP (13/12, 84 vues) reste au-dessus de la médiane des explainers chiffrés."
+  "Les deux meilleurs posts (131 et 108 vues) partent d'un angle terrain ou d'une idée reçue : « près de chez toi », « c'est l'ISO 9001 ».",
+  "Le DUERP (13/12, 84 vues) égale la médiane et dépasse la moyenne (70)."
  ],
  "ce_qui_ne_marche_pas": [
   "Les deux explainers purement chiffrés (ISO 9001 : 17 vues ; Qualiopi : 11 vues) sont les plus bas.",
@@ -53,7 +53,7 @@
  "enseignements": [
   "Les accroches terrain ou idée reçue (Seveso, EN 9100, DUERP) font 84 à 131 vues ; les explainers chiffrés 11 à 17 vues. Échantillon de 5 posts : tendance à confirmer.",
   "Le DUERP est le sujet le plus proche du quotidien de l'entreprise : à reprendre sous un autre angle.",
-  "Aucune sauvegarde ni partage en quantité : il manque un élément à garder ou à envoyer."
+  "Peu de sauvegardes et aucun partage : il manque un élément à garder ou à envoyer."
  ],
  "test": "3 publications en accroche terrain (« près de chez toi », « ton DUERP », idée reçue), même format, mesure à J+2 sur les vues. Critère : au moins 2 posts au-dessus de 84 vues (médiane actuelle).",
  "reperes_projection": {
