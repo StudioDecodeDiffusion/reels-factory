@@ -1,16 +1,16 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "compte": "science",
- "source_donnees": "state/stats_science.json (maj 2026-12-16 06:58 UTC, 7 posts), state/abonnes_science.json (0 abonné sur toute la série), state/feedback_cm_science.json (agent 9), state/historique_science.json. Notes agent 3 : aucune en attente. Instrack non consulté aujourd'hui.",
- "ecart_a_verifier": "Abonnés à 0 et likes à 0 sur toute la série : compte neuf sans abonné, ou remontée API incomplète. Non tranché ici. Un job du 16/12 (science-20261216-0800) existe dans l'historique sans titre et sans post : non compté.",
- "correction": "Aucune à signaler.",
+ "source_donnees": "state/stats_science.json (maj 2026-12-17 14:11 UTC, 8 posts), state/abonnes_science.json (0 abonne sur toute la serie), travail/rapport8_science.json et state/feedback_cm_science.json (agent 9), state/historique_science.json. Notes agent 3 : aucune en attente. Instrack non consulte.",
+ "ecart_a_verifier": "Abonnes et likes a 0 sur les 8 posts. Le compte eco affiche aussi 0 abonne, alors que actu en affiche 7 : remontee possiblement incomplete. Non tranche ici.",
+ "correction": "Le post du 16/12 (pompes, 108 vues) est desormais compte : il etait absent du rapport de la veille. Derniere publication : 16/12, et non 09/12 comme indique a tort dans le retour de l'agent 9 (deja corrige).",
  "classement": [
   {
    "date": "2026-10-27",
    "vues": 120,
    "reach": 115,
    "interactions": 1,
-   "sujet": "Robot canard à 399 $ (seul post avec une sauvegarde)"
+   "sujet": "Robot canard a 399 $ (1 sauvegarde)"
   },
   {
    "date": "2026-10-28",
@@ -18,13 +18,6 @@
    "reach": 104,
    "interactions": 0,
    "sujet": "Pont Tacoma Narrows et vent de 64 km/h"
-  },
-  {
-   "date": "2026-10-27",
-   "vues": 101,
-   "reach": 96,
-   "interactions": 0,
-   "sujet": "Avion de 575 t et portance"
   },
   {
    "date": "2026-11-18",
@@ -41,6 +34,20 @@
    "sujet": "Dalle sans acier qui se fissure"
   },
   {
+   "date": "2026-12-16",
+   "vues": 108,
+   "reach": 99,
+   "interactions": 1,
+   "sujet": "Trois pompes : piston, centrifuge, engrenages (1 sauvegarde)"
+  },
+  {
+   "date": "2026-10-27",
+   "vues": 101,
+   "reach": 96,
+   "interactions": 0,
+   "sujet": "Avion de 575 t et portance"
+  },
+  {
    "date": "2026-11-04",
    "vues": 30,
    "reach": 25,
@@ -52,28 +59,28 @@
    "vues": 10,
    "reach": 10,
    "interactions": 0,
-   "sujet": "Robot humanoïde qui tombe à chaque pas"
+   "sujet": "Robot humanoide qui tombe a chaque pas"
   }
  ],
  "ce_qui_marche": [
-  "Sujets d'ingénierie du quotidien (ponts, pompes, dalles, robot canard, avion) : 100 à 120 vues sur 5 posts sur 7.",
-  "Le robot canard (120 vues) est le seul post avec une sauvegarde."
+  "Sujets d'ingenierie du quotidien (ponts, pompes, dalles, avion, robot canard) : 101 a 120 vues sur 6 posts sur 8.",
+  "Meilleur post : robot canard du 27/10, 120 vues, 1 sauvegarde."
  ],
  "ce_qui_ne_marche_pas": [
-  "Rythme : 7 posts en 7 semaines, puis 3 semaines sans publication (18/11 au 09/12).",
-  "Le post du 09/12 (robot humanoïde, 10 vues) est le plus bas de la série, à comparer au reste avant de conclure.",
-  "Likes, commentaires, partages à 0 sur les 7 posts ; 0 abonné relevé."
+  "Deux posts faibles : robot humanoide du 09/12 (10 vues) et moteur sans essence du 04/11 (30 vues).",
+  "Rythme irregulier : 8 posts en 7 semaines, 3 semaines sans publication (18/11 au 09/12).",
+  "Likes, commentaires, partages a 0 sur les 8 posts ; 0 abonne releve."
  ],
  "enseignements": [
-  "Échantillon trop petit (7 posts) pour trancher un format : les chiffres ne permettent pas encore de désigner un gagnant.",
-  "Le fil ingénierie (ponts, pompes, dalles) tient la médiane autour de 108 vues ; le sujet robot est le seul à faire 10 vues, à vérifier.",
-  "Le rythme est le principal frein : une publication par semaine jusqu'au 18/11, puis un trou de 3 semaines."
+  "Echantillon de 8 posts : aucun format gagnant n'est etabli.",
+  "Le fil ingenierie tient la mediane autour de 108 vues ; les deux plus faibles ne suivent pas le meme theme, donc le sujet seul n'explique pas tout.",
+  "Le post du 09/12 suit une pause de 3 semaines : effet du rythme ou du sujet, non separable avec ces donnees."
  ],
- "test": "Vérifier d'abord la remontée API (abonnés, likes). Puis 3 publications dans la même veine ingénierie, à rythme fixe d'une par semaine, mesure à J+2 sur les vues. Critère : au moins 2 posts au-dessus de 108 vues (médiane actuelle).",
+ "test": "Verifier d'abord la remontee API (abonnes, likes). Puis 3 posts dans la veine ingenierie, a rythme d'une par semaine, mesure a J+2 sur les vues. Critere : au moins 2 posts au-dessus de 108 vues.",
  "reperes_projection": {
   "vues_mediane": 108,
-  "vues_moyenne": 85.4,
+  "vues_moyenne": 88.25,
   "meilleure": 120,
-  "meilleure_note": "robot canard du 27/10 ; peu de recul, projeter avec prudence"
+  "meilleure_note": "robot canard du 27/10 ; 8 posts seulement, projeter avec prudence"
  }
 }
