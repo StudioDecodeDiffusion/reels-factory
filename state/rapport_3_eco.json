@@ -1,71 +1,40 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "compte": "eco",
- "source_donnees": "state/stats_eco.json (maj 2026-12-16 06:57 UTC, 10 posts, dont le 16/12 à 111 vues), state/abonnes_eco.json (0 abonné sur toute la série), state/feedback_cm_eco.json (agent 9), state/historique_eco.json. Notes agent 3 : aucune en attente. Instrack non consulté aujourd'hui.",
- "ecart_a_verifier": "Abonnés à 0 sur toute la série : compte sans abonné ou remontée API incomplète, non tranché. Cause du trou de 12 jours (04/12 au 16/12) non renseignée dans les fichiers lus. Historique : 15/12 sans titre, non relié à un post.",
- "correction": "Aucune à signaler. Médiane exacte des 10 posts : 102,5 (l'agent 9 arrondissait à 103).",
+ "source_donnees": "state/stats_eco.json (maj 2026-12-17 14:11 UTC, 10 posts, dont le 16/12 à 112 vues), state/abonnes_eco.json (0 abonné sur toute la série), state/feedback_cm_eco.json (agent 9), state/historique_eco.json. Notes agent 3 : aucune en attente. Instrack non consulté.",
+ "ecart_a_verifier": "Abonnés à 0 chaque jour depuis le 25/10 : donnée non corrigée, à vérifier avant toute conclusion sur la croissance. Trou de publication du 04/12 au 16/12 (12 jours), cause non renseignée. Historique : entrée du 15/12 sans post correspondant dans stats ; deux lignes identiques du 30/10 ; deux posts le 27/10 (07:10 et 07:11) pour une seule entrée d'historique. Post du 27/10 07:11 : total_interactions = 3 alors que likes + sauvegardes = 2 : à vérifier.",
+ "correction": "Aucune corrigée. Agent 9 confirmé : médiane 103 (94 et 112 au centre de la série), moyenne 95,4 (954 / 10).",
  "classement": [
-  {
-   "date": "2026-10-27",
-   "vues": 203,
-   "reach": 189,
-   "interactions": 2,
-   "sujet": "À qui la France doit-elle 2 882 milliards d'euros"
-  },
-  {
-   "date": "2026-11-03",
-   "vues": 172,
-   "reach": 157,
-   "interactions": 1,
-   "sujet": "88 milliards d'euros par an : ce que ça représente"
-  },
-  {
-   "date": "2026-10-25",
-   "vues": 131,
-   "reach": 121,
-   "interactions": 1,
-   "sujet": "Des millions publics promis (Fonderie de Bretagne)"
-  },
-  {
-   "date": "2026-10-30",
-   "vues": 115,
-   "reach": 109,
-   "interactions": 0,
-   "sujet": "Budget 2026 de l'État : 135 milliards"
-  },
-  {
-   "date": "2026-12-16",
-   "vues": 111,
-   "reach": 105,
-   "interactions": 1,
-   "sujet": "L'État dépense plus qu'il ne gagne : 474,9 milliards"
-  },
-  {
-   "date": "2026-12-04",
-   "vues": 8,
-   "reach": 8,
-   "interactions": 0,
-   "sujet": "« Devine à qui la France doit sa dette » (58,4 %)"
-  }
+  {"date": "2026-10-27", "vues": 203, "reach": 189, "interactions": 2, "sujet": "À qui la France doit-elle 2 882 milliards d'euros"},
+  {"date": "2026-11-03", "vues": 172, "reach": 157, "interactions": 2, "sujet": "Niches fiscales : environ 88 milliards par an"},
+  {"date": "2026-10-25", "vues": 131, "reach": 121, "interactions": 1, "sujet": "Des millions publics promis (Fonderie de Bretagne)"},
+  {"date": "2026-10-30", "vues": 115, "reach": 109, "interactions": 0, "sujet": "Budget 2026 de l'État : 135 milliards de déficit"},
+  {"date": "2026-12-16", "vues": 112, "reach": 106, "interactions": 1, "sujet": "L'État dépense plus qu'il ne gagne : 474,9 milliards"},
+  {"date": "2026-10-27", "vues": 94, "reach": 91, "interactions": 3, "sujet": "Ton salaire brut n'est jamais ton salaire net"},
+  {"date": "2026-11-27", "vues": 65, "reach": 61, "interactions": 0, "sujet": "Inflation à 3,4 % : les prix ne baissent pas"},
+  {"date": "2026-12-01", "vues": 30, "reach": 29, "interactions": 0, "sujet": "Plafond de 1 000 € sur l'abattement des retraités"},
+  {"date": "2026-11-24", "vues": 24, "reach": 21, "interactions": 0, "sujet": "« Devinez : que fait l'État quand il dépense plus qu'il ne gagne ? »"},
+  {"date": "2026-12-04", "vues": 8, "reach": 8, "interactions": 0, "sujet": "« Devine à qui la France doit sa dette » (58,4 %)"}
  ],
  "ce_qui_marche": [
-  "Les chiffres de la dépense et de la dette publiques font 111 à 203 vues (4 posts sur 4).",
-  "Le post du 27/10 sur la dette (203 vues, 189 comptes) est le meilleur de la série."
+  "Les sujets dépense et dette publiques font 112 à 203 vues (4 posts sur 4 : 27/10, 03/11, 30/10, 16/12).",
+  "Le post du 27/10 sur la dette (203 vues, 189 comptes, 2 likes) est le meilleur de la série.",
+  "Le 16/12 (112 vues) dépasse la moyenne de 95 vues, après 12 jours sans publication."
  ],
  "ce_qui_ne_marche_pas": [
-  "Les accroches « Devine / Devinez » font 8 et 24 vues (2 posts).",
-  "Rythme : 12 jours sans publication (04/12 au 16/12) ; 10 posts en 7 semaines.",
-  "Interactions faibles : 6 likes, 2 sauvegardes, 0 partage, 0 commentaire ; abonnés à 0."
+  "Les deux accroches « devine / devinez » sont les plus basses : 8 et 24 vues.",
+  "Rythme : 12 jours sans publication (04/12 au 16/12) ; 10 posts entre le 25/10 et le 16/12.",
+  "Interactions faibles : 9 au total (6 likes, 2 sauvegardes, 0 commentaire, 0 partage) ; abonnés à 0 (donnée à vérifier)."
  ],
  "enseignements": [
-  "Le sujet « chiffre de l'État » en accroche directe porte le compte ; les accroches « devine » (2 posts) sont les plus basses. Échantillon de 10 posts : tendance seulement.",
-  "Les 4 posts les plus faibles (8 à 65 vues) datent du 24/11 au 04/12 : la baisse précède la pause du 04/12 au 16/12.",
-  "Les sauvegardes (2) sont les seuls signaux d'intérêt au-delà des vues : à viser sur les prochains posts (synthèse à garder)."
+  "Le sujet « chiffre de l'État » en accroche directe porte le compte ; les accroches « devine » sont les plus basses. Échantillon de 10 posts : tendance seulement.",
+  "Les 4 posts les plus faibles (8 à 65 vues) datent du 24/11 au 04/12, avant la pause : la baisse précède le trou de publication.",
+  "Les sauvegardes (2) sont les seuls signaux d'intérêt au-delà des vues : à viser sur les prochains posts."
  ],
- "test": "3 publications sur la dépense ou la dette publiques, accroche chiffrée directe (sans « devine »), à rythme fixe d'une par semaine ; mesure à J+2. Critère : au moins 2 posts au-dessus de 102,5 vues (médiane actuelle).",
+ "test": "3 publications sur la dépense ou la dette publiques, accroche chiffrée directe (sans « devine »), une par semaine ; mesure à J+2. Critère : au moins 2 posts au-dessus de 103 vues (médiane actuelle).",
  "reperes_projection": {
-  "vues_mediane": 102.5,
-  "vues_moyenne": 95.3,
+  "vues_mediane": 103,
+  "vues_moyenne": 95.4,
   "meilleure": 203,
   "meilleure_note": "dette publique du 27/10 ; ne pas projeter sur un seul pic"
  }
