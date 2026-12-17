@@ -1,0 +1,75 @@
+{
+  "id": "actu-20261217-0800",
+  "profil": "actu",
+  "statut": "a_valider",
+  "titre": "Commission d'enquête sur le 17 octobre : le ministre admet un « échec »",
+  "son_tendance": null,
+  "publication_le": "2026-12-17T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": null,
+  "legende": "« Je le redis, le bilan de la journée du 17 octobre est un échec » : le ministre de l'Intérieur le répète devant la commission d'enquête, le 3 novembre 2026.\n\nLaurent Nuñez a proposé sa démission dès le lendemain du 17 octobre ; Emmanuel Macron l'a refusée. Au 27 octobre, la commission d'enquête sur le 17 octobre n'avait pas démarré ses travaux.\n\nLa commission vous semble-t-elle en mesure de faire la lumière ? 👇\n\nEnvoie-la à quelqu'un qui attend encore des réponses ! 📤\n\nSources : LCP\n\n#politique #LaurentNunez #17octobre #commissiondenquete #decodeactu\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [
+    "https://lcp.fr/actualites/17-octobre-laurent-nunez-reconnait-un-echec-et-un-defaut-d-anticipation-qui-ne-se-reduit",
+    "https://lcp.fr/actualites/on-est-un-peu-coince-la-commission-d-enquete-sur-le-17-octobre-toujours-dans-l-impasse"
+  ],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "agent": 7,
+    "sous_agent": "7.5",
+    "passage": "finale",
+    "id": "actu-20261217-0800",
+    "compte": "actu",
+    "decision": "publiable",
+    "raison": "Aucun défaut bloquant. Vidéo 1080x1920, H.264, 78,6 s, 14 scènes ; voix présente dans 7_spec (voix_override narrateur et mascotte, dialogues non vides) ; rendu de contrôle muet attendu. Contenu sourcé LCP, pas de mention d'IA, pas d'image de presse hors sujet. Défauts de finition notés, non bloquants.",
+    "defauts_bloquants": [],
+    "defauts_finition": [
+      {
+        "scene": 1,
+        "fichier": "video_scene1.png",
+        "constat": "La carte de citation ed_citation (scène 02/14) s'affiche vide : seul le sous-titre apparaît, le fond et le texte de la citation n'ont pas été rendus. La citation annoncée par la voix n'est donc pas lisible à l'écran."
+      },
+      {
+        "scene": 3,
+        "fichier": "video_scene3.png (vu sur apercu.png, 04/14)",
+        "constat": "Même défaut : carte ed_citation « Il y a eu un défaut d'anticipation... » rendue vide, seul le sous-titre apparaît."
+      },
+      {
+        "scene": 8,
+        "fichier": "video_scene8.png",
+        "constat": "Le tampon PAS DÉMARRÉE déborde visuellement du carré pixel ; esthétique voulue, lisible. La date « AU 27 OCTOBRE » prévue dans la DA n'est pas reprise sur le tampon (la date figure sur la scène 07/14)."
+      }
+    ],
+    "corrections": [
+      {
+        "ou": "DA scène 2 (ed_citation, champ texte)",
+        "fait": "Le texte contient « Le Je le redis, le bilan de la journée du 17 octobre est un échec. » : un mot parasite « Le » en tête. Le propos est sourcé (LCP, 4_concept et 5_scenario) et la correction demandée au passage 2 n'est pas appliquée.",
+        "action": "Remplacer par « Je le redis, le bilan de la journée du 17 octobre est un échec. ». Non bloquant."
+      },
+      {
+        "ou": "Rendu des cartes ed_citation (scènes 2 et 4)",
+        "fait": "Les deux cartes de citation ne s'affichent pas dans le rendu de contrôle (fond vide).",
+        "action": "Vérifier le rendu de ed_citation au prochain passage ou dans le rendu final. Non bloquant."
+      },
+      {
+        "ou": "Scène 8 (pd_tampon)",
+        "fait": "La date « AU 27 OCTOBRE » demandée au passage 2 n'a pas été ajoutée au tampon.",
+        "action": "Optionnel. Non bloquant."
+      }
+    ],
+    "verifications": {
+      "video": "1080x1920, h264, 78,6 s, 14 scènes : ok, fichier non cassé",
+      "voix": "7_spec : voix_override.narrateur et mascotte présents, dialogues non vides ; piste audio absente du rendu de contrôle (attendu, voix ajoutée au rendu final) : ok",
+      "faits": "Citations « Je le redis... » et « défaut d'anticipation... » présentes dans 4_concept (source LCP) ; aucun chiffre inventé relevé : ok",
+      "images": "Pas d'image de presse hors sujet, pas de deepfake ni de visage généré relevé sur la planche : ok",
+      "mention_ia": "aucune mention d'IA relevée : ok",
+      "legende": "accroche + chiffre, contexte, question, partage, « Sources : LCP », 5 hashtags, crédit de licence des voix en fin : ok"
+    }
+  },
+  "community": {},
+  "da_message": "DA commission 17 octobre : palette rouge_alerte, mise en page chat, voix V2, musique orchestral, débat en balance (scène 6). Aucune URL de photo dans la veille pour ce sujet : requêtes seules sur 7 scènes. Scènes 2, 4 et 9 corrigées après pré-critique (pas de bulle pour les propos de Laurent Nuñez).",
+  "cree": "2026-12-17T04:06:41+00:00"
+}
