@@ -1,64 +1,42 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-17",
  "compte": "science",
- "sources": {
-  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
-  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
-  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
- },
+ "source": "state/veille_brute.json (maj 2026-12-17T11:53 UTC) + recherche web du 17/12/2026 (2 requêtes, sons non vérifiés)",
+ "tendances": [
+  {
+   "terme": "IA et partage des gains avec les travailleurs",
+   "pourquoi": "entretien d'Acemoglu (Libération, 17/12) et débat sur l'IA dans les entreprises (Challenges)",
+   "liens": [
+    "https://www.liberation.fr/economie/economie-numerique/daron-acemoglu-economiste-si-les-geants-de-la-tech-creaient-une-ia-favorable-aux-travailleurs-nous-en-verrions-rapidement-les-effets-20261217_4FJUCEPYHRDYFHKK7BQFTQFE5M/",
+    "https://www.challenges.fr/economie/les-dirigeants-ne-choisissent-pas-entre-lhumain-et-la-technologie-les-patrons-veulent-accelerer-sur-lia-en-2027_647606"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "terme": "Robots pâtissiers 2026 (comparatif)",
+   "pourquoi": "même sujet que le compte fun (score 9,22)",
+   "liens": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjVGN0xBYlNzZVRGeS1SZ3ZKeGJGR1ZoemtKektBajlBRkVLVEhGQjJ3X05SZHlmRFZ5NnVBUVNhVmtrOEY2aTBmeWNNemFsSjJvYU94UmhQajUyZGtVXy1aSktxZlJDUmNmNWtEcjNCRk0wVDZXb2xnN0tTMlNjazJoaWJlZk9QZ2txcHJqZ2M0eHFDMXdLTkEtX1JHbEVxU2V2VXhXanlaRWNlZ1gtTk14dU1TQi0xM1dLQ1h5OUVxWmNFQUtLM2lwSHpDNHVFU2tDWlo1eTM?oc=5"
+   ],
+   "date": "veille brute 2026-12-17"
+  }
+ ],
+ "sons": [],
+ "sons_note": "Aucun son Instagram nommé et vérifié aujourd'hui : la recherche web ne renvoie que des listes de titres (que.es 01/12/2026, metricool, later) sans données de mesure. Non vérifié, donc non retenu.",
  "formats": [
-  "Question en accroche, simulation animée, réponse en une phrase (format de la niche du compte)",
-  "Chiffre ou record surprenant en fin de vidéo (format générique, non vérifié)"
+  "Vulgarisation d'une découverte en 45-60 s, expérience visuelle (pompes, démonstration)"
  ],
  "accroches_types": [
-  "« Pourquoi… ? » en 3 secondes sur une simulation (format de la niche)",
-  "« Le saviez-vous ? » suivi d'un fait sourcé (à tester)"
+  "Question qui surprend (« et si… ? ») puis démonstration"
  ],
  "sujets_qui_buzzent": [
-  {
-   "sujet": "Robots humanoïdes, employés modèles ou apprentis maladroits ?",
-   "signal": "score 7.0 ; 4 articles ; 4 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Electricité : les erreurs des uns, la facture des autres",
-   "signal": "score 7.8 ; 5 articles ; 5 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "La Chine présente un robot soldat humanoïde et des... robots loups",
-   "signal": "score 8.0 ; 6 articles ; 5 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  }
+  "IA et emploi",
+  "Expériences physiques simples"
  ],
- "sons": [
-  {
-   "nom": "Deck The Halls (Jazz)",
-   "artiste": "Global Genius",
-   "signal": "971 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "ambiance hivernale pour une simulation de flocons ou d'étoiles (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "white xmas",
-   "artiste": "Sabrina Carpenter",
-   "signal": "145 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond léger pour une comparaison d'échelles (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "Yellow",
-   "artiste": "Coldplay",
-   "signal": "65 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond doux pour une explication de phénomène (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  }
- ],
- "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "communaute": "8 publications (27/10 au 16/12), médiane 108 vues. Dernière (16/12, pompes) : 108 vues. 0 like, 0 commentaire, 2 sauvegardes. Abonnés relevés à 0 : donnée à vérifier (state/feedback_cm_science.json).",
  "a_eviter": [
-  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
-  "Aucune fausse citation, aucun chiffre sans source datée"
+  "Affirmations scientifiques non sourcées",
+  "Sensationnalisme sur l'IA"
  ],
- "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
+ "notes_proprietaire": "Aucune note réelle : seul l'exemple du modèle dans trends/science.md."
 }

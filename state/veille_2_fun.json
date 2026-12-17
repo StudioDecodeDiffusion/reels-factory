@@ -1,64 +1,41 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-17",
  "compte": "fun",
- "sources": {
-  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
-  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
-  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
- },
+ "source": "state/veille_brute.json (maj 2026-12-17T11:53 UTC) + recherche web du 17/12/2026 (2 requêtes, sons non vérifiés)",
+ "tendances": [
+  {
+   "terme": "Phénomène viral « La danse, la forêt, la solitude »",
+   "pourquoi": "format viral repris par des jardineries pour Noël (TF1 Info, ici.fr ; veille brute, score 5,17)",
+   "liens": [
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSlRiR1RtR3NrMjlYQko0RTNXSFF6RWV0MlhvdktaMTF1SVhLSVZvQ0R0MENGVU9hWHVaOTJGQWpqazlJdXhMeW9DZGhpdnctbEVKcHo5T2o0WkdCb0Z0N2U2WTZqZGpjeW5ELW5pbzFLSUJUck1DblJwYnRNdkxGa2p2ZXJhTXVXVnBMNUFRS2VDd0x6UG5sOVlTdjNEUlRQRkdHbW01U2gtUDBseTAzZ21DX2kxdW5CeWg0a1drVm5vWFVYOXBoUW5idkw0ZG44d1hXWmpxZzVCVThzS2hjN25WeVRTc1V3dWF5Yy1VdGZrQQ?oc=5"
+   ],
+   "date": "veille brute 2026-12-17"
+  },
+  {
+   "terme": "Robots pâtissiers 2026 (comparatif)",
+   "pourquoi": "sujet à forte reprise (vitesse 0,75 sur 8 h, score 9,22)",
+   "liens": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjVGN0xBYlNzZVRGeS1SZ3ZKeGJGR1ZoemtKektBajlBRkVLVEhGQjJ3X05SZHlmRFZ5NnVBUVNhVmtrOEY2aTBmeWNNemFsSjJvYU94UmhQajUyZGtVXy1aSktxZlJDUmNmNWtEcjNCRk0wVDZXb2xnN0tTMlNjazJoaWJlZk9QZ2txcHJqZ2M0eHFDMXdLTkEtX1JHbEVxU2V2VXhXanlaRWNlZ1gtTk14dU1TQi0xM1dLQ1h5OUVxWmNFQUtLM2lwSHpDNHVFU2tDWlo1eTM?oc=5"
+   ],
+   "date": "veille brute 2026-12-17"
+  }
+ ],
+ "sons": [],
+ "sons_note": "Aucun son Instagram nommé et vérifié aujourd'hui : la recherche web ne renvoie que des listes de titres (que.es 01/12/2026, metricool, later) sans données de mesure. Non vérifié, donc non retenu.",
  "formats": [
-  "Défi visuel ou illusion d'optique en 15 secondes (format de la niche)",
-  "Fait absurde en accroche puis chute (format générique, non vérifié)"
+  "Reel court à chute, sur un fait insolite ou un objet du quotidien"
  ],
  "accroches_types": [
-  "« Vous ne verrez pas la réponse tout de suite… » (suspense, à tester)",
-  "« Personne ne le sait, mais… » (fait absurde, sans personne réelle moquée)"
+  "Question de curiosité (« pourquoi ça marche ? ») puis la chute"
  ],
  "sujets_qui_buzzent": [
-  {
-   "sujet": "Noël 2026 – Le guide ultime de cadeaux dont rêve la rédaction des Numériques",
-   "signal": "score 10.4 ; 10 articles ; 10 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Sortie originale dans le Val-de-Marne (94) : activités, loisirs et animations insolites à découvrir",
-   "signal": "score 6.2 ; 2 articles ; 2 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Loup d'Intermarché : l'enseigne mise sur l'émotion... pour faire oublier le prix du caddie",
-   "signal": "score 4.8 ; 2 articles ; 2 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  }
+  "Phénomène viral de la danse en forêt",
+  "Robots pâtissiers"
  ],
- "sons": [
-  {
-   "nom": "DROP IT LIKE IT'S HOT x STAYIN' ALIVE (remix)",
-   "artiste": "ALTÉGO",
-   "signal": "736 000 vidéos",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond rythmé pour un défi visuel (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "Deck The Halls (Jazz)",
-   "artiste": "Global Genius",
-   "signal": "971 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond jazzy pour une chute humoristique (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "oh yeah?",
-   "artiste": "Steve Lacy",
-   "signal": "339 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond décalé pour une réaction en 2 plans (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  }
- ],
- "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "communaute": "Pas de fichier de retour agent 9 pour ce compte (state/feedback_cm_fun.json absent).",
  "a_eviter": [
-  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
-  "Aucune fausse citation, aucun chiffre sans source datée"
+  "Moqueries de personnes réelles",
+  "Contenu choquant (exclusions du profil)"
  ],
- "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
+ "notes_proprietaire": "Aucune note réelle : seul l'exemple du modèle dans trends/fun.md."
 }

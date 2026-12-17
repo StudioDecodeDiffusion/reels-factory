@@ -1,64 +1,42 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-17",
  "compte": "actu",
- "sources": {
-  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
-  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
-  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
- },
+ "source": "state/veille_brute.json (maj 2026-12-17T11:53 UTC) + recherche web du 17/12/2026 (2 requêtes, sons non vérifiés)",
+ "tendances": [
+  {
+   "terme": "Croissance 2027 et présidentielle",
+   "pourquoi": "sujet le plus couvert (48 articles, 12 sources et plus dans la veille brute, score 17,06)",
+   "liens": [
+    "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261217-l-%C3%A9cologie-a-t-elle-d%C3%A9j%C3%A0-perdu-la-pr%C3%A9sidentielle-fran%C3%A7aise-de-2027",
+    "https://www.la-croix.com/economie/la-france-devrait-echapper-a-la-recession-pas-a-la-morosite-20261216"
+   ],
+   "date": "2026-12-16/17"
+  },
+  {
+   "terme": "Compétitivité et marché du travail français",
+   "pourquoi": "angle chiffré repris par plusieurs médias (veille brute, score 9,0)",
+   "liens": [
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQXlocDgzb01HN2FJcnBBaGN3S3ZQYUQ5VHNHUWIwNVZxcFdGcEpxVDVzdUVNajl4MlBoT2IwbWNCeEdTS2FrQnd6eDhpOV8zTHRmZW5ZclBoQnBDTEJJRjBxS1Y2RHltT3dockFSRW0wdWdQTld0a25pcFkwRVhycUhOZ0k4THFoNk1PUnRwUVZBbzhVWHNMMFBVb0dZeVNNYlZSQW9oaDBuYlNMUW13U1p1YjYyTGh1YlJWVFVDSWNmUjNHajB2NWVBX0JIUzNvRzlad2FDVlVaZS1CUnN2UQ?oc=5"
+   ],
+   "date": "veille brute 2026-12-17"
+  }
+ ],
+ "sons": [],
+ "sons_note": "Aucun son Instagram nommé et vérifié aujourd'hui : la recherche web ne renvoie que des listes de titres (que.es 01/12/2026, metricool, later) sans données de mesure. Non vérifié, donc non retenu.",
  "formats": [
-  "Chiffre marquant en première phrase, source citée à l'écran (format à copier, à confirmer par les notes du propriétaire)",
-  "Fait surprenant en 1 phrase puis explication visuelle en 3 étapes (format générique, non vérifié par une source datée)"
+  "Explication d'un chiffre économique en 45-60 s, avec schéma animé (format de la niche)"
  ],
  "accroches_types": [
-  "Titre factuel et engagé : « Croissance à 0,2 % : ce que ça change pour votre pouvoir d'achat » (sujet sourcé, sans accusation non prouvée)",
-  "Question de fin de légende : « Et vous, vous en pensez quoi ? » (à tester)"
+  "Question sur le pouvoir d'achat ou la dette, puis chiffre clé"
  ],
  "sujets_qui_buzzent": [
-  {
-   "sujet": "Croissance française : une lente descente aux enfers, 0,2 % en 2026 et 0,5 % en 2027",
-   "signal": "score 14.2 ; 20 articles ; 12 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Croissance française : Bercy taille encore dans ses espoirs",
-   "signal": "score 12.8 ; 15 articles ; 10 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Insee Hauts-de-France actualités",
-   "signal": "score 11.5 ; 8 articles ; 8 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  }
+  "Croissance 2027 avant la présidentielle",
+  "Dette publique et baisses d'impôts"
  ],
- "sons": [
-  {
-   "nom": "Who You Share It With",
-   "artiste": "Layup",
-   "signal": "1,1 million de Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond musical pour un chiffre clé révélé en 2 secondes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "You Make My Dreams (Come True)",
-   "artiste": "Hall & Oates",
-   "signal": "984 000 vidéos",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond rythmé pour une explication en 3 étapes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "oh yeah?",
-   "artiste": "Steve Lacy",
-   "signal": "339 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "ambiance légère pour un fait surprenant en fin de vidéo (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  }
- ],
- "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "communaute": "7 abonnés (17/12), stables depuis le 26/10. Médiane 113,5 vues sur 30 posts ; dernier post 117 vues (17/12). 0 like, 0 commentaire, aucune question ni demande (source : state/feedback_cm_actu.json du 17/12).",
  "a_eviter": [
-  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
-  "Aucune fausse citation, aucun chiffre sans source datée"
+  "Chiffres non sourcés",
+  "Sujets faits divers ou décès de personnes privées (exclusion du profil)"
  ],
- "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
+ "notes_proprietaire": "Aucune note réelle : seul l'exemple du modèle dans trends/actu.md."
 }

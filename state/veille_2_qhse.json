@@ -1,64 +1,41 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-17",
  "compte": "qhse",
- "sources": {
-  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
-  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
-  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
- },
+ "source": "state/veille_brute.json (maj 2026-12-17T11:53 UTC) + recherche web du 17/12/2026 (2 requêtes, sons non vérifiés)",
+ "tendances": [
+  {
+   "terme": "Mal-être et harcèlement au travail",
+   "pourquoi": "chiffres relayés par Challenges, Actu.fr, Imaz Press (veille brute, score 10,42)",
+   "liens": [
+    "https://www.challenges.fr/vie-de-lentreprise/vie-de-bureau/cest-une-realite-qui-affecte-profondement-la-vie-professionnelle-les-chiffres-inquietants-du-mal-etre-et-du-harcelement-au-travail_647621"
+   ],
+   "date": "veille brute 2026-12-17"
+  },
+  {
+   "terme": "JO 2030 et groupe de travail écarté",
+   "pourquoi": "sujet de débat social (Reporterre, Basta, Les Echos ; score 9,42)",
+   "liens": [
+    "https://reporterre.net/JO-2030-une-association-ecartee-du-groupe-de-travail-pour-ses-positions-critiques"
+   ],
+   "date": "veille brute 2026-12-17"
+  }
+ ],
+ "sons": [],
+ "sons_note": "Sons : non pertinents pour ce compte (LinkedIn et prévention, pas de Reels musicaux).",
  "formats": [
-  "Série numérotée (ISO 45001, épisode 1) : format de la rotation COURS",
-  "Veille réglementaire : un texte, ce qui change, pour qui, quand (format de la rotation VEILLE)"
+  "Cas réel expliqué en 1 minute, avec checklist (format pancartes ou checklist)"
  ],
  "accroches_types": [
-  "« Ce qui change pour votre document unique ? » (à vérifier dans le texte officiel avant publication)",
-  "« Épisode 1 : le cadre de l'ISO 45001 en 60 secondes » (série en cours)"
+  "Chiffre inquiétant puis question « et chez vous ? »"
  ],
  "sujets_qui_buzzent": [
-  {
-   "sujet": "La prévention rapporte gros ! - Santé & Sécurité au Travail | Portail de la Sécurité et de la Santé au Travail",
-   "signal": "score 6.3 ; 4 articles ; 3 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Analyse des accidents du travail. Ce qu'il faut retenir - Mettre en oeuvre la prévention",
-   "signal": "score 5.2 ; 3 articles ; 2 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Evaluation des risques dans l'industrie : des outils pour vous aider",
-   "signal": "score 4.8 ; 2 articles ; 2 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  }
+  "Harcèlement et mal-être au travail",
+  "Document unique (DUERP) : le post du 13/12 est le plus récent"
  ],
- "sons": [
-  {
-   "nom": "Who You Share It With",
-   "artiste": "Layup",
-   "signal": "1,1 million de Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond sobre pour un cours en épisode numéroté (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "Easy",
-   "artiste": "Commodores",
-   "signal": "142 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond discret pour une veille réglementaire (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "Three Hand Jack",
-   "artiste": "artiste non indiqué",
-   "signal": "188 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond rythmé pour une liste de 3 points (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  }
- ],
- "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "communaute": "5 publications, moyenne 70 vues, médiane 84. Meilleure : Seveso (131 vues, 2 likes, 27/10). Plus faible : Qualiopi (11 vues). 3 likes, 1 sauvegarde, 0 commentaire au total. Abonnés relevés à 0 : donnée non fiable (state/feedback_cm_qhse.json du 17/12).",
  "a_eviter": [
-  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
-  "Aucune fausse citation, aucun chiffre sans source datée"
+  "Chiffres non sourcés",
+  "Attaques nominatives de dirigeants"
  ],
- "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
+ "notes_proprietaire": "Idées de séries dans trends/qhse.md (ISO 45001, DUERP, 5 outils d'analyse des causes) : pistes, non traitées ici."
 }
