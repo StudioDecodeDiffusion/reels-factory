@@ -1835,5 +1835,82 @@
    "etape": "dépôt (drop)",
    "resultat": "OK : déposé pour 2026-12-16 08 h (science)"
   }
+ ],
+ "actu-20261217-0800": [
+  {
+   "heure": "04:50",
+   "etape": "Manager",
+   "resultat": "Démarrage : créneau actu 08 h 00, dossier 0_dossier.md créé"
+  },
+  {
+   "heure": "04:50",
+   "etape": "Brouillons",
+   "resultat": "copiés (4_concept.json, 5_scenario.json) ; agent 4 vérifie, agent 5 corrige"
+  },
+  {
+   "heure": "04:51",
+   "etape": "Agent 4 (concept)",
+   "resultat": "OK : sujet s3_commission_ep2, faits sourcés (LCP x2), variete remplie"
+  },
+  {
+   "heure": "04:53",
+   "etape": "Agents 5 et 6",
+   "resultat": "scénario 15 scènes (166 mots) et DA 14 scènes produits"
+  },
+  {
+   "heure": "04:53",
+   "etape": "Agent 7 pré-critique",
+   "resultat": "RETOUR (1er essai) : scènes sms 2, 4, 9 à passer en carte citation/factuelle sans bulle ; relance agents 5 et 6"
+  },
+  {
+   "heure": "04:55",
+   "etape": "Agents 5 et 6 (relance)",
+   "resultat": "scénario 14 plans et DA 14 scènes réécrits, sms 2/4/9 en cartes citation"
+  },
+  {
+   "heure": "04:56",
+   "etape": "Agent 7 pré-critique (2e)",
+   "resultat": "GO ; défauts bloquants levés ; reste non bloquant : citation scène 2, tampon scène 8"
+  },
+  {
+   "heure": "04:56",
+   "etape": "check",
+   "resultat": "OK"
+  },
+  {
+   "heure": "04:57",
+   "etape": "render",
+   "resultat": "ECHEC: npx remotion render - 'could not determine executable to run' (exit 1)"
+  },
+  {
+   "heure": "04:57",
+   "etape": "frames",
+   "resultat": "ECHEC: video.mp4 absent (render en échec), ffmpeg exit 254"
+  },
+  {
+   "heure": "04:57",
+   "etape": "caption",
+   "resultat": "OK (légende générée)"
+  },
+  {
+   "heure": "04:57",
+   "etape": "story",
+   "resultat": "ECHEC: video_scene0.png absent (dépend des frames)"
+  },
+  {
+   "heure": "04:57",
+   "etape": "Agent 8 (rendu, relance)",
+   "resultat": "npm ci dans video/ puis render/frames/story relancés"
+  },
+  {
+   "heure": "05:06",
+   "etape": "Agent 8 (rendu)",
+   "resultat": "render OK (video.mp4), frames et story relancés"
+  },
+  {
+   "heure": "05:06",
+   "etape": "Agent 7 critique finale",
+   "resultat": "PUBLIABLE (9_critique.json) ; finition non bloquante : cartes citation 2 et 4 vides au rendu"
+  }
  ]
 }
