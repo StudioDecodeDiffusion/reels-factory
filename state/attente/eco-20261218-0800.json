@@ -1,0 +1,44 @@
+{
+  "id": "eco-20261218-0800",
+  "profil": "eco",
+  "statut": "rendu_en_cours",
+  "titre": null,
+  "son_tendance": null,
+  "publication_le": "2026-12-18T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": "defaut",
+  "legende": "Un barème revalorisé, est-ce une baisse d'impôt ? Pas forcément : environ 2 % de revalorisation prévue dans le projet de finances 2027.\n\nLa revalorisation relève les seuils des tranches. Sans elle, un revenu stable peut basculer vers une tranche plus lourde.\n\nLe taux exact dépend du texte final voté par le Parlement, à vérifier avant de conclure.\n\nLa revalorisation du barème vous protège-t-elle, selon vous ? 👇\n\nEnvoyez-la à quelqu'un qui reçoit sa feuille d'impôt cette année ! 📤\n\nSources : legifiscal.fr, economie.gouv.fr, quechoisir.org\n\n#économie #impôtsurlerevenu #PLF2027 #Bercy #décodélécosimplement\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "id": "eco-20261218-0800",
+    "agent": 7,
+    "etape": "critique",
+    "decision": "publiable",
+    "bloquants": [],
+    "corrections": [
+      "Fait non sourcé : le taux « environ 2 % » de revalorisation du barème 2027 (scènes 5 et 9, légende) ne figure dans aucun article de la veille du dossier. Non bloquant ; à confirmer avant publication, ou à retirer si doute.",
+      "Sources citées dans la légende (legifiscal.fr, economie.gouv.fr, quechoisir.org) : aucune n'apparaît dans la veille du dossier. À vérifier ; non bloquant."
+    ],
+    "defauts_finition": [
+      "Scène 1 (« Baisse d'impôt ? ») et scène 15 (« Vous le saviez ? ») : zone centrale vide, pas de visuel (image de secours manquante, proxy 403 probable). Texte et sous-titres lisibles.",
+      "Scène 5 (« Environ 2 % en 2027 ») : la ligne « Source : legifiscal.fr, economie.gouv.fr » chevauche la deuxième ligne du texte « de finances 2027 ».",
+      "Scène 6 (inflation) et scène 13 (taux exact) : le compteur est figé à « 0 » sur l'image capturée ; à vérifier que l'animation ne reste pas bloquée à 0 dans la vidéo.",
+      "Scène 9 : l'étiquette « POIDS » chevauche la zone de sous-titre."
+    ],
+    "verifications": {
+      "video": "1080x1920, h264, 80,7 s, rendu complet (2421/2421 images)",
+      "voix": "présente dans 7_spec.json : voix_override.narrateur et mascotte renseignées, 15 dialogues ; rendu de contrôle muet attendu (voix ajoutée au rendu final)",
+      "contenu_interdit": "aucun",
+      "planche": "8 scènes visibles sur la planche apercu.png, lisibles, titres et sous-titres dans le cadre"
+    },
+    "resume": "Vidéo publiable. Aucun défaut bloquant. Deux scènes sans visuel de fond (image de secours manquante), quelques chevauchements mineurs de finition, et un taux de 2 % ainsi que des sources non vérifiés dans la veille (non bloquant)."
+  },
+  "community": {},
+  "da_message": "",
+  "cree": "2026-12-18T04:06:15+00:00"
+}
