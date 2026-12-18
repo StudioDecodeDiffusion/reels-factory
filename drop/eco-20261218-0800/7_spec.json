@@ -1,0 +1,396 @@
+{
+  "id": "eco-20261218-0800",
+  "compte": "eco",
+  "theme": {
+    "fond": "#F5F0E6",
+    "texte": "#1E2530",
+    "accent": "#C0392B",
+    "accent2": "#1F6F8B",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_clair",
+    "palette": [
+      "#F5F0E6",
+      "#E4DACB",
+      "#C0392B",
+      "#1F6F8B",
+      "#1E2530",
+      "#6B7280"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "economie",
+      "mascotte": "classique"
+    }
+  },
+  "variete": {
+    "trend": "Impôt 2027 : le barème revalorisé face à l'inflation",
+    "accroche": "question_inversee",
+    "fonctionnement": "pas_a_pas",
+    "mise_en_page": "plein_ecran",
+    "musique": "funk",
+    "voix": "V2",
+    "palette": "papier_clair"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.4&cfg=0.5",
+    "mascotte": "piper:fr_FR-siwis-medium?spk=0&vitesse=1.1&expr=0.6&rythme=1.05",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "pop"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "pop"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "pop"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "pop"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "pop"
+    ],
+    "15": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "funk",
+    "volume": 0.35
+  },
+  "titre_miniature": "Votre impôt suit-il l'inflation ?",
+  "mots_choc": "barème indexé",
+  "surtitre_miniature": "Impôt 2027 · projet de loi de finances",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "energie": 3,
+      "titre": "BAISSE D'IMPÔT ?",
+      "title": "BAISSE D'IMPÔT ?",
+      "mot_fort": "BAISSE",
+      "prompt": "a tax form with a large question mark, pixel art, side view, single object",
+      "fond_photo_requete": "impôt sur le revenu déclaration fiscale formulaire France 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un barème revalorisé, est-ce une baisse d'impôt ?",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "PAS FORCÉMENT",
+      "mot_fort": "FORCÉMENT",
+      "prompt": "a balance scale with a question mark, pixel art, single object",
+      "etiquette": "Nuance",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pas forcément : ça évite surtout de payer plus à salaire constant.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 3,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "LE BARÈME : DES TRANCHES",
+      "mot_fort": "TRANCHES",
+      "prompt": "a stepped staircase of tax brackets, pixel art, single object",
+      "etiquette": "Tranches",
+      "fond_photo_requete": "feuille d'impôt sur le revenu tranches barème France 2027",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le barème de l'impôt sur le revenu découpe vos revenus en tranches.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "energie": 3,
+      "titre": "TAUX PAR TRANCHE",
+      "mot_fort": "TAUX",
+      "de": {
+        "label": "Revenu",
+        "prompt": "a pile of euro coins, pixel art, single object"
+      },
+      "vers": {
+        "label": "Taux",
+        "prompt": "a percent sign on a stone step, pixel art, single object"
+      },
+      "montant": "euros",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Chaque tranche a son taux, et les seuils fixent où elles commencent.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 5,
+      "type": "pd_chiffre",
+      "energie": 2,
+      "titre": "ENVIRON 2 % EN 2027",
+      "mot_fort": "2 %",
+      "valeur": 2,
+      "suffixe": " %",
+      "legende": "Revalorisation prévue dans le projet de loi de finances 2027",
+      "source": "legifiscal.fr, economie.gouv.fr",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le projet de finances 2027 revalorise le barème d'environ 2 %.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 6,
+      "type": "pd_chiffre",
+      "energie": 3,
+      "titre": "INFLATION : LES PRIX MONTENT",
+      "mot_fort": "PRIX",
+      "valeur": null,
+      "legende": "L'inflation fait monter les prix",
+      "fond_photo_requete": "Insee inflation prix supermarché France 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "L'inflation fait monter les prix, et souvent les revenus avec eux.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 7,
+      "type": "pd_flux",
+      "energie": 2,
+      "titre": "SANS REVALORISATION",
+      "mot_fort": "SANS",
+      "de": {
+        "label": "Revenu",
+        "prompt": "a pile of euro coins, pixel art, single object"
+      },
+      "vers": {
+        "label": "Seuil",
+        "prompt": "a stone step at a fixed height, pixel art, single object"
+      },
+      "montant": "poids",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Sans revalorisation, un revenu plus élevé peut franchir un seuil.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 8,
+      "type": "pd_versus",
+      "energie": 3,
+      "titre": "LE TAUX NE CHANGE PAS",
+      "mot_fort": "TAUX",
+      "gauche": {
+        "label": "SANS REVALO",
+        "valeur": "TRANCHE PLUS HAUTE",
+        "prompt": "a stone tablet with a rising staircase, pixel art"
+      },
+      "droite": {
+        "label": "AVEC REVALO",
+        "valeur": "MÊME TRANCHE",
+        "prompt": "a stone tablet with a flat step, pixel art"
+      },
+      "fond_photo_requete": "Direction générale des Finances publiques Bercy bâtiment Paris 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "À salaire constant en pouvoir d'achat, l'impôt grimpe sans revalorisation.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 9,
+      "type": "pd_flux",
+      "energie": 2,
+      "titre": "LA REVALO RELÈVE LES SEUILS",
+      "mot_fort": "SEUILS",
+      "de": {
+        "label": "Revalorisation",
+        "prompt": "a gear wheel turning, pixel art, single object"
+      },
+      "vers": {
+        "label": "Seuils",
+        "prompt": "a raised stone step, pixel art, single object"
+      },
+      "montant": "poids",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La revalorisation relève les seuils des tranches d'environ 2 %.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 10,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "SEUIL MONTE, TRANCHE RESTE",
+      "mot_fort": "SEUIL",
+      "prompt": "a tax bracket staircase with a raised threshold step, pixel art",
+      "etiquette": "Seuil",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Plus le seuil monte, moins un revenu stable change de tranche.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 11,
+      "type": "pd_tampon",
+      "energie": 3,
+      "titre": "PAS UNE BAISSE D'IMPÔT",
+      "mot_fort": "PAS UNE BAISSE",
+      "tampon": "PAS UNE BAISSE",
+      "prompt": "a French tax bill with a stamp, pixel art, single object",
+      "fond_photo_requete": "barème impôt sur le revenu 2027 revalorisation Assemblée nationale hémicycle",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce n'est pas une baisse : c'est une protection contre la hausse automatique.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "LES SEUILS, PAS LE SALAIRE",
+      "mot_fort": "SEUILS",
+      "prompt": "a salary coin untouched beside a staircase of thresholds, pixel art, single object",
+      "etiquette": "Seuils",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce mécanisme joue sur les seuils des tranches, pas sur votre salaire.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 13,
+      "type": "pd_chiffre",
+      "energie": 2,
+      "titre": "TAUX EXACT : TEXTE FINAL",
+      "mot_fort": "TEXTE FINAL",
+      "valeur": null,
+      "legende": "Le taux dépend du texte final voté par le Parlement",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le taux exact dépend du texte final voté par le Parlement. Il peut encore changer.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "n": 14,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "VÉRIFIER LE TEXTE",
+      "mot_fort": "VÉRIFIER",
+      "prompt": "a printed law document with a magnifying glass, pixel art, single object",
+      "etiquette": "Texte",
+      "fond_photo_requete": "projet de loi de finances 2027 Assemblée nationale décembre 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pour vérifier, lisez le texte publié et le barème officiel.",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 15,
+      "type": "quiz",
+      "energie": 3,
+      "titre": "VOUS LE SAVIEZ ?",
+      "mot_fort": "SAVIEZ",
+      "question": "Sans revalorisation, votre impôt peut-il monter sans hausse de taux ?",
+      "options": [
+        "Oui",
+        "Non"
+      ],
+      "bonne": 0,
+      "prompt": "a tax form with a question mark, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Sans revalorisation, votre impôt peut-il monter sans hausse de taux ?",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.3
+    }
+  ]
+}
