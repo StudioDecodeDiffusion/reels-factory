@@ -100,19 +100,18 @@
   },
   "fiabilite": "Faible : 7 posts, relevés incomplets, abonnés non vérifiés, aucune source externe.",
   "resume_du_jour": {
-    "date": "2026-12-15",
-    "type": "resume_mardi",
+    "date": "2026-12-18",
+    "type": "resume_vendredi",
     "sources": [
-      "state/stats_science.json (maj 2026-12-15 11:21 UTC, 7 posts)",
-      "state/rapport_3_science.json (agent 3, 15/12)",
-      "travail/rapport8_science.json (agent 9, 15/12)"
+      "state/rapport_3_science.json (agent 3, 18/12)",
+      "state/feedback_cm_science.json (agent 9, 18/12)"
     ],
-    "ou_on_en_est": "7 publications, 598 vues, médiane 108 (lecture du 15/12). 1 enregistrement, 0 like, 0 commentaire, 0 partage. Abonnés à 0 sur 52 relevés (25/10 au 15/12) : non vérifié, à contrôler côté API.",
-    "ce_qui_a_bouge": "La lecture du 15/12 donne des vues pour les 7 posts (max 120, dernier post 10 vues). Le point des 5 posts à 0 vue est donc levé côté chiffres, sans rapprochement formel avec suivi_science.json. La dalle est à 108 vues dans le rapport 3 du 15/12 : correction faite. Aucune publication depuis le 09/12.",
+    "ou_on_en_est": "8 publications (27/10 au 16/12), 706 vues, médiane 108, moyenne 88. 0 like, 0 commentaire, 0 partage, 2 sauvegardes. Abonnés à 0 sur 55 jours : non fiable.",
+    "ce_qui_a_bouge": "Post du 16/12 à 108 vues. Sujets d'ingénierie à 101-120 vues (6 posts sur 8, échantillon faible). Aucune question ni critique reçue.",
     "actions_du_jour": [
       "Agent 9 : contrôler la remontée API des likes et abonnés (0 partout) avant toute lecture d'engagement.",
-      "Manager : une publication cette semaine, dont le test de 2 démonstrations physiques courtes, à comparer à la médiane de 108 vues à 48 h.",
-      "Agent 9 : suivre les commentaires de la vidéo test avec question en fin de légende (0 à ce jour)."
+      "Manager : prévoir la publication de la semaine prochaine, dont le test de 2 démonstrations physiques (médiane 108 vues à 48 h).",
+      "Agent 3 : question en fin de légende sur la vidéo test."
     ]
   }
 }
