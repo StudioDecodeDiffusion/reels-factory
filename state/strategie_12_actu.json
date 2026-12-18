@@ -131,20 +131,19 @@
     ]
   },
   "resume_du_jour": {
-    "date": "2026-12-15",
+    "date": "2026-12-18",
     "type": "resume_quotidien",
-    "ou_on_en_est": "7 abonnés (stables depuis le 26/10), 30 posts dans stats_actu.json, médiane 113,5 vues (30 posts), 109,5 sur les 10 derniers.",
-    "ce_qui_a_bouge": "Dernière publication le 14/12 : 50 vues, 49 comptes, 0 like (rapport agent 3, 15/12). Écart à vérifier : abonnes_actu.json compte 31 publications, stats_actu.json en compte 30 (probablement celle du 15/12). Le test de 3 publications à 18 h 30 est proposé pour 7 jours.",
+    "ou_on_en_est": "7 abonnés (stables depuis le 26/10), 30 posts, médiane 113,5 vues ; médiane des 7 derniers posts 55 ; moyenne des 10 derniers 86,7.",
+    "ce_qui_a_bouge": "Dernière publication le 17/12 : 127 vues, 1 commentaire (stats 18/12). Écart 32 / 30 publications toujours ouvert.",
     "actions_du_jour": [
-      "Agent 3 : rattacher la 31e publication (abonnes 31 contre stats 30) et retrouver le contenu des 2 commentaires du 18/10.",
-      "Manager : tenir le créneau fixe de 18 h 30 pour les 3 publications du test (format inchangé).",
-      "Agent 10 : bilan J+2 des 3 publications, critère au moins 2 posts au-dessus de 114 vues ; aucune conclusion de format avant le 21/12."
+      "Agent 3 : rattacher les publications 31 et 32 (écart 32 / 30) avant tout bilan de format.",
+      "Propriétaire : tenir le test sur 3 posts (question oui/non en dernière ligne), sans changer de format.",
+      "Agent 10 : préparer la liste des règles Meta à vérifier pour la stratégie complète du lundi 21/12."
     ],
-    "fichier_complet": "state/strategie_12_actu.json",
     "sources": [
-      "state/rapport_3_actu.json (15/12)",
-      "travail/rapport8_actu.json (agent 9, 15/12)",
-      "state/stats_actu.json (maj 15/12 11:21 UTC)"
+      "state/stats_actu.json (maj 18/12 13:46 UTC)",
+      "state/rapport_3_actu.json (18/12)",
+      "state/feedback_cm_actu.json (17/12)"
     ]
   }
 }
