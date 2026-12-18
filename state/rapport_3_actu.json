@@ -1,28 +1,38 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
+  "sources": "state/stats_actu.json (maj 2026-12-18 13:46 UTC, 30 posts), state/abonnes_actu.json, state/feedback_cm_actu.json (17/12)",
   "classement": [
-    "18/10 · 1 156 vues · 1 003 comptes · 17 likes · 2 commentaires",
-    "24/10 · 244 vues · 4 likes · 1 enregistrement",
-    "18/10 · 191 vues · 4 likes",
-    "20/10 · 158 vues · 2 likes · 2 enregistrements"
+    "18/10 · 1 156 vues · 17 j'aime · 2 commentaires (id 18497163037096977)",
+    "24/10 · 244 vues · 4 j'aime · 1 enregistrement (id 18134683576677856)",
+    "18/10 · 191 vues · 4 j'aime (id 18133686250589305)",
+    "17/12 · 127 vues · 1 commentaire (id 18383689732212621, dernier post)"
   ],
   "ce_qui_marche": [
-    "Les 4 posts au-dessus de 150 vues sont tous d'octobre (18/10, 18/10, 20/10, 24/10)",
-    "Le pic du 18/10 est le seul post avec des commentaires (2 sur 30 posts au total)"
+    "Les 4 meilleurs posts (1 156, 244, 191 et 158 vues) traitent de l'actualité politique et sociale du moment.",
+    "Sur 30 posts : 39 j'aime, 3 commentaires, 3 enregistrements, 0 partage."
   ],
   "ce_qui_ne_marche_pas": [
-    "Questions oui ou non en fin de légende : 5 posts, 0 commentaire, 111 vues en moyenne",
-    "Moyenne des 5 dernières publications : 74,6 vues, contre 113,5 de médiane sur 30",
-    "Engagement quasi nul : 39 likes au total sur 30 posts, 0 partage"
+    "Baisse récente : médiane de 55 vues sur les 7 derniers posts (5/11 au 17/12) contre 114 sur les 23 posts du 18/10 au 29/10.",
+    "Audience figée : 7 abonnés depuis le 26/10 (abonnes_actu.json).",
+    "Peu d'interactions : 14 posts sur 30 n'ont reçu aucune interaction."
   ],
   "enseignements": [
-    "Une question en légende ne suffit pas à provoquer des commentaires (0 sur 5 posts)",
-    "Le pic du 18/10 (1 156 vues) est isolé : le même angle publié le 25/10 n'a fait que 130 vues ; cause non identifiée, pas de règle tirée",
-    "Les vues viennent de la portée, pas des interactions : 15 posts sur 30 ont au moins une interaction"
+    "Garder l'angle actu chaude avec un enjeu concret pour le lecteur : c'est là que sont les pics, mais un seul post dépasse 200 vues hors pic du 18/10.",
+    "Ne pas changer de format sur la seule base de la baisse récente : 7 posts seulement, cause non établie (sujet, heure ou volume).",
+    "Provoquer la réponse : 3 commentaires sur 30 posts. Tester une question fermée en fin de légende (suggestion de l'agent 9)."
   ],
-  "test": "Hypothèse : 3 posts d'affilée sur un sujet chiffré d'actualité avec une accroche de type « Vendredi soir : … » (format du 18/10). Critère : au moins 1 post au-dessus de 113,5 vues (médiane)",
+  "test": "Pendant 3 posts consécutifs : question oui/non en dernière ligne de légende. Comparer commentaires et vues à la médiane des 7 derniers posts (55 vues).",
   "reperes_projection": {
-    "vues_mediane": 113.5,
-    "meilleure": 1156
-  }
+    "vues_mediane": 55,
+    "meilleure": 1156,
+    "note": "vues_mediane = 7 derniers posts (5/11 au 17/12). Médiane des 30 posts = 113,5. Le pic de 1 156 vues est hors moyenne."
+  },
+  "verifications": [
+    "Dernier post : 127 vues et 1 commentaire dans stats_actu.json, contre 117 vues et 0 commentaire dans le retour de l'agent 9. Retenu : stats_actu.json.",
+    "Total de commentaires : 3 dans stats_actu.json, contre 2 dans le retour de l'agent 9.",
+    "Posts avec au moins une interaction : 16 (stats_actu.json), contre 15 dans le retour de l'agent 9.",
+    "Moyenne des 10 derniers posts : 86,7 vues (calcul sur stats_actu.json), contre 85,7 dans le retour de l'agent 9.",
+    "Écart de publications : abonnes_actu.json indique 32 au 18/12, stats_actu.json 30 posts. Non résolu."
+  ],
+  "tes_notes": "Aucune note en attente pour l'agent 3."
 }
