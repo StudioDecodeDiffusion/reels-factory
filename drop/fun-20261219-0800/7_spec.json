@@ -1,0 +1,389 @@
+{
+  "id": "fun-20261219-0800",
+  "compte": "fun",
+  "theme": {
+    "fond": "#FDF6F0",
+    "texte": "#3D2C4A",
+    "accent": "#F4A6B8",
+    "accent2": "#A8E6CF",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "pastel",
+    "palette": [
+      "#FDF6F0",
+      "#FBE3EA",
+      "#F4A6B8",
+      "#A8E6CF",
+      "#C9B8F0",
+      "#3D2C4A"
+    ],
+    "mise_en_page": "chat",
+    "tenues": {
+      "narrateur": "fete",
+      "mascotte": "fete"
+    }
+  },
+  "variete": {
+    "accroche": "pov",
+    "trend": "aucune (sujet de la veille fun ; pas de trend Instagram)",
+    "fonctionnement": "top3",
+    "mise_en_page": "chat",
+    "musique": "house",
+    "voix": "V2+V4",
+    "palette": "pastel"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "house",
+    "volume": 0.4
+  },
+  "titre_miniature": "Offrir un flamant rose à Noël ?",
+  "mots_choc": "Flamant rose",
+  "surtitre_miniature": "Sélection cadeaux · 19 déc. 2026",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Noël dans 6 jours",
+      "mot_fort": "6 jours",
+      "prompt": "a panicked cartoon shopper holding empty hands in front of a Christmas shop window, pixel art, side view, single object",
+      "fond_photo_requete": "shopping cadeaux Noël 2026 Paris vitrine",
+      "title": "Noël dans 6 jours",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Noël dans six jours. Zéro cadeau. Panique totale dans mon salon.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 2,
+      "type": "sms",
+      "titre": "Rien d'acheté ?",
+      "mot_fort": "rien",
+      "messages": [
+        {
+          "de": "Léa",
+          "texte": "J'ai RIEN acheté pour Noël !"
+        },
+        {
+          "de": "Tom",
+          "texte": "Moi non plus. Écoute ça."
+        }
+      ],
+      "texte": "J'ai RIEN acheté pour Noël !",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pas grave. Reporterre publie une sélection de cadeaux. Challenges aussi, pour la dernière minute.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 3,
+      "type": "pd_objet",
+      "titre": "Parrainer un flamant",
+      "mot_fort": "flamant",
+      "prompt": "a pink flamingo standing on one leg, pixel art, side view, single object",
+      "etiquette": "Flamant rose",
+      "fond_photo_requete": "flamant rose animal parrainage association",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Un parrainage de flamant rose ? Sérieusement ?",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "titre": "Un don, un nom",
+      "mot_fort": "parrainage",
+      "de": {
+        "label": "Don",
+        "prompt": "a small pastel gift box, pixel art, single object"
+      },
+      "vers": {
+        "label": "Flamant",
+        "prompt": "a pink flamingo, pixel art, single object"
+      },
+      "montant": "parrainage",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Oui. Le parrainage de flamant rose est bien dans la sélection.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 5,
+      "type": "sms",
+      "titre": "Un microscope ?",
+      "mot_fort": "microscope",
+      "messages": [
+        {
+          "de": "Léa",
+          "texte": "Un microscope ? Pour qui ?"
+        },
+        {
+          "de": "Tom",
+          "texte": "Pour toi. Tu vas adorer."
+        }
+      ],
+      "texte": "Un microscope ? Pour qui ?",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Un flamant rose ne rentre pas sous un sapin. Logique, non ? Il faudrait un grand salon.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 7.7
+    },
+    {
+      "n": 6,
+      "type": "pd_objet",
+      "titre": "Le microscope cadeau",
+      "mot_fort": "microscope",
+      "prompt": "a small pastel microscope with a round lens, pixel art, side view, single object",
+      "etiquette": "Microscope",
+      "fond_photo_requete": "microscope cadeau Noël 2026 enfant",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Et l'idée numéro deux ? Dis-moi qu'elle est plus sérieuse.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 7,
+      "type": "pd_versus",
+      "titre": "Classique ou insolite",
+      "mot_fort": "insolite",
+      "de": {
+        "label": "Parfum",
+        "prompt": "a small perfume bottle, pixel art, single object"
+      },
+      "vers": {
+        "label": "Flamant",
+        "prompt": "a pink flamingo, pixel art, single object"
+      },
+      "verdict": "Le flamant gagne",
+      "gauche": "Parfum",
+      "droite": "Flamant",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un microscope. Pour l'enfant qui veut examiner ton frigo. Il rendra le frigo très intéressant.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.9
+    },
+    {
+      "n": 8,
+      "type": "pd_flux",
+      "titre": "Un jeu qui milite",
+      "mot_fort": "militant",
+      "de": {
+        "label": "Jeu",
+        "prompt": "a pastel board game box, pixel art, single object"
+      },
+      "vers": {
+        "label": "Message",
+        "prompt": "a speech bubble with a heart, pixel art, single object"
+      },
+      "montant": "idée",
+      "fond_photo_requete": "jeu militant cadeau Noël 2026",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Et la troisième ? Je sens que ça va piquer un peu.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 9,
+      "type": "pd_jauge",
+      "titre": "Niveau de panique",
+      "mot_fort": "panique",
+      "niveau": "élevé",
+      "valeur": 80,
+      "etiquette": "Panique",
+      "legende": "Pas de chiffre, juste le ressenti",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un jeu militant. Des règles, des dés, et des convictions bien affirmées.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 10,
+      "type": "sms",
+      "titre": "Et pour papa ?",
+      "mot_fort": "papa",
+      "messages": [
+        {
+          "de": "Léa",
+          "texte": "Et pour papa ?"
+        },
+        {
+          "de": "Tom",
+          "texte": "Regarde la sélection, il y a de quoi."
+        }
+      ],
+      "texte": "Et pour papa ?",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Trois idées : parrainage, microscope, jeu militant. Franchement, c'est déjà bien.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 11,
+      "type": "pd_tampon",
+      "titre": "Idée validée",
+      "mot_fort": "validée",
+      "tampon": "IDÉE VALIDÉE",
+      "prompt": "a pastel gift tag with a heart, pixel art, side view, single object",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Donc je peux offrir un flamant rose à ma mère ?",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "titre": "Le flamant, c'est sûr",
+      "mot_fort": "sûr",
+      "prompt": "a pink flamingo wearing a tiny scarf, pixel art, side view, single object",
+      "etiquette": "Flamant",
+      "fond_photo_requete": "parrainage flamant rose Noël 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Tu peux. Vérifie d'abord ce qu'elle aime vraiment, et son budget.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 13,
+      "type": "sms",
+      "titre": "C'est réglé",
+      "mot_fort": "réglé",
+      "messages": [
+        {
+          "de": "Léa",
+          "texte": "Ok, c'est réglé !"
+        },
+        {
+          "de": "Tom",
+          "texte": "Partage avec quelqu'un qui panique aussi."
+        }
+      ],
+      "texte": "Ok, c'est réglé !",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Je n'ai pas vérifié les prix. Vérifie-les avant d'acheter.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "titre": "La sélection complète",
+      "mot_fort": "sélection",
+      "prompt": "a small pastel gift bag with a bow, pixel art, single object",
+      "fond_photo_requete": "cadeaux de dernière minute Noël 2026 France",
+      "sources": "Reporterre, Challenges",
+      "text": "Sélection complète dans la légende.",
+      "cta": "Partage avec quelqu'un qui panique aussi.",
+      "dialogue": [
+        {
+          "qui": "mascotte",
+          "texte": "Et toi, quel cadeau offres-tu à la dernière minute ? Dis-le en commentaire.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.1
+    }
+  ]
+}
