@@ -1,38 +1,69 @@
 {
-  "date": "2026-12-18",
-  "sources": "state/stats_actu.json (maj 2026-12-18 13:46 UTC, 30 posts), state/abonnes_actu.json, state/feedback_cm_actu.json (17/12)",
-  "classement": [
-    "18/10 · 1 156 vues · 17 j'aime · 2 commentaires (id 18497163037096977)",
-    "24/10 · 244 vues · 4 j'aime · 1 enregistrement (id 18134683576677856)",
-    "18/10 · 191 vues · 4 j'aime (id 18133686250589305)",
-    "17/12 · 127 vues · 1 commentaire (id 18383689732212621, dernier post)"
-  ],
-  "ce_qui_marche": [
-    "Les 4 meilleurs posts (1 156, 244, 191 et 158 vues) traitent de l'actualité politique et sociale du moment.",
-    "Sur 30 posts : 39 j'aime, 3 commentaires, 3 enregistrements, 0 partage."
-  ],
-  "ce_qui_ne_marche_pas": [
-    "Baisse récente : médiane de 55 vues sur les 7 derniers posts (5/11 au 17/12) contre 114 sur les 23 posts du 18/10 au 29/10.",
-    "Audience figée : 7 abonnés depuis le 26/10 (abonnes_actu.json).",
-    "Peu d'interactions : 14 posts sur 30 n'ont reçu aucune interaction."
-  ],
-  "enseignements": [
-    "Garder l'angle actu chaude avec un enjeu concret pour le lecteur : c'est là que sont les pics, mais un seul post dépasse 200 vues hors pic du 18/10.",
-    "Ne pas changer de format sur la seule base de la baisse récente : 7 posts seulement, cause non établie (sujet, heure ou volume).",
-    "Provoquer la réponse : 3 commentaires sur 30 posts. Tester une question fermée en fin de légende (suggestion de l'agent 9)."
-  ],
-  "test": "Pendant 3 posts consécutifs : question oui/non en dernière ligne de légende. Comparer commentaires et vues à la médiane des 7 derniers posts (55 vues).",
-  "reperes_projection": {
-    "vues_mediane": 55,
-    "meilleure": 1156,
-    "note": "vues_mediane = 7 derniers posts (5/11 au 17/12). Médiane des 30 posts = 113,5. Le pic de 1 156 vues est hors moyenne."
+ "date": "2026-12-19",
+ "compte": "actu",
+ "source": "state/stats_actu.json (maj 2026-12-19 13 h 06 UTC), state/abonnes_actu.json, state/feedback_cm_actu.json",
+ "classement": [
+  {
+   "date": "2026-10-18",
+   "vues": 1156,
+   "portee": 1003,
+   "interactions": 20,
+   "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
   },
-  "verifications": [
-    "Dernier post : 127 vues et 1 commentaire dans stats_actu.json, contre 117 vues et 0 commentaire dans le retour de l'agent 9. Retenu : stats_actu.json.",
-    "Total de commentaires : 3 dans stats_actu.json, contre 2 dans le retour de l'agent 9.",
-    "Posts avec au moins une interaction : 16 (stats_actu.json), contre 15 dans le retour de l'agent 9.",
-    "Moyenne des 10 derniers posts : 86,7 vues (calcul sur stats_actu.json), contre 85,7 dans le retour de l'agent 9.",
-    "Écart de publications : abonnes_actu.json indique 32 au 18/12, stats_actu.json 30 posts. Non résolu."
-  ],
-  "tes_notes": "Aucune note en attente pour l'agent 3."
+  {
+   "date": "2026-10-24",
+   "vues": 244,
+   "portee": 225,
+   "interactions": 5,
+   "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
+  },
+  {
+   "date": "2026-10-18",
+   "vues": 191,
+   "portee": 171,
+   "interactions": 5,
+   "lien": "https://www.instagram.com/reel/DeovxcBkRv_/"
+  },
+  {
+   "date": "2026-10-20",
+   "vues": 158,
+   "portee": 141,
+   "interactions": 5,
+   "lien": "https://www.instagram.com/reel/DetoG3RDRGR/"
+  },
+  {
+   "date": "2026-10-24",
+   "vues": 134,
+   "portee": 115,
+   "interactions": 0,
+   "lien": "https://www.instagram.com/reel/De4wFkgEjfv/"
+  }
+ ],
+ "ce_qui_marche": [
+  "Pic du 18/10 : 1 156 vues, 1 003 de portée, 17 likes (post « Macron au concert de Céline Dion »), hors moyenne",
+  "Le sujet « Macron / Céline Dion » reprend le 25/10 avec 130 vues : le thème a tenu, pas seulement le format",
+  "16 posts sur 30 ont au moins une interaction ; 39 likes au total"
+ ],
+ "ce_qui_ne_marche_pas": [
+  "Médiane 113,5 vues sur 30 posts, 86,7 vues en moyenne sur les 10 derniers",
+  "3 commentaires et 0 partage sur 30 posts ; 3 enregistrements",
+  "Abonnés stables à 7 depuis le 26/10 (4 à 7 entre le 18 et le 26/10)",
+  "Aucune publication depuis le 17/12"
+ ],
+ "enseignements": [
+  "Les questions et formats interactifs ne changent rien aux vues (médiane 113 contre 114 pour les autres posts, 17 contre 13 posts) : ne pas s'appuyer sur eux comme levier",
+  "Le sujet pèse plus que la forme : le seul pic vient d'un thème politique qui revient à la une (Macron / Céline Dion)",
+  "L'engagement reste faible (3 commentaires sur 30) : la croissance d'abonnés ne suit pas les vues"
+ ],
+ "test": "Sur 4 prochains posts, tester une accroche qui nomme une personne ou une institution en première ligne, contre 4 posts sans nom propre ; comparer les vues médianes à J+3. Un test trop petit (4 + 4) reste indicatif.",
+ "reperes_projection": {
+  "vues_mediane": 113.5,
+  "meilleure": 1156,
+  "moyenne_10_dernieres": 86.7
+ },
+ "ecarts": [
+  "Abonnés : 7 depuis le 26/10, aucun zéro dans la série ; l'écart « 7 vs 0 » ne vient pas de abonnes_actu.json",
+  "Publications : 32 dans abonnes_actu.json contre 30 dans stats_actu.json, non résolu, les deux posts manquants n'ont pas de stats",
+  "Le bilan du feedback écrit « inchangés depuis le 17/12 » : la série montre 7 depuis le 26/10"
+ ]
 }
