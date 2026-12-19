@@ -1,23 +1,86 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "classement": [
-    {"date": "2026-10-27", "sujet": "robot canard (2 pattes)", "vues": 120, "reach": 115, "saved": 1},
-    {"date": "2026-10-28", "sujet": "pont Tacoma Narrows", "vues": 119, "reach": 104, "saved": 0},
-    {"date": "2026-11-18", "sujet": "trois pompes, cinq rounds", "vues": 110, "reach": 100, "saved": 0},
-    {"date": "2026-12-16", "sujet": "trois pompes (principe)", "vues": 108, "reach": 99, "saved": 1},
-    {"date": "2026-11-11", "sujet": "dalle sans acier", "vues": 108, "reach": 106, "saved": 0},
-    {"date": "2026-10-27", "sujet": "avion 575 t", "vues": 101, "reach": 96, "saved": 0},
-    {"date": "2026-11-04", "sujet": "moteur sans essence (Mondial)", "vues": 30, "reach": 25, "saved": 0},
-    {"date": "2026-12-09", "sujet": "robot humanoide qui marche", "vues": 10, "reach": 10, "saved": 0}
+    {
+      "date": "2026-10-27",
+      "sujet": "robot canard (2 pattes)",
+      "vues": 120,
+      "reach": 115,
+      "saved": 1
+    },
+    {
+      "date": "2026-10-28",
+      "sujet": "pont Tacoma Narrows",
+      "vues": 119,
+      "reach": 104,
+      "saved": 0
+    },
+    {
+      "date": "2026-11-18",
+      "sujet": "trois pompes, cinq rounds",
+      "vues": 110,
+      "reach": 100,
+      "saved": 0
+    },
+    {
+      "date": "2026-12-16",
+      "sujet": "trois pompes (principe)",
+      "vues": 108,
+      "reach": 99,
+      "saved": 1
+    },
+    {
+      "date": "2026-11-11",
+      "sujet": "dalle sans acier",
+      "vues": 108,
+      "reach": 106,
+      "saved": 0
+    },
+    {
+      "date": "2026-10-27",
+      "sujet": "avion 575 t",
+      "vues": 101,
+      "reach": 96,
+      "saved": 0
+    },
+    {
+      "date": "2026-11-04",
+      "sujet": "moteur sans essence (Mondial)",
+      "vues": 30,
+      "reach": 25,
+      "saved": 0
+    },
+    {
+      "date": "2026-12-09",
+      "sujet": "robot humanoide qui marche",
+      "vues": 10,
+      "reach": 10,
+      "saved": 0
+    }
   ],
-  "ce_qui_marche": ["6 posts sur 8 entre 101 et 120 vues (sujets d'ingenierie du quotidien)", "les 2 sauvegardes sont sur les posts a 108 et 120 vues"],
-  "ce_qui_ne_marche_pas": ["robot humanoide (09/12) : 10 vues", "moteur electrique (04/11) : 30 vues", "pause de 21 jours entre le 18/11 et le 09/12"],
+  "ce_qui_marche": [
+    "6 posts sur 8 entre 101 et 120 vues (sujets d'ingenierie du quotidien, source stats_science.json)",
+    "les 2 sauvegardes (1 par post) sont sur les posts a 108 et 120 vues"
+  ],
+  "ce_qui_ne_marche_pas": [
+    "robot humanoide (09/12) : 10 vues",
+    "moteur electrique (04/11) : 30 vues",
+    "pause de 21 jours entre le 18/11 et le 09/12"
+  ],
   "enseignements": [
     "Sujets d'ingenierie du quotidien : 101 a 120 vues sur 6 posts (echantillon faible)",
-    "Cadence reguliere : ecarts de 7 jours sauf la pause de 21 jours",
-    "Ne tirer aucune regle d'un seul post (robot humanoide)"
+    "Cadence irreguliere : ecarts de 7 jours sauf la pause de 21 jours",
+    "Ne tirer aucune regle d'un seul post (robot humanoide, moteur)"
   ],
   "test": "2 posts d'ingenierie publies au meme jour et a la meme heure, vues comparees a 7 jours",
-  "avertissement": "Abonnes a 0 sur les 55 jours alors que les publications passent de 0 a 8 : donnee non alimentee, a verifier ; likes, commentaires et partages a 0 sur les 8 posts : a verifier avant conclusion ; instrack non consulte (inaccessible).",
-  "reperes_projection": {"vues_mediane": 108, "vues_moyenne": 88, "meilleure": 120, "plage": [10, 120]}
+  "avertissement": "Abonnes a 0 sur les 56 jours (25/10 au 19/12) alors que les publications passent de 0 a 8 : donnee non fiable. Cause probable : pipeline/github_flow.py:707 ecrit prof.get('followers_count', 0), donc 0 par defaut si le champ manque (abonnes_actu = 7, abonnes_eco et qhse = 0). Likes, commentaires et partages a 0 sur les 8 posts : a verifier avant conclusion. Instrack non consulte (acces bloque).",
+  "reperes_projection": {
+    "vues_mediane": 108,
+    "vues_moyenne": 88,
+    "meilleure": 120,
+    "plage": [
+      10,
+      120
+    ]
+  }
 }
