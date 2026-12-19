@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "type": "resume_quotidien (mardi 15/12) ; strategie_complete du lundi 14/12 conservee",
+  "date": "2026-12-19",
+  "type": "resume_quotidien (samedi 19/12) ; strategie_complete du lundi 14/12 conservee",
   "compte": "qhse",
   "sources": [
-    "travail/rapport8_qhse.json (agent 9, 15/12 : 351 vues, moyenne 70, 0 commentaire)",
-    "travail/rapport3_qhse.md et state/rapport_3_qhse.json (agent 3, 15/12 : classement, mediane 84)",
-    "state/strategie_12_qhse.json (version du 14/12, mediane 17 remplacee)"
+    "state/feedback_cm_qhse.json (agent 9, 19/12 : 5 publications, 351 vues, 0 commentaire)",
+    "state/rapport_3_qhse.json (agent 3, 19/12 : classement, mediane 84)",
+    "state/strategie_12_qhse.json (version du 15/12, reprise)"
   ],
   "recherche_externe": "Aucune. Aucun seuil de monetisation, aucune remuneration constatee ni statistique de createurs n'est cite ici : pas de source verifiee dans cette session. A faire avant toute decision de revenu.",
   "prudence": [
@@ -24,14 +24,13 @@
     "vues_moyenne": 70,
     "vues_min_max": "11 a 131",
     "meilleure": "Seveso (27/10) : 131 vues",
-    "derniere": "DUERP (13/12) : 84 vues, 75 de portee, 0 interaction",
+    "derniere": "DUERP (13/12) : 84 vues, 0 interaction ; aucune publication depuis le 13/12",
     "revenus": "aucun revenu constate"
   },
   "ce_qui_a_bouge": [
-    "Le releve du 14/12 etait incomplet (17 vues comme mediane, 10 vues pour le DUERP) : il est remplace par le releve du 15/12.",
-    "Mediane revisee de 17 a 84 vues ; moyenne 70 ; total 351 vues sur 5 posts.",
-    "Les sujets precis restent en tete : Seveso 131 vues, EN 9100 clause 8.1.4 108 vues. Qualiopi 11 vues, ISO 9001 17 vues.",
-    "Le DUERP (13/12) fait 84 vues mais 0 interaction : le sujet marche en vues, pas en engagement."
+    "Aucune nouvelle publication depuis le 15/12 : echantillon inchange (5 posts, 351 vues).",
+    "Seveso (27/10, 131 vues, 2 interactions) et EN 9100 (22/11, 108 vues, 2 interactions) restent en tete ; les deux seuls posts a interaction.",
+    "Les 0 abonne relevés chaque jour depuis le 25/10 restent a verifier avant toute lecture de croissance."
   ],
   "statistiques_generales": {
     "statut": "Donnees internes uniquement. Les fourchettes de revenus par palier d'abonnes, les CPM et les prix de Reels sponsorises ne sont pas sourcees dans cette session : elles sont omises plutot qu'estimees.",
@@ -134,5 +133,10 @@
       "Preparer le test au modele Seveso : fait local et concret, question en fin de legende, mesure a J+7 (agents 4, 5 et 9).",
       "Garder le bilan du test vers le 28/12, sur au moins 4 publications. Pas de conclusion avant (agent 10)."
     ]
-  }
+  },
+  "plan_action_jour": [
+    "Preparer le prochain post au format Seveso (fait local, concret) avec une question en fin de legende (test non encore fait).",
+    "Verifier la collecte des abonnes QHSE (0 chaque jour) avant d'interpreter la croissance.",
+    "Mesurer commentaires et partages a 7 jours sur le prochain post."
+  ]
 }
