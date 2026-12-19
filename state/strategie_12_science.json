@@ -1,21 +1,19 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-19",
   "type": "strategie_complete",
   "compte": "science",
   "sources": [
-    "state/suivi_science.json (maximum observé par post, relayé par le rapport 3 du 14/12)",
-    "state/rapport_3_science.json (agent 3, 14/12)",
-    "travail/rapport8_science.json (agent 9, 14/12)",
-    "state/stats_science.json (maj 2026-12-14 05:10 UTC)",
-    "state/abonnes_science.json (0 abonné du 25/10 au 14/12, relevé non vérifié)",
-    "state/strategie_12_science.json précédent (07/12), remplacé"
+    "state/suivi_science.json (maximum observé par post)",
+    "state/rapport_3_science.json (agent 3, 19/12 : 8 posts avec vues renseignées)",
+    "state/feedback_cm_science.json (agent 9, 19/12)",
+    "state/strategie_12_science.json précédent (15/12, résumé du 18/12 remplacé)"
   ],
   "aucune_recherche_externe": "Aucune recherche web ni source externe consultée dans cette session. Aucun chiffre externe n'est donné : seuils de programmes, CPM, tarifs de Reels sponsorisés sont à sourcer.",
   "statut": "Faible : 7 publications, relevés de vues incomplets, abonnés non vérifiés. Pas de revenu, pas de programme vérifié, pas d'objectif de revenu.",
-  "ou_on_en_est": "7 publications entre le 27/10 et le 09/12. Vues retenues (maximum du suivi) : 120, 119, 110, 108, 101, 30, 10 ; total 598, médiane 108, moyenne 85,4. 1 interaction (un enregistrement) sur 598 vues. 0 abonné relevé du 25/10 au 14/12 : non vérifié, à ne pas lire comme un vrai zéro.",
+  "ou_on_en_est": "8 publications (27/10 au 16/12), 706 vues, médiane 108, moyenne 88, meilleure 120 (robot canard), plus faible 10 (robot humanoïde). 0 like, 0 commentaire, 0 partage, 2 sauvegardes. Abonnés à 0 sur 56 jours : non fiable.",
   "correction_ancienne_strategie": "Le 07/12 comptait 6 reels : il y en a 7 (publication du 09/12 incluse). La mention 'stats figées depuis le 06/12' est remplacée : la mise à jour du 14/12 existe, mais 5 posts sur 7 y affichent 0 vue.",
   "ce_qui_a_bouge": "Publication du 09/12 : 10 vues au 12/12, le plus faible du compte, et 0 dans stats_science.json. 21 jours sans publication entre le 18/11 et le 09/12. Pas de commentaire reçu (rapport 9).",
-  "correction_rapport_3": "Le rapport 3 range la dalle sans acier (108 vues dans stats_science.json) parmi les posts à 0 : erreur. Les posts vraiment à 0 dans stats_science.json sont canard (120 au suivi), pont (119), avion (101), moteur (30) et le post du 09/12 (10). La phrase du rapport 9 'vues renseignées : 110 et 108' est exacte.",
+  "correction_rapport_3": "Résolu côté rapport 3 du 19/12 : la dalle sans acier figure à 108 vues et les 8 posts ont des vues renseignées. Les 0 de stats_science.json ne sont plus cités. À confirmer au prochain relevé.",
   "statistiques_generales": {
     "statut": "internes seulement",
     "detail": "Vues, cadence et interactions : voir ou_on_en_est. Aucun repère externe (fourchettes par palier d'abonnés, CPM/RPM, tarif de Reel sponsorisé) n'est retenu : aucune source consultée aujourd'hui."
@@ -100,17 +98,17 @@
   },
   "fiabilite": "Faible : 7 posts, relevés incomplets, abonnés non vérifiés, aucune source externe.",
   "resume_du_jour": {
-    "date": "2026-12-18",
-    "type": "resume_vendredi",
+    "date": "2026-12-19",
+    "type": "resume_samedi",
     "sources": [
-      "state/rapport_3_science.json (agent 3, 18/12)",
-      "state/feedback_cm_science.json (agent 9, 18/12)"
+      "state/rapport_3_science.json (agent 3, 19/12)",
+      "state/feedback_cm_science.json (agent 9, 19/12)"
     ],
-    "ou_on_en_est": "8 publications (27/10 au 16/12), 706 vues, médiane 108, moyenne 88. 0 like, 0 commentaire, 0 partage, 2 sauvegardes. Abonnés à 0 sur 55 jours : non fiable.",
-    "ce_qui_a_bouge": "Post du 16/12 à 108 vues. Sujets d'ingénierie à 101-120 vues (6 posts sur 8, échantillon faible). Aucune question ni critique reçue.",
+    "ou_on_en_est": "Inchangé depuis le 16/12 : 8 publications, 706 vues, médiane 108. Pas de nouvelle publication depuis le 16/12.",
+    "ce_qui_a_bouge": "Rien de nouveau dans les relevés. Probable cause des abonnés à 0 : valeur par défaut dans pipeline/github_flow.py:707 (followers_count absent), à confirmer par l'agent 9. Aucune question ni critique reçue.",
     "actions_du_jour": [
-      "Agent 9 : contrôler la remontée API des likes et abonnés (0 partout) avant toute lecture d'engagement.",
-      "Manager : prévoir la publication de la semaine prochaine, dont le test de 2 démonstrations physiques (médiane 108 vues à 48 h).",
+      "Agent 9 : vérifier la remontée des abonnés et des likes, commentaires et partages (tous à 0), et signaler au Manager le défaut possible de github_flow.py:707 sans modifier pipeline/.",
+      "Manager : prévoir la publication de la semaine prochaine, avec le test de 2 démonstrations physiques de même jour et même heure. Le rapport 3 compare à 7 jours, le plan compare à 48 h : à trancher.",
       "Agent 3 : question en fin de légende sur la vidéo test."
     ]
   }

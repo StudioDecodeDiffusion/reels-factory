@@ -131,19 +131,27 @@
     ]
   },
   "resume_du_jour": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "type": "resume_quotidien",
-    "ou_on_en_est": "7 abonnés (stables depuis le 26/10), 30 posts, médiane 113,5 vues ; médiane des 7 derniers posts 55 ; moyenne des 10 derniers 86,7.",
-    "ce_qui_a_bouge": "Dernière publication le 17/12 : 127 vues, 1 commentaire (stats 18/12). Écart 32 / 30 publications toujours ouvert.",
+    "ou_on_en_est": "7 abonnés (série state/abonnes_actu.json : 7 depuis le 26/10). 30 publications dans stats_actu.json (maj 19/12 13 h 06 UTC). Dernière publication le 17/12 : 127 vues, 120 comptes atteints, 0 like, 1 commentaire. Aucune publication depuis.",
+    "ce_qui_a_bouge": "Depuis le 14/12 : une publication du 17/12 (127 vues) ; le relevé du 19/12 donne une médiane de 113,5 vues sur 30 posts et une moyenne de 86,7 sur les 10 derniers. Ces chiffres contredisent le relevé du 14/12 (23 posts à 0 vue) : à confirmer avant usage.",
+    "donnees_douteuses": [
+      "Le post du 18/10 est à 1 156 vues dans le relevé du 19/12 et à 0 vue dans celui du 14/12 : non retenu comme repère.",
+      "La médiane de 113,5 sur 30 posts ne correspond pas à la médiane de 114 sur 7 posts du 14/12 : repère de projection maintenu à 114 (n=7) en attendant.",
+      "Écart 32 publications (abonnes_actu.json) contre 30 (stats_actu.json) : non résolu.",
+      "feedback_cm_actu.json écrit « abonnés inchangés depuis le 17/12 » alors que la série montre 7 depuis le 26/10."
+    ],
     "actions_du_jour": [
-      "Agent 3 : rattacher les publications 31 et 32 (écart 32 / 30) avant tout bilan de format.",
-      "Propriétaire : tenir le test sur 3 posts (question oui/non en dernière ligne), sans changer de format.",
-      "Agent 10 : préparer la liste des règles Meta à vérifier pour la stratégie complète du lundi 21/12."
+      "Agent 3 : rattacher les publications 31 et 32 et expliquer les vues du 18/10 (0 au 14/12, 1 156 au 19/12) avant tout bilan.",
+      "Agent 9 : corriger la date de référence « depuis le 17/12 » dans feedback_cm_actu.json et récupérer le texte du commentaire du 17/12.",
+      "Propriétaire : reprendre le rythme (aucune publication depuis le 17/12) ; agent 10 prépare la liste des règles Meta pour la stratégie complète du lundi 21/12."
     ],
     "sources": [
-      "state/stats_actu.json (maj 18/12 13:46 UTC)",
-      "state/rapport_3_actu.json (18/12)",
-      "state/feedback_cm_actu.json (17/12)"
+      "state/stats_actu.json (maj 19/12 13 h 06 UTC)",
+      "state/abonnes_actu.json",
+      "state/feedback_cm_actu.json (19/12)",
+      "state/rapport_3_actu.json (19/12)",
+      "state/strategie_12_actu.json (14/12, stratégie complète conservée)"
     ]
   }
 }
