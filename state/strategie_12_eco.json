@@ -174,8 +174,10 @@
     "Relevé du 14/12 incomplet (7 posts sur 9 à 0 vue) : écarté",
     "Compteur d'abonnés à 0 depuis le 25/10 : non fiable",
     "Post du 27/10 : 203 vues (suivi) contre 94 (stats) : à expliquer",
-    "Total d'interactions (8) différent de la somme des colonnes (7) : à vérifier",
-    "Rapport de l'agent 9 du 14/12 (médiane 0, total 124) corrigé par l'agent 3 : médiane 94, total 842"
+    "Rapport de l'agent 9 du 14/12 (médiane 0, total 124) corrigé par l'agent 3 : médiane 94, total 842",
+    "Total de vues : 964 (stats_eco.json) ; le retour de l'agent 9 (1 044) est faux",
+    "Total d'interactions affiché (9) différent de la somme des colonnes j'aime + enregistrements (8) : à vérifier",
+    "Abonnés à 0 sur les 56 relevés (25/10 au 19/12) : donnée non fiable"
   ],
   "notes_agents": {
     "agent_3": "Aucune question en attente",
@@ -186,25 +188,31 @@
     "Expliquer l'écart du 27/10 (203 contre 94) et corriger la source de vues",
     "Confirmer le relevé complet de l'API pour les 9 posts avant le 15/12"
   ],
-  "date_maj_resume": "2026-12-15",
+  "date_maj_resume": "2026-12-19",
   "resume_du_jour": {
-    "date": "2026-12-18",
-    "type": "resume_quotidien",
+    "date": "2026-12-19",
+    "type": "resume_quotidien (samedi, court)",
     "etat": {
       "abonnes": 0,
-      "abonnes_depuis": "25/10",
+      "abonnes_depuis": "25/10 (0 sur les 56 relevés)",
       "publications": 11,
-      "mediane_vues": 79.5,
-      "total_vues": 960,
-      "derniere": "18/12 : 6 vues à 13 h 46 (trop tôt pour juger)",
-      "meilleure": "27/10 : 203 vues (« À qui la France doit-elle », relevé du 18/12)"
+      "mediane_vues_24h_plus": 103.5,
+      "moyenne_vues_24h_plus": 95.5,
+      "total_vues": 964,
+      "derniere": "18/12 : 9 vues au relevé du 19/12 13 h 06 UTC (trop tôt pour juger)",
+      "meilleure": "27/10 : 203 vues (dette publique 2 882 Md€)"
     },
-    "ce_qui_a_bouge": "Publications reprises : 16/12 (112 vues) et 18/12 (6 vues). Total 960 = 842 + 112 + 6. Interactions annoncées à 9 mais colonnes à 8 : à vérifier.",
+    "ce_qui_a_bouge": "Publications reprises : 16/12 (113 vues, 1 j'aime) et 18/12 (9 vues). Total corrigé à 964 (stats_eco.json), et non 1 044 (agent 9) ni 960 (ancien résumé). Médiane corrigée à 103,5 sur les 10 publications de plus de 24 h (79,5 était faux).",
+    "interactions": {
+      "total_affiche": 9,
+      "somme_colonnes": 8,
+      "ecart": "à vérifier (agent 3)"
+    },
     "actions_du_jour": [
-      "Propriétaire : vérifier le compteur d'abonnés dans l'application (0 depuis le 25/10) avant toute conclusion sur la croissance",
-      "Agents 3 et 9 : bilan à 48 h de la vidéo du 18/12 le 20/12 contre la médiane 79,5 ; corriger l'écart d'interactions",
+      "Propriétaire : vérifier le compteur d'abonnés dans l'application (0 sur toute la série depuis le 25/10) avant toute conclusion sur la croissance",
+      "Agents 3 et 9 : bilan à 48 h de la vidéo du 18/12 le 20/12 contre la médiane 103,5 ; expliquer l'écart d'interactions (9 affichées, 8 en colonnes)",
       "Agents 4, 5, 6, 8 : préparer le Reel test sur l'argent public chiffré, sans « Devine », question précise en fin de légende ; pas de publication avant le bilan"
     ],
-    "source": "state/feedback_cm_eco.json et state/rapport_3_eco.json (18/12)"
+    "source": "state/stats_eco.json (maj 19/12 13 h 06 UTC), state/rapport_3_eco.json, state/feedback_cm_eco.json"
   }
 }
