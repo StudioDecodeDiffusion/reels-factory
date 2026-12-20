@@ -1,142 +1,16 @@
 {
-  "date": "2026-12-19",
-  "type": "resume_quotidien (samedi 19/12) ; strategie_complete du lundi 14/12 conservee",
+  "date": "2026-12-20",
   "compte": "qhse",
-  "sources": [
-    "state/feedback_cm_qhse.json (agent 9, 19/12 : 5 publications, 351 vues, 0 commentaire)",
-    "state/rapport_3_qhse.json (agent 3, 19/12 : classement, mediane 84)",
-    "state/strategie_12_qhse.json (version du 15/12, reprise)"
-  ],
-  "recherche_externe": "Aucune. Aucun seuil de monetisation, aucune remuneration constatee ni statistique de createurs n'est cite ici : pas de source verifiee dans cette session. A faire avant toute decision de revenu.",
-  "prudence": [
-    "Le releve du 14/12 est incomplet (vues et portee a 0) : aucune decision ne repose sur ce releve seul.",
-    "stats_qhse.json donne 0 vue pour le Seveso (27/10, portee 129) et l'EN 9100 (22/11) ; suivi_qhse.json donne 131 et 108 vues. Retenu : suivi, a recouper.",
-    "Echantillon : 5 publications, 0 abonne depuis le 25/10. Pas de tendance etablie."
-  ],
-  "ou_on_en_est": {
-    "publications": 5,
-    "abonnes": 0,
-    "abonnes_depuis": "25/10 (donnee a verifier, non conclusive)",
-    "commentaires": 0,
-    "interactions_total": 4,
-    "vues_total": 351,
-    "vues_mediane": 84,
-    "vues_moyenne": 70,
-    "vues_min_max": "11 a 131",
-    "meilleure": "Seveso (27/10) : 131 vues",
-    "derniere": "DUERP (13/12) : 84 vues, 0 interaction ; aucune publication depuis le 13/12",
-    "revenus": "aucun revenu constate"
-  },
+  "type": "resume_du_jour",
+  "etat": "6 publications, 355 vues ; mediane 84 et moyenne 70 sur les 5 publications de plus de 24 h (351 vues)",
   "ce_qui_a_bouge": [
-    "Aucune nouvelle publication depuis le 15/12 : echantillon inchange (5 posts, 351 vues).",
-    "Seveso (27/10, 131 vues, 2 interactions) et EN 9100 (22/11, 108 vues, 2 interactions) restent en tete ; les deux seuls posts a interaction.",
-    "Les 0 abonne relevés chaque jour depuis le 25/10 restent a verifier avant toute lecture de croissance."
+    "DUERP publie le 13/12 puis le 20/12 (4 vues a 2 h 30, non juge)",
+    "Abonnes a 0 depuis le 25/10 : donnee non fiable, aucune conclusion"
   ],
-  "statistiques_generales": {
-    "statut": "Donnees internes uniquement. Les fourchettes de revenus par palier d'abonnes, les CPM et les prix de Reels sponsorises ne sont pas sourcees dans cette session : elles sont omises plutot qu'estimees.",
-    "suivi_public": "Le suivi public mentionne dans la mission (instrack.app) n'a pas ete consulte : aucune donnee externe n'est ajoutee."
-  },
-  "sources_de_revenus": {
-    "statut": "Aucune source activable a ce stade.",
-    "pistes": [
-      {
-        "piste": "Programmes de monetisation Meta",
-        "conditions": "non verifiees ici (seuils a lire sur la page officielle)",
-        "eligibilite_france": "non verifiee",
-        "compatibilite": "a verifier : contenu original, regles sur l'IA et l'actualite"
-      },
-      {
-        "piste": "Partenariats de marque / contenus sponsorises",
-        "conditions": "audience stable et verifiee requise : non atteinte",
-        "compatibilite": "compte QSE : possible a terme, a verifier"
-      },
-      {
-        "piste": "Affiliation et produits numeriques",
-        "conditions": "non etudie",
-        "compatibilite": "non evaluee"
-      },
-      {
-        "piste": "Reprise sur TikTok / YouTube Shorts",
-        "conditions": "non verifiees",
-        "compatibilite": "non evaluee"
-      }
-    ]
-  },
-  "plan_action": [
-    {
-      "quand": "Lundi 14/12",
-      "qui": "Proprietaire / agent 3",
-      "action": "Relire stats_qhse.json (Seveso, EN 9100) et recouper avec suivi_qhse.json avant tout classement. Refaire le releve du 14/12."
-    },
-    {
-      "quand": "Cette semaine",
-      "qui": "Agents 4 et 5",
-      "action": "Deux posts sur le modele Seveso (une usine ou une norme precise, cas concret) et un post en liste de chiffres : test de l'agent 3."
-    },
-    {
-      "quand": "Cette semaine",
-      "qui": "Agent 3",
-      "action": "Comparer les vues a 48 h a la mediane de 17 vues (5 posts). Lecture indicative seulement."
-    },
-    {
-      "quand": "Cette semaine",
-      "qui": "Agent 9 et proprietaire",
-      "action": "Reprendre un rythme regulier : objectif interne d'au moins 1 post par semaine (proposition, pas un seuil externe)."
-    },
-    {
-      "quand": "Cette semaine",
-      "qui": "Agent 9",
-      "action": "Terminer les legendes par une question pour obtenir un premier commentaire (0 commentaire a ce jour)."
-    },
-    {
-      "quand": "Dans 2 semaines (environ 28/12)",
-      "qui": "Agent 10",
-      "action": "Bilan du test : comparer les deux modeles sur au moins 4 posts. Pas de conclusion avant."
-    },
-    {
-      "quand": "Avant toute piste de revenu",
-      "qui": "Agent 10 (recherche)",
-      "action": "Verifier sur les pages officielles les conditions des programmes de monetisation et les regles sur le contenu IA, avec date et source, avant d'ecrire un chiffre."
-    }
+  "actions_du_jour": [
+    "Ne pas reprendre le DUERP avant plusieurs semaines ; prochain sujet ancre dans un texte precis",
+    "Lancer le test veille contre cours sur les 2 prochaines publications, vues a 24 h au creneau 08:00",
+    "Verifier la collecte des abonnes et la source instrack (lien @decodeactu au lieu de @decodeqse)"
   ],
-  "objectifs_internes": [
-    "Mediane superieure a 17 vues sur 4 posts consecutifs (proposition de l'agent 10, a revoir apres le test).",
-    "Au moins 1 abonne sur les 4 prochaines semaines (le compteur est a 0 depuis le 25/10 : a confirmer)."
-  ],
-  "risques": [
-    "Decider sur 5 posts et un releve incomplet : la prudence doit rester la regle.",
-    "Compteur d'abonnes a 0 : erreur de suivi probable, a confirmer.",
-    "Regles Meta sur le contenu IA et l'actualite : non verifiees ici.",
-    "Droits sur les normes (ISO, EN) : citer sans reproduire le texte.",
-    "Ne nommer aucune entreprise reelle sans source."
-  ],
-  "questions_agents": {
-    "agent_3": "Reponse partielle : Seveso 131 et EN 9100 108 vues dans le releve du 15/12 (state/rapport_3_qhse.json). Reste a confirmer qu'ils sont mesures a 48 h dans le meme releve.",
-    "agent_9": "Reponse : le DUERP (13/12) a 0 commentaire et 0 interaction a ce jour (travail/rapport8_qhse.json). Cause des sorties hors creneau : non renseignee, a demander."
-  },
-  "notes_lues": "Aucune note en attente pour l'agent 10 (verifie le 15/12).",
-  "resume_quotidien": {
-    "ou_on_en_est": "5 publications, 351 vues (mediane 84), 4 interactions, 0 commentaire, 0 abonne (donnee a verifier), aucun revenu.",
-    "ce_qui_a_bouge": "Releve du 15/12 complet : mediane 84 au lieu de 17. DUERP (13/12) 84 vues, 0 interaction.",
-    "actions_du_jour": [
-      "Verifier la collecte des abonnes (0 depuis le 25/10) avant toute conclusion de croissance (agent 3 et proprietaire).",
-      "Preparer le test : une video Seveso ou texte reglementaire local avec appel explicite a la sauvegarde (agents 4 et 5), mesure a J+7.",
-      "Ajouter une question en fin de legende pour obtenir un premier commentaire (agent 9)."
-    ]
-  },
-  "resume_du_jour": {
-    "date": "2026-12-18",
-    "ou_on_en_est": "5 publications, 351 vues (mediane 84, moyenne 70), 4 interactions, 0 commentaire, 0 partage, 0 abonne (donnee non fiable), aucun revenu.",
-    "ce_qui_a_bouge": "Seveso 131 vues et EN 9100 108 vues restent en tete. DUERP (13/12) 84 vues, 0 interaction. Qualiopi 11 et ISO 9001 17 vues sous la mediane.",
-    "actions_du_jour": [
-      "Verifier la collecte des abonnes (0 depuis le 25/10) avant toute conclusion de croissance (agent 3 et proprietaire).",
-      "Preparer le test au modele Seveso : fait local et concret, question en fin de legende, mesure a J+7 (agents 4, 5 et 9).",
-      "Garder le bilan du test vers le 28/12, sur au moins 4 publications. Pas de conclusion avant (agent 10)."
-    ]
-  },
-  "plan_action_jour": [
-    "Preparer le prochain post au format Seveso (fait local, concret) avec une question en fin de legende (test non encore fait).",
-    "Verifier la collecte des abonnes QHSE (0 chaque jour) avant d'interpreter la croissance.",
-    "Mesurer commentaires et partages a 7 jours sur le prochain post."
-  ]
+  "sources": "state/feedback_cm_qhse.json (agent 9), state/rapport_3_qhse.json (agent 3), travail/rapport8_qhse.json, state/stats_qhse.json (API Instagram, maj 2026-12-20 13:11 UTC)"
 }
