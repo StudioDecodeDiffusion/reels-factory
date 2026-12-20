@@ -1,0 +1,408 @@
+{
+  "id": "actu-20261220-2130",
+  "compte": "actu",
+  "theme": {
+    "fond": "#F6EFE4",
+    "texte": "#1B1B1B",
+    "accent": "#E8622C",
+    "accent2": "#2A9D8F",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": "20 décembre 2026",
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "pop",
+    "palette": [
+      "#F6EFE4",
+      "#1B1B1B",
+      "#E8622C",
+      "#FFC93C",
+      "#2A9D8F",
+      "#7B2CBF"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "fete",
+      "mascotte": "fete"
+    }
+  },
+  "variete": {
+    "accroche": "compte_a_rebours",
+    "trend": "Cadeaux de Noël de dernière minute",
+    "fonctionnement": "top3",
+    "mise_en_page": "plein_ecran",
+    "musique": "funk",
+    "voix": "V3",
+    "palette": "pop"
+  },
+  "voix_override": {
+    "narrateur": "V3",
+    "mascotte": null,
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "funk",
+    "volume": 0.4
+  },
+  "titre_miniature": "Zéro cadeau à 5 jours de Noël ?",
+  "mots_choc": "ZÉRO CADEAU",
+  "surtitre_miniature": "SOCIÉTÉ · 20/12",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "counter",
+      "titre": "Zéro cadeau ?",
+      "mot_fort": "Zéro",
+      "to": 4.0,
+      "label": "jours avant le réveillon",
+      "prompt": "a wrapped gift box under a Christmas tree, pixel art, single object",
+      "fond_photo_requete": "réveillon Noël 2026 cadeaux sous le sapin France",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Zéro cadeau ? Il reste une idée.",
+          "expression": "choc"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Le réveillon est dans quatre jours.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.4
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "titre": "Un flamant rose à offrir",
+      "mot_fort": "flamant rose",
+      "prompt": "a pink flamingo standing in shallow water, pixel art, side view, single object",
+      "etiquette": "Flamant rose",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Offrir un flamant rose, c'est possible.",
+          "expression": "content"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Consoglobe en parle pour Noël.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.6
+    },
+    {
+      "n": 3,
+      "type": "ed_titre",
+      "titre": "C'est un parrainage",
+      "mot_fort": "parrainage",
+      "prompt": "a small heart badge with a pink bird, pixel art, single object",
+      "fond_photo_requete": "flamant rose parrainage Noël 2026 monflamant",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "C'est un parrainage, pas un animal à emporter.",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Tout passe par le site monflamant.com.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.8
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "titre": "Tout passe par le site",
+      "mot_fort": "site",
+      "de": {
+        "label": "Parrainage",
+        "prompt": "a small gift card with a pink bird, pixel art, single object"
+      },
+      "vers": {
+        "label": "monflamant.com",
+        "prompt": "a laptop showing a web page, pixel art, single object"
+      },
+      "montant": "parrainage",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le parrainage se fait en ligne.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.0
+    },
+    {
+      "n": 5,
+      "type": "ed_titre",
+      "titre": "Le site : la Tour du Valat",
+      "mot_fort": "Tour du Valat",
+      "prompt": "a research station building beside a lagoon, pixel art, single object",
+      "fond_photo_requete": "Tour du Valat flamant rose photo",
+      "energie": 2,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La Tour du Valat annonce ce nouveau site.",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Une idée de dernière minute, encore possible.",
+          "expression": "content"
+        }
+      ],
+      "duration": 7.2
+    },
+    {
+      "n": 6,
+      "type": "pd_versus",
+      "titre": "Une idée de dernière minute",
+      "mot_fort": "dernière minute",
+      "gauche": {
+        "label": "Objet",
+        "prompt": "a wrapped gift box, pixel art, single object"
+      },
+      "droite": {
+        "label": "Parrainage",
+        "prompt": "a pink bird badge, pixel art, single object"
+      },
+      "verdict": "Encore possible",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le temps reste court.",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Le sapin attend encore sa surprise.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.2
+    },
+    {
+      "n": 7,
+      "type": "ed_titre",
+      "titre": "Le sapin attend encore",
+      "mot_fort": "attend",
+      "prompt": "a Christmas tree with an empty space below, pixel art, single object",
+      "fond_photo_requete": "cadeaux de dernière minute Noël 2026 Paris magasin",
+      "energie": 2,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "À vous de choisir ce qui va dessous.",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 8,
+      "type": "pd_tampon",
+      "titre": "Le temps presse",
+      "mot_fort": "presse",
+      "tampon": "DERNIÈRE MINUTE",
+      "prompt": "a pixel art calendar page with its last days circled, single object",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le temps presse, il reste quatre jours.",
+          "expression": "choc"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Le réveillon arrive vite, très vite.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 6.4
+    },
+    {
+      "n": 9,
+      "type": "pd_objet",
+      "titre": "Le geste à faire",
+      "mot_fort": "geste",
+      "prompt": "a small wrapped gift with a ribbon, pixel art, single object",
+      "etiquette": "Cadeau",
+      "energie": 2,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le geste reste simple : un parrainage à offrir.",
+          "expression": "content"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Tout se règle en ligne, sur le site.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 8.0
+    },
+    {
+      "n": 10,
+      "type": "ed_titre",
+      "titre": "Le parrainage se fait en ligne",
+      "mot_fort": "en ligne",
+      "prompt": "a computer screen with a bird icon, pixel art, single object",
+      "fond_photo_requete": "monflamant.com parrainage flamant rose site Tour du Valat",
+      "energie": 2,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Un objet classique, ou un parrainage ?",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Votre choix.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.8
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "titre": "Un choix à faire",
+      "mot_fort": "choix",
+      "prompt": "a pixel art gift box with a question mark, single object",
+      "etiquette": "Votre choix",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Zéro cadeau ? Ça se rattrape.",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.0
+    },
+    {
+      "n": 12,
+      "type": "ed_titre",
+      "titre": "Zéro cadeau ? Ça se rattrape",
+      "mot_fort": "rattrape",
+      "prompt": "a small gift box being wrapped, pixel art, single object",
+      "fond_photo_requete": "réveillon Noël 2026 cadeaux sous le sapin France",
+      "energie": 2,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Ce week-end peut encore suffire pour offrir.",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Le verdict tient en une question.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.4
+    },
+    {
+      "n": 13,
+      "type": "pd_versus",
+      "titre": "Le verdict tient en une question",
+      "mot_fort": "question",
+      "gauche": {
+        "label": "Flamant rose",
+        "prompt": "a pink flamingo, pixel art, single object"
+      },
+      "droite": {
+        "label": "Autre idée",
+        "prompt": "a wrapped gift box, pixel art, single object"
+      },
+      "verdict": "Lequel tu offres ?",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Flamant parrainé, ou autre idée : lequel tu offres ?",
+          "expression": "choc"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Envoie ça à celui qui n'a toujours pas de cadeau.",
+          "expression": "content"
+        }
+      ],
+      "duration": 9.2
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "titre": "Envoie ça",
+      "mot_fort": "Envoie",
+      "text": "Envoie ça à celui qui n'a toujours pas de cadeau",
+      "cta": "Zéro cadeau ? Relis la première phrase",
+      "prompt": "a pixel art gift box with a paper plane, single object",
+      "energie": 3,
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Zéro cadeau ? Il reste une idée.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.0
+    }
+  ]
+}

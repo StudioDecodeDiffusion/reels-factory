@@ -1,0 +1,51 @@
+{
+  "id": "actu-20261220-2130",
+  "profil": "actu",
+  "statut": "a_valider",
+  "titre": "Cadeaux de dernière minute : parrainer un flamant rose, un microscope ou un jeu militant ?",
+  "son_tendance": null,
+  "publication_le": "2026-12-20T21:30+01:00",
+  "format_qhse": "actu",
+  "episode": null,
+  "plateforme": "instagram",
+  "legende": "Zéro cadeau à quatre jours du réveillon : un parrainage de flamant rose, ou un objet de plus ?\n\nLe parrainage passe par monflamant.com, annoncé par la Tour du Valat. Consoglobe en parle pour Noël.\n\nVous offririez un parrainage plutôt qu'un objet ? 👇\n\nEnvoyez-la à celui qui n'a toujours pas de cadeau 📤\n\nSources : Consoglobe, Tour du Valat\n\n#cadeaudenoel #flamantrose #TourDuValat #actu #decodeactu\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [
+    "https://reporterre.net/les-cadeaux-a-offrir-ou-pas-a-vos-amis-ecolos",
+    "https://tourduvalat.org/actualites/le-nouveau-site-pour-le-parrainage-est-en-ligne-monflamant-com",
+    "https://www.consoglobe.com/adopter-un-flamant-rose-a-noel-cg"
+  ],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "verdict": "publiable",
+    "bloquant": false,
+    "duree_s": 82.1,
+    "format": "1080x1920, 14 scènes, rendu de contrôle muet (voix et photos ajoutées au rendu final, conforme)",
+    "voix_check": {
+      "narrateur": "V3",
+      "mascotte": null,
+      "dialogues_non_vides": true
+    },
+    "corrections": [
+      "Réécrire « La Tour du Valat annonce ce nouveau site » : la source date du 25/11/2020.",
+      "Déplacer « Envoie ça à celui qui n'a toujours pas de cadeau » de la scène 13 vers la scène 14 (outro).",
+      "Resynchroniser 5_scenario.json plans 9 à 14 sur 7_spec.json.",
+      "Retirer ou qualifier « encore possible », « arrive vite, très vite », « Le geste reste simple », « Ce week-end peut encore suffire ».",
+      "Corriger « top3 » (une seule idée à l'écran) et « Noël dans 4 jours » dans 4_concept.json.",
+      "Retirer Reporterre des sources de 4_concept.json."
+    ],
+    "faits_sources": [
+      "Consoglobe (6/12/2023)",
+      "Tour du Valat (25/11/2020)"
+    ],
+    "finition": [
+      "Scènes de 4 s avec 2 à 3 répliques ; titres sur fond sans animation sur 5 scènes."
+    ],
+    "note_critique": "Aucun contenu interdit, vidéo lisible, voix présente dans la spec. Publiable sous réserve des corrections non bloquantes ci-dessus."
+  },
+  "community": {},
+  "da_message": "Vidéo actu Noël : 14 scènes de 4 s, funk énergie 2-3, voix V3, style pixeldoc palette pop, bandeau 20 décembre 2026. Six scènes avec photo réelle (requêtes précises, sans URL car 4_concept.json a images vide) ; aucune image du dossier n'est utilisée car elles concernent un autre sujet (budget, manifestations). Point à trancher par l'agent 4 : le concept prévoit trois idées de cadeaux, mais seul le flamant rose (parrainage, Consoglobe et Tour du Valat) est sourcé ; microscope et jeu militant ne sont pas à l'écran.",
+  "cree": "2026-12-20T17:51:11+00:00"
+}
