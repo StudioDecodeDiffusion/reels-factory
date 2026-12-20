@@ -12,10 +12,18 @@
     "grille": false,
     "style": "pixeldoc",
     "palette_nom": "pastel",
-    "palette": ["#FFF4EC", "#FBD9E0", "#D4668A", "#5FB8A0", "#C9B6E4", "#2F3A4A"],
+    "palette": [
+      "#FFF4EC",
+      "#FBD9E0",
+      "#D4668A",
+      "#5FB8A0",
+      "#C9B6E4",
+      "#2F3A4A"
+    ],
     "mise_en_page": "chat"
   },
   "variete": {
+    "trend": "aucune",
     "accroche": "contre_intuitif",
     "fonctionnement": "vrai_faux",
     "mise_en_page": "chat",
@@ -32,24 +40,239 @@
     "genre": "lofi",
     "volume": 0.4,
     "ambiance_globale": "curieux",
-    "ambiance_par_scene": {"1": "curieux", "2": "curieux", "3": "curieux", "4": "tension", "5": "curieux", "6": "curieux", "7": "curieux", "8": "tension", "9": "curieux", "10": "curieux", "11": "curieux", "12": "curieux", "13": "curieux", "14": "joyeux"},
-    "energie": {"1": 3, "2": 2, "3": 3, "4": 3, "5": 2, "6": 3, "7": 2, "8": 3, "9": 2, "10": 2, "11": 2, "12": 2, "13": 3, "14": 3}
+    "ambiance_par_scene": {
+      "1": "curieux",
+      "2": "curieux",
+      "3": "curieux",
+      "4": "tension",
+      "5": "curieux",
+      "6": "curieux",
+      "7": "curieux",
+      "8": "tension",
+      "9": "curieux",
+      "10": "curieux",
+      "11": "curieux",
+      "12": "curieux",
+      "13": "curieux",
+      "14": "joyeux"
+    },
+    "energie": {
+      "1": 3,
+      "2": 2,
+      "3": 3,
+      "4": 3,
+      "5": 2,
+      "6": 3,
+      "7": 2,
+      "8": 3,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 3,
+      "14": 3
+    }
   },
-  "sfx": {"1": ["impact"], "2": ["pop"], "3": ["whoosh"], "4": ["pop"], "5": ["whoosh"], "6": ["pop"], "7": ["whoosh"], "8": ["pop"], "9": ["whoosh"], "10": ["pop"], "11": ["whoosh"], "12": ["pop"], "13": ["whoosh"], "14": ["pop"]},
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "pop"
+    ],
+    "3": [
+      "whoosh"
+    ],
+    "4": [
+      "pop"
+    ],
+    "5": [
+      "whoosh"
+    ],
+    "6": [
+      "pop"
+    ],
+    "7": [
+      "whoosh"
+    ],
+    "8": [
+      "pop"
+    ],
+    "9": [
+      "whoosh"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "whoosh"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "whoosh"
+    ],
+    "14": [
+      "pop"
+    ]
+  },
   "scenes": [
-    {"n": 1, "type": "hook", "duree_s": 4.0, "titre": "Le DUERP n'est pas un formulaire", "title": "Le DUERP n'est pas un formulaire", "mot_fort": "formulaire", "fond_photo_requete": "document unique évaluation des risques bureau France 2026"},
-    {"n": 2, "type": "pd_objet", "duree_s": 4.0, "titre": "Un formulaire ? Non.", "mot_fort": "Non", "etiquette": "Formulaire", "prompt": "a blank paper form with a red cross on it, pixel art, side view, single object"},
-    {"n": 3, "type": "pd_flux", "duree_s": 4.0, "titre": "L'employeur évalue les risques", "mot_fort": "évalue", "de": {"label": "Risques", "prompt": "a warning triangle, pixel art, single object"}, "vers": {"label": "Prévention", "prompt": "a green shield, pixel art, single object"}, "montant": "évaluation", "legende": "L4121-3 : tout employeur", "fond_photo_requete": "sécurité au travail évaluation des risques atelier France 2026"},
-    {"n": 4, "type": "pd_tampon", "duree_s": 4.0, "titre": "Facultatif ? Faux", "mot_fort": "Faux", "tampon": "FAUX", "prompt": "a red rubber stamp on a paper form, pixel art, single object", "legende": "L4121-3 : aucune exemption selon la taille"},
-    {"n": 5, "type": "pd_flux", "duree_s": 4.0, "titre": "Chaque risque se transcrit", "mot_fort": "transcrit", "de": {"label": "Évaluation", "prompt": "a clipboard with checkmarks, pixel art, single object"}, "vers": {"label": "Document unique", "prompt": "a thick binder folder, pixel art, single object"}, "montant": "transcription", "legende": "R4121-1 du Code du travail", "fond_photo_requete": "inspection du travail contrôle entreprise France 2026"},
-    {"n": 6, "type": "pd_tampon", "duree_s": 4.0, "titre": "Transcrit ? Vrai", "mot_fort": "Vrai", "tampon": "VRAI", "prompt": "a green rubber stamp on a paper document, pixel art, single object", "legende": "R4121-1 : dans un document unique"},
-    {"n": 7, "type": "pd_objet", "duree_s": 4.0, "titre": "Mise à jour chaque année", "mot_fort": "chaque année", "etiquette": "Calendrier", "prompt": "a wall calendar with a circled date, pixel art, side view, single object", "fond_photo_requete": "Code du travail livre papier juridique France"},
-    {"n": 8, "type": "pd_tampon", "duree_s": 4.0, "titre": "Une seule fois ? Faux", "mot_fort": "Faux", "tampon": "FAUX", "prompt": "a red rubber stamp on a calendar, pixel art, single object", "legende": "R4121-2 : mise à jour au moins annuelle"},
-    {"n": 9, "type": "checklist", "duree_s": 4.0, "titre": "Ce qu'il faut retenir", "mot_fort": "retenir", "items": ["Tout employeur", "Transcrit", "Mis à jour chaque année"], "fond_photo_requete": "inspecteur du travail visite entreprise France"},
-    {"n": 10, "type": "pd_jauge", "duree_s": 4.0, "titre": "Un enjeu de prévention", "mot_fort": "enjeu", "valeur": "élevé", "etiquette": "Prévention", "legende": "L'évaluation précède les actions de prévention"},
-    {"n": 11, "type": "pd_objet", "duree_s": 4.0, "titre": "Le texte fait foi", "mot_fort": "texte", "etiquette": "Code du travail", "prompt": "a closed law book with a gold bookmark, pixel art, single object", "fond_photo_requete": "Code du travail livre papier juridique France 2026"},
-    {"n": 12, "type": "pd_objet", "duree_s": 4.0, "titre": "Référence exacte", "mot_fort": "exacte", "etiquette": "Article", "prompt": "an open page with article numbers, pixel art, single object"},
-    {"n": 13, "type": "pd_chiffre", "duree_s": 4.0, "titre": "Trois articles à citer", "mot_fort": "Trois", "valeur": 3, "suffixe": " articles", "legende": "L4121-3, R4121-1, R4121-2"},
-    {"n": 14, "type": "outro", "duree_s": 4.0, "titre": "Ton DUERP : une obligation", "mot_fort": "obligation", "text": "Ton DUERP : une obligation, pas un formulaire", "cta": "Partage à ton équipe QHSE", "fond_photo_requete": "document unique évaluation des risques entreprise France 2026"}
+    {
+      "n": 1,
+      "type": "hook",
+      "duree_s": 4.0,
+      "titre": "Le DUERP n'est pas un formulaire",
+      "title": "Le DUERP n'est pas un formulaire",
+      "mot_fort": "formulaire",
+      "fond_photo_requete": "document unique évaluation des risques bureau France 2026"
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Un formulaire ? Non.",
+      "mot_fort": "Non",
+      "etiquette": "Formulaire",
+      "prompt": "a blank paper form with a red cross on it, pixel art, side view, single object"
+    },
+    {
+      "n": 3,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "L'employeur évalue les risques",
+      "mot_fort": "évalue",
+      "de": {
+        "label": "Risques",
+        "prompt": "a warning triangle, pixel art, single object"
+      },
+      "vers": {
+        "label": "Prévention",
+        "prompt": "a green shield, pixel art, single object"
+      },
+      "montant": "évaluation",
+      "legende": "L4121-3 : tout employeur",
+      "fond_photo_requete": "sécurité au travail évaluation des risques atelier France 2026"
+    },
+    {
+      "n": 4,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Facultatif ? Faux",
+      "mot_fort": "Faux",
+      "tampon": "FAUX",
+      "prompt": "a red rubber stamp on a paper form, pixel art, single object",
+      "legende": "L4121-3 : aucune exemption selon la taille"
+    },
+    {
+      "n": 5,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "Chaque risque se transcrit",
+      "mot_fort": "transcrit",
+      "de": {
+        "label": "Évaluation",
+        "prompt": "a clipboard with checkmarks, pixel art, single object"
+      },
+      "vers": {
+        "label": "Document unique",
+        "prompt": "a thick binder folder, pixel art, single object"
+      },
+      "montant": "transcription",
+      "legende": "R4121-1 du Code du travail",
+      "fond_photo_requete": "inspection du travail contrôle entreprise France 2026"
+    },
+    {
+      "n": 6,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Transcrit ? Vrai",
+      "mot_fort": "Vrai",
+      "tampon": "VRAI",
+      "prompt": "a green rubber stamp on a paper document, pixel art, single object",
+      "legende": "R4121-1 : dans un document unique"
+    },
+    {
+      "n": 7,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Mise à jour chaque année",
+      "mot_fort": "chaque année",
+      "etiquette": "Calendrier",
+      "prompt": "a wall calendar with a circled date, pixel art, side view, single object",
+      "fond_photo_requete": "Code du travail livre papier juridique France"
+    },
+    {
+      "n": 8,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Une seule fois ? Faux",
+      "mot_fort": "Faux",
+      "tampon": "FAUX",
+      "prompt": "a red rubber stamp on a calendar, pixel art, single object",
+      "legende": "R4121-2 : mise à jour au moins annuelle"
+    },
+    {
+      "n": 9,
+      "type": "checklist",
+      "duree_s": 4.0,
+      "titre": "Ce qu'il faut retenir",
+      "mot_fort": "retenir",
+      "items": [
+        "Tout employeur",
+        "Transcrit",
+        "Mis à jour chaque année"
+      ],
+      "fond_photo_requete": "inspecteur du travail visite entreprise France"
+    },
+    {
+      "n": 10,
+      "type": "pd_jauge",
+      "duree_s": 4.0,
+      "titre": "Un enjeu de prévention",
+      "mot_fort": "enjeu",
+      "valeur": "élevé",
+      "etiquette": "Prévention",
+      "legende": "L'évaluation précède les actions de prévention"
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Le texte fait foi",
+      "mot_fort": "texte",
+      "etiquette": "Code du travail",
+      "prompt": "a closed law book with a gold bookmark, pixel art, single object",
+      "fond_photo_requete": "Code du travail livre papier juridique France 2026"
+    },
+    {
+      "n": 12,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Référence exacte",
+      "mot_fort": "exacte",
+      "etiquette": "Article",
+      "prompt": "an open page with article numbers, pixel art, single object"
+    },
+    {
+      "n": 13,
+      "type": "pd_chiffre",
+      "duree_s": 4.0,
+      "titre": "Trois articles à citer",
+      "mot_fort": "Trois",
+      "valeur": 3,
+      "suffixe": " articles",
+      "legende": "L4121-3, R4121-1, R4121-2"
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "duree_s": 4.0,
+      "titre": "Ton DUERP : une obligation",
+      "mot_fort": "obligation",
+      "text": "Ton DUERP : une obligation, pas un formulaire",
+      "cta": "Partage à ton équipe QHSE",
+      "fond_photo_requete": "document unique évaluation des risques entreprise France 2026"
+    }
   ]
 }
