@@ -1,15 +1,16 @@
 {
-  "date": "2026-12-19",
-  "bilan": "Compte actu : 7 abonnés au 19/12, inchangés depuis le 17/12. 30 publications dans stats_actu.json (maj 19/12 13 h 06 UTC), dernière le 17/12 à 11 h 31 : 127 vues, 120 comptes atteints, 0 like, 1 commentaire (texte absent du fichier de commentaires). Médiane des 30 posts : 113,5 vues ; moyenne des 10 dernières : 86,7 vues ; pic du 18/10 (1 156 vues) hors moyenne. Aucune publication depuis le 17/12. Écart de 2 publications entre abonnes_actu.json (32) et stats_actu.json (30) toujours à vérifier.",
+  "date": "2026-12-20",
+  "bilan": "Compte actu au 20/12 : 7 abonnés, stables depuis le 26/10 (4 au 18/10). 30 publications dans stats_actu.json (maj 20/12 13 h 11 UTC), dernière le 17/12 : 127 vues, 120 comptes atteints, 0 like, 1 commentaire (texte non récupéré). Médiane des 30 posts : 113,5 vues ; moyenne des 10 dernières : 86,7 vues (pic du 18/10 à 1 156 vues hors moyenne). Aucune publication depuis le 17/12 ; prochaine prévue lundi 21/12 à 8 h selon le profil.",
   "audience": {
     "questions": [],
     "demandes": [],
     "critiques": []
   },
   "recommandations": [
-    "Pas de signal d'ambiance à transmettre à l'agent 2 : aucun texte de commentaire disponible.",
-    "Utiliser la médiane (113,5 vues) comme référence plutôt que la moyenne, faussée par le pic du 18/10.",
-    "Récupérer le texte du commentaire du 17/12 pour le classer.",
-    "Terminer les prochaines légendes par une question : 16 posts sur 30 ont au moins une interaction, 3 commentaires au total."
+    "Pas de signal d'ambiance pour l'agent 2 : commentaires_actu.json est vide, aucun texte disponible.",
+    "Prendre la médiane (113,5 vues) comme référence, la moyenne étant tirée par le pic du 18/10.",
+    "Récupérer les textes des 3 commentaires comptés (17/12 : 1 ; 18/10 : 2) pour les classer.",
+    "Garder une question ouverte en fin de légende : 16 posts sur 30 ont au moins une interaction.",
+    "Vérifier l'écart de 2 entre abonnes_actu.json (32 publications) et stats_actu.json (30)."
   ]
 }
