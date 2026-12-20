@@ -361,7 +361,18 @@ def _pixels(spec: dict) -> None:
                 cible["src"] = _generer_pixel(cible["prompt"], 1000 + i)
 
 
+def _installer_node() -> None:
+    """Session neuve : video/node_modules absent (cause de la moitié des créneaux manqués, 11-12/2026)."""
+    if (VIDEO / "node_modules" / ".bin" / "remotion").exists():
+        return
+    for cmd in (["npm", "ci", "--no-audit", "--no-fund"], ["npm", "install", "--no-audit", "--no-fund"]):
+        if subprocess.run(cmd, cwd=VIDEO).returncode == 0:
+            return
+    raise RuntimeError("npm ci a échoué dans video/ : vérifier l'accès au registre npm")
+
+
 def render(spec: dict, out_mp4: Path) -> Path:
+    _installer_node()
     spec = json.loads(json.dumps(spec))
     _photos(spec)
     _pixels(spec)

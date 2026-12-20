@@ -81,12 +81,6 @@ voix:
   vitesse: 1.0
 planning:
   generation: tâche planifiée Claude chaque jour, ~3 h avant le créneau
-  publication_jours:
-  - 2
-  - 5
+  publication_jours: []
   auto_publication: true
-  creneaux:
-    mar:
-    - 08:00
-    ven:
-    - 08:00
+  creneaux: {}  # compte en pause (propriétaire, 20/12/2026) : tout l'effort va sur decodeactu

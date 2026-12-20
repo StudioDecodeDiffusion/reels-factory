@@ -12,19 +12,20 @@ ligne_editoriale: très engagée à gauche, contre le pouvoir, les milliardaires
   ; du côté des gens qui n'ont plus un sou ; titres choc, angle critique et indigné
   — MAIS faits exacts et sourcés, aucune fausse citation, aucune accusation non prouvée
   contre une personne, aucun appel à la violence
-niche: expliquer UNE info d'actualité du jour en 45-60 s avec chiffres et schémas
+niche: expliquer UNE info d'actualité du jour (France, Europe, monde, jeux vidéo, société, économie, fun) en 45-60 s avec chiffres et schémas
   animés
 veille:
   actualite: true
   pays: FR
   thematiques:
-  - économie
-  - tech
-  - science
-  - international
-  - société
-  - climat
-  - consommation
+  - actualité européenne (UE, pays voisins, décisions de Bruxelles)
+  - actualité mondiale (géopolitique, grands événements)
+  - jeux vidéo (sorties, polémiques, industrie, e-sport)
+  - société et vie quotidienne
+  - économie et consommation
+  - tech et IA
+  - science et climat
+  - culture, internet, buzz et fun (histoires insolites, sport, mèmes)
   exclusions:
   - faits divers violents, attentats, décès de personnes privées
   - rumeurs non confirmées
@@ -82,15 +83,30 @@ voix:
   vitesse: 1.0
 planning:
   generation: chaque nuit à 00:20
-  publication_jours:
-  - 1
-  - 4
+  publication_jours: [1, 2, 3, 4, 5, 6, 7]
   auto_publication: true
   creneaux:
     lun:
     - 08:00
+    - '18:30'
+    mar:
+    - 08:00
+    - '18:30'
+    mer:
+    - 08:00
+    - '18:30'
     jeu:
     - 08:00
+    - '18:30'
+    ven:
+    - 08:00
+    - '18:30'
+    sam:
+    - 08:00
+    - '18:30'
+    dim:
+    - 08:00
+    - '18:30'
   publication_minute: 0
   publication_heure: 8
   hashtags_max: 5
@@ -117,8 +133,8 @@ charte_initiale:
   signature: bandeau rouge en haut avec la date du jour
 musique: curieux
 sous_agents:
-  1: Actu du jour qui touche le quotidien et les revendications populaires (prix,
-    salaires, mobilisations).
+  1: Actu du jour la plus virale (Europe, monde, jeux vidéo, société, économie, fun) ET celle qui touche le quotidien (prix,
+    salaires, mobilisations). Alterner les rubriques, jamais 2 vidéos de suite sur la même.
   2: Tendances des comptes d'actu engagés côté social, mèmes de mobilisation.
   4: Choisir l'angle « ce que ça change pour les gens » ; donner la parole aux concernés.
   5: Ton direct et proche ; Lou porte la question des gens, Déco les faits.

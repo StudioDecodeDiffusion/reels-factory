@@ -65,12 +65,9 @@ video:
   cta: Abonne-toi pour une dose de science par jour
 planning:
   generation: tâche planifiée Claude chaque jour, ~3 h avant le créneau
-  publication_jours:
-  - 3
+  publication_jours: []
   auto_publication: true
-  creneaux:
-    mer:
-    - 08:00
+  creneaux: {}  # compte en pause (propriétaire, 20/12/2026) : tout l'effort va sur decodeactu
 perimetre: physique et ingénierie du quotidien (« comment ça marche ») + petits comparatifs
   rigolos de systèmes d'ingénierie (ex. pompe à piston vs centrifuge vs à engrenages),
   présentés comme un match avec stats

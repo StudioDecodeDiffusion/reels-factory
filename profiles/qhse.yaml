@@ -93,12 +93,9 @@ voix:
   vitesse: 1.0
 planning:
   generation: tâche planifiée Claude chaque jour, ~3 h avant le créneau
-  publication_jours:
-  - 7
+  publication_jours: []
   auto_publication: true
-  creneaux:
-    dim:
-    - 08:00
+  creneaux: {}  # compte en pause (propriétaire, 20/12/2026) : tout l'effort va sur decodeactu
 specialite: ISO 9001, EN 9100, normes qualité, normes sanitaires, Code du travail,
   directives européennes, ISO 45001, ISO 14001, audits qualité (audit ISO 9001), Qualiopi,
   CTI (habilitation des écoles d'ingénieurs), risque industriel, Seveso
