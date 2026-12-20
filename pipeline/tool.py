@@ -412,6 +412,9 @@ def cmd_info(a) -> None:
 
 
 def _creneaux_du_jour(prof: dict, jour) -> list[str]:
+    cad = prof["planning"].get("cadence_jours")  # une vidéo tous les N jours à partir de planning.cadence_depart
+    if cad and (jour.date() - datetime.fromisoformat(str(prof["planning"]["cadence_depart"])).date()).days % int(cad):
+        return []
     c = prof["planning"].get("creneaux")
     if isinstance(c, dict):  # par jour de la semaine : {"lun": [...], ...}
         cle = ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"][jour.weekday()]
@@ -499,6 +502,7 @@ STYLES_ANNONCE = ["flash", "reaction", "pancarte"]  # styles génériques (notif
 
 def _annonce_4h(d, job: str, pid: str, fiche: dict, concept: dict) -> None:
     """Règle du propriétaire (19/10) : story d'annonce 4 h avant la sortie, story « elle est sortie » à la publication."""
+    return  # stories supprimées (propriétaire, 20/12/2026)
     from datetime import timedelta
     from .affiches import creer
     quand_pub = fiche.get("publication_le")

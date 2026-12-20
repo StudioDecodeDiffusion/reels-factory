@@ -85,28 +85,23 @@ planning:
   generation: chaque nuit à 00:20
   publication_jours: [1, 2, 3, 4, 5, 6, 7]
   auto_publication: true
+  cadence_jours: 2  # une vidéo tous les 2 jours (propriétaire, 20/12/2026)
+  cadence_depart: '2026-12-21'
   creneaux:
     lun:
     - 08:00
-    - '18:30'
     mar:
     - 08:00
-    - '18:30'
     mer:
     - 08:00
-    - '18:30'
     jeu:
     - 08:00
-    - '18:30'
     ven:
     - 08:00
-    - '18:30'
     sam:
     - 08:00
-    - '18:30'
     dim:
     - 08:00
-    - '18:30'
   publication_minute: 0
   publication_heure: 8
   hashtags_max: 5

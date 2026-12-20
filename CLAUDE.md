@@ -10,7 +10,7 @@
 - La mémoire du pipeline est dans `state/` ; les notes du propriétaire à chaque agent dans
   `state/messages/agent_N.json` (`python3 -m pipeline.tool notes --agent N`).
 - Plus de mails « Manager » (sauf alertes ❌/⚠) : ne pas appeler `tool etape`. Création 100 % automatique, sans aval du propriétaire.
-- Stories : annonce 4 h avant (créée par `tool drop`), story « elle est sortie » à la publication.
+- Stories : SUPPRIMÉES (propriétaire, 20/12/2026) ; aucune story n'est créée ni publiée.
 - Le travail en cours va dans `travail/` (ignoré par git).
 - Mails (« Agent N - JJ/MM/AA - titre »), publication Instagram et statistiques : GitHub Actions
   (`.github/workflows/`), jamais depuis la session.

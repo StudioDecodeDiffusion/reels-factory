@@ -1,74 +1,75 @@
 {
+ "id": "fun-20261219-0800",
+ "profil": "fun",
+ "statut": "abandonnee",
+ "titre": null,
+ "son_tendance": null,
+ "publication_le": "2026-12-19T08:00:00+01:00",
+ "format_qhse": null,
+ "episode": null,
+ "plateforme": "instagram",
+ "legende": "Noël dans 6 jours, zéro cadeau : flamant rose, microscope ou jeu militant ?\n\nReporterre et Challenges publient des sélections de cadeaux de dernière minute. Parmi les idées : un parrainage de flamant rose, un microscope et un jeu militant.\n\nLequel tu offrirais, toi ? 👇\n\nEnvoie-la à la personne qui n'a encore rien acheté ! 📤\n\nSources : Reporterre, Challenges\n\n#Noël #Reporterre #Challenges #cadeauxdenoel2026 #diffusiondefun",
+ "sources": [],
+ "validation": {
+  "notes": {}
+ },
+ "tours_validation": 1,
+ "critique": {
   "id": "fun-20261219-0800",
-  "profil": "fun",
-  "statut": "approuvee",
-  "titre": null,
-  "son_tendance": null,
-  "publication_le": "2026-12-19T08:00:00+01:00",
-  "format_qhse": null,
-  "episode": null,
-  "plateforme": "instagram",
-  "legende": "Noël dans 6 jours, zéro cadeau : flamant rose, microscope ou jeu militant ?\n\nReporterre et Challenges publient des sélections de cadeaux de dernière minute. Parmi les idées : un parrainage de flamant rose, un microscope et un jeu militant.\n\nLequel tu offrirais, toi ? 👇\n\nEnvoie-la à la personne qui n'a encore rien acheté ! 📤\n\nSources : Reporterre, Challenges\n\n#Noël #Reporterre #Challenges #cadeauxdenoel2026 #diffusiondefun",
-  "sources": [],
-  "validation": {
-    "notes": {}
+  "compte": "fun",
+  "agent": "7.5",
+  "type": "critique",
+  "decision": "publiable",
+  "motif": "Aucun défaut bloquant : pas de contenu interdit, pas de mention d'IA, planche lisible, voix présente dans 7_spec (voix_override narrateur et mascotte, dialogues non vides). Défauts de finition notés, non bloquants.",
+  "defauts_bloquants": [],
+  "defauts_non_bloquants": [
+   {
+    "zone": "scènes vides",
+    "description": "Sur la planche et video_scene4.png (05/14, « UN MICROSCOPE ? »), la scène n'affiche ni image ni objet ni mascotte : seul le titre et le sous-titre sont visibles. La scène 2 (« RIEN D'ACHETÉ ? ») et la scène 5 de la planche présentent le même vide au centre.",
+    "action": "vérifier au rendu final que fond_photo_requete « microscope cadeau Noël 2026 enfant » a bien été résolu ; sinon ajouter un visuel pd_objet pour ces scènes."
+   },
+   {
+    "zone": "mascotte absente à l'image",
+    "description": "La mascotte, qui a des dialogues sur plusieurs scènes, n'apparaît dans aucune image de la planche : la voix est présente, l'image ne la montre pas.",
+    "action": "facultatif : faire apparaître la mascotte sur les scènes où elle parle."
+   },
+   {
+    "zone": "faits (non bloquant)",
+    "description": "Les faits de la légende et du scénario (sélections Reporterre et Challenges, parrainage de flamant rose, microscope, jeu militant, Noël dans 6 jours) correspondent aux titres de la veille du dossier. Aucune recherche web n'a été faite : les prix ne sont pas affichés, la jauge est qualitative.",
+    "action": "aucune correction demandée."
+   },
+   {
+    "zone": "cohérence scénario / DA (rappel de 9_precritique)",
+    "description": "Le défaut de réconciliation DA / scénario signalé en pré-critique n'est pas vérifiable ici (la spec ne contient pas de clé plans lisible par ce contrôle). Le rendu suit le scénario.",
+    "action": "à confirmer par l'agent 8 lors de la correction de 7_spec."
+   }
+  ],
+  "controle": {
+   "texte_qui_deborde": "non (titres et bandeaux de sous-titres contenus dans le cadre sur la planche)",
+   "scene_illisible_ou_vide": "partiellement : scènes 2 et 5 de la planche sans visuel (voir défauts)",
+   "voix": "présente (7_spec : narrateur et mascotte)",
+   "contenu_interdit": "non",
+   "mention_ia": "non (légende et scénario)",
+   "hashtags_et_sources": "5 hashtags, « Sources : Reporterre, Challenges » présent"
   },
-  "tours_validation": 1,
-  "critique": {
-    "id": "fun-20261219-0800",
-    "compte": "fun",
-    "agent": "7.5",
-    "type": "critique",
-    "decision": "publiable",
-    "motif": "Aucun défaut bloquant : pas de contenu interdit, pas de mention d'IA, planche lisible, voix présente dans 7_spec (voix_override narrateur et mascotte, dialogues non vides). Défauts de finition notés, non bloquants.",
-    "defauts_bloquants": [],
-    "defauts_non_bloquants": [
-      {
-        "zone": "scènes vides",
-        "description": "Sur la planche et video_scene4.png (05/14, « UN MICROSCOPE ? »), la scène n'affiche ni image ni objet ni mascotte : seul le titre et le sous-titre sont visibles. La scène 2 (« RIEN D'ACHETÉ ? ») et la scène 5 de la planche présentent le même vide au centre.",
-        "action": "vérifier au rendu final que fond_photo_requete « microscope cadeau Noël 2026 enfant » a bien été résolu ; sinon ajouter un visuel pd_objet pour ces scènes."
-      },
-      {
-        "zone": "mascotte absente à l'image",
-        "description": "La mascotte, qui a des dialogues sur plusieurs scènes, n'apparaît dans aucune image de la planche : la voix est présente, l'image ne la montre pas.",
-        "action": "facultatif : faire apparaître la mascotte sur les scènes où elle parle."
-      },
-      {
-        "zone": "faits (non bloquant)",
-        "description": "Les faits de la légende et du scénario (sélections Reporterre et Challenges, parrainage de flamant rose, microscope, jeu militant, Noël dans 6 jours) correspondent aux titres de la veille du dossier. Aucune recherche web n'a été faite : les prix ne sont pas affichés, la jauge est qualitative.",
-        "action": "aucune correction demandée."
-      },
-      {
-        "zone": "cohérence scénario / DA (rappel de 9_precritique)",
-        "description": "Le défaut de réconciliation DA / scénario signalé en pré-critique n'est pas vérifiable ici (la spec ne contient pas de clé plans lisible par ce contrôle). Le rendu suit le scénario.",
-        "action": "à confirmer par l'agent 8 lors de la correction de 7_spec."
-      }
-    ],
-    "controle": {
-      "texte_qui_deborde": "non (titres et bandeaux de sous-titres contenus dans le cadre sur la planche)",
-      "scene_illisible_ou_vide": "partiellement : scènes 2 et 5 de la planche sans visuel (voir défauts)",
-      "voix": "présente (7_spec : narrateur et mascotte)",
-      "contenu_interdit": "non",
-      "mention_ia": "non (légende et scénario)",
-      "hashtags_et_sources": "5 hashtags, « Sources : Reporterre, Challenges » présent"
-    },
-    "pas_de_recherche_web": true
-  },
-  "community": {},
-  "da_message": "DA du sujet cadeaux de Noël (fun-20261219-0800) : 14 scènes, mise en page chat, palette pastel, style pixeldoc, voix V2+V4, musique house. Scènes pd_* animées : 4 et 8 (pd_flux). Images : aucune URL de la veille ne correspond à ce sujet, donc requêtes seules (fond_photo_requete sur 7 scènes). Aucun chiffre affiché.",
-  "cree": "2026-12-19T04:02:29+00:00",
-  "media": {
-    "repo": "StudioDecodeDiffusion/reels-media",
-    "release_id": 488761928,
-    "tag": "reel-fun-20261219-0800",
-    "urls": {
-      "video.mp4": "https://github.com/StudioDecodeDiffusion/reels-media/releases/download/reel-fun-20261219-0800/video.mp4",
-      "apercu.png": "https://github.com/StudioDecodeDiffusion/reels-media/releases/download/reel-fun-20261219-0800/apercu.png",
-      "couverture.png": "https://github.com/StudioDecodeDiffusion/reels-media/releases/download/reel-fun-20261219-0800/couverture.png"
-    }
-  },
-  "envoyee": "2026-12-19T04:06:40+00:00",
-  "valide_par": "automatique (sans réponse)",
-  "erreur": "Variable d'environnement manquante : IG_TOKEN_FUN (à ajouter dans les secrets GitHub)",
-  "erreurs": 3
+  "pas_de_recherche_web": true
+ },
+ "community": {},
+ "da_message": "DA du sujet cadeaux de Noël (fun-20261219-0800) : 14 scènes, mise en page chat, palette pastel, style pixeldoc, voix V2+V4, musique house. Scènes pd_* animées : 4 et 8 (pd_flux). Images : aucune URL de la veille ne correspond à ce sujet, donc requêtes seules (fond_photo_requete sur 7 scènes). Aucun chiffre affiché.",
+ "cree": "2026-12-19T04:02:29+00:00",
+ "media": {
+  "repo": "StudioDecodeDiffusion/reels-media",
+  "release_id": 488761928,
+  "tag": "reel-fun-20261219-0800",
+  "urls": {
+   "video.mp4": "https://github.com/StudioDecodeDiffusion/reels-media/releases/download/reel-fun-20261219-0800/video.mp4",
+   "apercu.png": "https://github.com/StudioDecodeDiffusion/reels-media/releases/download/reel-fun-20261219-0800/apercu.png",
+   "couverture.png": "https://github.com/StudioDecodeDiffusion/reels-media/releases/download/reel-fun-20261219-0800/couverture.png"
+  }
+ },
+ "envoyee": "2026-12-19T04:06:40+00:00",
+ "valide_par": "automatique (sans réponse)",
+ "erreur": "Variable d'environnement manquante : IG_TOKEN_FUN (à ajouter dans les secrets GitHub)",
+ "erreurs": 3,
+ "raison": "reprise sur decodeactu (refaite) ou périmée (20/12/2026)"
 }

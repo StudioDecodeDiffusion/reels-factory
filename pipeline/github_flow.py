@@ -520,6 +520,7 @@ def _archiver(fiche: dict, dossier: Path | None = None) -> None:
 
 def _publier_story(fiche: dict, profile: dict) -> str:
     """Story « nouvelle vidéo » (state/stories/<job>.png), publiée juste après le Reel."""
+    return "(stories supprimées)"
     from .instagram import IG
     png = state.STATE / "stories" / f"{fiche['id']}.png"
     if not png.exists():
@@ -537,6 +538,7 @@ def _publier_story(fiche: dict, profile: dict) -> str:
 
 def _stories_programmees(now) -> None:
     """state/stories_programmees.json : [{"image": "stories_annonce/x.png", "quand": ISO, "profil", "titre"}]"""
+    return  # stories supprimées (propriétaire, 20/12/2026)
     from .instagram import IG
     liste = state.load("stories_programmees", [])
     reste = []
