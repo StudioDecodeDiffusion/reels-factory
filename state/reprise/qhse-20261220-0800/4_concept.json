@@ -13,15 +13,32 @@
   "accroche_texte": "Tout le monde dit que le DUERP est un formulaire. C'est faux.",
   "fonctionnement": "vrai_faux",
   "fonctionnement_items": [
-    {"texte": "Le DUERP est facultatif pour les petites entreprises", "etat": "faux", "reference": "L4121-3 : l'évaluation des risques s'impose à tout employeur"},
-    {"texte": "Il doit être transcrit dans un document unique", "etat": "vrai", "reference": "R4121-1 du Code du travail"},
-    {"texte": "Il se met à jour une seule fois, à la création", "etat": "faux", "reference": "R4121-2 : mise à jour au moins chaque année"}
+    {
+      "texte": "Le DUERP est facultatif pour les petites entreprises",
+      "etat": "faux",
+      "reference": "L4121-3 : l'évaluation des risques s'impose à tout employeur"
+    },
+    {
+      "texte": "Il doit être transcrit dans un document unique",
+      "etat": "vrai",
+      "reference": "R4121-1 du Code du travail"
+    },
+    {
+      "texte": "Il se met à jour une seule fois, à la création",
+      "etat": "faux",
+      "reference": "R4121-2 : mise à jour au moins chaque année"
+    }
   ],
   "musique": "lofi",
   "voix": "V1+V3",
-  "voix_override": {"narrateur": "chatterbox:fr?exag=0.4&cfg=0.4", "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0", "mascotte_effet": "aucun"},
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.4&cfg=0.4",
+    "mascotte": "piper:fr_FR-upmc-medium?spk=0&vitesse=1.05&expr=0.85&rythme=1.0",
+    "mascotte_effet": "aucun"
+  },
   "palette": "pastel",
   "variete": {
+    "trend": "aucune",
     "accroche": "contre_intuitif",
     "fonctionnement": "vrai_faux",
     "mise_en_page": "chat",
@@ -43,5 +60,8 @@
     "R4121-1 : transcription dans un document unique",
     "R4121-2 : mise à jour annuelle"
   ],
-  "sources": ["Code du travail (articles L4121-3, R4121-1, R4121-2)", "Inspection du travail : actualité du centenaire (veille)"]
+  "sources": [
+    "Code du travail (articles L4121-3, R4121-1, R4121-2)",
+    "Inspection du travail : actualité du centenaire (veille)"
+  ]
 }
