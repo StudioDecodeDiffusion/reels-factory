@@ -1,41 +1,18 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-20",
  "compte": "qhse",
- "source": "state/veille_brute.json (maj 2026-12-17T11:53 UTC) + recherche web du 17/12/2026 (2 requêtes, sons non vérifiés)",
- "tendances": [
-  {
-   "terme": "Mal-être et harcèlement au travail",
-   "pourquoi": "chiffres relayés par Challenges, Actu.fr, Imaz Press (veille brute, score 10,42)",
-   "liens": [
-    "https://www.challenges.fr/vie-de-lentreprise/vie-de-bureau/cest-une-realite-qui-affecte-profondement-la-vie-professionnelle-les-chiffres-inquietants-du-mal-etre-et-du-harcelement-au-travail_647621"
-   ],
-   "date": "veille brute 2026-12-17"
-  },
-  {
-   "terme": "JO 2030 et groupe de travail écarté",
-   "pourquoi": "sujet de débat social (Reporterre, Basta, Les Echos ; score 9,42)",
-   "liens": [
-    "https://reporterre.net/JO-2030-une-association-ecartee-du-groupe-de-travail-pour-ses-positions-critiques"
-   ],
-   "date": "veille brute 2026-12-17"
-  }
+ "source": "state/veille_brute.json (maj 2026-12-20) + state/feedback_cm_qhse.json + recherche web du 20/12 (sons non vérifiés)",
+ "tendances": [],
+ "formats": [],
+ "accroches_types": [
+  "référence du texte en ouverture (article, décret, norme)"
+ ],
+ "sujets_qui_buzzent": [],
+ "communaute": "6 publications. Meilleure : Seveso seuil haut (131 vues, 27/10). EN 9100 clause 8.1.4 (108 vues) seule publication avec une sauvegarde. Qualiopi le plus faible (11 vues). Aucun commentaire (feedback agent 9, 20/12). Recommandation : sujets à référence locale et concrète.",
+ "a_eviter": [
+  "Sujets de la veille brute sans lien source (Mondial 2030, indemnités de licenciement, Inspection du travail) : retirés faute de source vérifiée",
+  "Récits d'accidents, victimes nommées"
  ],
  "sons": [],
- "sons_note": "Sons : non pertinents pour ce compte (LinkedIn et prévention, pas de Reels musicaux).",
- "formats": [
-  "Cas réel expliqué en 1 minute, avec checklist (format pancartes ou checklist)"
- ],
- "accroches_types": [
-  "Chiffre inquiétant puis question « et chez vous ? »"
- ],
- "sujets_qui_buzzent": [
-  "Harcèlement et mal-être au travail",
-  "Document unique (DUERP) : le post du 13/12 est le plus récent"
- ],
- "communaute": "5 publications, moyenne 70 vues, médiane 84. Meilleure : Seveso (131 vues, 2 likes, 27/10). Plus faible : Qualiopi (11 vues). 3 likes, 1 sauvegarde, 0 commentaire au total. Abonnés relevés à 0 : donnée non fiable (state/feedback_cm_qhse.json du 17/12).",
- "a_eviter": [
-  "Chiffres non sourcés",
-  "Attaques nominatives de dirigeants"
- ],
- "notes_proprietaire": "Idées de séries dans trends/qhse.md (ISO 45001, DUERP, 5 outils d'analyse des causes) : pistes, non traitées ici."
+ "sons_note": "Aucun son vérifié : la recherche web du 20/12 ne renvoie que des titres de guides, sans contenu exploitable. Rien n'est proposé à l'agent 6."
 }

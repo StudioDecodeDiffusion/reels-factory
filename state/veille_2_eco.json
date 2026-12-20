@@ -1,64 +1,38 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-20",
  "compte": "eco",
- "sources": {
-  "veille_brute": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)",
-  "sons": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-  "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
-  "web": "2 recherches web (résultats surtout génériques, sans date) + lecture de la page que.es du 01/12/2026"
- },
- "formats": [
-  "Chiffre marquant en première phrase, source citée à l'écran (format à copier, à confirmer par les notes du propriétaire)",
-  "Fait surprenant en 1 phrase puis explication visuelle en 3 étapes (format générique, non vérifié par une source datée)"
+ "source": "state/veille_brute.json (maj 2026-12-20) + state/feedback_cm_eco.json + recherche web du 20/12 (sons non vérifiés)",
+ "tendances": [
+  {
+   "terme": "Budget 2027 définitivement adopté",
+   "pourquoi": "sujet le plus couvert (55 articles, score 12,24) ; Sécu adoptée le 18/12, État ensuite",
+   "date": "2026-12-18 au 2026-12-19",
+   "liens": [
+    "https://www.lexpress.fr/economie/politique-economique/le-budget-2027-definitivement-adopte-apres-quatre-motions-de-censure-rejetees-GYEGO6BQK5ALDDSTY65KG64VQE/",
+    "https://www.la-croix.com/economie/budget-2027-derriere-le-satisfecit-gouvernemental-l-inquietude-des-secteurs-touches-par-les-baisses-de-depenses-20261219"
+   ]
+  },
+  {
+   "terme": "Économies de 2 Md€ imposées aux collectivités",
+   "pourquoi": "angle chiffré qui se détache du budget (L'Express)",
+   "date": "2026-12-19",
+   "liens": [
+    "https://www.lexpress.fr/economie/budget-2027-les-effets-pervers-des-deux-milliards-deconomies-imposees-aux-collectivites-NBEYMHIIOFHHHNRTV5CN5CWKEM/"
+   ]
+  }
  ],
+ "formats": [],
  "accroches_types": [
-  "« Le budget 2027 : qui paie, qui gagne ? » (question chiffrée, neutre, sourcée)",
-  "« Impôts : ce qui change pour vous avant la fin de l'année » (utilité immédiate)"
+  "« le budget est voté : ce que ça change pour vous » (chiffre + conséquence)"
  ],
  "sujets_qui_buzzent": [
-  {
-   "sujet": "\"Il n'y aura pas de nouveau retraité dans l'impôt suite à ce budget, s'il est adopté\" : le ministre de l'Économie et des Finances s'engage envers les retraités,",
-   "signal": "score 14.2 ; 30 articles ; 12 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "Gouvernement, RN, PS, LR : la bataille du budget - 09/12",
-   "signal": "score 11.0 ; 10 articles ; 8 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  },
-  {
-   "sujet": "La Chapelle-des-Marais. Les tarifs communaux suivront l’inflation l’année prochaine - Ouest-France",
-   "signal": "score 9.9 ; 7 articles ; 7 sources",
-   "source": "state/veille_brute.json (maj 2026-12-10T05:56 UTC)"
-  }
+  "Budget 2027 : effets sur les collectivités et les ménages"
  ],
- "sons": [
-  {
-   "nom": "Who You Share It With",
-   "artiste": "Layup",
-   "signal": "1,1 million de Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond musical pour un chiffre clé révélé en 2 secondes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "You Make My Dreams (Come True)",
-   "artiste": "Hall & Oates",
-   "signal": "984 000 vidéos",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "fond rythmé pour une explication en 3 étapes (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  },
-  {
-   "nom": "oh yeah?",
-   "artiste": "Steve Lacy",
-   "signal": "339 000 Reels",
-   "source": "que.es, « Tendencias de Instagram Reels: los audios que suenan esta semana », publié le 01/12/2026 (source espagnole, date de mesure non précisée ; non vérifiée sur Instagram)",
-   "type_video": "ambiance légère pour un fait surprenant en fin de vidéo (hypothèse à tester ; la source ne précise pas le type de vidéo)"
-  }
- ],
- "communaute": "non relue dans cette session (pas de sortie agent 9 consultée)",
+ "communaute": "11 publications, médiane 94 vues (79,5 sur les 10 dernières). Dette publique (203 vues) et niches fiscales (172 vues) sont les meilleurs sujets. Aucun commentaire ni partage. Abonnés relevés à 0 : donnée à vérifier (feedback agent 9, 20/12).",
  "a_eviter": [
-  "Ne pas copier une chorégraphie ou un format de danse (droits, non transposable)",
-  "Aucune fausse citation, aucun chiffre sans source datée"
+  "Avance fiscale de janvier 2027 (640 € en moyenne) : aucun lien source dans la veille, retiré",
+  "Prévisions chiffrées de pouvoir d'achat sans source directe"
  ],
- "note": "Sons non vérifiés sur Instagram : à confirmer dans l'onglet Tendances avant usage. Les chiffres de Reels viennent d'une source espagnole, sans date de mesure."
+ "sons": [],
+ "sons_note": "Aucun son vérifié : la recherche web du 20/12 ne renvoie que des titres de guides, sans contenu exploitable. Rien n'est proposé à l'agent 6."
 }

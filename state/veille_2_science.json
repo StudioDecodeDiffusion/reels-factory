@@ -1,42 +1,39 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-20",
  "compte": "science",
- "source": "state/veille_brute.json (maj 2026-12-17T11:53 UTC) + recherche web du 17/12/2026 (2 requêtes, sons non vérifiés)",
+ "source": "state/veille_brute.json (maj 2026-12-20) + state/feedback_cm_science.json + recherche web du 20/12 (sons non vérifiés)",
  "tendances": [
   {
-   "terme": "IA et partage des gains avec les travailleurs",
-   "pourquoi": "entretien d'Acemoglu (Libération, 17/12) et débat sur l'IA dans les entreprises (Challenges)",
+   "terme": "Robot à pattes développé en Haute-Garonne",
+   "pourquoi": "5 articles dans la veille ; robotique et armées (Branchez-Vous, Sciences et Avenir)",
+   "date": "relevé dans la veille du 2026-12-20",
    "liens": [
-    "https://www.liberation.fr/economie/economie-numerique/daron-acemoglu-economiste-si-les-geants-de-la-tech-creaient-une-ia-favorable-aux-travailleurs-nous-en-verrions-rapidement-les-effets-20261217_4FJUCEPYHRDYFHKK7BQFTQFE5M/",
-    "https://www.challenges.fr/economie/les-dirigeants-ne-choisissent-pas-entre-lhumain-et-la-technologie-les-patrons-veulent-accelerer-sur-lia-en-2027_647606"
-   ],
-   "date": "2026-12-17"
+    "https://www.sciencesetavenir.fr/high-tech/il-marche-sur-quatre-pattes-et-roule-le-robot-nouvelle-generation-developpe-en-haute-garonne_196869?xtor=RSS-12"
+   ]
   },
   {
-   "terme": "Robots pâtissiers 2026 (comparatif)",
-   "pourquoi": "même sujet que le compte fun (score 9,22)",
+   "terme": "Le gigawatt, étalon de la puissance à l'ère de l'IA",
+   "pourquoi": "3 articles, angle énergie et électricité (L'Express, CNRS)",
+   "date": "relevé dans la veille du 2026-12-20",
    "liens": [
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjVGN0xBYlNzZVRGeS1SZ3ZKeGJGR1ZoemtKektBajlBRkVLVEhGQjJ3X05SZHlmRFZ5NnVBUVNhVmtrOEY2aTBmeWNNemFsSjJvYU94UmhQajUyZGtVXy1aSktxZlJDUmNmNWtEcjNCRk0wVDZXb2xnN0tTMlNjazJoaWJlZk9QZ2txcHJqZ2M0eHFDMXdLTkEtX1JHbEVxU2V2VXhXanlaRWNlZ1gtTk14dU1TQi0xM1dLQ1h5OUVxWmNFQUtLM2lwSHpDNHVFU2tDWlo1eTM?oc=5"
-   ],
-   "date": "veille brute 2026-12-17"
+    "https://www.lexpress.fr/environnement/lacces-a-lelectricite-conditionne-tout-le-gigawatt-nouvel-etalon-de-la-puissance-a-lere-de-lia-QEQFNWPUSBFOLCKFIFS5BVKCEE/",
+    "https://lejournal.cnrs.fr/articles/bientot-de-lelectricite-dans-nos-fenetres"
+   ]
   }
  ],
- "sons": [],
- "sons_note": "Aucun son Instagram nommé et vérifié aujourd'hui : la recherche web ne renvoie que des listes de titres (que.es 01/12/2026, metricool, later) sans données de mesure. Non vérifié, donc non retenu.",
- "formats": [
-  "Vulgarisation d'une découverte en 45-60 s, expérience visuelle (pompes, démonstration)"
- ],
+ "formats": [],
  "accroches_types": [
-  "Question qui surprend (« et si… ? ») puis démonstration"
+  "question en accroche, réponse visuelle par simulation (cf. notes du CM)"
  ],
  "sujets_qui_buzzent": [
-  "IA et emploi",
-  "Expériences physiques simples"
+  "Robotique (robot canard et pompes = meilleurs posts du compte)",
+  "Électricité et énergie liées à l'IA"
  ],
- "communaute": "8 publications (27/10 au 16/12), médiane 108 vues. Dernière (16/12, pompes) : 108 vues. 0 like, 0 commentaire, 2 sauvegardes. Abonnés relevés à 0 : donnée à vérifier (state/feedback_cm_science.json).",
+ "communaute": "8 publications, médiane 108 vues, meilleure 120 (robot canard, 27/10). 0 like, 0 commentaire, 2 enregistrements. Rythme irrégulier (pause de 21 jours). Abonnés relevés à 0 : donnée non fiable (feedback agent 9, 20/12).",
  "a_eviter": [
-  "Affirmations scientifiques non sourcées",
-  "Sensationnalisme sur l'IA"
+  "Pseudo-sciences et conseils médicaux (exclusions du profil)",
+  "Robot humanoïde (10 vues, 09/12) : formule à ne pas reprendre telle quelle"
  ],
- "notes_proprietaire": "Aucune note réelle : seul l'exemple du modèle dans trends/science.md."
+ "sons": [],
+ "sons_note": "Aucun son vérifié : la recherche web du 20/12 ne renvoie que des titres de guides, sans contenu exploitable. Rien n'est proposé à l'agent 6."
 }

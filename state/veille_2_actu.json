@@ -1,42 +1,41 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-20",
  "compte": "actu",
- "source": "state/veille_brute.json (maj 2026-12-17T11:53 UTC) + recherche web du 17/12/2026 (2 requêtes, sons non vérifiés)",
+ "source": "state/veille_brute.json (maj 2026-12-20) + state/feedback_cm_actu.json + recherche web du 20/12 (sons non vérifiés)",
  "tendances": [
   {
-   "terme": "Croissance 2027 et présidentielle",
-   "pourquoi": "sujet le plus couvert (48 articles, 12 sources et plus dans la veille brute, score 17,06)",
+   "terme": "Budgets de l'État et de la Sécu adoptés",
+   "pourquoi": "sujet le plus couvert de la veille (40 articles, 12 sources, score 15,64)",
+   "date": "2026-12-19",
    "liens": [
-    "https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261217-l-%C3%A9cologie-a-t-elle-d%C3%A9j%C3%A0-perdu-la-pr%C3%A9sidentielle-fran%C3%A7aise-de-2027",
-    "https://www.la-croix.com/economie/la-france-devrait-echapper-a-la-recession-pas-a-la-morosite-20261216"
-   ],
-   "date": "2026-12-16/17"
+    "https://www.latribune.fr/article/economie/13307092886117/croissance-emploi-pouvoir-d-achat-le-tableau-noir-de-l-economie-francaise",
+    "https://www.lexpress.fr/idees-et-debats/les-francais-commencent-a-comprendre-que-leur-etat-providence-est-insoutenable-le-phenomene-lisnard-3M6MZKMRB5FQPGNCJTZZ3KF5AU/"
+   ]
   },
   {
-   "terme": "Compétitivité et marché du travail français",
-   "pourquoi": "angle chiffré repris par plusieurs médias (veille brute, score 9,0)",
+   "terme": "Mobilisations du 19 décembre",
+   "pourquoi": "34 articles, 10 sources ; chiffres attribués : 73 000 manifestants selon la police, 100 000 selon un syndicat étudiant (Franceinfo)",
+   "date": "2026-12-19",
    "liens": [
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQXlocDgzb01HN2FJcnBBaGN3S3ZQYUQ5VHNHUWIwNVZxcFdGcEpxVDVzdUVNajl4MlBoT2IwbWNCeEdTS2FrQnd6eDhpOV8zTHRmZW5ZclBoQnBDTEJJRjBxS1Y2RHltT3dockFSRW0wdWdQTld0a25pcFkwRVhycUhOZ0k4THFoNk1PUnRwUVZBbzhVWHNMMFBVb0dZeVNNYlZSQW9oaDBuYlNMUW13U1p1YjYyTGh1YlJWVFVDSWNmUjNHajB2NWVBX0JIUzNvRzlad2FDVlVaZS1CUnN2UQ?oc=5"
-   ],
-   "date": "veille brute 2026-12-17"
+    "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+    "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-73-000-manifestants-en-france-selon-la-police-100-000-selon-un-syndicat-etudiant_8336841.html"
+   ]
   }
  ],
- "sons": [],
- "sons_note": "Aucun son Instagram nommé et vérifié aujourd'hui : la recherche web ne renvoie que des listes de titres (que.es 01/12/2026, metricool, later) sans données de mesure. Non vérifié, donc non retenu.",
- "formats": [
-  "Explication d'un chiffre économique en 45-60 s, avec schéma animé (format de la niche)"
- ],
+ "formats": [],
  "accroches_types": [
-  "Question sur le pouvoir d'achat ou la dette, puis chiffre clé"
+  "chiffre attribué à sa source en ouverture",
+  "« ce que ça change pour votre portefeuille » (angle budget)"
  ],
  "sujets_qui_buzzent": [
-  "Croissance 2027 avant la présidentielle",
-  "Dette publique et baisses d'impôts"
+  "Budget 2027 et pouvoir d'achat",
+  "Mobilisation sociale du 19/12"
  ],
- "communaute": "7 abonnés (17/12), stables depuis le 26/10. Médiane 113,5 vues sur 30 posts ; dernier post 117 vues (17/12). 0 like, 0 commentaire, aucune question ni demande (source : state/feedback_cm_actu.json du 17/12).",
+ "communaute": "7 abonnés, médiane 113,5 vues sur 30 posts, 0 like et 1 commentaire sans texte sur le dernier post (17/12). Aucune demande recensée (source : feedback agent 9, 20/12).",
  "a_eviter": [
-  "Chiffres non sourcés",
-  "Sujets faits divers ou décès de personnes privées (exclusion du profil)"
+  "« Forteresse France » : pas de source directe retenue dans la veille (liens non relus)",
+  "Chiffres de manifestants sans attribution"
  ],
- "notes_proprietaire": "Aucune note réelle : seul l'exemple du modèle dans trends/actu.md."
+ "sons": [],
+ "sons_note": "Aucun son vérifié : la recherche web du 20/12 ne renvoie que des titres de guides, sans contenu exploitable. Rien n'est proposé à l'agent 6."
 }

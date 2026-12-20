@@ -1,47 +1,57 @@
 {
-  "date": "2026-12-17",
-  "source": "https://www.takema-studio.com/marques/trends-tiktok-decembre-2026 (page datée du 2026-12-03, lue le 2026-12-17) ; state/veille_brute.json (maj 2026-12-17T11:53 UTC, sons et hashtags TikTok vides)",
+  "date": "2026-12-20",
+  "source": "https://www.takema-studio.com/marques/trends-tiktok-decembre-2026 (page 'Dernière mise à jour : 3 décembre 2026', lue le 2026-12-20) ; state/veille_brute.json (maj 2026-12-20T10:56 UTC)",
   "formats": [
-    "Bilan mensuel de l'économie en un clip par mois (format bilan de la page)",
-    "Ouverture « 2027 sera mon année » appliquée au budget et au pouvoir d'achat",
-    "Dévoiler un chiffre après un geste (« paper reveal ») : impôts, croissance, sourcé"
+    "Annonce des enjeux 2027 à la première personne (« 2027 will be my year »)",
+    "Bilan de l'année en un clip par mois",
+    "Révéler l'info au bout d'un geste (« Holiday paper reveal »)"
   ],
-  "sons": [],
+  "accroches_types": [
+    "Budget 2027 définitivement adopté (la-croix.com, dans state/veille_brute.json (maj 2026-12-20T10:56 UTC))",
+    "Dette et pouvoir d'achat sur 2026, un chiffre par mois, source INSEE/service-public",
+    "Avance fiscale de janvier 2027 (sujet présent dans state/veille_brute.json (maj 2026-12-20T10:56 UTC)), vérifier le chiffre à la source"
+  ],
+  "sujets_qui_buzzent": [
+    "Budget 2027 adopté",
+    "Avance fiscale de janvier 2027"
+  ],
+  "sons": [
+    "Last Christmas (artiste non indiqué, cité par la page, tendance saisonnière)",
+    "All I Want for Christmas Is You (artiste non indiqué, cité par la page, tendance saisonnière)",
+    "Coming Up Roses (Harry Styles), cité par la page pour le format bilan"
+  ],
   "hashtags_fr": [],
   "tendances": [
     {
-      "sujet": "Bilan mensuel de l'économie en un clip par mois (format bilan de la page)",
+      "sujet": "Annonce des enjeux 2027 à la première personne (« 2027 will be my year »)",
       "date": "2026-12-03",
       "sources": [
         "https://www.takema-studio.com/marques/trends-tiktok-decembre-2026"
       ],
-      "angle": "copier le format de bilan, sujet du compte"
+      "angle": "Budget 2027 définitivement adopté (la-croix.com, dans state/veille_brute.json (maj 2026-12-20T10:56 UTC))"
     },
     {
-      "sujet": "Ouverture « 2027 sera mon année » appliquée au budget et au pouvoir d'achat",
+      "sujet": "Bilan de l'année en un clip par mois",
       "date": "2026-12-03",
       "sources": [
         "https://www.takema-studio.com/marques/trends-tiktok-decembre-2026"
       ],
-      "angle": "accroche courte à la première personne"
+      "angle": "Dette et pouvoir d'achat sur 2026, un chiffre par mois, source INSEE/service-public"
     },
     {
-      "sujet": "Dévoiler un chiffre après un geste (« paper reveal ») : impôts, croissance, sourcé",
+      "sujet": "Révéler l'info au bout d'un geste (« Holiday paper reveal »)",
       "date": "2026-12-03",
       "sources": [
         "https://www.takema-studio.com/marques/trends-tiktok-decembre-2026"
       ],
-      "angle": "geste d'accroche puis révélation sourcée"
+      "angle": "Avance fiscale de janvier 2027 (sujet présent dans state/veille_brute.json (maj 2026-12-20T10:56 UTC)), vérifier le chiffre à la source"
     }
   ],
+  "communaute": "Stats du 20/12 (state/feedback_cm_eco.json) : pas de question, demande ni critique relevée dans l'audience ; données d'abonnés à 0 jugées non fiables.",
   "a_eviter": [
-    "Titres-chocs de faux comptes d'actu TikTok : ne pas copier sans source"
+    "Tendances en déclin selon la page : « POV : you're the villain but… », « But you're not a Buddhist », « I saw you on 8th Avenue »",
+    "Aucune recherche fiable de son TikTok FR : ne pas nommer de son hors liste citée par une source",
+    "Sons de Noël : à ne retenir que si la vidéo sort avant la fin des fêtes"
   ],
-  "lacunes": [
-    "Aucun hashtag TikTok FR daté et sourcé vérifié (la page source n'en donne aucun)",
-    "Pas de chiffre de vues ni de mesure TikTok : la source est un article de tendances, pas une mesure",
-    "Aucun son TikTok FR daté et sourcé pour ce compte"
-  ],
-  "notes_proprietaire_traitees": [],
-  "sources_a_verifier": []
+  "limites": "Aucune donnée TikTok FR chiffrée (volumes, classement de sons, hashtags) accessible : les sons et formats viennent d'une page de marque non datée précisément et non spécifique à la France."
 }
