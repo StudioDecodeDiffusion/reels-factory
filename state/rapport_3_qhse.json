@@ -1,59 +1,33 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
+  "compte": "qhse",
   "classement": [
-    {
-      "date": "2026-10-27",
-      "lien": "https://www.instagram.com/reel/De_t5RiAcBq/",
-      "sujet": "Seveso seuil haut",
-      "vues": 131,
-      "interactions": 2
-    },
-    {
-      "date": "2026-11-22",
-      "lien": "https://www.instagram.com/reel/DgC4M2Xlbh1/",
-      "sujet": "EN 9100 et clause 8.1.4",
-      "vues": 108,
-      "interactions": 2
-    },
-    {
-      "date": "2026-12-13",
-      "lien": "https://www.instagram.com/reel/Dg4fs6Kqt-_/",
-      "sujet": "DUERP",
-      "vues": 84,
-      "interactions": 0
-    },
-    {
-      "date": "2026-10-27",
-      "lien": "https://www.instagram.com/reel/De_SvXwDOC2/",
-      "sujet": "ISO 9001 en chiffres",
-      "vues": 17,
-      "interactions": 0
-    },
-    {
-      "date": "2026-12-06",
-      "lien": "https://www.instagram.com/reel/DgnC3LahqZQ/",
-      "sujet": "Qualiopi 7 critères",
-      "vues": 11,
-      "interactions": 0
-    }
+    {"date": "2026-10-27", "sujet": "Seveso seuil haut", "vues": 131, "interactions": 2},
+    {"date": "2026-11-22", "sujet": "EN 9100 clause 8.1.4", "vues": 108, "interactions": 2},
+    {"date": "2026-12-13", "sujet": "DUERP : mise à jour (R4121-1)", "vues": 84, "interactions": 0},
+    {"date": "2026-10-27", "sujet": "ISO 9001 : certificats et auditeur", "vues": 17, "interactions": 0},
+    {"date": "2026-12-06", "sujet": "Qualiopi : 7 critères, 32 indicateurs", "vues": 11, "interactions": 0},
+    {"date": "2026-12-20", "sujet": "DUERP : dès le premier salarié (L4121-3)", "vues": 4, "interactions": 0, "note": "trop tôt pour juger (2 h 30 après publication)"}
   ],
   "ce_qui_marche": [
-    "Les deux meilleures vidéos (131 et 108 vues) portent sur un fait précis ou une obligation ; elles concentrent les 4 interactions du compte"
+    "Référence précise et locale : Seveso seuil haut (131 vues, meilleure du compte)",
+    "Renvoi à une clause ou un article exact : EN 9100 clause 8.1.4 (108 vues, seule publication avec une sauvegarde)"
   ],
   "ce_qui_ne_marche_pas": [
-    "ISO 9001 (17 vues) et Qualiopi (11 vues) : sous la médiane, 0 interaction",
-    "3 publications sur 5 sans aucune interaction ; 0 commentaire et 0 partage sur toute la période"
+    "Sujets institutionnels ou de chiffres généraux : ISO 9001 (17 vues), Qualiopi (11 vues, la plus faible mesurée)",
+    "Aucun commentaire, aucun partage sur les 6 publications : pas de signal d'engagement fort"
   ],
   "enseignements": [
-    "Sujets à fait précis et chiffré : meilleurs résultats, mais échantillon de 5 publications, à confirmer",
-    "Engagement quasi nul : 4 interactions (3 likes, 1 sauvegarde) pour 351 vues (environ 1 %) ; la question de fin de légende n'a pas encore été testée",
-    "Abonnés : 0 chaque jour depuis le 25/10 sur la série QHSE (vérifié). Les séries actu, eco et science ne sont pas toutes à 0 pour actu : la collecte est à corriger avant toute conclusion sur la croissance"
+    "Privilégier les sujets qui touchent une obligation concrète ou un site réel (seuil Seveso, article du Code du travail, clause de norme)",
+    "Éviter de réutiliser le même sujet à une semaine d'écart (DUERP 13/12 puis 20/12) ; attendre plusieurs semaines entre deux reprises",
+    "Abonnés relevés à 0 depuis le 25/10 : donnée non fiable, aucune conclusion tirée sur la croissance"
   ],
-  "test": "Prochaine publication au format Seveso (fait local et concret) avec une question en fin de légende ; comparer commentaires et partages à 7 jours",
+  "test": "Sur les 2 prochaines publications, comparer une veille avec texte et date d'entrée en vigueur contre un cours d'une série numérotée ; mesurer les vues à 24 h sur le même créneau de 08:00.",
   "reperes_projection": {
     "vues_mediane": 84,
+    "vues_moyenne": 70,
     "meilleure": 131,
-    "interactions_moyennes": 0.8
+    "base": "5 publications de plus de 24 h, 351 vues cumulées ; 355 vues sur les 6 publications"
   },
-  "source": "state/stats_qhse.json (maj 2026-12-19), state/abonnes_qhse.json (verifie), state/feedback_cm_qhse.json, state/historique_qhse.json"
+  "sources": "state/feedback_cm_qhse.json (agent 9), state/stats_qhse.json (API Instagram, maj 2026-12-20 13:11 UTC)"
 }
