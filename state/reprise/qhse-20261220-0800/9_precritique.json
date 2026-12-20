@@ -1,0 +1,10 @@
+{
+  "decision": "go",
+  "motifs": [
+    "Aucun défaut bloquant : pas de contenu interdit, pas de mention d'IA, faits du Code du travail exacts (L4121-3, R4121-1, R4121-2), chiffre « 3 articles » exact.",
+    "Accroche (contre_intuitif), fonctionnement (vrai_faux), musique (lofi) et voix (V1+V3) différents de la dernière vidéo (question_choc, mythe_realite, orchestral, V4+V2).",
+    "Incohérence non bloquante : 5_scenario.json contient 15 plans (dont la scène quiz finale avec la mascotte), 6_da.json en contient 14 et n'a pas de scène quiz. L'assemblage de la spec doit aligner les deux.",
+    "Photos réelles : 7 scènes sur 14 ont fond_photo_requete (seuil 6 atteint)."
+  ],
+  "consignes": "Avant 7_spec.json : aligner le nombre de scènes entre scénario (15) et DA (14), et conserver la scène quiz avec la mascotte (voix_override.mascotte présent). Le dialogue fait environ 170 mots, dans la cible. Sources non bloquantes : l'article de la légende cite le Code du travail sans lien, à laisser tel quel."
+}
