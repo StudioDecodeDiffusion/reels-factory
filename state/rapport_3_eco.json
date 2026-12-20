@@ -1,42 +1,66 @@
 {
-  "date": "2026-12-19",
-  "source": "state/stats_eco.json (maj 2026-12-19 13 h 06 UTC), state/abonnes_eco.json, state/feedback_cm_eco.json",
+  "date": "2026-12-20",
+  "compte": "eco",
+  "source": "state/stats_eco.json (maj 2026-12-20 13 h 11 UTC), state/abonnes_eco.json, state/feedback_cm_eco.json",
+  "chiffres": {
+    "publications": 11,
+    "vues_cumulees": 964,
+    "interactions": 9,
+    "likes": 6,
+    "enregistrements": 2,
+    "commentaires": 0,
+    "partages": 0,
+    "moyenne_vues_11": 87.3,
+    "mediane_vues_11": 94,
+    "moyenne_vues_10_dernieres": 83.3,
+    "mediane_vues_10_dernieres": 79.5
+  },
   "classement": [
     "27/10 (07 h 10) : 203 vues, dette 2 882 Md€",
-    "03/11 : 172 vues, niches fiscales",
+    "03/11 : 172 vues, niches fiscales (88 Md€)",
     "25/10 : 131 vues, Fonderie de Bretagne",
-    "30/10 : 115 vues, déficit 2026",
-    "16/12 : 113 vues, dépenses 2027",
-    "27/10 (07 h 11) : 94 vues, salaire brut/net",
+    "30/10 : 115 vues, déficit 2026 (135 Md€)",
+    "16/12 : 113 vues, dépenses 2027 (474,9 Md€)",
+    "27/10 (07 h 11) : 94 vues, brut / net",
     "27/11 : 65 vues, inflation 3,4 %",
     "01/12 : 30 vues, abattement retraités",
-    "24/11 : 24 vues, « Devinez »",
-    "04/12 : 8 vues, dette détenue par non-résidents",
-    "18/12 : 9 vues, trop tôt pour juger (moins de 24 h)"
+    "24/11 : 24 vues, « Devinez… »",
+    "18/12 : 9 vues, à 50 h de publication",
+    "04/12 : 8 vues, « Devine… » dette détenue par non-résidents"
   ],
   "ce_qui_marche": [
-    "Les 5 meilleures vidéos (113 à 203 vues) traitent d'argent public chiffré (dette, niches fiscales, déficit, dépenses 2027)",
-    "Interactions : 9 pour 964 vues (0,9 %) : 6 j'aime, 2 enregistrements, 0 commentaire, 0 partage"
+    "Les 5 meilleures vidéos (113 à 203 vues) portent sur de l'argent public chiffré : dette, niches fiscales, aide publique, déficit, dépenses 2027",
+    "9 interactions pour 964 vues (0,9 %) : 6 j'aime, 2 enregistrements, 0 commentaire, 0 partage"
   ],
   "ce_qui_ne_marche_pas": [
-    "04/12 (8 vues) et 24/11 (24 vues), accroches « Devine… » / « Devinez… » : les deux plus faibles hors 18/12. Échantillon de 2 vidéos, à ne pas trancher",
-    "Même thème dette que la vidéo du 27/10 (203 vues) mais 8 vues le 04/12 : écart non expliqué",
-    "Abonnés à 0 sur les 56 relevés du 25/10 au 19/12 : donnée à vérifier, aucune conclusion sur la croissance. Source publique instrack non consultable (accès refusé)"
+    "Les 2 accroches « Devine… » / « Devinez… » sont parmi les plus faibles (8 et 24 vues) : échantillon de 2, pas de conclusion",
+    "Le sujet dette fonctionne à 203 vues le 27/10 mais fait 8 vues le 04/12 : écart non expliqué, un seul post par angle",
+    "La vidéo du 18/12 est à 9 vues à 50 h : en dessous de la médiane, à confirmer à 7 jours",
+    "Abonnés à 0 sur toute la série (56 relevés du 25/10 au 20/12) : donnée non fiable, aucune conclusion sur la croissance"
   ],
   "ecarts_corriges": [
-    "Total de vues : 964 dans stats_eco.json (et non 1 044 comme dans le retour de l'agent 9)",
-    "Médiane de référence : 103,5 sur les 10 publications de plus de 24 h (le retour précédent, 79,5, incluait la vidéo du 18/12 à 9 vues et excluait celle du 25/10 à 131 vues)"
+    "Total de vues : 964 (stats_eco.json), et non 1 044 comme dans l'ancien feedback",
+    "Référence : médiane 94 sur les 11 publications (79,5 sur les 10 dernières, comme dans le feedback de l'agent 9)"
   ],
   "enseignements": [
-    "Privilégier l'argent public chiffré (dette, déficit, niches fiscales) : 5 vidéos sur 10 publiées depuis plus de 24 h dépassent 110 vues",
-    "Tester l'effet de l'accroche « Devine/Devinez » (2 vidéos, 8 et 24 vues : échantillon trop petit pour trancher)",
+    "Piste, pas preuve : l'argent public chiffré (dette, déficit, niches) est le thème qui perce (5 vidéos sur 11 dépassent 110 vues)",
+    "Accroche « Devine/Devinez » : à éviter le temps de tester une accroche affirmative chiffrée",
     "L'audience ne réagit presque pas : aucune question, demande ni critique remontée par l'agent 9"
   ],
-  "test": "Même angle dette ou déficit avec accroche affirmative chiffrée, sans « Devinez » ; mesurer les vues à 48 h contre la médiane de 103,5",
+  "test": "Prochaine vidéo sur la dette ou le déficit avec une accroche affirmative chiffrée (sans « Devine »). Mesurer les vues à 48 h et 7 jours contre la médiane de 94",
   "reperes_projection": {
-    "vues_mediane": 103.5,
-    "vues_moyenne": 95.5,
+    "vues_mediane": 94,
+    "vues_moyenne": 87.3,
     "meilleure": 203,
-    "publications_24h_plus": 10
-  }
+    "publications": 11
+  },
+  "donnees_manquantes": [
+    "Abonnés : collecte à vérifier (0 sur toute la série)",
+    "Vues à 48 h et 7 j : pas encore relevées par publication"
+  ],
+  "conseils_demarrage": [
+    "Corriger la collecte des abonnés avant toute décision sur la croissance",
+    "Relever les vues à 48 h et 7 jours pour chaque vidéo, dans le même tableau",
+    "Garder le même format pendant 10 vidéos avant de comparer les sujets"
+  ]
 }

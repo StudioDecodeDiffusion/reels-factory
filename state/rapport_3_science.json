@@ -1,5 +1,7 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
+  "compte": "science",
+  "source": "state/stats_science.json (maj 2026-12-20 13 h 11 UTC), state/abonnes_science.json (57 relevés), state/feedback_cm_science.json (agent 9)",
   "classement": [
     {
       "date": "2026-10-27",
@@ -24,7 +26,7 @@
     },
     {
       "date": "2026-12-16",
-      "sujet": "trois pompes (principe)",
+      "sujet": "trois pompes, trois façons",
       "vues": 108,
       "reach": 99,
       "saved": 1
@@ -45,35 +47,38 @@
     },
     {
       "date": "2026-11-04",
-      "sujet": "moteur sans essence (Mondial)",
+      "sujet": "moteur sans essence (Mondial de l'auto)",
       "vues": 30,
       "reach": 25,
       "saved": 0
     },
     {
       "date": "2026-12-09",
-      "sujet": "robot humanoide qui marche",
+      "sujet": "robot humanoïde qui marche",
       "vues": 10,
       "reach": 10,
       "saved": 0
     }
   ],
   "ce_qui_marche": [
-    "6 posts sur 8 entre 101 et 120 vues (sujets d'ingenierie du quotidien, source stats_science.json)",
-    "les 2 sauvegardes (1 par post) sont sur les posts a 108 et 120 vues"
+    "6 posts sur 8 entre 101 et 120 vues : sujets d'ingénierie du quotidien (pompe, pont, avion, dalle, robot canard)",
+    "Les 2 sauvegardes sont sur les posts à 120 et 108 vues"
   ],
   "ce_qui_ne_marche_pas": [
-    "robot humanoide (09/12) : 10 vues",
-    "moteur electrique (04/11) : 30 vues",
-    "pause de 21 jours entre le 18/11 et le 09/12"
+    "Les 2 plus faibles (10 et 30 vues) reprennent une actualité (présentation d'un robot humanoïde en Chine, Mondial de l'auto)",
+    "Pause de 21 jours entre le 18/11 et le 09/12 : rythme irrégulier"
   ],
   "enseignements": [
-    "Sujets d'ingenierie du quotidien : 101 a 120 vues sur 6 posts (echantillon faible)",
-    "Cadence irreguliere : ecarts de 7 jours sauf la pause de 21 jours",
-    "Ne tirer aucune regle d'un seul post (robot humanoide, moteur)"
+    "Échantillon de 8 posts : hypothèse à tester (ingénierie du quotidien plutôt que actu), pas une règle",
+    "Likes, commentaires et partages à 0 sur les 8 posts : donnée à vérifier avant toute conclusion sur l'engagement"
   ],
-  "test": "2 posts d'ingenierie publies au meme jour et a la meme heure, vues comparees a 7 jours",
-  "avertissement": "Abonnes a 0 sur les 56 jours (25/10 au 19/12) alors que les publications passent de 0 a 8 : donnee non fiable. Cause probable : pipeline/github_flow.py:707 ecrit prof.get('followers_count', 0), donc 0 par defaut si le champ manque (abonnes_actu = 7, abonnes_eco et qhse = 0). Likes, commentaires et partages a 0 sur les 8 posts : a verifier avant conclusion. Instrack non consulte (acces bloque).",
+  "test": "Sur les 4 prochains posts, alterner 2 sujets d'ingénierie du quotidien et 2 sujets d'actualité, au même créneau (mer. 08 h) ; comparer les vues médianes à J+7. Un test de 2 + 2 reste indicatif.",
+  "conseils_demarrage": [
+    "Vérifier la collecte des abonnés, likes, commentaires et partages (tous à 0 depuis le 25/10) avant de lire l'engagement",
+    "Tenir une cadence fixe (1 post par semaine, mercredi 08 h) pour que les comparaisons aient un sens",
+    "Garder le même format de post pendant le test pour isoler le sujet"
+  ],
+  "avertissement": "Abonnés à 0 sur les 57 relevés (25/10 au 20/12) alors que les publications passent de 0 à 8 : donnée non fiable, aucune conclusion tirée. Instrack non consulté (accès refusé).",
   "reperes_projection": {
     "vues_mediane": 108,
     "vues_moyenne": 88,
