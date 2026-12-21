@@ -1,0 +1,310 @@
+{
+  "id": "actu-20261221-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#1A0505",
+    "texte": "#FFF4EC",
+    "accent": "#FFD23F",
+    "accent2": "#FF4D4D",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": "INTERDIT DE MANIFESTER · 19 DÉCEMBRE",
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "rouge_alerte",
+    "palette": [
+      "#1A0505",
+      "#3D0C0C",
+      "#FFD23F",
+      "#FF4D4D",
+      "#FFF4EC",
+      "#E4572E"
+    ],
+    "mise_en_page": "jt",
+    "tenues": {
+      "narrateur": "classique",
+      "mascotte": "manifestant"
+    }
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "Interdire de manifester en centre-ville",
+    "fonctionnement": "debat",
+    "mise_en_page": "jt",
+    "musique": "trap8bit",
+    "voix": "V2",
+    "palette": "rouge_alerte"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte_effet": "grave"
+  },
+  "musique": {
+    "genre": "trap8bit",
+    "volume": 0.4,
+    "ambiance_globale": "tension",
+    "ambiance_par_scene": {
+      "1": "effroi",
+      "2": "tension",
+      "3": "tension",
+      "4": "tension",
+      "5": "tension",
+      "6": "tension",
+      "7": "tension",
+      "8": "tension",
+      "9": "tension",
+      "10": "tension",
+      "11": "tension",
+      "12": "tension",
+      "13": "tension",
+      "14": "curieux"
+    }
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "impact"
+    ],
+    "8": [
+      "pop"
+    ],
+    "9": [
+      "whoosh"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "whoosh"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "impact"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "duree_s": 4.0,
+      "energie": 3,
+      "titre": "Interdit de manifester ?",
+      "mot_fort": "Interdit",
+      "fond_photo": "https://www.franceinfo.fr/pictures/2fHN9cr1YlQBQYZSXCdIbocoNcs/0x0:4448x2502/1500x843/2026/12/20/6b27c64397226824523478.jpg",
+      "fond_photo_requete": "manifestation 19 décembre 2026 Paris",
+      "prompt": "a city street crowd behind police barriers at dusk, pixel art, side view, single object",
+      "title": "Interdire de manifester : la rue menacée ?"
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "energie": 2,
+      "titre": "Le centre-ville fermé",
+      "mot_fort": "fermé",
+      "prompt": "a metal police barrier across a city street, pixel art, single object",
+      "etiquette": "Centre-ville"
+    },
+    {
+      "n": 3,
+      "type": "debat",
+      "duree_s": 4.0,
+      "energie": 2,
+      "titre": "Sécurité ou muselière ?",
+      "mot_fort": "muselière",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/20/2618998-manifestation-sur-le-cours-de-vincennes-samedi-19-.jpg",
+      "fond_photo_requete": "manifestation Cours de Vincennes samedi 19 décembre 2026",
+      "label_pour": "Sécurité",
+      "label_contre": "Liberté",
+      "pour": [
+        "Limiter les dégradations"
+      ],
+      "contre": [
+        "La rue, seul moyen d'être entendu"
+      ]
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "energie": 3,
+      "titre": "La rue, la voix",
+      "mot_fort": "voix",
+      "de": {
+        "label": "Salariés",
+        "prompt": "a worker with a tool bag, pixel art, single object"
+      },
+      "vers": {
+        "label": "Rue",
+        "prompt": "a city street with a raised megaphone, pixel art, single object"
+      },
+      "montant": "voix"
+    },
+    {
+      "n": 5,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "energie": 3,
+      "titre": "Rien de liberticide ?",
+      "mot_fort": "liberticide",
+      "fond_photo": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_6Tyt50tYW0yJyqFaoc1_7BGMvo=/0x0:1280x720/1280x0/images/Manifestations-du-19-decembre-Jean-Philippe-Tanguy-president-delegue-du-groupe-RN-a-l-Assemblee-nationale-estime-que-ce-n-est-pas-du-tout-liberticide-d-interdire-les-manifestations-en-centre-ville-2405141.jpg",
+      "fond_photo_requete": "Jean-Philippe Tanguy Assemblée nationale décembre 2026",
+      "legende": "Position du RN, selon BFMTV",
+      "lines": [
+        "Rien de liberticide ?",
+        "BFMTV : PAS LIBERTICIDE"
+      ]
+    },
+    {
+      "n": 6,
+      "type": "pd_jauge",
+      "duree_s": 4.0,
+      "energie": 2,
+      "titre": "Le souffle court",
+      "mot_fort": "souffle",
+      "valeur": "en baisse",
+      "niveau": "en baisse",
+      "etiquette": "Mobilisation",
+      "legende": "S'essouffle avant Noël, selon La Croix"
+    },
+    {
+      "n": 7,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "energie": 3,
+      "titre": "Le centre-ville barré",
+      "mot_fort": "barré",
+      "tampon": "INTERDIT",
+      "prompt": "a closed city gate with a red no sign, pixel art, single object"
+    },
+    {
+      "n": 8,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "energie": 3,
+      "titre": "Des dégradations signalées",
+      "mot_fort": "dégradations",
+      "fond_photo": "https://www.franceinfo.fr/pictures/2fHN9cr1YlQBQYZSXCdIbocoNcs/0x0:4448x2502/1500x843/2026/12/20/6b27c64397226824523478.jpg",
+      "fond_photo_requete": "manifestation 19 décembre 2026 Bordeaux dégradations",
+      "legende": "Rapportées par la presse",
+      "lines": [
+        "Des dégradations signalées",
+        "BORDEAUX · SELON LA PRESSE"
+      ]
+    },
+    {
+      "n": 9,
+      "type": "pd_versus",
+      "duree_s": 4.0,
+      "energie": 2,
+      "titre": "Ordre contre voix",
+      "mot_fort": "contre",
+      "gauche": {
+        "label": "Sécurité",
+        "prompt": "a police badge, pixel art, single object"
+      },
+      "droite": {
+        "label": "Voix",
+        "prompt": "a raised megaphone, pixel art, single object"
+      },
+      "verdict": "Le débat reste ouvert"
+    },
+    {
+      "n": 10,
+      "type": "checklist",
+      "duree_s": 4.0,
+      "energie": 2,
+      "titre": "Ce qu'on sait",
+      "mot_fort": "sait",
+      "items": [
+        {
+          "texte": "Manifestations le 19 décembre",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Interdiction en centre-ville",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Nombre de manifestants",
+          "etat": "flou"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "energie": 3,
+      "titre": "Un mégaphone dans la rue",
+      "mot_fort": "mégaphone",
+      "prompt": "a loudspeaker on a street corner, pixel art, single object",
+      "etiquette": "Voix"
+    },
+    {
+      "n": 12,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "energie": 2,
+      "titre": "Des manifestants à Vincennes",
+      "mot_fort": "Vincennes",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/20/2618998-manifestation-sur-le-cours-de-vincennes-samedi-19-.jpg",
+      "fond_photo_requete": "manifestation interdite centre-ville France décembre 2026",
+      "legende": "Samedi 19 décembre",
+      "lines": [
+        "Des manifestants à Vincennes",
+        "LA COLÈRE SE DÉPLACE"
+      ]
+    },
+    {
+      "n": 13,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "energie": 2,
+      "titre": "La suite à suivre",
+      "mot_fort": "suivre",
+      "tampon": "À SUIVRE",
+      "prompt": "a calendar page with a Christmas date circled, pixel art, single object"
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "duree_s": 4.0,
+      "energie": 3,
+      "titre": "Dis-moi : A ou B ?",
+      "mot_fort": "A ou B",
+      "question": "Sécurité ou muselière ? Dis-le en commentaire.",
+      "fond_photo": "https://www.franceinfo.fr/pictures/2fHN9cr1YlQBQYZSXCdIbocoNcs/0x0:4448x2502/1500x843/2026/12/20/6b27c64397226824523478.jpg",
+      "fond_photo_requete": "manifestation 19 décembre 2026 Paris",
+      "text": "Sécurité ou muselière ?",
+      "cta": "Dis-le en commentaire."
+    }
+  ],
+  "consignes_animation": "14 scènes de 4 s, 56 s au total. Accroche : la thèse en gros dès la 1re seconde. Titres 3 à 5 mots, mot_fort en accent jaune #FFD23F ; étiquettes courtes. Fond rouge sombre, texte crème #FFF4EC. Scènes photo (1, 3, 5, 8, 12, 14) : photo assombrie en fond, sous-titres sur bandeau. Scènes animées pd_* en alternance (2, 4, 6, 7, 9, 11, 13). Mascotte Déco en tenue manifestant, sans visage réel.",
+  "evolution_charte": "aucune (palette rouge_alerte pour cette vidéo seulement)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA actu-20261221-0800 : palette rouge_alerte, mise en page jt, voix V2, musique trap8bit, débat sécurité ou muselière. 6 scènes sur 14 avec photo réelle du sujet (presse du dossier). Citation de Tanguy paraphrasée sans guillemets, faute de vérification mot pour mot ; aucun chiffre de manifestants."
+}
