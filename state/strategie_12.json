@@ -1,25 +1,117 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "compte": "actu",
-  "type": "resume_du_jour",
+  "type": "strategie_complete",
+  "remplace": "state/strategie_12.json du 2026-12-20 (30 publications, mediane 113,5 : corriges a 32 et 114 selon stats_actu.json maj 2026-12-20 18 h 16 UTC)",
   "etat": {
     "abonnes": 7,
-    "abonnes_fiable": false,
-    "publications": 30,
-    "mediane_vues": 113.5,
-    "moyenne_10_vues": 86.7,
-    "derniere_publication": "2026-12-17",
-    "prochaine_prevue": "2026-12-21 08:00"
+    "abonnes_source": "state/abonnes_actu.json (dernier point 2026-12-20) : 4 au 18/10, 6 au 25/10, 7 depuis le 26/10",
+    "publications": 32,
+    "mediane_vues_32": 114,
+    "moyenne_vues_32": 152.6,
+    "moyenne_vues_10_dernieres": 87.1,
+    "mediane_vues_10_dernieres": 109.5,
+    "pic": {
+      "date": "2026-10-18",
+      "vues": 1156,
+      "portee": 1003,
+      "interactions": 20,
+      "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
+    },
+    "derniere_publication": {
+      "date": "2026-12-17",
+      "vues": 128,
+      "portee": 121,
+      "likes": 0,
+      "commentaires": 1
+    },
+    "posts_avec_interaction": "18 sur 32",
+    "totaux": {
+      "likes": 45,
+      "commentaires": 3,
+      "partages": 0
+    },
+    "source_stats": "state/stats_actu.json (maj 2026-12-20 18 h 16 UTC), recalcule ce jour"
   },
-  "actions_du_jour": [
-    "Relancer la récupération des textes des 3 commentaires comptés",
-    "Lever l'écart 32 vs 30 publications",
-    "Lancer le test de la semaine (accroche avec nom propre, 4 + 4 posts)"
+  "objectif": {
+    "cap_abonnes": 1000,
+    "echeance": "2026-12-31",
+    "source": "message agent 3 du 2026-10-18 (state/messages/agent_3.json, id 3-2-10181613)",
+    "ecart": 993,
+    "rythme_observe": "+3 abonnes entre le 18/10 et le 26/10, puis 0 jusqu'au 20/12",
+    "lecture": "cap non atteignable au rythme observe : proposer au proprietaire un jalon realiste"
+  },
+  "monetisation": {
+    "conditions_programmes": "non sourcees dans les fichiers lus : aucun seuil ni montant affirme ici",
+    "sources_a_verifier": [
+      "programmes de monetisation Meta",
+      "partenariats de marque",
+      "affiliation",
+      "produits numeriques",
+      "dons (type Ko-fi : aucun signal relevé, zero question du public dans les fichiers)",
+      "reprise sur TikTok / YouTube Shorts"
+    ],
+    "statut": "recherche sourcee non faite (consigne : fichiers lus uniquement)"
+  },
+  "plan_action": [
+    {
+      "quand": "2026-12-21",
+      "qui": "propriétaire / agent 3",
+      "action": "publier au rythme regulier, prevu 2026-12-21 08 h (state/strategie_12.json du 20/12)"
+    },
+    {
+      "quand": "2026-12-21",
+      "qui": "agent 9",
+      "action": "recuperer les textes des 3 commentaires comptes (state/commentaires_actu.json vide)"
+    },
+    {
+      "quand": "2026-12-21",
+      "qui": "agent 3",
+      "action": "clore le test A/B du 18/10 comme non determine (state/test_ab_actu.json, gagnant null) : ne pas le reutiliser comme acquis"
+    },
+    {
+      "quand": "semaine du 21/12",
+      "qui": "agent 3 / agent 6",
+      "action": "test de la semaine : accroche qui nomme une personne ou une institution en premier mot, sur 4 posts ; garder la question ouverte en fin de legende (18 posts sur 32 avec interaction)"
+    },
+    {
+      "quand": "semaine du 21/12",
+      "qui": "propriétaire",
+      "action": "confirmer si la mention « voix et visuels IA » en bio a ete appliquee (statut inconnu dans les fichiers)"
+    },
+    {
+      "quand": "semaine du 21/12",
+      "qui": "propriétaire",
+      "action": "fixer un jalon realiste a la place du cap de 1000 abonnes au 31/12"
+    }
   ],
+  "risques": [
+    "echantillon de 32 posts avec un seul pic : conclusions fragiles",
+    "pas de texte de commentaire : aucun signal de demande, aucun contact de marque, media ou ONG releve dans les fichiers",
+    "legendes qui citent des articles de presse : droits a verifier",
+    "contenu IA et actualite politique : regles Meta non verifiees ici",
+    "test A/B du 18/10 non tranche"
+  ],
+  "questions_ouvertes": {
+    "agent_3": [
+      "ratio vues/interactions par format du 30/11 (29 videos) absent de state/rapport_3_actu.json (question du 02/12, id 3-12-12021627)",
+      "confirmer la mediane de reference 116 (message 19/11) face a 114 releve le 20/12"
+    ],
+    "agent_9": [
+      "confirmer si les commentaires du 18/10 (2) et du 17/12 (1) ont ete lus : non recuperes, state/commentaires_actu.json vide (question du 02/12, id 9-9-12021627)"
+    ]
+  },
+  "note_routage": "aucune note envoyee aux agents 3 et 9 : a router par le Manager",
   "sources": [
+    "state/stats_actu.json",
+    "state/abonnes_actu.json",
     "state/feedback_cm_actu.json",
     "state/rapport_3_actu.json",
+    "travail/rapport3_actu.md",
     "travail/rapport8_actu.json",
-    "state/stats_actu.json"
+    "state/test_ab_actu.json",
+    "state/commentaires_actu.json",
+    "state/messages/agent_3.json",
+    "state/messages/agent_9.json"
   ]
 }
