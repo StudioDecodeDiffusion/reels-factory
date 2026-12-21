@@ -2073,5 +2073,42 @@
    "etape": "fin",
    "resultat": "OK : vidéo déposée pour le créneau 08 h 00, sujet duerp marqué fait"
   }
+ ],
+ "actu-20261221-0800": [
+  {
+   "heure": "04:50",
+   "etape": "dossier",
+   "resultat": "OK : dossier créé pour le créneau 08h00"
+  },
+  {
+   "heure": "04:51",
+   "etape": "agent 4 concept",
+   "resultat": "OK : sujet mobilisation 19 décembre, 4_concept.json écrit"
+  },
+  {
+   "heure": "04:53",
+   "etape": "agents 5 et 6",
+   "resultat": "OK : 5_scenario.json (166 mots, 60 s) et 6_da.json (14 scènes) écrits"
+  },
+  {
+   "heure": "04:54",
+   "etape": "valider",
+   "resultat": "OK : contrat de format, 0 erreur (14 scènes, 63 s)"
+  },
+  {
+   "heure": "04:55",
+   "etape": "agent 7 pré-critique",
+   "resultat": "go (aucun défaut bloquant ; corrections non bloquantes notées)"
+  },
+  {
+   "heure": "05:01",
+   "etape": "agent 8 render",
+   "resultat": "ERREUR : render échoue (scène 6 pd_jauge valeur texte) ; correction DA demandée"
+  },
+  {
+   "heure": "05:08",
+   "etape": "agent 8 rendu",
+   "resultat": "OK : video.mp4 (10 Mo), apercu.png, légende produits"
+  }
  ]
 }
