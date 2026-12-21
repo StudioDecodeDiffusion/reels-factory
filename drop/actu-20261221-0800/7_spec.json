@@ -1,0 +1,394 @@
+{
+  "id": "actu-20261221-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#1A0505",
+    "texte": "#FFF4EC",
+    "accent": "#FFD23F",
+    "accent2": "#FF4D4D",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": "INTERDIT DE MANIFESTER · 19 DÉCEMBRE",
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "rouge_alerte",
+    "palette": [
+      "#1A0505",
+      "#3D0C0C",
+      "#FFD23F",
+      "#FF4D4D",
+      "#FFF4EC",
+      "#E4572E"
+    ],
+    "mise_en_page": "jt",
+    "tenues": {
+      "narrateur": "classique",
+      "mascotte": "manifestant"
+    }
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "Interdire de manifester en centre-ville",
+    "fonctionnement": "debat",
+    "mise_en_page": "jt",
+    "musique": "trap8bit",
+    "voix": "V2",
+    "palette": "rouge_alerte"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte_effet": "grave"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "impact"
+    ],
+    "8": [
+      "pop"
+    ],
+    "9": [
+      "whoosh"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "whoosh"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "impact"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "trap8bit",
+    "volume": 0.4
+  },
+  "titre_miniature": "Interdire de manifester : la rue menacée ?",
+  "mots_choc": "interdit de manifester",
+  "surtitre_miniature": "Mobilisation · 19 décembre",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "energie": 3,
+      "titre": "Interdit de manifester ?",
+      "mot_fort": "Interdit",
+      "fond_photo": "https://www.franceinfo.fr/pictures/2fHN9cr1YlQBQYZSXCdIbocoNcs/0x0:4448x2502/1500x843/2026/12/20/6b27c64397226824523478.jpg",
+      "fond_photo_requete": "manifestation 19 décembre 2026 Paris",
+      "prompt": "a city street crowd behind police barriers at dusk, pixel art, side view, single object",
+      "title": "Interdire de manifester : la rue menacée ?",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "On interdit la rue aux manifestants. Même au centre-ville.",
+          "expression": "choc"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Le 19 décembre, en France, des manifestations ont eu lieu malgré l'interdiction.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 9.6
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "energie": 2,
+      "titre": "Le centre-ville fermé",
+      "mot_fort": "fermé",
+      "prompt": "a metal police barrier across a city street, pixel art, single object",
+      "etiquette": "Centre-ville",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pour les salariés et les précaires, la rue compte.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 3,
+      "type": "debat",
+      "energie": 2,
+      "titre": "Sécurité ou muselière ?",
+      "mot_fort": "muselière",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/20/2618998-manifestation-sur-le-cours-de-vincennes-samedi-19-.jpg",
+      "fond_photo_requete": "manifestation Cours de Vincennes samedi 19 décembre 2026",
+      "label_pour": "Sécurité",
+      "label_contre": "Liberté",
+      "pour": [
+        "Limiter les dégradations"
+      ],
+      "contre": [
+        "La rue, seul moyen d'être entendu"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "C'est l'un des rares endroits où l'on se fait entendre.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "energie": 3,
+      "titre": "La rue, la voix",
+      "mot_fort": "voix",
+      "de": {
+        "label": "Salariés",
+        "prompt": "a worker with a tool bag, pixel art, single object"
+      },
+      "vers": {
+        "label": "Rue",
+        "prompt": "a city street with a raised megaphone, pixel art, single object"
+      },
+      "montant": "voix",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "À Bordeaux, la presse évoque « nombreuses violences et dégradations ». Sans chiffre.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 5,
+      "type": "kinetic",
+      "energie": 3,
+      "titre": "Rien de liberticide ?",
+      "mot_fort": "liberticide",
+      "fond_photo": "https://io-fsly-bfmtv.cdn.nextradiotv.com/_6Tyt50tYW0yJyqFaoc1_7BGMvo=/0x0:1280x720/1280x0/images/Manifestations-du-19-decembre-Jean-Philippe-Tanguy-president-delegue-du-groupe-RN-a-l-Assemblee-nationale-estime-que-ce-n-est-pas-du-tout-liberticide-d-interdire-les-manifestations-en-centre-ville-2405141.jpg",
+      "fond_photo_requete": "Jean-Philippe Tanguy Assemblée nationale décembre 2026",
+      "legende": "Position du RN, selon BFMTV",
+      "lines": [
+        "Rien de liberticide ?",
+        "BFMTV : PAS LIBERTICIDE"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Selon BFMTV, Jean-Philippe Tanguy, RN, estime que ce n'est pas liberticide.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 6,
+      "type": "pd_tampon",
+      "energie": 2,
+      "titre": "Le souffle court",
+      "mot_fort": "souffle",
+      "tampon": "EN BAISSE",
+      "prompt": "a downward pixel art arrow on a flat chart, single object",
+      "legende": "S'essouffle avant Noël, selon La Croix",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pas liberticide ? Pour ceux qui descendent dans la rue, si.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 7,
+      "type": "pd_tampon",
+      "energie": 3,
+      "titre": "Le centre-ville barré",
+      "mot_fort": "barré",
+      "tampon": "INTERDIT",
+      "prompt": "a closed city gate with a red no sign, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les budgets de l'État et de la Sécu viennent d'être adoptés.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 8,
+      "type": "kinetic",
+      "energie": 3,
+      "titre": "Des dégradations signalées",
+      "mot_fort": "dégradations",
+      "fond_photo": "https://www.franceinfo.fr/pictures/2fHN9cr1YlQBQYZSXCdIbocoNcs/0x0:4448x2502/1500x843/2026/12/20/6b27c64397226824523478.jpg",
+      "fond_photo_requete": "manifestation 19 décembre 2026 Bordeaux dégradations",
+      "legende": "Rapportées par la presse",
+      "lines": [
+        "Des dégradations signalées",
+        "BORDEAUX · SELON LA PRESSE"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La Croix, elle, parle d'un mouvement qui s'essouffle.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 9,
+      "type": "pd_versus",
+      "energie": 2,
+      "titre": "Ordre contre voix",
+      "mot_fort": "contre",
+      "gauche": {
+        "label": "Sécurité",
+        "prompt": "a police badge, pixel art, single object"
+      },
+      "droite": {
+        "label": "Voix",
+        "prompt": "a raised megaphone, pixel art, single object"
+      },
+      "verdict": "Le débat reste ouvert",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "France 24 le constate : la mobilisation s'essouffle à l'approche de Noël.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 10,
+      "type": "checklist",
+      "energie": 2,
+      "titre": "Ce qu'on sait",
+      "mot_fort": "sait",
+      "items": [
+        {
+          "texte": "Manifestations le 19 décembre",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Interdiction en centre-ville",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Nombre de manifestants",
+          "etat": "flou"
+        }
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Moins de monde, plus d'interdits : coïncidence, ou méthode ? La question se pose.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "energie": 3,
+      "titre": "Un mégaphone dans la rue",
+      "mot_fort": "mégaphone",
+      "prompt": "a loudspeaker on a street corner, pixel art, single object",
+      "etiquette": "Voix",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Quand on interdit le centre-ville, on déplace la colère. Elle ne disparaît pas.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 12,
+      "type": "kinetic",
+      "energie": 2,
+      "titre": "Des manifestants à Vincennes",
+      "mot_fort": "Vincennes",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/20/2618998-manifestation-sur-le-cours-de-vincennes-samedi-19-.jpg",
+      "fond_photo_requete": "manifestation interdite centre-ville France décembre 2026",
+      "legende": "Samedi 19 décembre",
+      "lines": [
+        "Des manifestants à Vincennes",
+        "LA COLÈRE SE DÉPLACE"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Loin des caméras, loin des bureaux, loin des décideurs. C'est là qu'elle gêne.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 13,
+      "type": "pd_tampon",
+      "energie": 2,
+      "titre": "La suite à suivre",
+      "mot_fort": "suivre",
+      "tampon": "À SUIVRE",
+      "prompt": "a calendar page with a Christmas date circled, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Sécurité, ou muselière pour ceux qui manifestent ? Dites-le en commentaire.",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "energie": 3,
+      "titre": "Dis-moi : A ou B ?",
+      "mot_fort": "A ou B",
+      "question": "Sécurité ou muselière ? Dis-le en commentaire.",
+      "fond_photo": "https://www.franceinfo.fr/pictures/2fHN9cr1YlQBQYZSXCdIbocoNcs/0x0:4448x2502/1500x843/2026/12/20/6b27c64397226824523478.jpg",
+      "fond_photo_requete": "manifestation 19 décembre 2026 Paris",
+      "text": "Sécurité ou muselière ?",
+      "cta": "Dis-le en commentaire.",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Alors, on interdit encore la rue aux manifestants ?",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.5
+    }
+  ]
+}
