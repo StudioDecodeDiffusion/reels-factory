@@ -1,69 +1,55 @@
 {
- "date": "2026-12-20",
- "compte": "actu",
- "source": "state/stats_actu.json (maj 2026-12-20 13 h 11 UTC), state/abonnes_actu.json, state/feedback_cm_actu.json",
- "classement": [
-  {
-   "date": "2026-10-18",
-   "vues": 1156,
-   "portee": 1003,
-   "interactions": 20,
-   "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
-  },
-  {
-   "date": "2026-10-24",
-   "vues": 244,
-   "portee": 225,
-   "interactions": 5,
-   "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
-  },
-  {
-   "date": "2026-10-18",
-   "vues": 191,
-   "portee": 171,
-   "interactions": 5,
-   "lien": "https://www.instagram.com/reel/DeovxcBkRv_/"
-  },
-  {
-   "date": "2026-10-20",
-   "vues": 158,
-   "portee": 141,
-   "interactions": 5,
-   "lien": "https://www.instagram.com/reel/DetoG3RDRGR/"
-  },
-  {
-   "date": "2026-10-24",
-   "vues": 134,
-   "portee": 115,
-   "interactions": 0,
-   "lien": "https://www.instagram.com/reel/De4wFkgEjfv/"
+  "date": "2026-12-21",
+  "compte": "actu",
+  "source": "state/stats_actu.json (maj 2026-12-20 18 h 16 UTC), state/abonnes_actu.json (dernier point 20/12), state/feedback_cm_actu.json, travail/rapport8_actu.json",
+  "classement": [
+    {
+      "date": "2026-10-18",
+      "vues": 1156,
+      "portee": 1003,
+      "interactions": 20,
+      "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
+    },
+    {
+      "date": "2026-10-17",
+      "vues": 348,
+      "portee": 305,
+      "interactions": 4,
+      "lien": "https://www.instagram.com/reel/Dem0qqtFULu/"
+    },
+    {
+      "date": "2026-10-24",
+      "vues": 244,
+      "portee": 225,
+      "interactions": 5,
+      "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
+    },
+    {
+      "date": "2026-12-17",
+      "vues": 128,
+      "portee": 121,
+      "interactions": 1,
+      "lien": "https://www.instagram.com/reel/DhDE3kfQDgm/"
+    }
+  ],
+  "ce_qui_marche": [
+    "Pic du 18/10 : 1 156 vues, 1 003 de portée, 20 interactions (hors moyenne, source stats_actu.json)",
+    "18 posts sur 32 ont au moins une interaction (stats_actu.json)"
+  ],
+  "ce_qui_ne_marche_pas": [
+    "Médiane des 32 posts : 114 vues ; moyenne des 10 dernières : 87,1 vues, médiane 109,5 (stats_actu.json, recalculé)",
+    "Abonnés figés à 7 depuis le 26/10 (abonnes_actu.json)",
+    "Dernière publication le 17/12 : 128 vues, 0 like, 1 commentaire ; aucun commentaire au texte disponible (commentaires_actu.json vide)"
+  ],
+  "enseignements": [
+    "Le sujet d'actualité politique forte pèse plus que la forme : le seul pic vient d'un thème à la une",
+    "Garder une question ouverte en fin de légende : 18 posts sur 32 ont au moins une interaction",
+    "Rythme : aucune publication depuis le 17/12 ; le dépôt du 21/12 à 8 h n'est pas encore visible dans les stats"
+  ],
+  "test": "Test A/B du 18/10 (state/test_ab_actu.json) : aucun gagnant déterminé, à ne pas réutiliser comme acquis. Test proposé : accroche qui nomme une personne ou une institution en premier mot, sur les 4 prochains posts.",
+  "reperes_projection": {
+    "vues_mediane": 114,
+    "meilleure": 1156,
+    "vues_moyenne_10_dernieres": 87.1
   }
- ],
- "ce_qui_marche": [
-  "Pic du 18/10 : 1 156 vues, 1 003 de portée, 17 likes (« Macron au concert de Céline Dion »), hors moyenne",
-  "Le même thème revient le 25/10 (« Vendredi, Macron au concert… ») : 130 vues, 110 de portée",
-  "16 posts sur 30 ont au moins une interaction ; 39 likes au total"
- ],
- "ce_qui_ne_marche_pas": [
-  "Médiane 113,5 vues sur 30 posts ; moyenne des 10 dernières : 86,7 vues",
-  "Aucune publication depuis le 17/12 (127 vues, 120 comptes atteints, 1 commentaire)",
-  "4 posts sur 6 publiés depuis le 9/11 font moins de 60 vues (26, 55, 37, 51)",
-  "Engagement faible : 3 commentaires, 0 partage, 3 enregistrements sur 30 posts"
- ],
- "enseignements": [
-  "Le sujet pèse plus que la forme : le seul pic vient d un thème politique à la une",
-  "Les vues ne suivent pas la régularité : la fréquence de publication a chuté depuis novembre",
-  "Pas de conclusion sur les abonnés : le chiffre (7, figé depuis le 26/10) est jugé non fiable"
- ],
- "test": "Sur 4 prochains posts, accroche qui nomme une personne ou une institution en première ligne, contre 4 posts sans nom propre ; comparer les vues médianes à J+3. Échantillon trop petit (4 + 4) : indicatif seulement.",
- "reperes_projection": {
-  "vues_mediane": 113.5,
-  "meilleure": 1156,
-  "moyenne_10_dernieres": 86.7
- },
- "ecarts": [
-  "Abonnés : chiffre non fiable (0 ou figé à 7 depuis le 26/10), aucune conclusion tirée",
-  "Publications : 32 dans abonnes_actu.json contre 30 dans stats_actu.json, non résolu",
-  "Aucun commentaire récupéré (commentaires_actu.json vide) : pas de signal d audience qualitatif"
- ]
 }
