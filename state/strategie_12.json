@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "compte": "actu",
-  "type": "strategie_complete",
-  "remplace": "state/strategie_12.json du 2026-12-20 (30 publications, mediane 113,5 : corriges a 32 et 114 selon stats_actu.json maj 2026-12-20 18 h 16 UTC)",
+  "type": "resume_du_jour",
+  "remplace": "resume du jour du 2026-12-22 ; la strategie complete du 2026-12-21 (publications 32, mediane 114) est conservee dans les autres cles (objectif, monetisation, plan_action)",
   "etat": {
     "abonnes": 7,
-    "abonnes_source": "state/abonnes_actu.json (dernier point 2026-12-20) : 4 au 18/10, 6 au 25/10, 7 depuis le 26/10",
-    "publications": 32,
+    "abonnes_source": "state/abonnes_actu.json (dernier point 2026-12-22) : 4 au 18/10, 6 au 25/10, 7 depuis le 26/10",
+    "publications": 33,
     "mediane_vues_32": 114,
     "moyenne_vues_32": 152.6,
-    "moyenne_vues_10_dernieres": 87.1,
+    "moyenne_vues_10_dernieres": 94.2,
     "mediane_vues_10_dernieres": 109.5,
     "pic": {
       "date": "2026-10-18",
@@ -19,19 +19,24 @@
       "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
     },
     "derniere_publication": {
-      "date": "2026-12-17",
-      "vues": 128,
-      "portee": 121,
-      "likes": 0,
-      "commentaires": 1
+      "date": "2026-12-21",
+      "vues": 189,
+      "portee": 177,
+      "likes": 2,
+      "commentaires": 0,
+      "partages": 0,
+      "enregistrements": 0
     },
-    "posts_avec_interaction": "18 sur 32",
+    "posts_avec_interaction": "19 sur 33",
     "totaux": {
-      "likes": 45,
+      "likes": 47,
       "commentaires": 3,
-      "partages": 0
+      "partages": 0,
+      "enregistrements": 3
     },
-    "source_stats": "state/stats_actu.json (maj 2026-12-20 18 h 16 UTC), recalcule ce jour"
+    "source_stats": "state/stats_actu.json (maj 2026-12-22 14 h 55 UTC), relaye par agent 3 du 22/12 (travail/rapport3_actu.md)",
+    "mediane_vues_33": 114,
+    "moyenne_vues_33": 153.7
   },
   "objectif": {
     "cap_abonnes": 1000,
@@ -113,5 +118,27 @@
     "state/commentaires_actu.json",
     "state/messages/agent_3.json",
     "state/messages/agent_9.json"
-  ]
+  ],
+  "actions_du_jour": [
+    {
+      "quand": "2026-12-23",
+      "qui": "agent 3",
+      "action": "mesurer a J+2 les vues du 21/12 (189 au 22/12) ; reconduire le format si les vues tiennent et restent au-dessus de la mediane 114"
+    },
+    {
+      "quand": "semaine du 22/12",
+      "qui": "agent 3 / agent 6",
+      "action": "lancer le test de la semaine sur 4 posts : question ouverte en fin de legende contre legende sans question, meme format, meme heure ; mesure a J+2 (vues, portee, partages, enregistrements)"
+    },
+    {
+      "quand": "2026-12-23",
+      "qui": "agent 9",
+      "action": "recuperer le texte du commentaire du 17/12 (commentaires_actu.json vide) pour pouvoir le classer"
+    }
+  ],
+  "corrections": [
+    "Rapport agent 9 du 22/12 : le 21/12 (189 vues) n'est pas la meilleure vue depuis le 18/10 hors pic ; depuis le 18/10, le 24/10 (244 vues) est au-dessus, le 21/12 est 3e (pic du 18/10 exclu, 189 < 244).",
+    "Moyenne des 10 dernieres publications : 94,2 (et non 87,1, valeur de la strategie du 21/12 avant mise a jour)."
+  ],
+  "lecture_objectif": "Objectif de 1000 abonnes au 31/12 : non atteignable au rythme observe (7 abonnes, stables depuis le 26/10). A reformuler par un jalon realiste dans le resume de strategie complete du lundi 28/12."
 }
