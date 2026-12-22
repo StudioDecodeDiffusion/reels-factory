@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "compte": "actu",
-  "source": "state/stats_actu.json (maj 2026-12-20 18 h 16 UTC), state/abonnes_actu.json (dernier point 20/12), state/feedback_cm_actu.json, travail/rapport8_actu.json",
+  "source": "state/stats_actu.json (maj 2026-12-22 14 h 55 UTC), state/abonnes_actu.json (dernier point 22/12), state/feedback_cm_actu.json, travail/rapport8_actu.json",
   "classement": [
     {
       "date": "2026-10-18",
@@ -11,6 +11,13 @@
       "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
     },
     {
+      "date": "2026-10-24",
+      "vues": 244,
+      "portee": 225,
+      "interactions": 5,
+      "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
+    },
+    {
       "date": "2026-10-17",
       "vues": 348,
       "portee": 305,
@@ -18,11 +25,11 @@
       "lien": "https://www.instagram.com/reel/Dem0qqtFULu/"
     },
     {
-      "date": "2026-10-24",
-      "vues": 244,
-      "portee": 225,
-      "interactions": 5,
-      "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
+      "date": "2026-12-21",
+      "vues": 189,
+      "portee": 177,
+      "interactions": 2,
+      "lien": "https://www.instagram.com/reel/DhNgdZTBxku/"
     },
     {
       "date": "2026-12-17",
@@ -33,23 +40,25 @@
     }
   ],
   "ce_qui_marche": [
-    "Pic du 18/10 : 1 156 vues, 1 003 de portée, 20 interactions (hors moyenne, source stats_actu.json)",
-    "18 posts sur 32 ont au moins une interaction (stats_actu.json)"
+    "Dernière vidéo (21/12) : 189 vues, 177 comptes atteints, 2 likes ; au-dessus de la médiane (114), sous les 244 du 24/10 et les 191 du 18/10 (hors pic du 18/10)",
+    "Pic du 18/10 : 1 156 vues, 1 003 de portée, 20 interactions (source stats_actu.json)",
+    "19 posts sur 33 ont au moins une interaction (stats_actu.json)"
   ],
   "ce_qui_ne_marche_pas": [
-    "Médiane des 32 posts : 114 vues ; moyenne des 10 dernières : 87,1 vues, médiane 109,5 (stats_actu.json, recalculé)",
+    "Médiane des 33 posts : 114 vues ; moyenne des 10 dernières : 94,2 vues (médiane 109,5), recalculé depuis stats_actu.json",
     "Abonnés figés à 7 depuis le 26/10 (abonnes_actu.json)",
-    "Dernière publication le 17/12 : 128 vues, 0 like, 1 commentaire ; aucun commentaire au texte disponible (commentaires_actu.json vide)"
+    "Aucun partage et 0 enregistrement sur la dernière vidéo ; 0 partage sur l'ensemble des 33 posts"
   ],
   "enseignements": [
-    "Le sujet d'actualité politique forte pèse plus que la forme : le seul pic vient d'un thème à la une",
-    "Garder une question ouverte en fin de légende : 18 posts sur 32 ont au moins une interaction",
-    "Rythme : aucune publication depuis le 17/12 ; le dépôt du 21/12 à 8 h n'est pas encore visible dans les stats"
+    "Les vues restent dans une bande étroite : 20 posts sur 33 entre 105 et 134 vues ; le compte ne grandit pas sans pic thématique",
+    "Le sujet d'actualité politique forte pèse plus que la forme : le seul pic (1 156 vues) vient d'un thème à la une",
+    "Garder une question ouverte en fin de légende : 19 posts sur 33 ont au moins une interaction (échantillon petit, lien non prouvé)"
   ],
-  "test": "Test A/B du 18/10 (state/test_ab_actu.json) : aucun gagnant déterminé, à ne pas réutiliser comme acquis. Test proposé : accroche qui nomme une personne ou une institution en premier mot, sur les 4 prochains posts.",
+  "test": "Le test A/B du 18/10 (state/test_ab_actu.json) n'a pas de gagnant : les jobs ne sont pas reliés aux posts, à ne pas réutiliser comme acquis. Test proposé sur les 4 prochains posts : question ouverte en fin de légende (oui) contre légende sans question, même format, même heure, mesure à J+2 sur vues, portée, partages et enregistrements.",
   "reperes_projection": {
     "vues_mediane": 114,
     "meilleure": 1156,
-    "vues_moyenne_10_dernieres": 87.1
+    "vues_derniere": 189,
+    "vues_moyenne_10_dernieres": 94.2
   }
 }
