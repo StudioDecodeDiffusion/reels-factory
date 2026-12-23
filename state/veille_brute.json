@@ -1,880 +1,848 @@
 {
- "maj": "2026-12-22T21:08+00:00",
- "nb_articles": 1893,
+ "maj": "2026-12-23T09:14+00:00",
+ "nb_articles": 1628,
  "erreurs": {
   "Reporterre": "403 Client Error: Forbidden for url: https://reporterre.net/spip.php?page=backend",
   "ESA": "404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-  "L'Usine Nouvelle": "403 Client Error: Forbidden for url: https://www.usinenouvelle.com/arc/outboundfeeds/rss/"
+  "L'Usine Nouvelle": "403 Client Error: Forbidden for url: https://www.usinenouvelle.com/arc/outboundfeeds/rss/",
+  "GDELT": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=sourcecountry%3Afrance+so"
  },
  "top_par_compte": {
   "actu": [
    {
+    "sujet": "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés",
+    "score_base": 13.58,
+    "nb_articles": 22,
+    "sources": [
+     "20 Minutes",
+     "Actu.fr",
+     "BFM",
+     "CNews",
+     "France 24",
+     "Frontières",
+     "L'Express",
+     "L'Humanité",
+     "La Croix",
+     "La Montagne",
+     "Le Figaro",
+     "Le Parisien"
+    ],
+    "vitesse_8h": 0.09,
+    "preuves_tendance": [],
+    "titres": [
+     "Projet d'attentat déjoué en France : Qu'est-ce que la mouvance du \"nihilisme violent\" ?",
+     "20 centimes par colis : ces Français qui ont fait de leur appartement un point relais",
+     "\"La France est en retard dans la prévention\" : la mouvance derrière le projet d’attentat contre LFI décryptée par l’experte Alejandra Mariscal Lopez",
+     "Les médias peinent à représenter la diversité de la France, déplore l’Arcom",
+     "EN IMAGES : Le nouveau Top 20 des villes les plus peuplées de France",
+     "« On s’attendait à un coup de rabot, on a pris un coup de massue » : colère chez France Travail après l’annonce de la suppression de 900 postes"
+    ],
+    "liens": [
+     "https://www.france24.com/fr/vid%C3%A9o/20261222-projet-d-attentat-d%C3%A9jou%C3%A9-en-france-qu-est-ce-que-la-mouvance-du-nihilisme-violent",
+     "https://www.la-croix.com/economie/20-centimes-par-colis-ces-francais-qui-ont-fait-de-leur-appartement-un-point-relais-20261222",
+     "https://www.lexpress.fr/societe/justice/la-france-est-en-retard-dans-la-prevention-la-mouvance-derriere-le-projet-dattentat-contre-lfi-P7TGVLI6LNCHTISKK7UDIER4SQ/",
+     "https://www.liberation.fr/societe/les-medias-peinent-a-representer-la-diversite-de-la-france-deplore-larcom-20261222_FRUFBKQES5GELOPJOBP4JRYF6A/",
+     "https://www.20minutes.fr/diaporama/diaporama-4270965-images-nouveau-top-20-villes-plus-peuplees-france?at_medium=display&at_campaign=149",
+     "https://www.humanite.fr/social-et-economie/budget-2027/on-sattendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-colere-chez-france-travail-apres-lannonce-de-la-suppression-de-900-postes",
+     "https://www.sciencesetavenir.fr/fondamental/demographie-toulouse-detrone-lyon-et-monte-sur-le-podium-national_197018?xtor=RSS-10",
+     "https://news.google.com/rss/articles/CBMinwJBVV95cUxOZ1c5MjVYTkJueUxPRXBXNmMzd016MW5rR05xWlhmSGxrell4dDB5aUhkT1BJVXFYdk9famR2MWVZcHBJWWhYTUpjc3NMT0lud3otQkZKU3psNDFIMXdnX200NGNZZmVETlpJTjI3XzgwRjNmMUxDWUVHSWRaRkNtY2xjcG95QzZGWllvYzlITkVrOXFiU2ZkMDlwWDAtdW9PdTNIbVB3Wk0wY202STh1UWR1ejgtM2oyNWtpMXhEZEJYQ1JYdzE4c3pqMGw2dU9IcncxSmE0dEU4TVQtUGJSYzJwQnppamMyZ2hGZGlkaURvamRkMG9SYXVxQUMyMkR4OW9UNTF2ZWM1cnliTHlhTTNyMTRNWGlCbURPOEZXQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdkh3WHhLSW40NzlRNE5jd1kyOWpjZlRZVFhrcEl6UjFlbWZJY2dEbnZORVBGR3JRMzE5Rl83eUlCRjVmWXZfZy1jZ0pfVHI1eGVQVUlQUjR2eUFmVm5iSVQwM0cxeFNhaHEwY1haWnBweWxEbFhtVE1sS0V5SDhQS0NlTngyaGJXNHk2MjdfRVZwcnRMbjJhZjNNYVNsVEhCenJhSTZzRmJTanp0YXA1TnBLY2hCZzc1MkxOUS1iQ1g5THpEcHEwcWwtMFBGQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLTFfVFRTQmg1NVk0aFNOWVdIQXR0SlV3LTNZbWEtSVNPVFVacENaUF9adHVaLTFQM3l1TkNXRVp2Yk1hSmg2dnAyN0dkaTZOQS1RMWlkanp5ZFlQcmxDX3lmX043WTFoeEkxb1NBazlIX1lENkJpdVNNSXQ4Q3pra1ZEQ3ozNWhRemhSejJpanRWZ1I1Tnk2UkstMXZXa3h2SEhlcWpIV2FncDgxWTNjSVNTaGlCMlF3cTZ3VG9DUWxKQ2NQSHJYY01zMFk3YXJCSnhVbkZnT1c1X1JpQ2JiY251S2hFVHBEaFFNS0VzQmNhMW1rZFJCN05rdEpJc0Z3V3ZmMXF6U3U?oc=5",
+     "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUzhOb0xDdGJQY0k1TDNXeHNENUF6NHczRVdOcmdmLTUyWnVDa0s4Z1FHUDBCV244bk9YcnRabXBpcUtEU3l3SkxJRlFyQnhfSFRKcWVzWU41MjFoLVY0QXVKMFR6S0RLV25PS0xyRnRZV0pOWkFUNTlKT0E3QnduQ19xQmJnUnBmWVhZN3hMcV9iN0dnSUZyazU5M2gtbEdrUjdsLUlPQUxkUHBDZkVhLTRKYmRUUEpfN2pfbmI2SnRWSzdvVHBpWTByM1BTWkgweU5SMGFqT1FpMVFLVmZRbVd3VktQclJPWFBYWDQ0ejh2XzFIbEFoTU1LdzBQZmlFNW80eTZWN2FBSXI4S3c?oc=5",
+     "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZDVsUnhUSDcyb1JuZVdiVTF4REs0UlhtVG9YM2VqSWlDZnJIR1AxUEtMR2lEOVRXZmh0Q1l6SzN5VmkyTWNqUEk2WEptNGRGSkE5UlVkTGNoN2ZEblZkeC0xODZ0NUU0bTFwTTlVMmF0TWExTEw2VkE5SmdHZWVMbExTcm40U0RPSFFVUGRMMWZWaGExd2c5RndRenJYVnRHSndjWkhSVm1MdTZNM1BwMWIyUXptOFJBSTVydWt3VUU1ZldhUG5jOG9oUngxWFdhb016MXYxbWluWVAzdGhUMElNOG94bjA5M1VqU1lxbk52ZDNvaTBJNHdUckJrTDNXdFE?oc=5",
+     "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNWFFibUgtUFFmLWdEdUZsT2hsUjY0Vkd2NUx2M0U1VmJFZGpma05neTN1YUY4bVlfamFDZ0hUM0hidUp4OGlCT1NuZHZ5em9EeTloNmk3cnhucjA5d1dLR2pqS2tPUEVxWVo4UnlLXzM5SlJZdkRZVkVrN3l2QVN2Um95d09wdVdfbk5tNUtwdzhTVlQ5RzFKUHVKNFJGTHR5eFdmenBYUk5KaHlOMF9RV1FFc1ZmcU5sMnZtZjI2WXZEVFZhY3VOcldocGtvT0VSdTNGeFBiWWNCNUZSRVlKOHpmSW8zSUZIVzNta0dwVl9zMk5ZakFWR1p6SkxydnNrM0FYRUNHaUxiWU95SUNtUEU3Sy1HY1RyTTVDVHg1eGI5UTFlSHE1NnR0M2Z4SVYwVWdNSDRmNGdnbDQwNjFXaldrNjcxWXdoRjdOcjVqQjRWSS00YTAtMjVDcw?oc=5",
+     "https://news.google.com/rss/articles/CBMiigJBVV95cUxOejZEZGNUZFY4SjY0UHc5TnRtc0N5RXlEN0dxenNYOEJsOUFWYWNwRUlqT2VpeXBZQjgtLXNFNFgyUVk4YWx6OTdqQmRBVmFJNzQtNjBFZDNJUkVzdWk4QzZhQ2tsZmxyX2FZemZWdFhZcDhrdWhWZGZIUmRZNmVRejU0R3V2MU1LbUl1bXFiVWNjYU10Ym5ObmpOalZUZEk3S1BKN1VQSWtveGEyWGNqUWJ5d2NCT0MzTTNOZ0M1UGd4U3NPYW5NMVJya0tHWFJXUDVicC1EMUMyVE9rTWtWWUlqU2hWSS0yOE9WYzNUUnYzZjFCWm9YVHRhSFBKVEp6NXFBbW5oQnhBUQ?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.712,
+     "eco": 0.168,
+     "science": 0.064,
+     "qhse": 0.168,
+     "fun": 0.192
+    },
+    "score": 46.86,
+    "images": [
+     "https://i.la-croix.com/1400x933/5x5/2026/12/22/2619803-chez-anne-voisin-relais-de-la-plateforme-pickme-a-.jpg",
+     "https://www.lexpress.fr/resizer/v2/MXU3VRXSMRHYTDK3WTAJIOHXL4.jpg?auth=f15b3e362ed2a4ae6a9f5f9ee5686be5cf5376b0b1cf93aeb667f8f38c190c19&width=1200&height=630&quality=85&focal=2758%2C1611",
+     "https://img.20mn.fr/WT5Jr1pkRfqy1UmfiF7KYSk/1444x920_capitale-de-la-champagne-reims-est-la-12e-ville-la-plus-peuplee-avec-179-079-habitants"
+    ]
+   },
+   {
     "sujet": "Dette : la France empruntera 340 milliards d'euros en 2027, un nouveau record",
-    "score_base": 14.82,
-    "nb_articles": 21,
+    "score_base": 13.09,
+    "nb_articles": 18,
     "sources": [
      "Anadolu Ajansı",
+     "Assemblée nationale",
      "BFM",
+     "Banque de France",
+     "CNews",
      "Corse Matin",
-     "Entrevue.fr",
+     "Frontières",
+     "Investir Les Echos",
      "L'Indépendant",
      "La Croix",
-     "La Provence",
      "Le Dauphiné Libéré",
-     "Le Figaro",
-     "Le Monde.fr",
-     "Le Revenu",
-     "Lepetitjournal.com"
+     "Le Monde.fr"
     ],
-    "vitesse_8h": 0.52,
+    "vitesse_8h": 0.17,
     "preuves_tendance": [],
     "titres": [
      "Dette : la France empruntera 340 milliards d’euros sur les marchés en 2027, un nouveau record",
      "Déficit commercial ou déficit public : lequel menace le plus l’avenir économique de la France ?",
      "Dette : la France empruntera 340 milliards d’euros en 2027, un record",
-     "La France contrainte d’emprunter 340 milliards d’euros en 2027, un record",
-     "France/Gazole: le gouvernement veut faire durer le répit à la pompe jusqu’à fin février",
-     "Budgets 2027: le gouvernement français face à 4 motions de censure"
+     "Compte rendu de réunion n° 23 - Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l'indépendance de la France - Session 2025 – 2026 - 17e législature",
+     "Budgets 2027: le gouvernement français face à 4 motions de censure",
+     "2026 : 10 chiffres pour comprendre l'économie française au-delà du PIB"
     ],
     "liens": [
      "https://www.la-croix.com/economie/dette-la-france-empruntera-340-milliards-d-euros-sur-les-marches-en-2027-un-nouveau-record-20261222",
      "https://theconversation.com/deficit-commercial-ou-deficit-public-lequel-menace-le-plus-lavenir-economique-de-la-france-297931",
      "https://www.liberation.fr/economie/dette-la-france-empruntera-340-milliards-deuros-en-2027-un-record-20261222_C33TRDYHM5EZVOSVLDSEPMEG6M/",
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQXzF1U1lDSEVvN0RjM2RORFc0V3VldDVnWERDeVFDV1JTdjdCWUdwdnRCNTJ4eXlUa24wVVpZOU9udHdGUWZKTG0yUjRCMjY0TC1HWUd4UGtVeExwVlBqUEtXR2tqc1hsT2xmeWFwR2RPWmtSbUUyZ1lPSnoxMEc4dkdwTHZzaTVwUnZTREpZVnJtbkJpQm9PZlprb3hlbXdUd0hnUjdUMmNrWEZvSWZ3TU1EWWtlQUlT?oc=5",
-     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVDBLY21OZ2hEMTZFdjJpUHlnWTJlOF9BS0dueEJvZk1aSnRpNTJjVVFUYjRhakh1QkVBRTNxR2htbDJsWWlfTmxPNFhDT2J5dVJOS0Z0UmdMclV4R296bHU2SWkzbGhNdkRwNG0tQ1RweFZ1UThfT3hYQWd6Tkd0MmFwcE10aE5qRERxdlNMbG1ISmhKYlNReG1uQkJZNmltUnlSYWNhY1Azdmh1TENiZHRXSXZONFlNT2F1UU9pQXZ2Q09QOTV1UjhLeWJ2V2ZhOVJURnhTMlItNlJCcGdn?oc=5",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjIta3BkSjZFaGoyczBQblhkYXY1R2FaaWxGVm5yUXh0bFA0am9lc2xnYTJ3WVUxRlpqRWlUT0hYQTJmYlJZWTJfcjQ0TDBjR2h6Um10VG9vUkNOR1hCLTN6QUQxR2xaTGxYM3p4SW9pcmxYOTB1RHFwVThmVXRXcktxdFp5QkZNdm44V205eXktSVJxbGc?oc=5",
      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWkpra2ZVUHQtYkhRb3N3cGdNQUNBZzJWb250clMxRGVpYzNvOWtrQ2RuZTlVS0dYMzd1YVB3OWtuVjJ0N1dqNUJROFlPQjlPS09ySnQ5VFRYdFRFUTdMOGJib3Y5Q0otaGJJMmVvX0xDWjdMb0dMTF9DSmNuQmZFZVNyakoxeXNaQVEtWUd1cjgyVjFvckxqXzc5SGRkcEE?oc=5",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDE2eHpwc04tbGg2aGpfVFVxeFBmN0xrUVlmR1FPM1RiTERfTmthSjNIUi1FNkRNWFZJZWwteGZTLXJUM296MG8yVENVUWJ3MXIzR1NfMllMMHpycjZSelpWV0UyYUlVd0NiTFZBRWlXdkxjX2JLZWxBVUJmRW5zVkVPOU9XajQ4THEwWlA0cjBYLUJYaFB2R2JoUDZNZWlhQm8zY0wxYUpOc2M?oc=5",
      "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdV9oeUk2bnBfNVczX1U2UVl1QUJ6eVVhWlhwNFR1Q2RoN1JDck9LblVvV1pXeGJPR0V5X1dQOTFlRENsV2EtdXhrcm45X0NNQVRMa21qVXhSZE9ETTJrOThoTmV2VVFiOTZjUDRiLS05djFGMlRCcXZKakI5VDQtQzE3SUN0Wk5PSHM2X2pKeUJwS19TcTVPSDRoSms2aWJRM3cyRmVJUHFfZGRqdlZheg?oc=5",
      "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNVJTOGtiYmdnbkttbXc4dUxMTVctSWVzVm1JS3hJdzV2NkZJUEhlZkxWeHJtaTNxVl9MajUzbDR5SmhEel83WUtxLUI5SXNPcHNSb215M3l0WlJ1UW9INkRwb2dueE5pZElTUC1vU1RSVFB6dk1zaGNGTUJHZFFncHd6aDBLMnc1OXljVEVPNFJIU1dRMG14OEFiblRFRzc2cER5V0JLdWNKVDdQVkd2czJ3NHJwQ05qMEN0NHAyVGhobm1id0ZtRGRDYU5YQUdQQzJrbS1UMTFham9ZdEpOa3Fad01idw?oc=5",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjMzODJyeUItWlRJMVd4azJHNTFzeFJKWlRXd3M3dVFSX2Y5S2NSVDFmZDhpTk1UNjdKRmdqS3paQmRnQjF0NGpSMGhfYW9aNkphSXFwRjdrVzRWSDA2Y3ljVVBhVkh3UE1pV0JHMXNUMzFmX1RvQUllbERSR2gxNHlXdmJtYXJXbVhRZUlXLWtraDdtVEg0cHZSeTI3Q0ZLR2lFODIyZHdnZ25KVU11a2JlVjA?oc=5",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM1RSM181dW9IZGloRmt3RHY0NlFWNi1EY2VlaUQ0SmhxNkVlNGxNSm04TFMtMkRham5MYjR2RWpJcE4wbzAxNFdJOEUtN3pjQnJyUUNlUVRwaVZLMWVpaENOYWlCdVJvQzM1MEJYVDEzWkx5RW9nN3lpRldRZldMZ1hpNDJzVjh1a0kzWEVHQ1E5OVc2b0JFUENvcHNzVWdwQUVNSERJVl9vY0NxUFpkZTZnVjBfWkFaSGQzSg?oc=5",
      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOGVPTHJDNjJtLVdOV04yM2k5TXNieW9OcnJVSXBzdEFLTEpXbTlvbzRpSGpKWWt5Vmh6VDdDbFEzUW1BVlhvbV9YWVI1a0hrV2dxMTNMRHYyeWxDem9Xa19nb1hNaHpnSU1aSXJxT3BBV3pyZDZUMjFvNE1ERjVsdldyYjNNVy1wc2UzYkRTUno5OWxwTU5wNGhNQW1ZSnJEeDl4WVRUZ1VGNFZFZ28zTmVGOFFaUlZCMWVnQndUR0lRMU45TmQ1M2NOZVdZNVg4MmthZTN2V1o?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalhub3FYMmVfTzNIV1hueGpiRHJtUGRKdmNzV3RvMURwY3JSWjhkRkFxQU56WlE2azVqVmhjOUR3QW1RaGlqYTNBY3BFSktjdU1NMUJYVXhKbGtsSVEwMzZzNmpxQkllRUduRUNmYUM4UXZMdXJRMWM3d0VsLVNfb2xOZlJYMjRabHlGMHpSUGhhUFJWSW02amh6S3lVR09QdmdNOC1jZnp6a2hWdnFtOXhxb3FDV2JRQVhz?oc=5",
      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWngzTjIwTnF6aUNaOHpPSUw3Xy1JQW8xM1pVN0lMRlBMTHdtMjY1Y09BWjhKVkFJV1lKUXlNUFBFRGFxNk5oZmY1X1R6WkQxeTNZZWNaQTZqTUMxbl9vaDFFS0Q0S1dDS09Ga29CWEZfS2Z3eDVxMFAtWkRWcDAwMWNUV04tOFhNbUlqRDVTMUlqRENWX05LOXBEQVpvdy1hcGRZQm5hMFVOSW9mZUI1ZFgxY2xHS0pZUWpxUm9ubTFkMXF4amJwa2I0REx5ZTdLYUNR?oc=5",
      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMmVVT3JicE1QN2V0NEhob2hsbGpkSUsxbHJIWndMMHczUmlrY2gxNEpfRVJmMS1lVDNLVDRtR1hEdDVDanBqel9kZWxNOEQ3YjdZVnQ4QXZ0LTNHWGJCWXluSjVkbGtiNHhKQnBndTR3VExaS1JKNnVEODVQYk5QdDhidmVDa2laalVsTXpXZ2dmQlhrODNrU1hlNVNlaV9uNWxVaVNVX3hSbEZUd1p1RTZTZ2xYc0NYU3ZiZFdzN2Z6QkE?oc=5",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMnFoRzc3TVdRbVdFZlVFVEs2ZklVWTg2Y29oQUxrZ25vT3lyUjBYYjRuXy1BeUJWRDNLRVFkM2NIZmNaNW9faGJUdTVrMDZWZnI4SFlrUVJ4SmdXRGJIb2R2Q3J5SUR6SDU4QmJmWlhrTWpyZlpkWFZJNExrbWRBRmhoZEVhVWxjaVp6dHBIUkZURjRQVzhxekVQbWE5cm50MkU5UWcwOVpBVGM1SDYwR0Y3LW8tMkJaTXVsQU5Sdlp2TXZ0M1BFVXlQeVVCSV9HVVNfNi1Va2pIdw?oc=5"
+     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaE5BVmxnSUV5U0ZJbTFkYzdYeHlkaWFKR2hVcjcwM1FIczhMWWEzYmRscUJBUEFyZmpPQXZvd2djeDBjdkNqZUdNU1F5dEhTZmhqeEFEOXk1LThrbDJBUnd5WmZucUMwMEFlX3VOeUlzcmZHb0h1RnotRGlaNDMwN1lFaW9iVl83VWczeUNKOHJhYkV4RDdKRW9iNWxiUEUyRjYzZ3ItUHpTWTB0T1MtQTI3cWhEWnB0UllTdVg3R3lKM3MyMTlQdmFyUE9zRERJN2Zvdk1Gb0k5eDBGRV9MVXJHd1JuZm5qaW1XYkxBSkJGSXQySk5jbTNzb002QQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRENNYU1WYWJKZ2lPWGV1bTNMazJzdnN6LVBWVzlvYXNueXYxX0ZlSy0tUmN1Vng3SThwanQ2N2FLOEgzUEJfNXFrWXJTelRhMlE3Rk5jM2o5d3UxdS1UZTR0WFNCc0VLUHFjVF9tSnFGYl8xU2htTnF2VnpCWUZkX0N3SGE3M3lqMDc0azgzVlRaejcwX29fNEFBdy1JckFoaUVmZ24yMUtVcE1xY050ejJobGYyX1VzblB3TlZEYjExZmpGLVpzeUxOZGF4VGtrZHhGX182Q19sWVB6YlhnMzJ4cFBSZnBkVkRqOVZEbk1Lb21VZ1BWTEdrREhia2c?oc=5"
     ],
     "adequation": {
-     "actu": 0.669,
-     "eco": 0.409,
-     "science": 0.092,
-     "qhse": 0.202,
-     "fun": 0.074
+     "actu": 0.658,
+     "eco": 0.394,
+     "science": 0.074,
+     "qhse": 0.208,
+     "fun": 0.069
     },
-    "score": 44.59,
+    "score": 37.94,
     "images": [
      "https://i.la-croix.com/1400x933/5x5/2026/12/22/2620472-le-ministere-de-l-economie-et-des-finances-a-bercy.jpeg",
      "https://images.theconversation.com/files/777632/original/file-20261210-62-91y7hi.jpg?ixlib=rb-4.1.1&rect=0%2C251%2C3000%2C1500&q=45&auto=format&w=1356&h=668&fit=crop"
     ]
    },
    {
-    "sujet": "Toulouse dépasse Lyon : un basculement historique dans le classement des villes françaises",
-    "score_base": 11.65,
-    "nb_articles": 13,
+    "sujet": "Du Sénat à la présidentielle, le lobby pro-israélien Elnet continue d’influencer la politique française",
+    "score_base": 8.98,
+    "nb_articles": 6,
     "sources": [
-     "20 Minutes",
-     "BFM",
-     "Challenges",
+     "Infos Dijon",
      "L'Express",
-     "La Croix",
-     "Le Monde.fr",
-     "Les Echos",
      "Libération",
-     "Light ZOOM Lumière",
-     "RFI",
-     "Sciences et Avenir",
-     "republicain-lorrain.fr"
+     "Mediapart",
+     "Ouest-France"
     ],
-    "vitesse_8h": 0.08,
+    "vitesse_8h": 0.33,
     "preuves_tendance": [],
     "titres": [
-     "« Charles de Gaulle, le funambule », sur France Inter : une fresque sonore pour la postérité",
-     "\"Si Jean-Luc Mélenchon est élu, c'est l'exil direct\" : les Français fortunés en quête d'un second passeport avant la présidentielle",
-     "CŒUR DE VISITES : une agence de visites guidées à Paris à destination des entreprises",
-     "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent»",
-     "EN IMAGES : Le nouveau Top 20 des villes les plus peuplées de France",
-     "Toulouse dépasse Lyon : un basculement historique dans le classement des villes françaises"
+     "\"Pour la France, ce sera David Lisnard ou le FMI\" : l’analyse de Mujtaba Rahman, spécialiste britannique du risque politique",
+     "Escroquerie à la Sécurité sociale : le cofondateur d’Alliance Vision, Yahir Haddad, remis à la France par Israël",
+     "Le gouvernement français a versé une subvention au lobby pro-Israël Elnet",
+     "Du Sénat à la présidentielle, le lobby pro-israélien Elnet continue d’influencer la politique française",
+     "ÉCONOMIE : Adecco, Suez et Groupe Id’ées s’unissent pour créer «l’un des leaders de l’insertion en France",
+     "« On se serre les coudes » : touchés par la fin des aides aux réseaux de l’économie sociale et solidaire, les tiers-lieux veulent résister - Ouest-France"
     ],
     "liens": [
-     "https://www.la-croix.com/culture/charles-de-gaulle-le-funambule-sur-france-inter-une-fresque-sonore-pour-la-posterite-20261222",
-     "https://www.lexpress.fr/societe/si-jean-luc-melenchon-est-elu-cest-lexil-direct-les-francais-fortunes-en-quete-dun-second-passeport-MZ6MDDTUZJDH3BGASUJCXUX53Y/",
-     "https://www.challenges.fr/partenaires/vision-dexperts/coeur-de-visites-une-agence-de-visites-guidees-a-paris-a-destination-des-entreprises_647664",
-     "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/",
-     "https://www.20minutes.fr/diaporama/diaporama-4270965-images-nouveau-top-20-villes-plus-peuplees-france?at_medium=display&at_campaign=149",
-     "https://www.sciencesetavenir.fr/fondamental/demographie-toulouse-detrone-lyon-et-monte-sur-le-podium-national_197018?xtor=RSS-10",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeHpTS1M1bTV1TktqZmhLeVFaVDJLN2FhdFdaaV9lMTBpR0ZibmNxdUdXQXlQR3lBeUFXaWg1NnZTMDJyb2RQNVAwSlktcmxKYkI1MUJwMGVhc1prZDVQR1Zob1B1dVRadDY4LUwzRkRhM0FhTEsySWVHb1JWbDBaWXFUN2hiV3JHR2VHZ0VQcG15N0dzVnU5V3RvTkVraUZhejY1QkdmcWFUYldKM21ab2pISWthS2pURHFoVm15NnZqTHM3MnVnb1QxTzljYTQxNkNseWVlTy0?oc=5",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmFxYy1iSmJ5MS1kLWFtNWt2OXhhOExqNEpidDlRR2RhWE9Tem9mNXhZTlAyYWU1dC1jRnhhWW5QRlhqRGdQMDVGWGY1cjVsak1kWXNheGxHMmE0US02ZWlqeGVSUWczSGFpaUpHS1ZjYjhDQUhwRDNSUzBxUjNkajhQVWZKbkNEMXQtcURpWjJBMkJTb3c0ZG5kVk96ZWpfTlA5c1ZNVEdlY0Vjc3A2QXNrU1N5eGN5X0MxNnFuSkpHVzRoT3BBZTZkdEZBNHdKSDBsclljcUhNZ1NYYlVtdHRSdW0xdw?oc=5",
-     "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQ2FhczBJZnd1N2lLZ0JqcXVoWExyREs2WTQ2UURZNXZEZnVkZTFaeE4zNmhHdmNXYy1fU0VpbENnanI0Mm11eXJnOGEyVFlOMnRKWUMxNjI4b0dMRHlhNldPQTNkX2FsOEJUcjV0cGhsNlptZjk2cU1HUDV1SHM4ZjZTQmJvWHRLQ2tRYVBHMjZfNE9RVFNkV1dVUmIxcWVtWFFiOV9oVFdqbk5UWFh0SmJNS1BDQi1PVVk2X2Vpa04xU1dKUG9OUVR3UF9LZ2RJYkRNblpob0hfcGdDcHZwc1lrb2lGTTRJUDlwbTNzMUNnazBWbzBnMGlFQ1dIMFo2SUFWQXMtSDFRWWdPMEw4M01nUkdYejZBQ1RBM1l3Y3VJUWM?oc=5",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2dPN2NiRFNMd2Y3SVhwSE1nMUxoMEc2REQxZmY2Nm5zLUVGZVFKV0dxTENfVWFzaXRGTGk2aWlrU1IzZ1RMb084akdfUTRvbzVUUUxHNnhhcnJNRUgteV9lSGdGS1hvclltdUdsMEI4T2o2MTlVR3FaSjBNOU1XVlJyNFFrUmJRZ3FOaVFJTWNva284Qk02Wlo3T3QtUGhwV09wRUJhQmpuZw?oc=5",
-     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYnhGUEQxdE1LRmdCQXpQbHJROEtZOWpqNFRRQzhBb3IwY1ZDVzZMd1VkY2diRm5IQWtoVjY5SW5PR3BvSFB5bGhwNkZwWF9wWXJERTYwRVVyN1lMZHFzbXg3Q19vUlJQMG13NkJoY0F2U0wtUHRtRUVQYnRWUUZzUVNLYVlvaDB1X3JaRk84bUlic0ZPWVZjOWYtaHJ0NEVGbVdESDZVTjI3MTNIQzFLVVN2QkY4TnZONEJwU0xSakNDN3c4R2lhQ2Y5ejR0cTh5RlZxdGdUUHZMTW1SQmlJSVRlR05UV0E2?oc=5",
-     "https://www.republicain-lorrain.fr/faits-divers-justice/2026/12/22/des-appels-de-toute-la-france-des-menaces-le-saint-bernard-balou-agite-la-commune",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=eb2f674f-b256-4f49-b85f-0baf444b4ac8"
+     "https://www.lexpress.fr/idees-et-debats/les-marches-financiers-voient-en-david-lisnard-un-sauveur-le-decryptage-et-les-doutes-de-lexpert-AEFBH5R72NCKDEVVESKPV3KFYQ/",
+     "https://www.liberation.fr/economie/social/escroquerie-a-la-securite-sociale-le-cofondateur-dalliance-vision-yahir-haddad-remis-a-la-france-par-israel-20261222_ZAYI3OZB2NCNLMIXABMEYT7QVA/",
+     "https://www.mediapart.fr/journal/france/221226/le-gouvernement-francais-verse-une-subvention-au-lobby-pro-israel-elnet",
+     "https://www.mediapart.fr/journal/politique/221226/du-senat-la-presidentielle-le-lobby-pro-israelien-elnet-continue-d-influencer-la-politique-francaise",
+     "https://news.google.com/rss/articles/CBMipAJBVV95cUxPS3hmb0FNSmVRbmZDMGREcms0X095Y1l0RVkyWmNMa3JBbnJIYUs3LXBVTWNRNzBJMGhnMEw5YWg5N3R2d3B6VnNYNW5tWERtSzVLTXM5WXpOeUwwNEl5US1KS1RGYXdnRWFUUmY0bkVEeWFsaE83bURrZDI3SmZxRE5admdheUdwaG55R3JxVWhTc3A2ZW5rYmtJdWRpYTV0bmE1VEhWT2k4bm9uLTRlVU4wSFJBQWtpQ3pyZXByRDdQYzBONWtweEVkcGhJZDJpbHVjel9TZ2xWMHFJTkt3Y2pTdk1INzB2SlBndlNURXJxcENrRzI1MTdPaHQ0cTJvd2R0cWVuMEZvUXVrOHdGeTAxNkgxR1cyZkgxd1pLejZxTDdu?oc=5",
+     "https://news.google.com/rss/articles/CBMitgJBVV95cUxPSHhobUpzby1vVXlRMklBWWpCZ19zeGVqUkI2b201ZnBTY2d0aVllVC10d2hqOTBqYUxYU29HR0tvU0loNWo2VlotWmM4c0ItRHc0OUh6TThtanlkc0I2Xzk1R1YyMXE2bHJRMGE5VkhmUDFtZ0hHU3pmdlRhSU4wMWg4ZnBrQ2VWTnM4Sk9EUGtzWmpYZUMyWVU2LUtUUDZ0ZENZMlNwYUVKcHpzZFpEaHRCajlOX2NFMjZjQ3FvemNNTndIMi1aSFZLQjFiUnZ4Nk43OEM3b2lHSUNvMlBkMDBUZWRQRmJJNFpxYWtQXzhpSXlDNUQ1elUwbHhkc1Atc3N6UTVodG5YUUY5aDhBRzREaDFjN0czVUhOQVVvZ2M1dkN1Ym9FbVNrcFRhMTV1d01ta0Jn?oc=5"
     ],
     "adequation": {
-     "actu": 0.659,
-     "eco": 0.15,
-     "science": 0.137,
-     "qhse": 0.202,
-     "fun": 0.242
+     "actu": 0.73,
+     "eco": 0.225,
+     "science": 0.103,
+     "qhse": 0.139,
+     "fun": 0.108
     },
-    "score": 33.89,
+    "score": 32.71,
     "images": [
-     "https://i.la-croix.com/1400x933/253x141/2026/12/22/26195199-charles-de-gaulle-passe-en-revue-des-troupes-colon.jpg",
-     "https://www.lexpress.fr/resizer/v2/52HS53FOIBBYDKBY4OIOPRIU7U.JPG?auth=67b1763ad8ff44e317c35453db809576458bbeb5f3cc628654ee8de5dee43e4c&width=1200&height=630&quality=85&focal=1213%2C1223",
-     "https://img.20mn.fr/WT5Jr1pkRfqy1UmfiF7KYSk/1444x920_capitale-de-la-champagne-reims-est-la-12e-ville-la-plus-peuplee-avec-179-079-habitants"
+     "https://www.lexpress.fr/resizer/v2/NY3WGCBSNNHSHJHAQQIHPRYM7Q.JPG?auth=d6d4314226738ac0a151a285a985d49152ce80c9a77af5746858d0226a61af87&width=1200&height=630&quality=85&smart=true",
+     "https://static.mediapart.fr/etmagine/twitter/journal/files/2026/12/22/261216-img-elnet-dilcrah.jpg",
+     "https://static.mediapart.fr/etmagine/twitter/journal/files/2026/12/22/261222-img-du-senat-la-presidentielle-malgre-les-critiques-elnet-impose-son-influence-sur-l.jpg"
     ]
    },
    {
-    "sujet": "Espagne : le PP et Vox s'entendent pour prendre les commandes du Parlement, avant de négocier le futur gouvernement",
-    "score_base": 11.01,
-    "nb_articles": 8,
+    "sujet": "Espagne : après les législatives, droite et extrême droite incapables de se mettre d’accord",
+    "score_base": 8.35,
+    "nb_articles": 5,
     "sources": [
      "20 Minutes",
+     "L'Humanité",
      "La Croix",
-     "Le Figaro",
-     "Le Monde.fr",
-     "Le Point",
-     "Mediapart",
      "The Conversation",
      "Touteleurope.eu"
     ],
-    "vitesse_8h": 0.5,
+    "vitesse_8h": 0.2,
     "preuves_tendance": [],
     "titres": [
      "En Espagne, l’extrême droite négocie son arrivée au pouvoir malgré ses ennuis judiciaires",
      "France-Italie : les limites des alliances partisanes",
-     "«Une commande politique»: des mails fragilisent le premier cercle d’Édouard Philippe dans l’affaire du Havre",
      "Gironde : Quatorze parlementaires s’opposent à une « mégaprison » à Bordeaux-Gradignan et écrivent à Darmanin",
-     "Bordeaux-Gradignan : 14 parlementaires s’opposent au projet d’agrandissement de la «mégaprison»",
+     "Espagne : après les législatives, droite et extrême droite incapables de se mettre d’accord",
      "Espagne : le PP et Vox s'entendent pour prendre les commandes du Parlement, avant de négocier le futur gouvernement"
     ],
     "liens": [
      "https://www.la-croix.com/international/en-espagne-l-extreme-droite-negocie-son-arrivee-au-pouvoir-malgre-ses-ennuis-judiciaires-20261222",
      "https://theconversation.com/france-italie-les-limites-des-alliances-partisanes-299203",
-     "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre",
      "https://www.20minutes.fr/societe/4271748-20261222-gironde-quatorze-parlementaires-opposent-megaprison-bordeaux-gradignan-ecrivent-darmanin?at_medium=display&at_campaign=149",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYTZ4SFcwTk8wZlQyUS1sSTc3ZE1nWUNxZFh4MTh1eS0tYTV4NVNSU0U2c0tmMVVvdVVOVGdfbUlNaUUzeXl3Wnc2bGJidDdKdVp3OXVNSkZydmxzWTI1eWZ0MmMyNXNiZkdoQ2xSUlljZDhUU1NpZzVWZmo4MGFqV1I3NlhKeFNFa0szVC0yU1Rkckx0SHBBcXJpa2dGN1pzV0dYajRRUmEzbTM3LW96X0VBY0d6LUVtcmJ5MUxkZFJTNkI3aFVTVFZPOWNDN28?oc=5",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSEF4TXNOMWoybnM5Wm04RUhyQ1ZIanRuN3RfbDF1WFAyNmlSMjB1c2xpT1hxdDBNdm55SXRlR3psbUlWeUJKOGxWaG82UWJlUjFZTU16VUhhUVlUVE1UQi1JbEl3TnBEdjBucEo5SE9NQk11MG5zVV81NDNnZkVqcy04aFh1MGlOakd0eEpSN3EzVFVILVFvNkFpU3VJeXlMdmFLRTdXMlRQLTRVUzJodzJtTzVQVW9VbmxHcHhjWVBCOFJEUzJNaklDOGRtVUllUEhGN1ZzelY3ZDg0b05qbGliZmNVVGVHSTJ6ekZKR2x3eF90ZktPRTlaZ3I5ZWVNSlJ3?oc=5",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaS12OExJWU1HNW5nUUZFY3JLRFVQR0h0NDJhZGlfSWxUT3FSc2JMZE04LWFEdnYzYVZpM2tkbEJVWWgtdTc3alZlY1pNbFVWUFU4bUdCTTlHOGV5eEF4em85aXpmNGxVRXRyQXZxZl9yVFVlaUJ5RzVTQmxWb2dXWjQzSU13Y19faVFBQlRpTUdCbXAxbUhNQkJSNjRJSjVSeURTeW1CNlJjMjEyVGtsa3hZTnpPcXZRV1JlUmhWb0pVeGs2STRqbUlJZw?oc=5",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWhmVzdSY1MwX0t2Y3Q5UlBTaUxOQTNDaVZaQnNOaUp6UnFJU2VuZF81ZnJVdGZEUnlhOUhpRmZ6alJ6NUllTFRpdkZhT19LcDB5SmZ1bjgtWjFOR0RXWVBjOE0yZVY3MnFoQXdfbUc3QUlmRzFvTm1taUh1bUkwQm16eUpjenBRTU9FWlBzbjlvc0pzMjltb3NMZ294R1NGS1duUF8wc29UYUVZQU1tUDlENkFVWjdYTjR1SGlPQnhXSmpTTXkw?oc=5"
+     "https://www.humanite.fr/monde/espagne/espagne-apres-les-legislatives-droite-et-extreme-droite-incapables-de-se-mettre-daccord",
+     "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSEF4TXNOMWoybnM5Wm04RUhyQ1ZIanRuN3RfbDF1WFAyNmlSMjB1c2xpT1hxdDBNdm55SXRlR3psbUlWeUJKOGxWaG82UWJlUjFZTU16VUhhUVlUVE1UQi1JbEl3TnBEdjBucEo5SE9NQk11MG5zVV81NDNnZkVqcy04aFh1MGlOakd0eEpSN3EzVFVILVFvNkFpU3VJeXlMdmFLRTdXMlRQLTRVUzJodzJtTzVQVW9VbmxHcHhjWVBCOFJEUzJNaklDOGRtVUllUEhGN1ZzelY3ZDg0b05qbGliZmNVVGVHSTJ6ekZKR2x3eF90ZktPRTlaZ3I5ZWVNSlJ3?oc=5"
     ],
     "adequation": {
-     "actu": 0.672,
-     "eco": 0.176,
-     "science": 0.041,
-     "qhse": 0.136,
-     "fun": 0.091
+     "actu": 0.66,
+     "eco": 0.188,
+     "science": 0.026,
+     "qhse": 0.142,
+     "fun": 0.081
     },
-    "score": 33.46,
+    "score": 24.37,
     "images": [
      "https://i.la-croix.com/1400x933/5x5/2026/12/22/2620369-a-madrid-le-17-decembre-2026-a-proximite-du-siege-.jpg",
      "https://images.theconversation.com/files/778691/original/file-20261215-76-twxv4q.jpg?ixlib=rb-4.1.1&rect=0%2C477%2C5722%2C2861&q=45&auto=format&w=1356&h=668&fit=crop",
-     "https://static.mediapart.fr/etmagine/twitter/journal/files/2026/12/21/261221-img-une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-de-la-cit.jpg"
+     "https://img.20mn.fr/IIQJkMgkTiasaf_Itzk28Ck/1444x920_pierre-palmade-est-sorti-de-la-prison-de-bordeaux-et-purgera-sa-peine-sous-etiquette-electronique-a-son-domicile-16-avril-2025-l-humoriste-qui-a-beneficie-d-une-reduction-de-peine-pour-purger-sa-peine-suite-a-un-grave-accident-de-la-route-en-seine-et-marne-a-quitte-la-prison-de-gradignan-pres-de-bordeaux-mercredi-matin-l-humoriste-de-57-ans-est-sorti-ce-mercredi-matin-de-la-prison-de-bordeaux-gradignan-ou-il-etait-incarcere-depuis-quatre-mois-sa-s-ur-helene-est-venue-le-chercher-en-voiture-a-sa-sortie-de-prison-04-sipa-pres04sipa-0338-credit-blumberg-sipa-2504161401"
     ]
    },
    {
-    "sujet": "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque",
-    "score_base": 10.06,
-    "nb_articles": 10,
+    "sujet": "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+    "score_base": 9.47,
+    "nb_articles": 7,
     "sources": [
-     "BFM",
-     "L'Express",
-     "Le Figaro",
-     "Le Revenu",
-     "Les Echos",
-     "Ouest-France",
-     "mesinfos"
+     "Alternatives économiques",
+     "Anadolu Ajansı",
+     "Challenges",
+     "Le Journal des Entreprises",
+     "Le nouvel Économiste",
+     "Les Echos"
     ],
-    "vitesse_8h": 0.2,
+    "vitesse_8h": 0.29,
     "preuves_tendance": [],
     "titres": [
-     "26 milliards d'euros mobilisés, mais des crises qui persistent dans les Outre-mer : la Cour des comptes épingle les aides de l'État",
-     "Dette française : ces investisseurs étrangers qui peuvent fragiliser les finances de l'Etat",
-     "Immobilier de l’Etat : le chantier colossal du premier propriétaire de France",
-     "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque",
-     "Le pouvoir d'achat, première priorité des Français - 20/12",
-     "«Préserver le pouvoir d’achat des familles» : épinglée par la Chambre régionale des comptes, la maire de La Selle-la-Forge défend ses choix - Ouest-France"
+     "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+     "CŒUR DE VISITES : une agence de visites guidées à Paris à destination des entreprises",
+     "Hauts-de-France : les entreprises face à l’attentisme",
+     "France : le ministre du Travail présente quatre initiatives en faveur de l’emploi et des filières stratégiques",
+     "« Test entreprises » : pour simplifier, la France crée un conseil",
+     "Microentrepreneurs, travailleurs indépendants… cette France courtisée par David Lisnard"
     ],
     "liens": [
-     "https://www.bfmtv.com/economie/26-milliards-d-euros-mobilises-mais-des-crises-qui-persistent-dans-les-outre-mer-la-cour-des-comptes-epingle-les-aides-de-l-etat_AD-202612220577.html",
+     "https://www.alternatives-economiques.fr/france-travail-plus-de-monde-a-suivre-moins-d-argent-pour-le-faire_23-12-2026",
+     "https://www.challenges.fr/partenaires/vision-dexperts/coeur-de-visites-une-agence-de-visites-guidees-a-paris-a-destination-des-entreprises_647664",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV3gtRUktRUp2SUpFSDZlRkZPMEdMMjEzTWRQYWFNYlUyd1EtckVqb0Q4czVnZHdZd0FtdjZTTDZZRk9HNnY3RjFBM0RLSElNb2lqMFdqeHRDcWc1cFBYMjR1bUdpaHhXMVBWbzBfSVQxeTQ0VVJkbGpHSEhySjBxRUZYTEdGaFF3a3NxdlRnaDRKbnJKRHRERkVDVWZlb1ZSaFZpYVd5NG53VmJiM0hyQlZNT2pJUFMzdVJNSk1PVVA4ak9rVU9obkRUc2oySmNlV0VPM0pGc0FDMXVC?oc=5",
+     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY3JxRHFGN1NMTmVxYXpfSW12MHgxY2FON2g2d2F5SVh2Nmg0LU9IdTFfb1huQnA2cjdBZEE5V2MtcEsyaVJCRjhyZEd5bGtxVFF1WjhwR1FJQkNZMmZ5VzJWNzJXbmZqa0FneTRCYW5BY0VMYUlWelhlTG5hNThoNFF3bjBPend4aFViTlVyRGRCVlhwZXNGMTk3RHE0SXZEc0NYRUFDR19XZ1p4NU9qcXZVX095bWdxcTRqMFJibnJTTXZDSktHcDFucEhMd3lZMmxLT19mQml0cEY5dFpuUXF1MHF3aDBQeHZmbHl6OW1IWEtUNFdXcEV3?oc=5",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3ZCTEFfbFFEbXJjSjJXNldfbExITkNDWEMxTkloSHQ4QS1qTkF4Yl9SbDhxMGd0RVVUWmdrUFNad2FsUU55X0xuQXBWTHpZNXFLeDg2TnNTZU5qMEtib0JCWVRCV25NR1g3M295NmJGZ2ZkOXBwM1J1akE1NXlYWUEzejA0dkhCdThNeV9HaUFNLW11OEw5MmVJWnBjY0RlTmxuRw?oc=5",
+     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEkxb3kybGdMV2ZRb1pZWFFvVVlaQUExb1hlWnhoZlcyOFc1azRRQ2UzRkpTNTdaazZUUUdrMXFoVFFaMy16SHdnTHhxT1liUVRwLUFJRllyazBwQkRnSm1XTS1ZdWJueDNkeDVIUG9OOFdMeFc0a2dRYUp6RUYxY01IcHlQNXk4Y21UTUJfOGdKZDYwMUxBTmJWREYtY2R4clkzM3d6bzloY2h5NHA3VFFvanVkU1JLSjJoZjJnUmMwaWktVEVYOWh0cnE2dXBWcjl3aGhVbjhrcm45dlE?oc=5",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVhTY3JnZWpHUEQwOFJRQXB6TllnMVhfaHFaUkxrQzNGaFFJQnJnaXNMTmJJTE5wWnpVSEhXa3IxQUVxT0tDWUNqaXJZU0EzcE1oRWttMVZEc05JeUt1Z2F4cU5fN0J4MUE4ekgxZzVZQ01xaGFZOXFDX2s5eWZZS3NTYksteG9oVE03UnB6T0d5YVhOYS12dThqMFNJYlBKNnlkMk44V2hrZ3l0c1RuUmlPemVsdHd5SGFHTGxZeHowd0xzUU9BMXMxUWEyM0tUbWo3SWln?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.621,
+     "eco": 0.29,
+     "science": 0.268,
+     "qhse": 0.388,
+     "fun": 0.241
+    },
+    "score": 24.05,
+    "images": [
+     "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/REA11454545.jpg.webp?itok=lCyFLVhP"
+    ]
+   },
+   {
+    "sujet": "Jean-Luc Mélenchon : son parcours, son programme pour la présidentielle 2027 et les sondages",
+    "score_base": 8.34,
+    "nb_articles": 8,
+    "sources": [
+     "Challenges",
+     "L'Express",
+     "La Croix",
+     "Libération",
+     "Mediapart"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "Présidentielle 2027 : Édouard Philippe revoit sa copie pour tenter de remonter la pente",
+     "Présidentielle 2027 : Jean-Luc Mélenchon est-il malin ou bêtement obstiné ? Par Gérald Bronner",
+     "Edouard Philippe : son parcours, son programme pour la présidentielle 2027 et les sondages",
+     "Jean-Luc Mélenchon : son parcours, son programme pour la présidentielle 2027 et les sondages",
+     "\"Si Jean-Luc Mélenchon est élu, c'est l'exil direct\" : les Français fortunés en quête d'un second passeport avant la présidentielle",
+     "Un « trait d’union » entre « la gauche et les milieux économiques » : Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon"
+    ],
+    "liens": [
+     "https://www.la-croix.com/politique/presidentielle-2027-edouard-philippe-revoit-sa-copie-pour-tenter-de-remonter-la-pente-20261222",
+     "https://www.lexpress.fr/idees-et-debats/presidentielle-2027-jean-luc-melenchon-est-il-malin-ou-betement-obstine-par-gerald-bronner-FZOERFBOO5COJBOBP2CE7CRNXM/",
+     "https://www.lexpress.fr/politique/edouard-philippe-premier-ministre_1908168.html",
+     "https://www.lexpress.fr/politique/jean-luc-melenchon-fondateur-du-parti-de-gauche_1804694.html",
+     "https://www.lexpress.fr/societe/si-jean-luc-melenchon-est-elu-cest-lexil-direct-les-francais-fortunes-en-quete-dun-second-passeport-MZ6MDDTUZJDH3BGASUJCXUX53Y/",
+     "https://www.challenges.fr/politique/un-trait-dunion-entre-la-gauche-et-les-milieux-economiques-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_647718",
+     "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/",
+     "https://www.mediapart.fr/journal/france/221226/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre"
+    ],
+    "adequation": {
+     "actu": 0.637,
+     "eco": 0.2,
+     "science": 0.104,
+     "qhse": 0.116,
+     "fun": 0.143
+    },
+    "score": 22.46,
+    "images": [
+     "https://i.la-croix.com/1400x933/5x5/2026/12/22/2620413-edouard-philippe-horizons-lors-de-l-hommage-nation.jpg",
+     "https://www.lexpress.fr/resizer/v2/YJYY6Z7NSRCUXMVCKID3YVNXSU.JPG?auth=2eb173eeb5870666b4714621c778e7f977b4d2a3115b91c55817c0be1fa9b6fb&width=1200&height=630&quality=85&focal=1720%2C643",
+     "https://www.lexpress.fr/resizer/v2/OAMTAYAC3VGMTOLNTSCXFXKBWU.JPG?auth=64a5472d7f265334c265df0dc7eface0d8fa0fd715b673a98d0b752b26e40f71&width=1200&height=630&quality=85&smart=true"
+    ]
+   },
+   {
+    "sujet": "Produits structurés : ces placements garantis sur les taux français font perdre patience aux épargnants",
+    "score_base": 6.58,
+    "nb_articles": 5,
+    "sources": [
+     "L'Express",
+     "Les Echos",
+     "Ouest-France"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "Dette française : ces investisseurs étrangers qui peuvent fragiliser les finances de l'Etat",
+     "Immobilier de l’Etat : le chantier colossal du premier propriétaire de France",
+     "«Préserver le pouvoir d’achat des familles» : épinglée par la Chambre régionale des comptes, la maire de La Selle-la-Forge défend ses choix - Ouest-France",
+     "Ces grands chantiers qui coûtent toujours plus cher que prévu : « En France, on dessine d'abord, on compte ensuite",
+     "Produits structurés : ces placements garantis sur les taux français font perdre patience aux épargnants"
+    ],
+    "liens": [
      "https://www.lexpress.fr/economie/politique-economique/dette-francaise-ces-investisseurs-etrangers-qui-peuvent-fragiliser-les-finances-de-letat-YCJFDJV6UVCOJJ2JMMDA5IJBGA/",
      "https://www.lexpress.fr/economie/politique-economique/immobilier-de-letat-le-chantier-colossal-du-premier-proprietaire-de-france-C5H3LJLU2FGVDESU2U7AJWMVBU/",
-     "https://www.lefigaro.fr/secteur/high-tech/de-gre-ou-de-force-tout-le-monde-va-investir-la-ruee-d-epargnants-francais-vers-l-ia-nouvel-eldorado-a-risque-20261222",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdEJnTTJXNTRTRUp1NkNNUWZxQUNRWFk4bVNxbHRSSzhlMGtvRmI4d3RNRnVUR1J1cFd3UnViN1VKd2ZvYnhtVXlneGcybGxEM1cwLUdsYzV5TE4wcm9xTkhBaU9JNlZkZ01rbHhrWlNzM0h5TkhfTGU2WTlNSmJObTFKOGdTZjBvdXhUd0RiOW9RVk1yOWwwclVxaXpSTmpjXzA4c2xiQzAya2oxZXBJNm00WUZKMlhvZFk4MDV4Mm0xMTRXYVl1OG8xbEM3VEtzZ2c?oc=5",
      "https://news.google.com/rss/articles/CBMisAJBVV95cUxNOVE3QTV3Q1A0dm9YRmFoY3RuNDIxRjR6YVF2SG03U1ItTU9sSGY4WXE0dWxidG1JN1J6OHFIcUVrS1pETXozZ3FRWm1CRTRRMWppSGdGNTdtMy1KeEpqZFdjbFY0Sl8xZ2lUMGlnYXVVTFdQVlhOZ29Tem04TEVHdlozdHVnNE9Cb09sNnUyQWtLbGs5cHVYMDB5Q0pCSFU1cnRNRnoyQUV1WHNaNVZ1dHVCTkUteVZSem1ZenktQksxOXBodE5ONFNZR0hpYjVpMFROQ3c2QUVKeWExdFYtUktTM09PMmJzQkJ1LXU5NGRiR1lvbUF0amFTSFVJckFVWFV6aEtBVjU0X0xTX3ZHUUNpd1A4YjlVaTdhaG5Da01HMFR5ZDE2NF80Zkh4bC1M?oc=5",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWF9FZ0J4RWN1NUdjemxCTzlGaGF1VmtxQzZqdjZHTXRHQkw5X25CYnJOc0JkLXBMSzB2VEgyNmI3NFdxQVNpSEtuLXdBby1NbVlCR01IcWhvOTNsYmpaNEdvejZXNE80Wlp4djM1MUdja0gtR2tGb2IxV216UjVWX3k4NkRtQ0RTRmdKWHEyR2ZUeWRKUVlVS2wwS2c5NjhuWE8tN2Rn?oc=5",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0JGVC1PZHpZb2JZeWxvYklLVjV3akRhN0xCam11c1BsUXB3bHF3UUVFbEVBaVhlYlVkNXYxdVhadHlzU0d0WXNHdFpja0ZMTlFLN2pWX0hwX2QxWmVsa21WS1U1N05oNzNnOUNBaTFFbHhUMlRxYUVUV1NsX3NkY01lenRCbEhxOVlFOXlWLUpIb2tYNFVqREl3cTZQLWV2NWUyN2NhdG9VdDdjcm9PZXI3cy03RUxETTl4T1AwbzNMQXQ4ZVZwOWQyaWZqeGc?oc=5",
-     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdFpUWjhHZ0JUYmhoR1pjZ1hTdG1wNW5FbGNhYUFDSzd2Z2tna1ZDWEV4OGc1QTNGQThBbGdfOVVtdDB6Q3VoVERUTTlJNEJpd2p5VWpRVE52cmJuVHh6VnFDOUNPc0pYSG8yR09QaGlrYkZDWWEyemJpeW9IblRDWUJXS0Q1N3NlTF84bGplUVZXRGxFek9QbjlxMm1FaGYxTmhHSm9HRDB6TGoxY1hKc1pCaXNoN05ZN0J6RFpKR1JxdjRqOExqamdCa0Q1dkpqVW9zc25PQkVJMGhBcGtv?oc=5",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaTIzb2NDSjI2Y1FJQ21FVERnSDQ0WVVhbEJCVlFnMDVwLXpGZHM0VVhtT2RxYlhoRUxxOEFPZGVRM1BfQjJhZjNhLXNxRVI0Uk01bi04amJtNFRxVmd5R1J5ZTVMQkNhUE5kUjVoRE50dkJoaERLTmh5NjJBenRadmVFOE5SLVBjNGNGVGlaNjZLZWhKWUFycklFUE0yS2pOZWhKS2NGS0hRbFZWVTZocW5aaGJRcUJST0lsSDhjLWk0Mk1ud2lpZE9rYzFGQXBtY2p6U3VCZGVWZFRDbUhrckk0a1AyZkNqbTZpS1YxbHY?oc=5",
      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVG1BeHZMaDZSa1VQRXdiX3pyN1RZSU1fNnk3WUdPQWRJR1ZTODJDaE9KZFZiWVV2dkF2dmNCUXlZZzFzcW5yUGZ0QnpHSHRTc0Y3aS1jYzRtSURKV3FSRlJKcDVoYXZFNGFydG5tdEVWTC1OMk83clBKT0JXNFhlRjF1b0Q2c3ZreTBwb0ZnejdiVTFDT2s1OHJvTWJyS3p0eUozVlVqcFVfbVZKS3VxZmdBcDl6eTNSNWU4RV9yb0kyTk5KQWJyWkV0S09wZ3ZPdEdtUEs5UlVIcHBSSHM3eGVwZmhkSXZpVVE?oc=5"
     ],
     "adequation": {
-     "actu": 0.678,
-     "eco": 0.387,
-     "science": 0.125,
-     "qhse": 0.267,
-     "fun": 0.173
+     "actu": 0.657,
+     "eco": 0.4,
+     "science": 0.187,
+     "qhse": 0.291,
+     "fun": 0.161
     },
-    "score": 31.18,
+    "score": 19.01,
     "images": [
-     "https://io-fsly-bfmtv.cdn.nextradiotv.com/7qwm3rXxmTes_PoTh12twEXZXWM=/0x0:2048x1152/2048x0/images/Des-pietons-se-tiennent-au-dessus-de-la-houle-sur-la-cote-a-l-approche-du-systeme-tropical-Garance-a-Saint-Denis-de-la-Reunion-sur-l-ile-de-La-Reunion-territoire-francais-d-outre-mer-le-26-fevrier-2025-2041127.jpg",
      "https://www.lexpress.fr/resizer/v2/QCEC33DKWVGTTK235NRCLATLOE.jpg?auth=75c8c76e1f9e67fe6961282b54b3e477b38210719c87d707753808bb0d134ea3&width=1200&height=630&quality=85&focal=780%2C226",
      "https://www.lexpress.fr/resizer/v2/CPNABKWTKZBGFITU566TUYUWD4.jpg?auth=d238442948091c5bbd99bc0ed3588ba4d1ad7cf3d8c83fd3e134e5aca0030b03&width=1200&height=630&quality=85&focal=2633%2C1507"
     ]
    },
    {
-    "sujet": "Paris : une manifestation « à l’occasion des 49 ans d’Emmanuel Macron » dégénère, quelques débordements constatés",
-    "score_base": 11.03,
-    "nb_articles": 11,
+    "sujet": "« La complaisance de l’UEFA vis-à-vis des fascistes en Europe devient un problème »",
+    "score_base": 6.25,
+    "nb_articles": 2,
     "sources": [
-     "Actu.fr",
-     "BFM",
-     "CNews",
-     "Frontières",
-     "Le Dauphiné Libéré",
-     "Le Figaro",
-     "Le Monde",
-     "Le Monde.fr",
-     "Le Parisien",
-     "Midi Libre",
-     "Orange Actualités"
-    ],
-    "vitesse_8h": 0.09,
-    "preuves_tendance": [],
-    "titres": [
-     "Emmanuel Macron et la politique de l’offre, de la « grande transformation » au sentiment de gâchis",
-     "Vitraux de Notre-Dame : la polémique rebondit et se focalise sur l’entêtement d’Emmanuel Macron",
-     "Une manifestation organisée à l’occasion de l’anniversaire d’Emmanuel Macron entraîne des débordements",
-     "Une manifestation pour célébrer le dernier anniversaire d'Emmanuel Macron à la tête de la France dégénère à Châtelet",
-     "Paris: une centaine de personnes ont \"renversé des barrières et mis le feu à des poubelles\" lors d'une manifestation non déclarée à l'occasion de l'anniversaire d'Emmanuel Macron",
-     "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\""
-    ],
-    "liens": [
-     "https://www.lemonde.fr/politique/article/2026/12/22/emmanuel-macron-et-la-politique-de-l-offre-de-la-grande-transformation-au-sentiment-de-gachis_6824409_823448.html",
-     "https://www.lefigaro.fr/culture/patrimoine/vitraux-de-notre-dame-la-polemique-rebondit-et-se-focalise-sur-l-entetement-d-emmanuel-macron-20261222",
-     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLTFfVFRTQmg1NVk0aFNOWVdIQXR0SlV3LTNZbWEtSVNPVFVacENaUF9adHVaLTFQM3l1TkNXRVp2Yk1hSmg2dnAyN0dkaTZOQS1RMWlkanp5ZFlQcmxDX3lmX043WTFoeEkxb1NBazlIX1lENkJpdVNNSXQ4Q3pra1ZEQ3ozNWhRemhSejJpanRWZ1I1Tnk2UkstMXZXa3h2SEhlcWpIV2FncDgxWTNjSVNTaGlCMlF3cTZ3VG9DUWxKQ2NQSHJYY01zMFk3YXJCSnhVbkZnT1c1X1JpQ2JiY251S2hFVHBEaFFNS0VzQmNhMW1rZFJCN05rdEpJc0Z3V3ZmMXF6U3U?oc=5",
-     "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZDVsUnhUSDcyb1JuZVdiVTF4REs0UlhtVG9YM2VqSWlDZnJIR1AxUEtMR2lEOVRXZmh0Q1l6SzN5VmkyTWNqUEk2WEptNGRGSkE5UlVkTGNoN2ZEblZkeC0xODZ0NUU0bTFwTTlVMmF0TWExTEw2VkE5SmdHZWVMbExTcm40U0RPSFFVUGRMMWZWaGExd2c5RndRenJYVnRHSndjWkhSVm1MdTZNM1BwMWIyUXptOFJBSTVydWt3VUU1ZldhUG5jOG9oUngxWFdhb016MXYxbWluWVAzdGhUMElNOG94bjA5M1VqU1lxbk52ZDNvaTBJNHdUckJrTDNXdFE?oc=5",
-     "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNWFFibUgtUFFmLWdEdUZsT2hsUjY0Vkd2NUx2M0U1VmJFZGpma05neTN1YUY4bVlfamFDZ0hUM0hidUp4OGlCT1NuZHZ5em9EeTloNmk3cnhucjA5d1dLR2pqS2tPUEVxWVo4UnlLXzM5SlJZdkRZVkVrN3l2QVN2Um95d09wdVdfbk5tNUtwdzhTVlQ5RzFKUHVKNFJGTHR5eFdmenBYUk5KaHlOMF9RV1FFc1ZmcU5sMnZtZjI2WXZEVFZhY3VOcldocGtvT0VSdTNGeFBiWWNCNUZSRVlKOHpmSW8zSUZIVzNta0dwVl9zMk5ZakFWR1p6SkxydnNrM0FYRUNHaUxiWU95SUNtUEU3Sy1HY1RyTTVDVHg1eGI5UTFlSHE1NnR0M2Z4SVYwVWdNSDRmNGdnbDQwNjFXaldrNjcxWXdoRjdOcjVqQjRWSS00YTAtMjVDcw?oc=5",
-     "https://news.google.com/rss/articles/CBMiigJBVV95cUxOejZEZGNUZFY4SjY0UHc5TnRtc0N5RXlEN0dxenNYOEJsOUFWYWNwRUlqT2VpeXBZQjgtLXNFNFgyUVk4YWx6OTdqQmRBVmFJNzQtNjBFZDNJUkVzdWk4QzZhQ2tsZmxyX2FZemZWdFhZcDhrdWhWZGZIUmRZNmVRejU0R3V2MU1LbUl1bXFiVWNjYU10Ym5ObmpOalZUZEk3S1BKN1VQSWtveGEyWGNqUWJ5d2NCT0MzTTNOZ0M1UGd4U3NPYW5NMVJya0tHWFJXUDVicC1EMUMyVE9rTWtWWUlqU2hWSS0yOE9WYzNUUnYzZjFCWm9YVHRhSFBKVEp6NXFBbW5oQnhBUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTW93dlA2LXNSQkUwWGhTcDR0UTVRUDFmU09tcXJ4NWtVVjBIVUJkY1lBbHhEUjZaWURaLTRvR0MwMUJKbU5FTE9hb25iR0UtU0xrWHpJUDhkc25YS0M5aTVic3JhM0l6ekllaEpYQjdjT1dpSWFBYTNHZF80WklhQll3UXpSbUlaV1VOUzBpTXdFTFFJMHdoT2l6V3MxOTg2TzlfUTZEWWxHaEo2ZWxPWQ?oc=5",
-     "https://news.google.com/rss/articles/CBMijgJBVV95cUxPUzhOb0xDdGJQY0k1TDNXeHNENUF6NHczRVdOcmdmLTUyWnVDa0s4Z1FHUDBCV244bk9YcnRabXBpcUtEU3l3SkxJRlFyQnhfSFRKcWVzWU41MjFoLVY0QXVKMFR6S0RLV25PS0xyRnRZV0pOWkFUNTlKT0E3QnduQ19xQmJnUnBmWVhZN3hMcV9iN0dnSUZyazU5M2gtbEdrUjdsLUlPQUxkUHBDZkVhLTRKYmRUUEpfN2pfbmI2SnRWSzdvVHBpWTByM1BTWkgweU5SMGFqT1FpMVFLVmZRbVd3VktQclJPWFBYWDQ0ejh2XzFIbEFoTU1LdzBQZmlFNW80eTZWN2FBSXI4S3c?oc=5",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnNraTNnbFFMOV83bFFjUmlWRlJ3ejBvcFZYUzlTUHVaWmM2VDViV1ZRM3FPNkU2MGJaRGdXUmc3WTdLU3pMc3hxNE53Rk9oS1Rjbzdjd0dvVmFTWE9renRGVkI4SnhRMDRiRjRXbTB6aG5pOWxiY2ZuSkIwblFDVW5xZUNtYUZzNVAtTUZXWlZHcktKQzk3OGIxRXlUTGhiMENvRU5idGxERnJSakR1M1JqdXE4UVdxblItZEdWWFRkeGNneGdCUWwtb3hkMGRoU1YxdFFyZ0xPN2N4?oc=5",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd0gzclBBUGtrc2lsMEUwdlBMaTQ1SndGdDcxY09kYXh2cUtFZGo4WmdhRHRMZVBfRHV2S3lhSTA1bVh5NEFKelhYQnNVZjB5aFVRaThuVzJCY05SQ015Tmd3Z2d3SGpOOENldGJOZlJTNlFZbVV2cEFBQ3ZSVldheGlXdXdXVnMzdV9VZGpXUnoyaUhvdm84WjFoVjVjSzhQRUVvLXh2bWc5aUxYZmYzaktHUHNGM0VWRFNwcnE5Y2xtTDdDd2kwTWt3?oc=5",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSDlfS1V5YUZnQkZSMEk3VV9GNTdnYlF2UDJHNHZNakdnMVRmRFRQdGZvU3lhdXlOWmphbl9rNlhPUGVlMTN2Z01Ha2c0NFRTNDVmU3BYV1B1T0tZN3VMOFJJUEZsWVd0UEVZTmMyMzdZRXIxU1FhRzdyNUtGQWRjdk80eWtHMWZIQXZyYTNKVWp5SXphUXZhZDV0UlVjb0FWS1FhQTJPcEc0VHBwOHhjMG5IV0tYN1EzVFlseFYyQWNVQlRUbXNqUkt2bnc3YUpEOXY1c2RqU1B5U0tHOUl4V2p0a19qdw?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.616,
-     "eco": 0.144,
-     "science": 0.047,
-     "qhse": 0.087,
-     "fun": 0.151
-    },
-    "score": 27.49,
-    "images": [
-     "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/22/52239b7c9ab04df8fefae5b32aa48261e2b774fd1bba0bcf843ecb718810fecd.jpg"
-    ]
-   },
-   {
-    "sujet": "\"Dans une entreprise privée, on serait en plein plan social\": pourquoi 900 postes vont être supprimés à France Travail?",
-    "score_base": 9.48,
-    "nb_articles": 6,
-    "sources": [
-     "Anadolu Ajansı",
-     "L'Humanité",
-     "Le nouvel Économiste",
-     "Les Echos",
-     "RMC"
+     "Assemblée nationale",
+     "SO FOOT.com"
     ],
     "vitesse_8h": 0.5,
     "preuves_tendance": [],
     "titres": [
-     "« On s’attendait à un coup de rabot, on a pris un coup de massue » : colère chez France Travail après l’annonce de la suppression de 900 postes",
-     "France : le ministre du Travail présente quatre initiatives en faveur de l’emploi et des filières stratégiques",
-     "Microentrepreneurs, travailleurs indépendants… cette France courtisée par David Lisnard",
-     "\"Dans une entreprise privée, on serait en plein plan social\": pourquoi 900 postes vont être supprimés à France Travail?",
-     "« Test entreprises » : pour simplifier, la France crée un conseil",
-     "Stellantis : nouvelles séquences de chômage partiel dans deux usines françaises"
+     "« La complaisance de l’UEFA vis-à-vis des fascistes en Europe devient un problème »",
+     "Réaffirmation du soutien de la France à l’Ukraine, à sa souveraineté et à sa sécurité, face à la guerre d’agression de la Fédération de Russie - Dossiers législatifs - 17e législature"
     ],
     "liens": [
-     "https://www.humanite.fr/social-et-economie/budget-2027/on-sattendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-colere-chez-france-travail-apres-lannonce-de-la-suppression-de-900-postes",
-     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY3JxRHFGN1NMTmVxYXpfSW12MHgxY2FON2g2d2F5SVh2Nmg0LU9IdTFfb1huQnA2cjdBZEE5V2MtcEsyaVJCRjhyZEd5bGtxVFF1WjhwR1FJQkNZMmZ5VzJWNzJXbmZqa0FneTRCYW5BY0VMYUlWelhlTG5hNThoNFF3bjBPend4aFViTlVyRGRCVlhwZXNGMTk3RHE0SXZEc0NYRUFDR19XZ1p4NU9qcXZVX095bWdxcTRqMFJibnJTTXZDSktHcDFucEhMd3lZMmxLT19mQml0cEY5dFpuUXF1MHF3aDBQeHZmbHl6OW1IWEtUNFdXcEV3?oc=5",
-     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEkxb3kybGdMV2ZRb1pZWFFvVVlaQUExb1hlWnhoZlcyOFc1azRRQ2UzRkpTNTdaazZUUUdrMXFoVFFaMy16SHdnTHhxT1liUVRwLUFJRllyazBwQkRnSm1XTS1ZdWJueDNkeDVIUG9OOFdMeFc0a2dRYUp6RUYxY01IcHlQNXk4Y21UTUJfOGdKZDYwMUxBTmJWREYtY2R4clkzM3d6bzloY2h5NHA3VFFvanVkU1JLSjJoZjJnUmMwaWktVEVYOWh0cnE2dXBWcjl3aGhVbjhrcm45dlE?oc=5",
-     "https://news.google.com/rss/articles/CBMikwJBVV95cUxPQS1fSWVFdWsxVzVDd0pCZ2FwSFlKZllPRVd4LXdMRVFGd3JxV3hUcElfNktaaUJLTHFObmNWUVQ5bk1JZ01nM0dNazZwUFNoRm9ZenVjZTB5bVR2NTd0T09sODBlUjNtcW13U050X2VjZWlTRUczTGhNYnRCNUl2U0F1RWRJN28zV2QtQ2c2MnR4QVE2QlN2VFE5M3Z5U3VNekloWnpza200aTJXOG9rNndYOE1ER2NRTXJ0V2JOLTBXT1NoZWNkbzUyY3dfX2NCZXJrejk4bGVyODFRVUhPZ1N0U1FEMlRZSkNDU1RoSGJ4VFJSLU51bGVXU0dXUm96bWh1T3hMa2l4U05Ed1lrelJVMA?oc=5",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3ZCTEFfbFFEbXJjSjJXNldfbExITkNDWEMxTkloSHQ4QS1qTkF4Yl9SbDhxMGd0RVVUWmdrUFNad2FsUU55X0xuQXBWTHpZNXFLeDg2TnNTZU5qMEtib0JCWVRCV25NR1g3M295NmJGZ2ZkOXBwM1J1akE1NXlYWUEzejA0dkhCdThNeV9HaUFNLW11OEw5MmVJWnBjY0RlTmxuRw?oc=5",
-     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVhTY3JnZWpHUEQwOFJRQXB6TllnMVhfaHFaUkxrQzNGaFFJQnJnaXNMTmJJTE5wWnpVSEhXa3IxQUVxT0tDWUNqaXJZU0EzcE1oRWttMVZEc05JeUt1Z2F4cU5fN0J4MUE4ekgxZzVZQ01xaGFZOXFDX2s5eWZZS3NTYksteG9oVE03UnB6T0d5YVhOYS12dThqMFNJYlBKNnlkMk44V2hrZ3l0c1RuUmlPemVsdHd5SGFHTGxZeHowd0xzUU9BMXMxUWEyM0tUbWo3SWln?oc=5"
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaGlGXzliek1Lcnc4NW1mOFo1RHphWUJIbEhrQk5rMnNDTk5tVEFXWEdOTEdzQ0hiSUU0QzdTejFDZzBmaEdjdGR2c0FLZUJrdEZTQzc5bF9EcERhQ3I2LVZtSFNKYWRiMUc0NEhPUUFRNDkyUWJJYzJkdlVHX3NsWWlnaTJBYWo3QnpqNDcwd2t1TlRXdU04QU5MV2J1ZElqaUk4NWtpU3VBNE81WkhNUVE3MmNTd0RBdTFPbkNyREg1TnVPcmxmNF94bTh3TUZQVFA5NjljaEljQlRYV1JGdnRWdzRmbE5paXdpejRxQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNzV5U2tOa2FCNWswRVVjRDJNZnFqOEotektoV0xKLUlRVUpOQWxtRlJCdHJCWDcwVGUtSG05bEUwb2JsZi1WTmhTX2xOY1J5ZlJzNUljMzh2d05vWEdSZTNXdnVUa3J4ZTFOS3ZNS3hPOU5tUnYxeEpHSGZjSks3TDBXT1J6a0xDSWtGdWs3U29OOFRHOUlUME53?oc=5"
     ],
     "adequation": {
-     "actu": 0.646,
-     "eco": 0.302,
-     "science": 0.253,
-     "qhse": 0.398,
-     "fun": 0.208
+     "actu": 0.653,
+     "eco": 0.126,
+     "science": 0.035,
+     "qhse": 0.16,
+     "fun": 0.019
     },
-    "score": 26.36,
-    "images": [
-     "https://www.humanite.fr/wp-content/uploads/2026/12/france-travail.jpg"
-    ]
-   },
-   {
-    "sujet": "Les 75 foyers les plus riches de France paient seulement 26 % d'impôts : pourquoi l'impôt devient dégressif au sommet",
-    "score_base": 8.48,
-    "nb_articles": 6,
-    "sources": [
-     "Actu.fr",
-     "JeChange",
-     "LSA conso",
-     "Ouest-France",
-     "Yahoo Finance France"
-    ],
-    "vitesse_8h": 0.17,
-    "preuves_tendance": [],
-    "titres": [
-     "Le chiffre du jour. Pouvoir d’achat : 51 % des foyers français sont sous tension financière en 2026 dont 20% dans le rouge",
-     "Le coût de la vie, première préoccupation des Européens, selon un sondage",
-     "Les 75 foyers les plus riches de France paient seulement 26 % d'impôts : pourquoi l'impôt devient dégressif au sommet",
-     "Les taux n’avaient pas bougé depuis 2014 : pourquoi cette commune de Loire-Atlantique va augmenter les impôts locaux ?",
-     "Auto-entrepreneur : toutes les échéances Urssaf et impôts de 2027, mois par mois - Ouest-France",
-     "« On se retrouve étranglé » : après l’adoption du budget de l’État, des communes d’Ille-et-Vilaine ouvrent la porte à des hausses d’impôts - Ouest-France"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZ0t0aFNFenNjdkV0NUh6dl8xMVdRUlFHQmtDMFNjUHlydl9jazZyTWtpd1NSemk4SUZraWloTG9fb1cxd2hjM1NPbzhBdU1PU3R3el80dlRhOXlxVGNjNUcxa2swVWVJb1hBbU1fZ253WHpqX3cyWmIzc2tDaVliQTlXRmttZHNtaXl3UTI3Qzdicmp0OFQ2VG9Jb2trMm1yN3BRRjdXM08tRU53WEt6djV6NkQ3QUdHT2VNMGFwYjJWYUNJNU05YkJrbGlvV080bTNXUmhQT05QTVBuNmZ5NWtManNLNzFSWURDSXRNbUZ5OHNaM1lfWEQ1cGVweU0tRldiT3UtTG5wM2Riek91bjR1SDZSYzBrUE51Q3J2dw?oc=5",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVl5dXdqZ3lyWlU4c25qMlZrWERQTS1RczcxVm5iTHNFdkQ2aFpIbGZMRHp1NUdvNUZIeDQwYnl4NFFMaWxzbWVpWS0xc0JsQU9qLUxsTjZEV04tYTF2bmJXSU1tZk9PSVg3c21aSEU4QmRyVGE1cHVOYmlqN2dUb2dwaWdSUVB6UGh3cDdZNlRhUDdq?oc=5",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclpIYk5Fd01EcFA4X2ZuMHFPbUxpMWZYX3d1MVNVb3FFLXdiTjlmaFFHejFaVjU3cXdGOXgtakZvLWt0YTRnTWdHM0NUdEY0YVlyLV9tUkFhc3JCUFJPYVh3a3FkMTlfTVhqLU1xNDRxUGdXMHpTajJpa1BBVG5MWFlDXzFMdkFIM2Q4dlpwS2tvUThNZ1dTbmJqQ0dFeVl4bW9aNEhjMlowWGFRNWVROWUwN0VqdjA?oc=5",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNHk2N0hWUk0zTkFmZ3BWanNLZTNlRnhvRWRuWEtYQ2lXRHpQeldNT2E1V2Q5ZldEUXFnU0tYLUtQZHFIdmVxRjFiTUIwUUlqLVY3VVAyYkEtdXVKTkowQUdTSHpJam5pYXJCdTJjejdJY1hYaUpsaWVYSU9GN3JOZVJEQ2IxR1E3QTBCbjVvUjI1cHJWbWgwZVQyX1pDZXJsSHZkWDQzS3NwVlhWUkN4OFhjUG1XQTV5MzZENnFILTRQcjJ1d3R6cVk5c3BpeWpVUDJaOEdXSmtUN211UGZCWGdlX29LckdmdWZmS09BMU5NdEJXZ0lMYjdfY3QxZEFWUDZz?oc=5",
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTi02bFJBRTRiWUNFdEJXV2kyR3NWTmE3cEFqb09YUFRETVJmNWpvMXltQnNNdFlvcTg1X3VKQnNEbHNIb2tmQWw0UmRGLWhNVGpwY1U1YllFQUtjOTlmRHJRQlRibmM1LVFxTnB0b3QyQUVTVXNhV0YyREN3LU1Uc1QyYmJobURWdWVmMnY5NnRKemlhRlhwVWF2MmFkSGJHSUwwdnBCaTUtUnRkWkJhQUR0RzFHR0ZKMkRhY090Ui1FUkxiX3pzVFhrOU9jNW9lQ3ZZa0tqWVhheUhzaFRTclVkbXVud3pJYmcyZHBxMVpwZw?oc=5",
-     "https://news.google.com/rss/articles/CBMivgJBVV95cUxQNWdmLUhYOWFtSG5LeUcyZTl2MG8tcHZWUWhsUm1pQTFkNDJWejBpTVpZM2VEMXBxcEFzQS1IbnFYbjFhMm5WaTZmQVhmRVNBWENUVHJhSFpwTUJDNHBsbEVxeDFiQWlzYTJZOElHWFlnWnpMUVRKLW1PVU9pRVdzYldxVjJsenJfWXVHSHNwZHZXNzdCSHFsZ21CbkROOFBaNDZvSlJuc21FY3lMRFktUC1zU0p0dzNxd2J2bjRwR19WbGp5X1pvdUlzN1J4TGV2dG41RURrQmxYUGwyamhTTWtfX3VMcUQzdjdST0RiVkdLbmYxNms4UkF6WDh5V2FaUmJEaUlDc25qcldxZjdkQzZELTlXTzhCTEtfX3lkVjl6Z0U2OFZJbDRzZUZvNlctUVNPanIzR251bV9zbUE?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.654,
-     "eco": 0.538,
-     "science": 0.075,
-     "qhse": 0.259,
-     "fun": 0.088
-    },
-    "score": 24.25,
+    "score": 17.81,
     "images": []
-   },
-   {
-    "sujet": "Du Sénat à la présidentielle, le lobby pro-israélien Elnet continue d’influencer la politique française",
-    "score_base": 8.17,
-    "nb_articles": 3,
-    "sources": [
-     "Libération",
-     "Mediapart"
-    ],
-    "vitesse_8h": 1.0,
-    "preuves_tendance": [],
-    "titres": [
-     "Escroquerie à la Sécurité sociale : le cofondateur d’Alliance Vision, Yahir Haddad, remis à la France par Israël",
-     "Le gouvernement français a versé une subvention au lobby pro-Israël Elnet",
-     "Du Sénat à la présidentielle, le lobby pro-israélien Elnet continue d’influencer la politique française"
-    ],
-    "liens": [
-     "https://www.liberation.fr/economie/social/escroquerie-a-la-securite-sociale-le-cofondateur-dalliance-vision-yahir-haddad-remis-a-la-france-par-israel-20261222_ZAYI3OZB2NCNLMIXABMEYT7QVA/",
-     "https://www.mediapart.fr/journal/france/221226/le-gouvernement-francais-verse-une-subvention-au-lobby-pro-israel-elnet",
-     "https://www.mediapart.fr/journal/politique/221226/du-senat-la-presidentielle-le-lobby-pro-israelien-elnet-continue-d-influencer-la-politique-francaise"
-    ],
-    "adequation": {
-     "actu": 0.64,
-     "eco": 0.149,
-     "science": 0.043,
-     "qhse": 0.038,
-     "fun": 0.029
-    },
-    "score": 22.24,
-    "images": [
-     "https://static.mediapart.fr/etmagine/twitter/journal/files/2026/12/22/261216-img-elnet-dilcrah.jpg",
-     "https://static.mediapart.fr/etmagine/twitter/journal/files/2026/12/22/261222-img-du-senat-la-presidentielle-malgre-les-critiques-elnet-impose-son-influence-sur-l.jpg"
-    ]
    }
   ],
   "eco": [
    {
-    "sujet": "Impôt sur le revenu : quels changements pour les barèmes 2027 ?",
-    "score_base": 12.6,
-    "nb_articles": 15,
-    "sources": [
-     "20 Minutes",
-     "Atlantico",
-     "Démarches Administratives",
-     "Editions Tissot",
-     "FreshPlaza.fr",
-     "Investir Les Echos",
-     "Le Progrès",
-     "Lebrief",
-     "Magicmaman",
-     "Orange Actualités",
-     "Pleine Vie",
-     "RMC"
-    ],
-    "vitesse_8h": 0.2,
-    "preuves_tendance": [],
-    "titres": [
-     "Pouvoir d’achat : toutes ces dépenses qui ont augmenté en 2026",
-     "Impôt sur le revenu : quels changements pour les barèmes 2027 ?",
-     "Budget 2027 : impôts, retraite, maladie... Découvrez les nouvelles mesures qui vont vous concerner",
-     "Impôts: les indemnités de licenciement et rupture conventionnelle taxées à cause du budget 2027? On démêle le vrai du faux",
-     "Impôts, locations meublées, aides sociales : les mesures contestées du budget 2027",
-     "Impôts 2027 : garde, école, pension alimentaire, les dépenses liées aux enfants à déclarer"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeUE2OHg0N0U5MG9nVUJqUno3OGJ6V0RCeWlIRmtUM3FJR3E2WWFDUjhTT2hoX3NFUkdsY2t6LXN1WkktR0gwRG83SHdXWUVlQ01GZlozOXJza0FTb0d0NW5PT3ZUeG82VVIzVUljQndKYTFkWnprVjR1Q3Q1NFpFNW9RU3diQ0FjN2twaVdHUUppbjhlS2N2eTdrNA?oc=5",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0FRSnRNQWtJaXFBVmltenpzVVo3cmtYb2RzNFRGclBYYkFHM2MxYXpVVFhibHVRR0VHeFdZSFg5Y0JJSEJxZVlXZDlfelpvbzI0NnJaRElGS2VFYV8ya1BiQTRGMFhiWG5JazQ5Y0pOalJKYURpLXlOOGowaEJWNjRMY2MwNnFsR25kbEh0TmJoQVg2UGpEbXRIaER2R0p6bHN6emNzNVAyUmFqN3VaeEV1R0g?oc=5",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUlVUX1VEZHM1M3prbHVqbEd3Y0F6WjlfOTB6UmJ1MzNRT0ZFdmJyQ1AxY3FUdXB1XzJoZEtpWTA2NThzeWFpYmVNaWt0blYxNV9CRjVWNk13QVhSU2hjeUlnOUtPSjVSVG01WkY1YW5fbF9NNWlsbzZNUURhc2lWZ0MyaDljWkhmR2hzOUxzN3dNa3RKak5YM3ZnVWtPdUJXUUdwZ0ZkODZtVnU0RDBTMW40QzhldzRXQ1NJal82cExmY2RDelpncXdNd3Fkdk5ZWGFNQtIB2gFBVV95cUxQY0xZbnd1WHV0SHBQaHZnYmxweldhRnIwcm9BWVd0cUNhdHpaS2xwdnhqQUV3ZjRJMXI4eE1PUUloNmlaOEcyRXJXTmVOQWVpcHNVenBSOGNoSDNMR0Fib1VEdXJUdV9TN2Z3ZDhsd09PcG85OUpRWjlWRFhuajFiRXdjM0JGb1ladzFxSEdCcUxwdkxOSFpRRWhiZ1ZXY2I5TXhSVmg5YVBFRDdiVHFma0hIOC15M0NiVncwRXBZSzJUc3Z0UEFqOVlmV3BUMFUtOFAxNjZkZVJvdw?oc=5",
-     "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZVpkdXJwMjhyX3BwdjhKcUJnODNzcGRWRncwTkN0cU9fNjFFN3hRWjJkeVZWZnpzWnNmYllNaG8yTGpYT3Y3Zm0zeTJuTnNPWmVKWlA1RDY3SWFkcG93Ykk4TlBXSU1rZHRkMjFSeG8wTkRoakRya0doMTBTR2ZvbzNIOVFWQk0tUnlOdVFQU0FtdzVTc2l6UGZzR0d6ajBCR1VZQ3dZR3FOQ1FNRDdhaENoVmxrODYtRTFwazlxVUUzVVdmMjBTelJyOG40aHdpNnVkLXJEYi13clRJbWZvTmtZd1QwWkFvNDBwdENhTWhVVUNSZER5T3NCdjdjNHE1Uzl3SUVGZw?oc=5",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT3QwTk0xMHo0Vmt6ck4zZGNmc0YwTEVwODlSUUJKc1ZrNEllZmV1NUt0M3ZJY3dTN2g2RWNNS1FzLXdLQ2JadGpqVVRFMzhWSkN1cHJfRExfYmFWMGQwcUdQUzNIUF9lR2FuLU90NHdKcHF1b0ZTaV9VWDZaOVRfTWdIWnF4SHI1VFl3S1dOdWZfQnMtcFE?oc=5",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa2JZajdDVkptMklTOUdaMWFXSHFCTG1JUWRDYk0tSWxtczhNWC1JZ2swdUFLQkZ5OHI3S1ZFQkpoY0dDQjA4bllpQjFlc0dma08wU19TbkZMeHg2THk0cTN4bkRrTGVlaWJFaXFCanl1ZEZBMkJFeTB0aHpreGk4QjV6d1REazVCRVlZWGlPM2RPbGpuM0tYQ2Z6T2loZ21ldlMyUXk4OVNJbzYtWUE1cHd0S0pRX3pQRXdqOWx2aXRrZw?oc=5",
-     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZV9PeERkVkg2bHZXUE5yTnRpVmFxbUQxZGp1ZHBwQU5zR2ZqSmtBSjE3S3B6NFZRRlVmb3RXZFZSbWplaDFiYUpKR3VFRmFnQldMb3dxMG9OVV9NOG9DaFN5YUMwWUdYcmNfSk1iNjB2emZ3eEdtY2wtTXMwTTZGaTN1TDd5TUg5UlFGcVdGSDNiOTF5MVNuX3R0VzM5cXV1eDFuVXJieS1LZEdaQ1RMUTR2SGFOX0xuSVhNajF0d1ZFM0Vqdnc?oc=5",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS2E4UUlfeDcxd1lDejdfUXdNWU9CUTU5STJ0UzZ1TERyb2VnNUVQbVNubHF0bWhLcXlkWW5CZWRxRFNZN1UxbFQ1bmtxSnBHLUVVVnNiUkh0TGw0UDlkdDF2LWZHT1hYU1hRMnlxQWRIQzZvZzlBNVcyNGpQV0htMjkzbGd4T21JVTk2ZGJPdldPd0FETTRBbm9QZUc0QlAyOUdibEZKMmtTVUVlNVNid0ZlcWRtVEhSVzk3SFIwel9iV1dqR2g2Q1psOE1Mb0Rt?oc=5",
-     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaWx2UU5xcEJRMWhkM2FRU3dTa2pVLWlZZVJ0TWVONndHcmZKS1lQeWJEa1JGUW5HQ3Qyc3pxZVZoZU8wRk1uSlBPYnBKVEdNZ2FVVmhkaHhZTVJHMXhmYzlGbmVUVm1tdzA0Y05NTjNaSXMzY2c2VzRGelZSSF81MklxQjliemhzd0lwcnQxeFNuWTJVQXVScXdZY2ZtRzk2bTFIa3l5cExZZENBNU9rMDNfOG04b0I1N1B6RTFORGlaME5QbVdmaFpKZFhNdGVrMGE4bTVBbGxJWnZPamZ3MlBlT0p0WlJjRy10eEdwdlZFWjBBc1Y4?oc=5",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUi04WlVVZHVTVHlkVHV5QU14MG9XT2lJek9idEZMRXR6TnNYNDE2bkR2VmJYUVdCVnVwLW9kX2t3ME9hdGZ5RDg1UUpXakg3YUxnUmJKcHNkaDFhMEJPX2VqdnZGU2xyLWxKMGxZd1VyZE9WSl9yUzZIMW5oanpvU2UxdmFVN1VqLVNLWXBIMUV1ZWUxWUtJODlsVW5OVE41LVVVMTU2YmZhMjdjRFFYM08zTQ?oc=5",
-     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd0h1NUJkb0VhaGdqQnBOckI3OEVXa3J3OVZPOGRrRE14cUoySXA0TktfZzNlQTBLQUZtd3VkX2tvYlNOUkZqdkZPSGQyRWlNY0E1TzRHX3RGMnVlcjc2UDJSa05RNDJkNk5EWVZ4NFFHSXF1dVh0SUd3dXRxX1J1bFhzTUJnVVo5dUE0YUlVZlQtVl9lVGNNQ0xUc1pEZEtLYWdpUWpUQVZDdw?oc=5",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGs0cnMwdWU4aFRTaW91a0oxR3BFWkpoV192VUNTbFhNbG85dkFxTFVnaEdhdUl4Ykd0UG5hZzNvbk94Mk9LbjduelRtUVFBWDM0Ynk4QmpyUWhJUzROUEpyR0E3THd2cFBFVXk5aXdEWTRFQ2ZjZktyaC1ob3lteTdhajg2NklOZGJPX0V0X2VsNjU4akh0cFZwamo3dFFwWHBNWEx2WkZ0V2U0?oc=5",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOS1ob1BVNHFpZDNWYTZsZVNmWFhIVk1Ra2lnN3V4R05XeldlWlpraXhCVUdfWndFYl9zOUgyanhWS05NTTU2bTBhcTV3OWM1X19Md0o1a0hEYTUxTXVtbk02Wm5kNGxiQWFaT00wd3RRUEpRaGZ2VS1TLUhfWkgxeng5STk0YUpZVXBFQ2VKd2dweXJwWGNJcWR0aHQtSGVmMHZiQ0Mwaw?oc=5",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOEVwaFdoODd4RW5fZFFITDVOTHpzNi0zLXB0N0VBeXB5WTJrcFNmbk1pWS1kTFZzVkV0azl5R200WmRrZkFQRlAzT2E5ZXotd3cyekhKSy1sWVFCT3hvQlMydFAzYzIweGdmZDRkLUlKbHFMWXJrTDl5NWU4TVhDT0I4OGdjcHZsaEFZRnhSU2Nmdw?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.348,
-     "eco": 0.673,
-     "science": 0.14,
-     "qhse": 0.313,
-     "fun": 0.117
-    },
-    "score": 38.42,
-    "images": []
-   },
-   {
-    "sujet": "Inflation, taux d'intérêt, Bourse : les quatre scénarios économiques de CORUM Butler pour 2027",
-    "score_base": 11.32,
-    "nb_articles": 11,
-    "sources": [
-     "ABC Bourse",
-     "Banque de France",
-     "FranceTransactions.com",
-     "Investir Les Echos",
-     "L'Echo",
-     "Orange Actualités",
-     "Testachats",
-     "TradingView",
-     "Zonebourse Suisse",
-     "Zoom Invest"
-    ],
-    "vitesse_8h": 0.27,
-    "preuves_tendance": [],
-    "titres": [
-     "La mesure d'inflation préférée de la Réserve fédérale au menu de cette séance de mercredi",
-     "Inflation, taux d'intérêt, Bourse : les quatre scénarios économiques de CORUM Butler pour 2027",
-     "Obligations en dollar indexées sur l’inflation",
-     "Faut-il s’attendre à une forte inflation dans le futur ?",
-     "Inflation en Belgique et aux États-Unis... à suivre ce mercredi 23 décembre",
-     "Inflation, finances publiques et IA ont pesé sur les emprunts"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQUFBWmFYMTdXNEpRQklTa2JaZ2FneWdHMElwVVR5cHFTWVQtc3RZdzMwcFdmLWgtQzdBaDVHNUM4WkxTbVctbXJjWTFuZzBfbVRzNzFCTmJZQmhmX3Y1T0dMWTZ2MTZKUmd2M1lOSjdkUWJRb3pNTU5vVHFma0RUWTRYNFRUSmlKeE41ellrb2tqVGhzbk83eFpGbzE4bkZmSWR5c1BxMGF4LXFaWnhialM2OGVlWHlVWXYzSmw3TmwyRFdnUWRDU2pUdW9NTktvTkFMejNlT2pmZTFMR2FGamdUSzljQzQ1OVE3ZFFrSmo?oc=5",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUU9FaVRCNnlFb3pKNk1UNVczNVZ6a282dHJIU2xlTHdoQ1BjMlJ3NkFoQm1pUGVGN1VQaHpwaXM4OWZKZng4eXo2V3Fld1IycEllVF9yX1M1UmlnaUZwcVJiNDdtVXR0bWJhamFQbERmSUVtOENvVmkwN2x6VFNkWkFxcUJzN3lya2pxdzFpTVZORXdv?oc=5",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxORFJLVHdWZzBjTUdvM1ZjUnFWblRxekEtXzlZSGFhSVBFLVZfeVBldXNyWXd2S0toOTlGRUNMMjI4Y2EwVS1tdTg0dVNGcEc2TTl0MkU5cjJKRzBacVhpUWpZVW9rNmljSWNOd01SWERCSXVGS1VrMFY2Y2l1MXBRS3prUmdFLXVqdnYxU3Ewa0RDaDRWQnNfTWRqUElTU1ZSVHZmWA?oc=5",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVBtLWNuWjk1Z3VNY1lEOWxVWkI0MWxnWUVpa1JrYk1oRHZQa2lXejdmcmktOVVCYlRRMEJBdUxwVjNRUDR2QktRUGxmOWJzVkN6Tng2cXhmREFHUi00ZUsyUHloOGFVYko0RmkydlhRTEticWNscnRseWlEeFdGVGRsT1huczdIX0pLZjFEODVuUjFRVDRjNXBnaUh2N0hodnZvOGExUXpnNUNpRTZYY2YxQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUElRanhuNkVDZmJsOWJlUVNiVV96ZmV1U3Rad1M2VFRpMFZhZVpDWE5kazdKQ0V5VVRKUHBPOWlqdWV2SzY3aHFEY0NDS1k2X19CWl94R0xHTzRERjFrZ2V3SHBuT3V2dzM3TUE3TFczdzdFa2g2Wko3Tkx5ZzNFTDZweXdkVHpPckQwYXpYbmExbFQxSk5DR2hBSmFoZXJPZWdkNUhlV0pCbVVkR0ZhUnEzendtc19pcjh2OWM2X1FLdmV6a3IxTF9zY0Y?oc=5",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWnJWOFAzU3M5NVF6d05SN3V3X2ZWTldOZ0E0bVltUnczXzNJYVd3aHQ1WUE3M0pzUUtkdDNaTzZGXzdoMUZ5VHk1Q1R4QTR2QVVDRVpBc0UzVjVaX2FOaS1pbzh4Unl3cnlDbkdXd3J2VFZua2Z2QXh5RWJ2cVFpWWxJT014ckg5d3ZBYjlIYlRfVjVHQWdsN1ZNbGdycGJjUTJSYzZielBCcm1jaElPbU42WHI3RGJ1V2tGVw?oc=5",
-     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcnhRTXJuRktoVkJBaUdndW4wLVpzZ1daMVhWb2ptSGNiQjhIYUJRU1J0eS1RcndScnJQMnRYTzc1VF9BTUctcFZUOF9BOHZyaGtvaVZwRjEyMmNMdF94Z3l3S1BVeGxZNHFMMFJoOVNVdnNnQmZvQVpuUW52REVSQ3RpaFdtM2VzRzItQzhrZlZKQ1dneUVRMUVHSXctRkpVYnVuQkxlV3F0dm9IQkh4aFJCZ3RzdnQyMDRMWEFaN0FpX01iNEpTZHdBaDkxUl92a2hXekZhREtBeGQwR2RRRUdlWEc5c05RWHpwVQ?oc=5",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTG5hdGxUeXpxcGdUU0dEb1o2b2tBUVRBRmV0R3FRM1JlLUxHVmpfaVhkR0JTYnFPcjZHRUczVzJGdC0ycldab211RGJCOGFrZWxuWEZFckpPMkUzVkppUWdPVTNDcGhlcTh0NjBUUDg3S0dLYWMxaFhlZllHbzdqVkxUemdwNFlSdGd3cml4cE9WN0FYVFBRUWNVT19rMEZiNnFPWHhBMmtBZEdxeVhybklPRTlEVmhnamdKbS03N1RMRThzelhPNVNWTTBNR1FGY1N2dg?oc=5",
-     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1INmxFT3Y5OFJabk51NU1OREJFTHhEUW9vZVl2SFViN2I2VnNkRUhjbkp1X25MeXhlNHk4Sk5YTmJuU1I3cC0yN0xBU1hJZlVWTmFSVlFUVUpZb2hNRUZaM0J3?oc=5",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMzBSamF4Wkp0WktGTm9rZmd0QmVnXzlkemtkb1JXdmstTlE2SG05b2wtQ3BVek9lMmkyTHFCeENhOTZHeUxDZkNFVkVNa0VQaHFNRnN0ZEYtNjRhQkFaaUZwN3FXdnhQN1lxZEJlWWljcFJyUTAtVUNYRWFOOGhRSkhEN2E0a3pMdXZRZnlYMWUzVFNCeUxxVVNBTTU0SjNKSFYyNWRHbmV3SmhhMlpLYmVHWFpGU0lBdzhn?oc=5",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHRQdDhGWXlaeC11dlljVGU1bHpXQTEtbVlralIycllySEtRcHVTaUpPSDFtRTF0ZExMSUVlZ0E5NXpWaEdMeWQ2dTNzTDhiajdBVnpPeXdhRU9QWlBjRVZ1SHdMVExZdi1YdEdVYnVUazNOSmFsaldSR3lwMXNUYXgzV1VYZFFmRjk5UEYtLVE?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.282,
-     "eco": 0.592,
-     "science": 0.043,
-     "qhse": 0.148,
-     "fun": 0.01
-    },
-    "score": 25.68,
-    "images": []
-   },
-   {
     "sujet": "Budget 2027 : les mesures contestées devant le Conseil constitutionnel",
-    "score_base": 13.79,
-    "nb_articles": 20,
+    "score_base": 15.84,
+    "nb_articles": 34,
     "sources": [
-     "24 Heures",
      "Alternatives économiques",
-     "Bourse Direct",
+     "Atlantico",
+     "BFM",
      "CNews",
      "Capital.fr",
-     "La Revue politique et Parlementaire",
-     "La Télé",
-     "LaPresse News",
-     "Le Journal du Palais",
-     "Le Monde.fr",
-     "Le Temps",
-     "Le journal du Grand Paris"
+     "Contrepoints",
+     "Démarches Administratives",
+     "Editions Tissot",
+     "Faire Face - Mieux vivre le handicap",
+     "Franceinfo",
+     "Frontières",
+     "Investir Les Echos"
     ],
-    "vitesse_8h": 0.25,
+    "vitesse_8h": 0.21,
     "preuves_tendance": [],
     "titres": [
+     "Financement des Ehpad : ce que va changer la réforme prévue pour 2028",
      "Ce qu&#039;il faut retenir de la copie finale du budget 2027 après les 49.3",
-     "Loi de finances : feu vert de l'Assemblée nationale avec 210 voix pour, le texte passe au Sénat",
-     "Budget 2027 : de la gauche à la droite, les recours se multiplient devant le Conseil constitutionnel",
-     "PLF 2027 : les choix du Sénat doivent guider le gouvernement",
-     "Budget 2027 : neuf recours constitutionnels déposés pour vérifier que l’Etat ne renie pas sa parole",
-     "Budget de l'Etat 2027. Pour l'association des Maires 04 : L’État creuse la dette, les communes passent à la caisse."
+     "En 2027, l’art de panacher ses placements financiers. L’édito de Ludovic Desautez",
+     "Budget 2027 : «Le texte permet au gouvernement de stabiliser la situation», défend Nicolas Forissier",
+     "Budget 2027 : le gouvernement maintient l'effort demandé aux collectivités",
+     "Assemblée nationale : la HAC plaide pour une hausse de son budget 2027, « l’institution avait le budget le plus modeste », révèle Boubacar Yacine Diallo"
     ],
     "liens": [
+     "https://www.la-croix.com/societe/financement-des-ehpad-ce-que-va-changer-la-reforme-prevue-pour-2028-20261222",
      "https://www.alternatives-economiques.fr/ce-qu-il-faut-retenir-de-la-copie-finale-du-budget-2027-apres-les-493_21-12-2026",
-     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYUdxRUtrOHRSSFI5a0lsNXZJSGhlaGdTOEFXNGRnMzZNSnFKMXh6ZzQ3elNMX2lCMzRQZ0RSeTJuNno2dUZkakNPY0dfd2FHUjcwZnp5TnVMOUJPT01sOUZrdFhCTVpaYVJqT3I4TUhHZm1BYjZZZjhuUEI5Yk43Yi1SZWlsZUFPX1ZMdExWenVQWDY1ZHpNUDM4dHlTdmVzVDZxaDJvWXBWNFlsbDRPTkk4VVlOd2VwQU9hajFJZ0Jua0xWMWNfOWNKeVRLM0J6NHF0ZFpB?oc=5",
-     "https://news.google.com/rss/articles/CBMirAJBVV95cUxQZ1MzNklsb1ROT1RGYWVHQlBkT0lFRDJIZFZRQndsa0NnaXBwRjRqX2hXVWl3NTEwQnhtM3BaeTRYVUk1dTdGakM1TkJ3eDFhRFJkNDN6a1hZUjkwLXh2R2dKaWIxcDBrMm10NUxlYjc4ZGRfSklnejkzUzloQnJJMzZSTm5vWkNqcUhfUktkb21nQ2pQRm5oNE5VelJaMTY3N19jNVR4QU5oTzU2T3lKZ3JPX3NuQVdEaWswYkRFM201QTdWZDU2YkpTS1cyRTV3Y01WNy03VG5PSFZhTzY5NTBGMWFubDUyRXVhLUdZTWlQcUQ3ZWcxdkJmU0dKQUxSMWlfV0szTy02UWN3clpWVTV4YTlwZ3JEVzg2WXFuYWpRaU5jd1dpVlBPMDA?oc=5",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNckVRMEdhbDl4OV94ZWp0QmlvQTdSU0Ryb0RuNmxKOFdBa2pab2gwZUdFd0pqSk1ZSmRJLXRvQ1otNDFuZ2UxbWoxQ0g4akI2VDJwSVNkWVcxenpHQl9oY2FSWWIyTXFaUU9ZN3Z4eFkzMHQ3SkRxczhJTWtLcjQ2ZXBOSTdodDNELWdrcHNyOXNRa1NoT252aGZDN09KbFF6YkN5Qw?oc=5",
-     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOEZ0LWpvLWZMQjVlbmlyMkJOM2ZuS0lUUHlGeGFTRFNHdXY5X1ZqNlpQMV9KZmQtYzgyZVEwVC1XbUV0a1djeDFZMFVTSVQ0eGhFMUJUUEtyUEozRll3dWVpNm9DR01NV2ZCWnp2U0w0M3ZTOE0wQzFTUndLRkJPR2dqNlYtQTlSUmZoSWJ0ay1BQjlFUUFCd2lVTE1lWm9EZUVHeDdfNVhrT3pFZWU0NEFscWF5ZlAwSVpxYkRnUjdOd0ZJNHkyeHJLOVg2T3dZR1YwY2hEUFVMSVdNa1VjOVdzM0pGYmF5bE5tei1GYmZoNWZGS05GS1Ntc2tRUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMmU4OGY5TnlYc1Nlc2xraVI5SGN5akRvM28zcjBURUQxSmN5a3YtTUdpQmFaVF8yNG5pdlJVaERDV3UwWkctOVIta0lUVE1aT190ZmctdEJDYU9YaVh3Qy03eEtUcmlNTGNnOE9SSDhBSEY3ZzYzT1ZRa1llamFWTVVvYThSaTdpNTlqM0U2S3VmVC1ZR1Y4LVMybGJOX1dHZ1Y0U2tpcmJPTjFQYWFtektRVmRGRi1laWNwR2txZk9paUJNV2U3ODI5YmYtbEZKNHlzczFMSDg3SDQ1Zy1mYnZUbmpoY0JiUDcxcHozTkRNQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ0Y4WWk5MFAxOHpJV2RrYzdvbEF4NkdjV19jX3JXakFZcUJNeTlGVHgzWTdJNWYxZWlVN1lfZElJYnQ2LVBTLTVOdXBlTmNaUVpRc0ZBSlFyRGc5RlpEUXZSMGNrd2h6X09ZRnB6V3dKR2xldFhIOTRMTG1TY3JBcTlSSmNIVTZIRU5saWVXS1NiREFsdXY1RlJRMG5jbUhMU2RqcHc3V2NxclduZkZCcGJXUXNBSGlsZUd2djVueXZybXB2dThWQURJZU1Dcy1NR0xzYg?oc=5",
-     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRGlLVWZaLWNBNExqSnUyUjBVS1BVbTAxU1hwWjdKcGJyS1FEMjdyakdWX3BVWHFTQmhuaVgtZ0NMYjh3bmRMdDJkcGpmelBrUWZyV3pIZkhvQXRONkZsZTEwMGlILTJvQS1zRzlZUy1wVGgxT0pHYV9rdThPRjQ4RFZxSHZaZGU0c3FWdmRSRW1HbjZGSG9Pa202anJmTjIwU09SNUE2NmY1RFJhaXZhcnZ6OGpmM21Nd0c5TzhmRXpJUkRaQ3pGLTR4VUtEYS16M0tkQjhwVWhBTFMzaGJUZXBYLU8tUDFsTnMyeHhtX1QwZnFyOGh2cFFHMjVHdzg?oc=5",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLV9LUmVsc3JEeExDeS1nd0I0cmJvY2FGNWJwbnZtN1l5NHBjcXFScXlJMWpvZG4wSE1JUzRsTmczM09sUU5OR3dYTzI3V3dHS29jT0N0Mkl5bnAyUjhmZmFfTTBKcldxYkEyRF9kek5KMEZrQ09laWR1N09Gb2t6eDdhc1E4eGM0REh6Y3h4bkxEejFZSmNXTFJ5Uy1pdWVidjNhZ1dXOVZRZTUzZC0zSzFQejRQeEJJVlE?oc=5",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQl9HNDhkOE9RZTJENXRHZ3AtTmZTWlhxdm9fV1BxUWdmbm9qSVgzcVNVZkh3SkFER2VGX25PM3NCNmFhSFN0YXNoN2paMnU1Vk1qTm8ySzdVQllDUFBza3JaVEQzajcxRmIxRklUbk94aXdDSmE4b01vQ0ZQSkxULUlmWDV2bEltODRweHFyQm5TaEhN?oc=5",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZzI0TTBnZ3ZGQU9vOTRxSVdTTVptZTVENTZ0RWhWZ0tRbDdYbzVZbDFoYUtnSVZka05qY3lXUlJOdUlNMnRjbjllRVFkWGxWYzhjQmc3V0dONS03b1JjQ2ZEQkM4SW0tSTR5MWhwek5ENVVHU3ZYdk9fcG5wbW9uc2FDM24wa2lIS1AtV2QxdmtPcmUxaDQzYjlibWh3elJab09NWFl0NlFhZWdSZWZsVTU0bTJxOUxPRC1HSVZlZUc5eEllWGt5TkhRcDFvZVZVaXFwOGtqc3M4UQ?oc=5",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbW94MWZzZ2dFYTh3WlZjV1E3VXB0QWt1VzZtbUlGOUJqaVhBT0pMVWF3NGV5MEZsX3FJdnZhMzgzaXdHbUFQMzlwN1hXSEdSX1ZpVzBCUUFGZ0ZjMXNYWllsTFoyblVvcFdHaVZlUGdNOWFmSjliVHlqOTF2T3o0QWlyd1B4TUlqVnBQSVd4OA?oc=5",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTZTZjNFZWlMQVBOd0dtbDJUdjhsVnAxcmFPaXk2bUFoQWoxNHlKNnJ3S3hCcXMtck9faGFMN3paamFRRi1FY2Zsb1puWHhSQ0daNzhLanJCOXI1TEQyMWZsTmh3RjkwUk9HNksweFNTUklJeXRvSUlocEFHUWFTRlFkVHBqVlhsWUlDYkp6VXg0ZVBFQTF6VUt3UXhDN1ZWU2J3UVRBcWpTbXVsQkJocVlOSjc?oc=5",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGRmVlZrX2xfS0Z6WHppZzBSdnpHU05ZS0hUNkpzVm00UmFIaGVJeUpmWDFUSDFhSkpnUEh2QTBuNDd3Smoyald3Ql84Q2xqdENaWTc4MmJJM05hb20yeVdibGg1aDhPY1FBellobWxNeG1ST2ZFZERMNm1sUWtfV29MY0ZIeUlzUjUySW9OVU5TR0JCU2w4RFBBcXI0MGNoNXRHY0lVX2pSX201LS16eXJB?oc=5"
+     "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/37106178517127/en-2027-l-art-de-panacher-ses-placements-financiers-l-edito-de-ludovic-desautez",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTTE1eXNEQ283ZTFfR25UV3RRbThXY0xjVHJPUEJPYmc4OGlmb2N3eWZMNTdpa3pkTzN0WjhUbnBZdHM1MjFpT1BOUlZhajZiTG9FMFdGZFlXRFR2UXZRTFl3SHhoOG9CM1I1VEJLZ1pUbXJqeGN3OUI5ZFNPVDR5X3J2M0RYNHVTZVV6dm9aMnpkdExFT2JHbWZBMUJmZ3dCYnlFdDZ1VVBuODFLVUdYZXRIcTNRVE0?oc=5",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXJoTkU3MlB0a2dxZS1fVlE0clM1bkJKQTBwUzVEZUI4WWxYUElvdHF0d3hvdlp5dW9Wa1lZQmYzN0h4VzFTT0RzbXo3VVZqV0xJWFRybnd0cUxmWlBiN002V2FkQ2dKVzl2QjZEc2I3MVZtdTE3bkdvaGhxN1l2cFZFS0JzT2I5X3VGZ3M0c3ROVHA2LW85M2VWWmdkOEREeG1yaEFZWW9KdXYxekw2WXVEQmw?oc=5",
+     "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZDJ4RHQ1emlUY29ubmNpbk93MWZXb1BuVmdIQy0yM1N1Q0tjd3pUVzJHTUxpMUZ4MHQ5cXo5WDkyVEc3NjZjWERIdWRVQUQ1S2NoVml6QzVtOTZzOHdNZ01rcVllM2gwY1lVXy1IMU93U3J6MkUycUFnM2ZxSTBGR0F4Ty1uWVExLWhNUTFOYzNMejBLY0VDZFJ1azU3RkNaQTd2czRSUkpEeHU0cllZTnAxc3JTal9LTFZwenFYNmZGaXBNVUJiaWxmaVgxZDZIOWF4N0w0M0FRWmRySGR3ZjZTSkNhZ0VOdWhnZGJfeV9nbUhfbXlCQl8yQjI4d05XSEc4aGpfUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSDl3WmYxeTdNQldyTksyZG1pemYxWHI5d2ljLVpoZ1owSVN2c0RuUnBuOEU4dXhkblRXd01kTEZ1YlAwUDFQUTNUZVNSdG50VDU1UzFjRlE3VWMyMlM3aFlXQ3R5WVZyNG1FbHZhVkNsZkZrTDVzZEJ0Ry00ZVZYaC1JU0c1bEd2TEs1eWtlaXdIbEFTQUJzaEp4UXVSaDVFdUl3eTRiWlpsZUpra3FKTnFRaWRDeHZ0SC1HRkxYUFdVR3E5NjZYMU8teWo1clNwVmtHMy1KaHpMcVdadTVhV19DTQ?oc=5",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM0FRSnRNQWtJaXFBVmltenpzVVo3cmtYb2RzNFRGclBYYkFHM2MxYXpVVFhibHVRR0VHeFdZSFg5Y0JJSEJxZVlXZDlfelpvbzI0NnJaRElGS2VFYV8ya1BiQTRGMFhiWG5JazQ5Y0pOalJKYURpLXlOOGowaEJWNjRMY2MwNnFsR25kbEh0TmJoQVg2UGpEbXRIaER2R0p6bHN6emNzNVAyUmFqN3VaeEV1R0g?oc=5",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd0YtYmJXUFZOeXhFalRObFA4ODY2Tm1mNVRXbk5MQ05lWVB5bkVWR1k3LU52ZW1PQmlVWHlDQUhGYWIycTR2MUI0TEFlMXQ1aERZa0JuOTZCOS1QSi1hb252eE5RTkxwSUs4VDlGaE5uZUtNQW5pRWN3YUYyY1R2R2FtTGFhVlZzMFZJTEJ0b01tZ3ViT3IzeG4tdE5sTUkzdkpNRktra1FNNjhmRzlKYmVEY0Z1bXNZaEN1Znk0VERJaVUzMEN2S1RBV1VpM3Y3ZV9NTGVnUkJNRDh5bzBRcnNKYw?oc=5",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUlVUX1VEZHM1M3prbHVqbEd3Y0F6WjlfOTB6UmJ1MzNRT0ZFdmJyQ1AxY3FUdXB1XzJoZEtpWTA2NThzeWFpYmVNaWt0blYxNV9CRjVWNk13QVhSU2hjeUlnOUtPSjVSVG01WkY1YW5fbF9NNWlsbzZNUURhc2lWZ0MyaDljWkhmR2hzOUxzN3dNa3RKak5YM3ZnVWtPdUJXUUdwZ0ZkODZtVnU0RDBTMW40QzhldzRXQ1NJal82cExmY2RDelpncXdNd3Fkdk5ZWGFNQtIB2gFBVV95cUxQY0xZbnd1WHV0SHBQaHZnYmxweldhRnIwcm9BWVd0cUNhdHpaS2xwdnhqQUV3ZjRJMXI4eE1PUUloNmlaOEcyRXJXTmVOQWVpcHNVenBSOGNoSDNMR0Fib1VEdXJUdV9TN2Z3ZDhsd09PcG85OUpRWjlWRFhuajFiRXdjM0JGb1ladzFxSEdCcUxwdkxOSFpRRWhiZ1ZXY2I5TXhSVmg5YVBFRDdiVHFma0hIOC15M0NiVncwRXBZSzJUc3Z0UEFqOVlmV3BUMFUtOFAxNjZkZVJvdw?oc=5",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS2E4UUlfeDcxd1lDejdfUXdNWU9CUTU5STJ0UzZ1TERyb2VnNUVQbVNubHF0bWhLcXlkWW5CZWRxRFNZN1UxbFQ1bmtxSnBHLUVVVnNiUkh0TGw0UDlkdDF2LWZHT1hYU1hRMnlxQWRIQzZvZzlBNVcyNGpQV0htMjkzbGd4T21JVTk2ZGJPdldPd0FETTRBbm9QZUc0QlAyOUdibEZKMmtTVUVlNVNid0ZlcWRtVEhSVzk3SFIwel9iV1dqR2g2Q1psOE1Mb0Rt?oc=5",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzFqYUVMZHRBQVZZZld0ZXI2cmYxUk4xT0ZOOWJ2ZzNrMWVFemtob2o4b1ljT19Dd0tUN1VJdm9aeUFZSV9NZUNMY3AtejZJeVRqdWNPT1lHaFAwN1k0V1hrUmdrREw1bXB2UHFwNTI3c21qS0s0WER2OTFaTmFEX1JDNVBTUmRjMjBmRENhUFNNM3lmTm1uTUE1V2ZDRnFhU2RxNndTc0ZDTmhUcGVVV3NjUzFrRTBMZUN3?oc=5",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT2FqcjhEVnNUcTVMYm4xNUlhb0F5bG0zNzktaVhhd2c1aE5VY2VSOEVmdGo0MFlFZmI0Y2Q3R3poYVQzaHV0ajN0OHJocVhhVGVfMFV4Z3pUVXJFQnEzV1JBbnV5YmFkSHA5WE9uaDgyRV9SNjBOLUVOU0x6b3lXWVhHZ2dyMXQwZE5pSURiV3NhVmFKOGhVVmcwRy1QdVBTMDVWWUZlbEFLV3hXT2dtZ0FCZUE1UDRBMTFyaDYtbkZsbGZxRlFXeVhPNGo3VnQ4WkYyTERjanlKZw?oc=5",
+     "https://news.google.com/rss/articles/CBMihwJBVV95cUxQZVpkdXJwMjhyX3BwdjhKcUJnODNzcGRWRncwTkN0cU9fNjFFN3hRWjJkeVZWZnpzWnNmYllNaG8yTGpYT3Y3Zm0zeTJuTnNPWmVKWlA1RDY3SWFkcG93Ykk4TlBXSU1rZHRkMjFSeG8wTkRoakRya0doMTBTR2ZvbzNIOVFWQk0tUnlOdVFQU0FtdzVTc2l6UGZzR0d6ajBCR1VZQ3dZR3FOQ1FNRDdhaENoVmxrODYtRTFwazlxVUUzVVdmMjBTelJyOG40aHdpNnVkLXJEYi13clRJbWZvTmtZd1QwWkFvNDBwdENhTWhVVUNSZER5T3NCdjdjNHE1Uzl3SUVGZw?oc=5"
     ],
     "adequation": {
-     "actu": 0.424,
-     "eco": 0.533,
-     "science": 0.055,
-     "qhse": 0.234,
-     "fun": 0.055
+     "actu": 0.409,
+     "eco": 0.623,
+     "science": 0.103,
+     "qhse": 0.281,
+     "fun": 0.094
     },
-    "score": 24.15,
+    "score": 40.52,
     "images": [
-     "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/AFP__20261218__HL_XBOUZAS_3425116__v1__MidRes__FrancePoliticsNationalAssemblyNoConfi.jpg.webp?itok=HtHXYmXI"
+     "https://i.la-croix.com/1400x933/5x5/2026/12/22/2620487-la-reforme-du-financement-des-ehpad-doit-etre-gene.jpg",
+     "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/AFP__20261218__HL_XBOUZAS_3425116__v1__MidRes__FrancePoliticsNationalAssemblyNoConfi.jpg.webp?itok=HtHXYmXI",
+     "https://pictures.latribune.fr/cdn-cgi/image/format=auto,fit=cover,width=1200,height=675/media/melody/2026/12/20/xxx-1797774863_95b09345b62b699b09345b62b7db09v_.jpg"
     ]
    },
    {
-    "sujet": "Pouvoir d’achat : le gouvernement mise sur l’emploi et la revalorisation des revenus",
-    "score_base": 8.95,
-    "nb_articles": 5,
+    "sujet": "Inflation : les marges américaines creusent l’écart avec la zone euro",
+    "score_base": 14.79,
+    "nb_articles": 28,
     "sources": [
-     "Blog RCT",
-     "Infomédiaire",
-     "Le Progrès",
+     "ABC Bourse",
+     "BFM",
+     "Banque de France",
+     "Euronews",
+     "Experts du Patrimoine",
+     "FranceTransactions.com",
+     "Investing.com France",
+     "Investir Les Echos",
+     "L'Echo",
+     "NVO",
+     "Testachats",
+     "TradingView"
+    ],
+    "vitesse_8h": 0.64,
+    "preuves_tendance": [],
+    "titres": [
+     "Inflation : les marges américaines creusent l’écart avec la zone euro",
+     "L'inflation en Europe fait flamber le budget de Noël selon les pays",
+     "L'Europe attendue dans le vert avant les chiffres de l'inflation PCE aux Etats-Unis",
+     "La mesure d'inflation préférée de la Réserve fédérale au menu de cette séance de mercredi",
+     "Inflation, taux d'intérêt, Bourse : les quatre scénarios économiques de CORUM Butler pour 2027",
+     "Hausse prudente en vue en Europe avant l'inflation américaine"
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEpsQzFNMlVPeTNxcnJmMXFNaEdQSFlUX1JubVI5YzVlMFpaMG5zQ3JBUnExYVpITm8wVHZMTl9mRkZJOXhSN1ctSHYyZ2J3Qk1oSlMyZ19sN2VMaEFmWXZudG8wNGxzRzFIcnBWRUstZzFuRFBydFpLTTZrQnZSalJmakNONXEyZU9nOE8yTVZTRWRUU1ZyN3FpVlpsTjJpNFhqNDFUTQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOclFNVnA2clplak14X3RaUHJUYlhFSThKR3VPcUFaUG5PYTFieDdhWHFwWHZJUGVpWkE5UWtuRUVyam1nOHhLRGc0SXdJbktZaWwxTGt5YUVJN1lmZWRPNHN6YkF6SWtTZGEzVjlLSnpSNGJuR3FhenkxR2d4amFySVN1alc0VDRMSjBGT3ZUVWl5cTZ6SllZYU5vLTB1QWoyYTlV?oc=5",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjZmZzBVazI0c3E5LTBaa3hVXzYwbld5WlJCQmNOZEliZEJzVk1aNk5tTDkzMHNXNjhVQTM0VjlNdVRkVi1tTWVlbkRiRnFDbERYc0lQUXlFdjZuU2VyZWRJVFV1cjM5WjktUl9vUFctM0FtNEJORGM4cjdNTjBHdXFQMUM2QmtqZGVvTDZjX1pmalI4bVlMY2FVcVliSDVzZGVYcVE3WTg0eEhFQWEtZnZBekZyWVZEN3dQMllR?oc=5",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQUFBWmFYMTdXNEpRQklTa2JaZ2FneWdHMElwVVR5cHFTWVQtc3RZdzMwcFdmLWgtQzdBaDVHNUM4WkxTbVctbXJjWTFuZzBfbVRzNzFCTmJZQmhmX3Y1T0dMWTZ2MTZKUmd2M1lOSjdkUWJRb3pNTU5vVHFma0RUWTRYNFRUSmlKeE41ellrb2tqVGhzbk83eFpGbzE4bkZmSWR5c1BxMGF4LXFaWnhialM2OGVlWHlVWXYzSmw3TmwyRFdnUWRDU2pUdW9NTktvTkFMejNlT2pmZTFMR2FGamdUSzljQzQ1OVE3ZFFrSmo?oc=5",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUU9FaVRCNnlFb3pKNk1UNVczNVZ6a282dHJIU2xlTHdoQ1BjMlJ3NkFoQm1pUGVGN1VQaHpwaXM4OWZKZng4eXo2V3Fld1IycEllVF9yX1M1UmlnaUZwcVJiNDdtVXR0bWJhamFQbERmSUVtOENvVmkwN2x6VFNkWkFxcUJzN3lya2pxdzFpTVZORXdv?oc=5",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4QU9PY2RxQjhEQ1paZ3BubjJfSE8xUUVnV3BfbDNzMURkbl9vN2pYZ2ZRQW51UUNXR1E3Ul9QcWJaZGhPRjlIQ3doLU1qMnJONGRKeEZUb0I5LXVhS1ZCX05HUTVjMHBFLThDcEtBaVVyQ3lCRkE4?oc=5",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOS0w4QktwazdkOTZTWHFkRFRNa2txT2xROFpBeTNVSkJjV2hvUmVFVzNFMzF2MkZCbnBVRXQ3dzhYUDhOdnVlWjBSd2g2U0lFeWxJdTU5c0k2aU9tcFdMamtpQVNhdzI3QTZDQi1IeFFfaVM0STZiYU9rT1ltSEREUmQ0d1NaUUcyMEUzenhtYktOZ1BnWDlvaXBFX05teGVuUnRQUkRscXdOY2ctZW1BWjJpcnFQakJwUGNsOGx0WTJhT2JVcWx3U1dnSUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWZUYVliYnVKV1B0Q1ZKR0FDdkpyeEVRWGZxTlc2dThNSDROckItMTFFZVpEU1VDMFBZWkI2VmVpMjlWcG9odURsRm1TRG4yMVN1cjRTZEEyTjBGa1IySkJaWXRxVTRHeW5jUXlKTFJvdFlzcmFLY0lycERyYTc5RUFKTFY0RjY3bTg0ZlNFNGFQOHJ1UWtiYnpmTG52eFM1N3p2YVJxY3FUdmJwSEZQMEQyN19OWjNSWVc4TW1qejFzMVE?oc=5",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHRXeDVZYmNzUm9jTW16MVZ6UDhwVloyVFpqQmRzeXNWbUowZFVEaXg1R1AzVHhaVTVBa2tpQ0R4Uk9YOVh0T2ZCcGYtWmJiekxXcGlxMHNLMHY1RHY5MGJkd29sS19OQXJadmZwYXZNekxXdWc0T0VKUVdsR2ZNYW1RYjYwUkFMSWFLREs2emE3cGhEVW5sRk91a1gwMkZwVE5fQXFKdkFuQ2Nod2ZpdmRUZkNzWnhZNExaUg?oc=5",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRW1HNW4tOGpZeDVia2tGa0w2M3JlcDMzaFluUjFoRHZKT1FGU1NPQnZiRjJGS3I5OEZqTTc4NURpc3lXUTFLUlByR0dyM1JKZmlNc0UwUm9vVnhQYTIxSkQzeGlsNlpSVkJkMnNQUWhuUXRYOV9sbUZxQm9Jc2J3OUR1UjRna0pZU1Nka0hXYjJHRmUwRnc3RWRNVU5iUXo0R0ItRnp4NEtOVDU0QnRuenF6Yl9mOHJscWFTVzRhQkJMWWFnLWhPMnM5VUI?oc=5",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVGVISlpMdFk1V18tbWdYMUFOdTc5WXdMckhnV0dfZmRHLU1HaWF1YXBpcS1qYVFvWlVxcWRBcFdRbjZOQVFuUnJ0cDB3UFJfVHRpWklaOEswbE5kQTBxcDdWaWpRS0pUOTNSMGM5QmJqaDN3YmNGYmVTVVV6dG9hMHgxczBSZS0xYy0xWDdNSzNTUWloVDFsNk0yTnVWUnhqRGpwUVBMSi0yVEsyeng0UjdB?oc=5",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1JxM0Fpb2RuelZtX05aVFh2WFF1QXNwX2xKUkJEREhlRU5SSTEzb0p6X3BnN1lSOHJ3bkhSOVU1d2VTbHJPajBaNkJDTEFBaDFZdTNxUzdrWm95SlhQVVFrVy1XVmQ5RF9ERkZoTlphc1I0VkRBZkZ0RzdWSlFOSlROSlVENUxSa3Joakh3NTJFZWdMS3JyRTZ0Q1JSS3FQRUdGbTdwTVI5bGlQZEVtcnFMRTFwV25YdEgycHdBRHBWYTg2ZUtJQkNXX191VXJ4d2c?oc=5",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUDdXWERqMFhqUEJDTk9pejFlNGJuZnlyUUJ0LW9lSU1wNERkSlhFbV9uelMzanEzSnRIS3haODZndkNTZFNocnZWNVZDMURvQzR5dE1BMXIybkZ6T2JBWXNaZEdCV3ZickU4VHB2QnNMeldjWS10WXkzZmlhWHh2U1VyRDlhZzJvZlRXUTZfTmVxbkt1N0tXZ3ZLbHNyLW5QZ2hhS2hqZS1wZkMtb1REdHpQRk9lcklnb3RsTzlkVjl3dnlJanVoTmE2X1lzQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbmk2S0JIc3M3aFdwbVc2MTZ6dzFYZHRPSlZuZGNVRk1wZmpFSjluZTRNc3hDeHdaaFB0akZPMUduWVI5UjRmd3EwUWZwZlJDT3NyQS1BSVdpeWpEUklGemYyeHFnVmhZSEs4Q2kwZEwtQk96TXpzVjlqVEdOLXhlaVk3U2o2ZlJmWGlSQmV6MkpBb05jNUZNWTloaFlLeTJlUEVEMFVya0ZYeWNuZmtzdTQyYzJidS1uYXZuRVFhT05KaU5McmhQcnAyMVNyQQ?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.362,
+     "eco": 0.544,
+     "science": 0.034,
+     "qhse": 0.16,
+     "fun": 0.033
+    },
+    "score": 27.28,
+    "images": []
+   },
+   {
+    "sujet": "Notre pouvoir d'achat va-t-il encore baisser en 2027 ?",
+    "score_base": 9.04,
+    "nb_articles": 7,
+    "sources": [
+     "20 Minutes",
+     "Experts du Patrimoine",
+     "Les Echos",
+     "Orange Actualités",
      "RTL Info",
-     "هبة بريس"
+     "Sudinfo"
     ],
-    "vitesse_8h": 0.4,
+    "vitesse_8h": 0.14,
     "preuves_tendance": [],
     "titres": [
-     "Pouvoir d’achat : le gouvernement mise sur l’emploi et la revalorisation des revenus",
-     "Panissières. Hausse des salaires des employés et des tarifs communaux",
-     "Pourquoi les salaires des piliers droits dégringolent en Top 14 ? Analyse d’un mécanisme bien particulier",
-     "Les employeurs bientôt moins taxés sur les salaires : deux mesures approuvées par le gouvernement",
-     "L’accès à l’emploi, principal levier pour améliorer durablement les revenus (Mme El Mansouri)"
+     "Pouvoir d’achat : toutes ces dépenses qui ont augmenté en 2026",
+     "Comment expliquer que la perte de pouvoir d’achat est plus importante qu’en 2022 ? Les explications d’un économiste",
+     "Marschall Truchot : Pouvoir d'achat, 2027 sera-t-elle pire que 2026 ? - 22/12",
+     "Notre pouvoir d'achat va-t-il encore baisser en 2027 ?",
+     "Chute du pouvoir d’achat en 2026 : le pire reste à venir... en 2028, « on va se rendre compte qu’un agent IA remplace deux personnes, quatre, dix...»",
+     "Apprentissage : un millésime 2026 qui limite la casse malgré l'atonie économique"
     ],
     "liens": [
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUU1QUnQ4aUVwa0otZUlqazd6MVBKSnpmSTdQMWRmR0lKaDJ0NnlNUW1iSjJtbjZwNW90RklhQjBkQTY2M0pFU1pOSEd3RkJrWXZsTGJ5TzQzU0pzVWpSRzk1N1ZGNl9kVHg3QlZGU2hEcEZHakZuRS1URjdJeEc2QURNTkVPYTF5T2VtNS1LRQ?oc=5",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnRBZU5zQXZ4MWdNQ2JlclpqeEpLRGJXaHhYNXkxb1p4b2JiOENjWl90T0hzQWNvWVJnVTFwQjVSZF9jZ2QwR3lFLXVMTjBqTHpJckhDQTRSbG9pZWIzdjhqNUc4MkhhbV8tdDZGZ2tZU0V3LVlHcGs3MGQ3UGdObHFDeE96TzlqaEpVVmdEV1hrYU9SMWpoVVUwV3NDTjNBRmVpeg?oc=5",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXJwT2tuaTVob1k0OW9zWURkZktOcVBOTUs0RjNvdkw2RjBGMENpdzJxdTRzeEViWElTdkNFMFJQdk9DQnlmemZVN0tHc1hIV21BdFJLa2FTQ1YwYkJPNEwyam5iVTVwaHFGTEFMazRmTWNWYlhzanlYS1pyaFk0MTdKbzh1U2JpREotUWpHN0RBQTE1dmRYYzVtTktTVlJwU3hJOWdFZnVmYUFTRTItS0lBZXc5ZmowblNnVGlMTWFGTTljaWVN?oc=5",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMUZiN2JKMDVxdDgwQS1FNHA4ZFlPZ3lKdEVvdlNjbC1TQ3FsaE1ZLU1Ra1JkOVJmb3ZUYkJjUy1Bb3BaOFN0cEFiOEVwNDRqRk80VFFBLUFEZndFeTdTTkhtTG9oWVhUNTVTOTNDd2o4Q1lhMzM1SnVBY0hIRGNhTEZtUkJkS29lQ01DVGlmUXJUOE5ya1h2RVF5cEtFS1V1dnFxZlRZcHgzNEFjamp6djZuTV9MSW5NVlpsSFhiUFB0NFBoWlJYZHRJVWpJdDFfbDg2UU9hTEdLNEhrOGVDaEtn?oc=5",
-     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yYkdrdUUtZGJ5V3piS2F6V2NNdTVPZGlXdzZzYXdJNXFjNFNlNmNvQWc0bFN4VjVzSVZMSHdpRmNjZWU3NXg2cDRiLTVhb0pFaGN3?oc=5"
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeUE2OHg0N0U5MG9nVUJqUno3OGJ6V0RCeWlIRmtUM3FJR3E2WWFDUjhTT2hoX3NFUkdsY2t6LXN1WkktR0gwRG83SHdXWUVlQ01GZlozOXJza0FTb0d0NW5PT3ZUeG82VVIzVUljQndKYTFkWnprVjR1Q3Q1NFpFNW9RU3diQ0FjN2twaVdHUUppbjhlS2N2eTdrNA?oc=5",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaDNkZTBvVkxUcFhVd1VxMkl6S3J0cG1za3RSOGd1VDgxTUtUaC1MS0Zfc1RMRDBRZEprbW85SWFTZ29wb1N0S2o1SkxlZTVwZDF4RmRsSkZIYmJhLXJOMG9NckZtcXlsVDlWMzM2ZUtYV3p1M2dpQV94b3lCRmM5MGlHdnF5WTVhR1BGWFZlcVFsbkxLVWJnenFCdmxCdWpGS0VGc2QwZGFkalY1ZDNEZXBsVHBneXlNaVdOTS1jX05xZ3pQSlZ1TW9xcUxxb28?oc=5",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNGFveGtZSTJpMDUzMV91bHdyYmZ5NVd3LUlCNFRZNHgxeTFqUlFZdG1fd3ZKS25IcUZyWWxjNVpBRlJEUUxEakh6TE1kYjlkOV9IeWc3TXVMQXR5X0FMV0RLWTBOQmNPa0VGeWktUFpQTHc2TWYwNTI3RjE4dWxfSEVpcDJwQ2NTdFJVbHZGMElKQWFzVmlNXzBnYUVNMWhKZW9UUG1iSTVjZnZ6c3pyNzl0UHdKQnROcVEwMDhDeDhacDA1RmJV?oc=5",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEZJY1hTYlp3Rjd5R3dyVWhwT1RXMGU2eS1nczZYWlNNYm9HSFAyRmdhVmt1X0Q4cW9pWDVHTXJla29WUEdpUGdFaV9vOXpiTmU2QXVadTdSWC1jczlsWmxpRTJCREFLRERVT0UwUzhOVnVfUWFqamxjaTdpNUNuY2ZGWEt1cmZUYWtZMV80ZEZIM0ppYnExSWFiT1J5SEllY241UGFnQ3JNdw?oc=5",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2FTLUFLNUxpX2FxZUNqNEhuMG8wT2NrVWRBWUNsWk5YdXMtSTkwZ3o3ZDZGbWtjeUxHTXlwazhyUU1HYTc4ZzRYV2ZJZUVRaURlcVZWZmtCVWRxb0gxNjdKT2prejcxSzUxek00WHk4VlpKejdaYkVUTVZkUzhjRkxkWVRRdEdpQWVFSll4dEptZFJ3N0tDNldPcThNb2ZWNGtqSzZmaHM3NVJYRTVTZFNUR1lhRUFXT085NUU4UUdnWG1uQjFXU21Jcw?oc=5",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdndVTHljZkJVQUJLQTA2enBtVlVpby0tTVdsc25CT3hmZXNHajBhbm1rSUFqOEs3RFVqeW9OMktlT1lzSXVhbkdpN3k0bWtrQXVfQ0duNzU3VFhDSkwxTDFjMnJyT1RIYUVGZHJTM3ZpYmdnMHMzT29DUm9JUWlCWE9VUTAzbnNtY0ZfYnNsSU5vanBLYXBUdGNDdzVOaXRPbkppamRTWU02S01wcWpDRjYxcV8tX1NHTXRHUHBDU1gzMHZ1RlB6Tk4xVzE?oc=5",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFZ5UlUwTXRLWFZjV3cyNGVQVXB5ZUJVek9oU2VFakQ4U1RLa0pUOFVEdDFQa05rQU5lSk1DOTZNYXZMc3N0NTRZX1djVTNhc19BdmhIZHNObWhXVTNNZHRVRS01bkdxNjFObzRfalBXWTF0MUJTTmh0eHBublJuMkZsTW1CZGVwN1IwR0xtZ2xWdHdDci16UDdjOXVzdklGQUd1ZndJTklBZDdDeUdKZg?oc=5"
     ],
     "adequation": {
-     "actu": 0.395,
-     "eco": 0.542,
-     "science": 0.146,
-     "qhse": 0.448,
-     "fun": 0.071
+     "actu": 0.312,
+     "eco": 0.523,
+     "science": 0.162,
+     "qhse": 0.264,
+     "fun": 0.174
     },
-    "score": 16.35,
+    "score": 15.08,
     "images": []
    },
    {
-    "sujet": "\"On est face à un mur d'investissements et on a les poches vides\" : les maires de l'Ardèche dénoncent le budget 2027",
-    "score_base": 9.48,
-    "nb_articles": 6,
-    "sources": [
-     "Actu.fr",
-     "Alpes 1",
-     "ici.fr",
-     "ladepeche.fr",
-     "le7.info"
-    ],
-    "vitesse_8h": 0.5,
-    "preuves_tendance": [],
-    "titres": [
-     "Budget de l'État : les maires du 04 dénoncent une ponction de 6 millions",
-     "\"L'État nous fait les poches\" : pour son budget 2027, Elbeuf cherche de nouvelles recettes et ne veut pas emprunter",
-     "\"On est face à un mur d'investissements et on a les poches vides\" : les maires de l'Ardèche dénoncent le budget 2027",
-     "Budget de l'État : le sénateur Bourgi évoque une spoliation des collectivités locales",
-     "Budget 2027 : les maires de la Vienne dépités",
-     "\"Il n'y a plus que 20 000 euros sur le compte\" : une mairie du Tarn contrainte d'emprunter pour finir l'année et payer les salaires"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDFnb2hwTkZjWnB4Y1hzSjRxdjlqUG9SVDhlYW9CdGFBd29neTlxTXZHOVVsQlMwV3k2QmNENFBWOXBOQ0U0U1hESGhJeFIxZlVoeFVfNU10am5BemY0cFNfdVhQejN3YktTMEpSRnd5TGtkRS1HRlNMbldHcFo3ZThER2xkdWZOZ0R1cjRIR2Q2ODhuZWhSTjB6dVBWb01KNlBETWVrYkRsYm1fSkZkclpLb0pEUlo0?oc=5",
-     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY2hSaDlxM005bFh4dlI0RTdweG42YTdEb2dLT080NnpNNU1ZbmJId2NVX1MyaUo1d3owZzFFSXFtelJNTDVBdjYwQVV5ZGVXX1RxcUlFZlFnNGFtUWNKY3JSTHc3RUhEMDFsWDI4RWZHaFljUzRRTU1RVl9PajlRZDJtYWFiSTYxQ3k0ZXZtUDhjWmxpQXJUTU1NUHVHcnp6S0ZCbHRvLUVlQWVqX1dUY2c1T0ZWa2ZBVHFSdWVXNUluYWJCUW1va3ZWQUlrN3pJWkU4VGoxdWl4NGtkblVQaDBoeDR5eUg2d3pvMkRmdU9YS1ZK?oc=5",
-     "https://news.google.com/rss/articles/CBMigAJBVV95cUxNY3ZpaGxFTlQxZzNkWFJVLVBCZTRwci0yMm5wVll6bDZkbWhwOUpKa2U3NTVESmhxZmdiMDVpeE10UkppY0p1NWE0djlzOTkzeWtySnhjX2FSaFRhakU5RzFTWEgwX0JuWnlfY056VjgwVjlqZ3EtMmZqVlNJazZoZ3hXX1hLNkg1R09Ka2lPeUhoUFFua2xieDBjM1ZNRGNtU2NzT2ZxMkM1NmxRTWVybldULW4wQXVoOVNNRHhieEFUV2lLWW9tMmtWWEc1Z0JMMmc1RnBpTHF4dVhjUnJiaU1UN0kxVmdOVGYwMTNLM2daTWRjZzk1NGV5QjlvOTd6?oc=5",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdm1XSVM5SXM5LVVYdnZEN25MNHVUSDN5MzBfTExEMjVZRlFDRmNTSjdxOVBEVk5IelNCczlPcV9CcFlMY3JYMHQ2TGs1WTVZMmtJaXRXUGFubHRkZGtpcjZteFJtMVFJVFZwNHdoSXkwQ2VTeDkya1RPM0JDQUIyOTFZaE5zSEF0ekJta3lCaUhHUWRIRW54X2hpZVRwc2RIOWViNFlNV20wNk5xLW9XcmdHOUhQTFVrX3ZOdURn?oc=5",
-     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeThkYnVSZmw5Rk14cnk1aG5lNDRuNXU0SGs2bkdUbVhNWG5QMjN5SWo2WUx6dmtqc29iTnA5VEQ2cWVCb0ZWOFYwekRncTkwczZSR3hfY05acDItcW1rODRWWXBESzlIWVlmVHB1S3pwMHgxNDgtTDhKQWNWa1ZZVnZ0N1Y?oc=5",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxPaC1JUm01NjBqRHdpTHJEQVhKZi1fcTdrY25MNHc5bG9tSVV5eW9vYTBzelVrSFlfSFdCQnpsQU5RUUJEdEFabzlxdTlNQWU5N3J0YjFZOHFNNzhlX1BZUUpxVFg5Q1N3aGRvTmhpeVhxVlhGNS00cXNSaDJ2M3RiLWJMSUJWd1dYcGdFTzlzd280UC1Ic0ZuOHdQakRudURseGN2U3ZhOHFzNDVRblpRN0R4V2t6R3VWVTNIY1NkMEl5blA5QXJDeUI4RWp0VjdRUUQ3NHZrQWVzYWJJZExtV01uOGN5M1NrQnA1U2pkcXYxbGlSZkNsR0d1YmZmejBNT0E4?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.481,
-     "eco": 0.519,
-     "science": 0.09,
-     "qhse": 0.219,
-     "fun": 0.116
-    },
-    "score": 15.5,
-    "images": []
-   },
-   {
-    "sujet": "Les 75 foyers les plus riches de France paient seulement 26 % d'impôts : pourquoi l'impôt devient dégressif au sommet",
-    "score_base": 8.48,
-    "nb_articles": 6,
-    "sources": [
-     "Actu.fr",
-     "JeChange",
-     "LSA conso",
-     "Ouest-France",
-     "Yahoo Finance France"
-    ],
-    "vitesse_8h": 0.17,
-    "preuves_tendance": [],
-    "titres": [
-     "Le chiffre du jour. Pouvoir d’achat : 51 % des foyers français sont sous tension financière en 2026 dont 20% dans le rouge",
-     "Le coût de la vie, première préoccupation des Européens, selon un sondage",
-     "Les 75 foyers les plus riches de France paient seulement 26 % d'impôts : pourquoi l'impôt devient dégressif au sommet",
-     "Les taux n’avaient pas bougé depuis 2014 : pourquoi cette commune de Loire-Atlantique va augmenter les impôts locaux ?",
-     "Auto-entrepreneur : toutes les échéances Urssaf et impôts de 2027, mois par mois - Ouest-France",
-     "« On se retrouve étranglé » : après l’adoption du budget de l’État, des communes d’Ille-et-Vilaine ouvrent la porte à des hausses d’impôts - Ouest-France"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZ0t0aFNFenNjdkV0NUh6dl8xMVdRUlFHQmtDMFNjUHlydl9jazZyTWtpd1NSemk4SUZraWloTG9fb1cxd2hjM1NPbzhBdU1PU3R3el80dlRhOXlxVGNjNUcxa2swVWVJb1hBbU1fZ253WHpqX3cyWmIzc2tDaVliQTlXRmttZHNtaXl3UTI3Qzdicmp0OFQ2VG9Jb2trMm1yN3BRRjdXM08tRU53WEt6djV6NkQ3QUdHT2VNMGFwYjJWYUNJNU05YkJrbGlvV080bTNXUmhQT05QTVBuNmZ5NWtManNLNzFSWURDSXRNbUZ5OHNaM1lfWEQ1cGVweU0tRldiT3UtTG5wM2Riek91bjR1SDZSYzBrUE51Q3J2dw?oc=5",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVl5dXdqZ3lyWlU4c25qMlZrWERQTS1RczcxVm5iTHNFdkQ2aFpIbGZMRHp1NUdvNUZIeDQwYnl4NFFMaWxzbWVpWS0xc0JsQU9qLUxsTjZEV04tYTF2bmJXSU1tZk9PSVg3c21aSEU4QmRyVGE1cHVOYmlqN2dUb2dwaWdSUVB6UGh3cDdZNlRhUDdq?oc=5",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOclpIYk5Fd01EcFA4X2ZuMHFPbUxpMWZYX3d1MVNVb3FFLXdiTjlmaFFHejFaVjU3cXdGOXgtakZvLWt0YTRnTWdHM0NUdEY0YVlyLV9tUkFhc3JCUFJPYVh3a3FkMTlfTVhqLU1xNDRxUGdXMHpTajJpa1BBVG5MWFlDXzFMdkFIM2Q4dlpwS2tvUThNZ1dTbmJqQ0dFeVl4bW9aNEhjMlowWGFRNWVROWUwN0VqdjA?oc=5",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNHk2N0hWUk0zTkFmZ3BWanNLZTNlRnhvRWRuWEtYQ2lXRHpQeldNT2E1V2Q5ZldEUXFnU0tYLUtQZHFIdmVxRjFiTUIwUUlqLVY3VVAyYkEtdXVKTkowQUdTSHpJam5pYXJCdTJjejdJY1hYaUpsaWVYSU9GN3JOZVJEQ2IxR1E3QTBCbjVvUjI1cHJWbWgwZVQyX1pDZXJsSHZkWDQzS3NwVlhWUkN4OFhjUG1XQTV5MzZENnFILTRQcjJ1d3R6cVk5c3BpeWpVUDJaOEdXSmtUN211UGZCWGdlX29LckdmdWZmS09BMU5NdEJXZ0lMYjdfY3QxZEFWUDZz?oc=5",
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTi02bFJBRTRiWUNFdEJXV2kyR3NWTmE3cEFqb09YUFRETVJmNWpvMXltQnNNdFlvcTg1X3VKQnNEbHNIb2tmQWw0UmRGLWhNVGpwY1U1YllFQUtjOTlmRHJRQlRibmM1LVFxTnB0b3QyQUVTVXNhV0YyREN3LU1Uc1QyYmJobURWdWVmMnY5NnRKemlhRlhwVWF2MmFkSGJHSUwwdnBCaTUtUnRkWkJhQUR0RzFHR0ZKMkRhY090Ui1FUkxiX3pzVFhrOU9jNW9lQ3ZZa0tqWVhheUhzaFRTclVkbXVud3pJYmcyZHBxMVpwZw?oc=5",
-     "https://news.google.com/rss/articles/CBMivgJBVV95cUxQNWdmLUhYOWFtSG5LeUcyZTl2MG8tcHZWUWhsUm1pQTFkNDJWejBpTVpZM2VEMXBxcEFzQS1IbnFYbjFhMm5WaTZmQVhmRVNBWENUVHJhSFpwTUJDNHBsbEVxeDFiQWlzYTJZOElHWFlnWnpMUVRKLW1PVU9pRVdzYldxVjJsenJfWXVHSHNwZHZXNzdCSHFsZ21CbkROOFBaNDZvSlJuc21FY3lMRFktUC1zU0p0dzNxd2J2bjRwR19WbGp5X1pvdUlzN1J4TGV2dG41RURrQmxYUGwyamhTTWtfX3VMcUQzdjdST0RiVkdLbmYxNms4UkF6WDh5V2FaUmJEaUlDc25qcldxZjdkQzZELTlXTzhCTEtfX3lkVjl6Z0U2OFZJbDRzZUZvNlctUVNPanIzR251bV9zbUE?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.654,
-     "eco": 0.538,
-     "science": 0.075,
-     "qhse": 0.259,
-     "fun": 0.088
-    },
-    "score": 15.21,
-    "images": []
-   },
-   {
-    "sujet": "Redressement fiscal dans un restaurant des pistes du Jura : les impôts épluchent les factures pour calculer leur dû",
+    "sujet": "Impôts : une cellule de régularisation fiscale ouverte dès le 1er janvier 2027",
     "score_base": 6.97,
     "nb_articles": 4,
     "sources": [
-     "Actu.fr",
-     "Les Echos",
-     "RCF",
-     "capital.fr"
+     "La Revue politique et Parlementaire",
+     "Legifrance",
+     "RMC",
+     "guadeloupe.franceantilles.fr"
     ],
     "vitesse_8h": 0.0,
     "preuves_tendance": [],
     "titres": [
-     "Franck Allisio : « Le déficit et la dette deviennent des impôts demain »",
-     "Impôts, taxes, cotisations : la lourde facture qui s'annonce pour les entreprises",
-     "Redressement fiscal dans un restaurant des pistes du Jura : les impôts épluchent les factures pour calculer leur dû",
-     " « Une taxe pour aller chercher de largent » : Michel - Edouard Leclerc tacle la future taxe sur les produits sucrés"
+     "Impôts : une cellule de régularisation fiscale ouverte dès le 1er janvier 2027",
+     "La DGFiP ouvre une \"cellule de régularisation fiscale\" le 1er janvier: qui sont les contribuables visés?",
+     "Les lois budgétaires spéciales sous la Vème République",
+     "Article 163 bis G - Code général des impôts"
     ],
     "liens": [
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMzJIbXRBTldMM0Y5N29HRzBDRURUM0ZYQkN2TWxYMXFjbEhIakp3elVWVUhZYks0M0R1YjY5cE92TXB3S20zWElkRjFPWHV0SnJXRE82Rnp5OWNFNUdHQVlxSEZKNUhfc1R3NXoxVW5leDBYSnJUZzQ0VzVQa1BtaW9qNDdNb3QxdGRnblVsNG5NWElSaGF5b0U1LUozOEU2Tl80RmRMOA?oc=5",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckxVYlQwVjVsWGJLRi1IUmtreWg3RFdQUFI3OTJyWGI3LW55ZDhKUjZwWEQ3NzNmN1pHWDA4YzNEZE5pbnlYNnQzQU9LU0ZVTm10cXRDT3FsOFhTdWRHSzBWZnRBMVVXeGJsSFFzbnZId0RaVm9od1FOLVR0YUhRbUV4Y1BwNUlickNuNF9KM3JRY2haekthblRzQnhtR2haaFpFVllPSE1ObHloVWZmbU9XU3lxdm9YanlBMHVoenBnZ1lrY2NsODRScmhhUFRTRE5ob2Y5SU4?oc=5",
-     "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRTJPYjJfb3plbGRCb01RRXV1RXlLaDV3bXI4NFdsZDR3dFU4cFJxZ1RKNnRSNzNWZ0JKUjZXZXV5REhhZTRiRnNEeEc5bG9aeUROeUROYjhCbFBfb1VUQkpKdThUbk5fSmgtaG1nTlowYW1MMzd0b2tOaE9QSlA2SEg5Z2w5Sk4wOU1sdnJKWmZfNU94azA4YVJtaVZEVTQ2N1d0c3hLM0IyRkZkWG5JNTFsSGVzM0J0cS12UHJBaURHMnRxdWxwVlozSEdlOFBFal8wNVhSbm9MVFhseU1EVk1wU3plWk5ud05EZFNxaVR6d3ZIbFd3ckJWYkNsS0JZRHBieWtaZkwwTjQ?oc=5",
-     "https://www.capital.fr/conso/une-taxe-pour-aller-chercher-de-largent-michel-edouard-leclerc-tacle-la-future-taxe-sur-les-produits-sucres-1532841"
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTndRNS1Ma3gzTGw5bGhNQ3p3U0NfSHoxcjlGY280NEd5ck9kTTZKT2diYTVqaFptMDlDUldCdWd1VDVWNVZuamFFblpFRmdTaDNFa3BacHJDajI5a2wxRXVsUVJ1OHdNTkJmWGhINExYUWJXOENnOVhqMUZMNGJkZVdmbzdBWFRrLWVOLU9pUExxeGZUSnVBVmFURlhKRHl4WGNTWFh0NFNGOF9CWWswaVB3WTJTTU5pN3h5cWRkSXVlcUp6Z1g4bHhLaEpoWTJEOFVpREF0SG5ZWGlHTFl1Vk1B?oc=5",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVEIyMzVVUi1seUdWWWJWZUUtREctOVBkcFZKN0RRNk5kUTVlMFQtbVNCekxvQV9MZnplbjdpOC11NWw0bVVTY3hSUUYzQkFjd0kyV3NLSXdNUWJ1THNBMmhMeGgzWUFzRmZkN25PZi1ia3dpSVRsdktWU204N2xvekV4NWFxVXFIWWVqLUVKWDk4UmxEUEhmSmdvcnFYZUVRdjhsNHBUVG9ObUZBbi1ZQTFqVzFDMGxJSlE4ek5Xa0ZWVUtOTjhvX1E4U2VfMUJQdjkycmZkVjFlV1E0OS01UVdyU3d2VXotU3ZrTktqaw?oc=5",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3hEZXhhWEZDcmVnRWQycnM0cV85Q3htakdsenJ3cUVLUC15QU9sZll4eUhUcFNiMnFtYTdtcF95a2trSVE1d3JQVkhSdzVCWGM3MjFmM0JuODhqdjgwcWtNU3dOXzdyMmdLOU1wUl9tY0tKMW5OR0dVWVlNRmdvWGlwcEJNeGhGZFQzVHR3?oc=5",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wWWo5d0ZVclQwM1hUVmJQSF93ZlhVRFZwTUpZem81Z1lYMGQ0T2xNRVk1U2t6RTZucWtUYmY3b3VmOVppTHI5NUZ4andoOEV4RVVpajNJNUdtbDZVUGVNb3d3UkJFNHhDYTN4ZDQtM1Z2RDNuWEt3?oc=5"
     ],
     "adequation": {
-     "actu": 0.457,
-     "eco": 0.566,
-     "science": 0.136,
-     "qhse": 0.281,
-     "fun": 0.188
+     "actu": 0.415,
+     "eco": 0.543,
+     "science": 0.049,
+     "qhse": 0.26,
+     "fun": 0.048
     },
-    "score": 14.19,
+    "score": 12.79,
+    "images": []
+   },
+   {
+    "sujet": "\"On est face à un mur d'investissements et on a les poches vides\" : les maires de l'Ardèche dénoncent le budget 2027",
+    "score_base": 7.23,
+    "nb_articles": 5,
+    "sources": [
+     "Actu.fr",
+     "Alpes 1",
+     "Midi Libre",
+     "ici.fr"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "Budget de l'État : les maires du 04 dénoncent une ponction de 6 millions",
+     "Budget de l'État : le sénateur Bourgi évoque une spoliation des collectivités locales",
+     "\"L’État considère les collectivités comme des vaches à lait\" : Agde et l’Agglo Hérault Méditerranée dénoncent des ponctions de l’État sur leur budget 2027",
+     "\"L'État nous fait les poches\" : pour son budget 2027, Elbeuf cherche de nouvelles recettes et ne veut pas emprunter",
+     "\"On est face à un mur d'investissements et on a les poches vides\" : les maires de l'Ardèche dénoncent le budget 2027"
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDFnb2hwTkZjWnB4Y1hzSjRxdjlqUG9SVDhlYW9CdGFBd29neTlxTXZHOVVsQlMwV3k2QmNENFBWOXBOQ0U0U1hESGhJeFIxZlVoeFVfNU10am5BemY0cFNfdVhQejN3YktTMEpSRnd5TGtkRS1HRlNMbldHcFo3ZThER2xkdWZOZ0R1cjRIR2Q2ODhuZWhSTjB6dVBWb01KNlBETWVrYkRsYm1fSkZkclpLb0pEUlo0?oc=5",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdm1XSVM5SXM5LVVYdnZEN25MNHVUSDN5MzBfTExEMjVZRlFDRmNTSjdxOVBEVk5IelNCczlPcV9CcFlMY3JYMHQ2TGs1WTVZMmtJaXRXUGFubHRkZGtpcjZteFJtMVFJVFZwNHdoSXkwQ2VTeDkya1RPM0JDQUIyOTFZaE5zSEF0ekJta3lCaUhHUWRIRW54X2hpZVRwc2RIOWViNFlNV20wNk5xLW9XcmdHOUhQTFVrX3ZOdURn?oc=5",
+     "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWnJPSVJXbnJzMHFTZk9ucWVicW1JbWtiRC1XWWtLRkRtNFZ6eDMyRXpHTGdwdHVQRDBrTHctU3dpOFhSNnU2YzBOa3ZjVm82dVAxWFN4RVdjOXh6UnBZR0JSbUdZQ2NFSkdPQmtnRmNvNEJwZ29NSWNqRmZtMHpucjB2cXBwTEF0b3BYVXZFdjlOc2V5d2ZLTzZaa2lROF9LZ2JReUJQeU9YVFNBYzlINVo0eEItUWlmRnllQ1I5Sy1DNjByTkFLck5YRVBZMEM3R2ZKYzl5N0lyWGZoakpsRDJBTThHMWNzNHpyZzFPbXo0YjdiTmpqUTBlZ1dPUkpLM1g2UmUxR2RERUdpamp0RDRCSVliaFlqaGtoZ1d5NzRUUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY2hSaDlxM005bFh4dlI0RTdweG42YTdEb2dLT080NnpNNU1ZbmJId2NVX1MyaUo1d3owZzFFSXFtelJNTDVBdjYwQVV5ZGVXX1RxcUlFZlFnNGFtUWNKY3JSTHc3RUhEMDFsWDI4RWZHaFljUzRRTU1RVl9PajlRZDJtYWFiSTYxQ3k0ZXZtUDhjWmxpQXJUTU1NUHVHcnp6S0ZCbHRvLUVlQWVqX1dUY2c1T0ZWa2ZBVHFSdWVXNUluYWJCUW1va3ZWQUlrN3pJWkU4VGoxdWl4NGtkblVQaDBoeDR5eUg2d3pvMkRmdU9YS1ZK?oc=5",
+     "https://news.google.com/rss/articles/CBMigAJBVV95cUxNY3ZpaGxFTlQxZzNkWFJVLVBCZTRwci0yMm5wVll6bDZkbWhwOUpKa2U3NTVESmhxZmdiMDVpeE10UkppY0p1NWE0djlzOTkzeWtySnhjX2FSaFRhakU5RzFTWEgwX0JuWnlfY056VjgwVjlqZ3EtMmZqVlNJazZoZ3hXX1hLNkg1R09Ka2lPeUhoUFFua2xieDBjM1ZNRGNtU2NzT2ZxMkM1NmxRTWVybldULW4wQXVoOVNNRHhieEFUV2lLWW9tMmtWWEc1Z0JMMmc1RnBpTHF4dVhjUnJiaU1UN0kxVmdOVGYwMTNLM2daTWRjZzk1NGV5QjlvOTd6?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.475,
+     "eco": 0.534,
+     "science": 0.105,
+     "qhse": 0.18,
+     "fun": 0.116
+    },
+    "score": 12.72,
+    "images": []
+   },
+   {
+    "sujet": "Redressement fiscal dans un restaurant des pistes du Jura : les impôts épluchent les factures pour calculer leur dû",
+    "score_base": 6.0,
+    "nb_articles": 3,
+    "sources": [
+     "Actu.fr",
+     "RCF",
+     "Savoir Animal"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "Subventions agricoles / Foie gras : derrière le foie gras de Carrefour, nos impôts",
+     "Franck Allisio : « Le déficit et la dette deviennent des impôts demain »",
+     "Redressement fiscal dans un restaurant des pistes du Jura : les impôts épluchent les factures pour calculer leur dû"
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1E0a0g4aHJpaGZoU3lXdzdJdzBxSl9mMnMwZFBPTl9IRFc4OTNOZGpUdjJvVVo3a0pMUDBWVm84ZzYxTXlkTEkxVEpzR1hKdnlnREVTMjZqOEllSjdZd25Jb0ZNTTJzbjBPMEFabmxtRGZNaWlzZm5OMWFtN2JSM3JWNWRpZHE2ZF9NR29ibWVtYkpzMjl6dzB6STNBUQ?oc=5",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMzJIbXRBTldMM0Y5N29HRzBDRURUM0ZYQkN2TWxYMXFjbEhIakp3elVWVUhZYks0M0R1YjY5cE92TXB3S20zWElkRjFPWHV0SnJXRE82Rnp5OWNFNUdHQVlxSEZKNUhfc1R3NXoxVW5leDBYSnJUZzQ0VzVQa1BtaW9qNDdNb3QxdGRnblVsNG5NWElSaGF5b0U1LUozOEU2Tl80RmRMOA?oc=5",
+     "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRTJPYjJfb3plbGRCb01RRXV1RXlLaDV3bXI4NFdsZDR3dFU4cFJxZ1RKNnRSNzNWZ0JKUjZXZXV5REhhZTRiRnNEeEc5bG9aeUROeUROYjhCbFBfb1VUQkpKdThUbk5fSmgtaG1nTlowYW1MMzd0b2tOaE9QSlA2SEg5Z2w5Sk4wOU1sdnJKWmZfNU94azA4YVJtaVZEVTQ2N1d0c3hLM0IyRkZkWG5JNTFsSGVzM0J0cS12UHJBaURHMnRxdWxwVlozSEdlOFBFal8wNVhSbm9MVFhseU1EVk1wU3plWk5ud05EZFNxaVR6d3ZIbFd3ckJWYkNsS0JZRHBieWtaZkwwTjQ?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.459,
+     "eco": 0.555,
+     "science": 0.062,
+     "qhse": 0.265,
+     "fun": 0.129
+    },
+    "score": 11.63,
+    "images": []
+   },
+   {
+    "sujet": "Gaz, électricité : pourquoi les prix de l’énergie resteront élevés en 2027",
+    "score_base": 6.0,
+    "nb_articles": 3,
+    "sources": [
+     "L'Express",
+     "La Presse de Tunisie",
+     "Telos-eu."
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "Gaz, électricité : pourquoi les prix de l’énergie resteront élevés en 2027",
+     "Électricité: garder le tarif bas et le financer par l’impôt - Telos-eu.",
+     "Pourquoi: Economie d’énergie, peut mieux faire"
+    ],
+    "liens": [
+     "https://www.lexpress.fr/economie/gaz-electricite-pourquoi-les-prix-de-lenergie-resteront-eleves-en-2027-PMOVYG5ZGJECVAWFRUC36ASRWI/",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGZJTzlnQzdKdmtjcWFiQTFFbHlCaDhPV3BnQXJCeVN4LURIb041eEVxbnRWeWFKeVZvQWk5V1EzMk11VnlMUFNpMUpPRGtuQ2tCekt2VlpOZmVSY3lSYUFzOGtzaHNDUWEwd1hZaGNCRHhwV2RCUkFNb1VFZmF6RGZNTXFvWHRVaUlTRFlXNUtFSkhB?oc=5",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVVpLajlyRzU4Z0x2S3JPSGxNWDZWWk5PYjdVejJBQ1RReHNjY29QNFgxX2JqY25uQlhmdTlrZlAzaXdUZlFWbEQxNnh0WmZvUHlrdUFWVVphd1k5UzBRdUVYcXpkc0pyVkhWMnBoSlMzNHROOTR2Ynp3Zmx6NFJqY0tlWTJQdw?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.208,
+     "eco": 0.521,
+     "science": 0.343,
+     "qhse": 0.313,
+     "fun": 0.161
+    },
+    "score": 9.91,
     "images": [
-     "https://www.capital.fr/imgre/fit/~1~cap~2026~12~21~0433a2f2-6d73-42dc-a8eb-e76c572ab434.png/1200x630/focus-point/747%2C349/une-taxe-pour-aller-chercher-de-l-argent-michel-edouard-leclerc-tacle-la-future-taxe-sur-les-produits-sucres.jpg"
+     "https://www.lexpress.fr/resizer/v2/S35G2QEMQ5CWHDSXWXP6WP4JD4.JPG?auth=44d3f14f486fc3bd6f6b457645cdfe637b7c79491f3311a3bfd172181b408cc4&width=1200&height=630&quality=85&smart=true"
     ]
    },
    {
-    "sujet": "PER : comment préparer votre retraite tout en réduisant vos impôts",
-    "score_base": 6.25,
-    "nb_articles": 2,
+    "sujet": "Impôts : qui va payer les 15 milliards d'euros ? en replay - C dans l'air",
+    "score_base": 6.97,
+    "nb_articles": 4,
     "sources": [
-     "Boursorama",
-     "Investir Les Echos"
+     "France TV",
+     "Le Figaro",
+     "Les Echos",
+     "l'Opinion"
     ],
-    "vitesse_8h": 0.5,
+    "vitesse_8h": 0.0,
     "preuves_tendance": [],
     "titres": [
-     "PER : comment préparer votre retraite tout en réduisant vos impôts",
-     "Optimisez votre fiscalité grâce aux arbitrages boursiers de fin d'année"
+     "Impôts : qui va payer les 15 milliards d'euros ? en replay - C dans l'air",
+     "Comptes publics : le plan à 270 milliards de Lisnard",
+     "Budget 2027 : Bercy gèle déjà 10 milliards d’euros",
+     "125 milliards d'euros d'économies d'ici à 2032 : « Chaque euro d'aide publique aux entreprises doit prouver son utilité"
     ],
     "liens": [
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZTFCN09XYXhuWTRxZEkxWkZ2Uk1jOHpQSEFlbEpqV2lTanZUaFA5MWlQYXpTR2pCWkxvSzFZMERaallnR2V5M1lBZTJEQnBPVGtLVlotaXNQR3cxVlF5dC1md3lSMVFKanhhYnpraGtWVGxDZUN3eVlNemJXbXl4X0tzZ0tKZFVJMnpVRUdadzVsZ3FfVjNFRE0tMDZxbDEwLU5Ba1dCU01KakZKazdrZThwYmthMFNMWUpiVXFKNkowdFpYN3VQRFVibktlUGd0aTU0Z3hYdEFwd9IB3wFBVV95cUxOMU5SZ1hORy1uWUJMOV9Lak9TUXNiaU5zLWhsVUd3bGpmcUhhelFmelJzUTF4anpfZFE4Nk5YWlM4NllReXFuSEFtQVpqRzI5MWYtOGp4RGpEWXdab1dWWkVtRjRRUTZRVmhsc3psLU9zR0NfQjQ5RFZjZ1hxNFJjTFU2U0p5S2tqMVRhV25GeThOUTVpN19yMkRsVzBWd0E1b0tBYXFiTGt6U01taUtTeUM4UUpqTnVEdEJudnRYM3pnOVl4RTRfZlFmWWxCa3NxSFVNSGNOVnloaWlhNENv?oc=5",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeDM4YlF0R0tIM0tQSVNXbWZlZnRJN250LU93Y05TVVZkMXpKeHFLcmRVVTVHNlhxRDNuaUlKd1E0SE1STHVIVGZ6VW1VMHFzRV8xc2FMVGZRSzBMaTdId0h0emI3a2VhSzJYeWV0aEhxNmRTTVY2WVRPRmRkd21ab2ZybTZZZGZPS0VUTXZIaFAwX0pLaG5zM3Q0VkUxSERpRG5hbGhUT0I3ZmxqU21KYzVuRWFZRGdfSVZuQzJJTDRpb2s?oc=5"
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVIyZzktNVdjSmkyTzF2ZlFXc2JpUzdHWHJCZE1CY1lyVXJTQ1ZjUjVRS3B2aE1XendaZ1BRbWt3QzRGN042LUdLTFJseHZDR1RxN1AzUHBpd1BDN0dITUhmMktsdHJtaElzaS1mRlN0aHZsc1JLem9ieVZtbU1yU0hjLTcwdWZ6cmN6QkU3Qi1CVjJjeVE?oc=5",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYzJLQV95QXg4Vy15cjhFZjhUSTFTWEhQamJfWmtoVnBnTUpGYjlKRmhfSkFjR3BkVkQ3U2FmS1NrYXpQNW5GWlIxMDE5ZWtqalVBNHZyRjhvQnJxWElLTUc1SUlxcXRaODRDRGNfOGRkQ0NNc0VKOWIwc2Z2MFhQQ2lBZUpCdVprcWtRMw?oc=5",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXVISmp4bnRldnBkcWt2SFpDRDF0eGd6X1Z6R0pRUmdnVXM0UFM5Si0tYTU2Um9UOVloTFA5R1FYYlg0NlZOME9RZkdHbHRNeUViRWx1cDh6TVNKR1NTeVdZVTl4MVh3UHYzQ2haLVRrNXhoNURpUkN5V2FwdFNDSDdvZE41cGNpZ0ZkNUlfSTY4QXRZWEVNTg?oc=5",
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOUMzZGpvcmFZYmNpTndGNnZGRTNJMGZ4S3NmbU52aVduUVNhTEhjQ3FsdS1aLWd4bnJLem04U2RhYzlkWWVfdTZMLXpmSldOdWZrX3VBWUppLWZTYm1PakY1c2hjYjBYSkw0Sm9TM1hYSWJIR09aT1F4eENoNjAyeTJybk9RUTFnUmM5UDJRQzFTWEcyTXk3Q1hpNnJObzFoOWp2QVNkX3JkMmVELUk1dVFJM2wxMVlremVqSlFsMV9pdVl1eTVUdnRlSVlqWm1BVGRrTUI0NTBzcEhfbGtacHB2RUVCeTRVTkFaVlV5a29BODBCVGc?oc=5"
     ],
     "adequation": {
-     "actu": 0.21,
-     "eco": 0.581,
-     "science": 0.036,
-     "qhse": 0.193,
-     "fun": 0.053
+     "actu": 0.422,
+     "eco": 0.487,
+     "science": 0.182,
+     "qhse": 0.249,
+     "fun": 0.227
     },
-    "score": 13.56,
+    "score": 9.62,
     "images": []
    }
   ],
   "science": [
    {
-    "sujet": "Robots humanoïdes : la France ne manque pas de machines, elle manque de terrains d'essai",
-    "score_base": 10.63,
-    "nb_articles": 8,
+    "sujet": "L’Europe mise sur son savoir-faire industriel dans la course aux robots dopés à l’IA face aux États-Unis et à la Chine",
+    "score_base": 9.22,
+    "nb_articles": 4,
     "sources": [
-     "Clubic.com",
-     "Elektor",
-     "The Conversation",
-     "Unite.AI",
-     "economiematin.fr",
-     "ladepeche.fr",
-     "letarnlibre.com",
-     "objetconnecte.com"
+     "Challenges",
+     "Investing.com France",
+     "Zonebourse",
+     "Zonebourse Suisse"
     ],
-    "vitesse_8h": 0.38,
+    "vitesse_8h": 0.75,
     "preuves_tendance": [],
     "titres": [
-     "Comment les robots peuvent nous aider à réapprendre les gestes du quotidien",
-     "Robots humanoïdes : la France ne manque pas de machines, elle manque de terrains d'essai",
-     "Quel est ce robot dernière génération qui entre au bloc opératoire de la clinique du Sidobre à Castres",
-     "Figure ouvre un laboratoire de 400 robots dédié à l’apprentissage par renforcement dans le monde réel",
-     "Les robots humanoïdes à l'usine, c'est déjà une réalité chez Renault, et la machine est française",
-     "VALENCE-D'ALBI. Ateliers autour de la robotique"
+     "Courtisée par les géants de l’IA et des semi-conducteurs : plongée dans cette ville polonaise qui se rêve en MIT européen",
+     "L’Europe mise sur son savoir-faire industriel dans la course aux robots dotés d’intelligence artificielle face aux États-Unis et à la Chine",
+     "L’Europe mise sur son savoir-faire industriel dans la course aux robots dopés à l’IA face aux États-Unis et à la Chine",
+     "Les startups européennes de robotique misent sur l’industrie pour rivaliser avec la Chine"
     ],
     "liens": [
-     "https://theconversation.com/comment-les-robots-peuvent-nous-aider-a-reapprendre-les-gestes-du-quotidien-298779",
-     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUJIU204bFNoWlAzS05NS2RQd1NtcVo2TUplUEhzWVNUZFVsN3FsbXhRSEJGUXo1YVN0TVVSaVJ0cFJldVZYckFRSWlod2ZNUlhTRGcxY243TTV3YTJ2eENUWFQ1LUJsN3RtaWZtcVRrbFlzUUZUYVJQTHlkWFh6SA?oc=5",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdmg3eXdkYVhBSEcwdjRnTzFLR0Z4MlhiNTVoa0VSd2JKWWJMVU41TmpPMFZJZmxaWVNpV2pMRm0yQW9GODJQQzlvODI3WUk2VmtCalY3NnNweHJvdDE1eEFRa2ZBRzZDUHhTWXRxQWtSaDJZcW5sZFQtcFoyX2xaQlBiVmRuMGxQU3JOU3ZWOVJueUNPM3dONDlEVUt0V3BFWm9RQWdkWVZIQnRhV3lqNVFsU3ZRU0Z1cmxNYlI5ang3bzlEdzl4SUhSWGg5dTM4bFYxcmpuaEdBaTZEZ1diTmN6NVpndw?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUl1R21yTjA0TlJxUFoyZDExT1NDeUJBS0w5Y2xTMEM1WDVxRVR0MGRWai1iazZaZm9tOWpqcDl1cWlVV01ERWNSWlRRX2ljTnlXeGxiQkVzMVRzQTExcDFDOVNNaldjVUdpQkVSTmZ0QkZzNnJyRUpWbEI3Ym1OUXYtWXpLNW9xQng3UE9TMXdDVGc?oc=5",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeWtnZWVpM3FKblJSd0VDVWlNN2xWNnhCb1MxOGVVVmI0VWxNRU9hYVJaMExDb0lsZEtHaTlIMnowS2FEM2hhSDdWM3N2amp6N0JGZHN6VUJaVkREMzJJdWpjajBxaUlEMXpWWEpZWFAzaTJsQjQ5RWRQeW5iV0R5eW1VaVd6V2tEZDZnajdtXzlhSDdqb2hmR2drME1yQjZ1YmNJRWJ3U3VMVnV3WDRmcTRvOXVqSEVaUldmTUVzdTB2Q09iY2FONnRzcllDd2g1VmNKNFpHbw?oc=5",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUxFRkNCS1A4UjhDaFhyZFdaSkpCWERCWE1HX0FVU2Z3bHRieV9teHVmRkcyTkNXMmpVdVFPdk5FaWZuUkhaNWR1bl9wQ2FOcDU0ZjhoZ0VCXzZzSkphT1VfVmVHNlZkUkwwdUNSUWtHeXdJZGtYTk5CdWM2OG5ZRUppRGRvQk5qajlhblpUTU51MU52?oc=5",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHk1WU91UEJwWi1oTHpNT0I1d3hubEhJeEZWa3ZTdnpqdFo3cnZLbUk0ZFV6bW1sTE1kLVBDSV9Wa1lBT1ZZZS1uamRwQnpFMUNvcmFhNEhfajN1bm9IUER2WmRxXzlBXy1oSVpPMUFQcnpSazRMd2JBYkVSR081aFdrdFl0NFNjQUY0VnZjVFk0WG9vRUE?oc=5",
-     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qdkdzb3hsNXZZWl9oMV9CaHlBRXV1TjJRYk9OQlk3QXZrQ3VlQjY0ZUFHWjN0UHdiT0JlTUlweExVQy1QeXJWeFJNbjJWaFphT2tudjNVbUlnTnNzV1YyVExzd1V0eC16VU9tbXBDRlEyNkRNNnc?oc=5"
+     "https://www.challenges.fr/entreprise/tech-numerique/courtisee-par-les-geants-de-lia-et-des-semi-conducteurs-plongee-dans-cette-ville-polonaise-qui-se-reve-en-mit-europeen_647689",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRm1Wb0lOTk9hcnNmQzZ3d3NhTHN1NWNDTF9LS1hXN1hBTktPMlU5NUFQajMxUHNqUFM4MnVuM3h2cXBkV2VDdTZaZDZLOTdoNW9JdXZ4ckFlNE9GNFNxNmU2N05SUzUzSzlUUl9WMjYxOVM1Q0FaNEVrcWF2ODlKd01kbDV1dDdya01WRG0xaFdhZXY3N1gwNDlJQ0ZpNGRyQU1heFl3bU5CeFI3bG16Vlpzbi1nVlM4UFdCclFMd0VjbFBkdEptTWJBNUtmODNQWTVRZkZHWDJEVnNyY2dhTTZ5Rkc0dkJ0dmcycV9Rcw?oc=5",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ3M3V2x6NFE5NjRkaVdlZEN0b0RBUHVKVWZJOHNvb1ZCbzM1ZUI0Tmd6NGFwdzdEc1JqaXdzOWpVa3F3aHJ3NzVFQzg1V1Z0S3JlMHBrSHBvQkF1VjRDM1VGdWEyTHpVQmMzUmk3eENsM2ttbUtwZklRUlhaNXV6Tzh4Q0licUlDU3I5bXVNWmlZWVBVVXZEMGJ5SGw1c0U4QXdlZENTOTJFR1h5Y1FUb2MyUHRhLVZyU1owdVdLdE1kXzdGWFRrTTduaEVKd0NFVjNHRERNeDRJTkZWMFB5cnRZOHJDanFfNTVuc0I4TG8?oc=5",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0Z2VzhqSGFIX2ZaM0VvZjZVaF9HRzRBdGdEaS1ReXEyZmFQUGc3eVhDT20wQ2ZFTzBVemNkNk9paGdSTWx6WEdoVlkzVk5PNUY4cEt3dXN2M3BNLWl1Q19hdDlJXzdyT3k0ektLS1pVdnY2b05TNFJ4WXlNVW1ESjBWTU9CS1NRWGV3UnJtY0FuNzdHaHlSb1Nwa1JJdWpxZ2RyTkVQV1Y5em4xRzUzVlg2Z19JNFdHbENLeXlpeEFRUGVTRlh4ajJRVmxLNEZvTjQ5N1l1cFh1ekVp?oc=5"
     ],
     "adequation": {
-     "actu": 0.126,
-     "eco": -0.002,
-     "science": 0.498,
-     "qhse": 0.106,
-     "fun": 0.42
+     "actu": 0.29,
+     "eco": 0.089,
+     "science": 0.521,
+     "qhse": 0.218,
+     "fun": 0.311
     },
-    "score": 15.58,
+    "score": 15.23,
     "images": [
-     "https://images.theconversation.com/files/778438/original/file-20261214-62-nzlxh5.png?ixlib=rb-4.1.1&rect=0%2C0%2C1780%2C890&q=45&auto=format&w=1356&h=668&fit=crop"
+     "https://www.challenges.fr/_ipx/f_jpg&enlarge_true&s_1200x630/cha/static/2026-12/66750.HR_1.jpg%3FVersionId=TzDKaBbpUlZNUcjq1GWcj9ssTkq_dR2E"
+    ]
+   },
+   {
+    "sujet": "Une algue mangeuse de plastique et un robot comestible : ces technos insolites qui pourraient réparer la planète",
+    "score_base": 6.25,
+    "nb_articles": 2,
+    "sources": [
+     "Futura",
+     "L'Ardennais"
+    ],
+    "vitesse_8h": 0.5,
+    "preuves_tendance": [],
+    "titres": [
+     "Une algue mangeuse de plastique et un robot comestible : ces technos insolites qui pourraient réparer la planète",
+     "« Nos équipes savent réparer tout ça » : robot tondeuse, laveuse… Cibox étend son activité dans les Ardennes"
+    ],
+    "liens": [
+     "https://www.futura-sciences.com/planete/actualites/pollution-plastique-algue-mangeuse-plastique-robot-comestible-ces-technos-insolites-pourraient-reparer-planete-140076/#xtor%3DRSS-8",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFozOUI0SmNVUFk3QTV1MUJTQzRxY1lzcWdWand3OXFPaG9WMDliZHlrSFVVOW1hMTE1V1Z2d3ZBSFY3QXlOUG5RUUE4aEc2dnRKZjN3am5xejJPSzlCZVRYSFZGMXY4WW90RDZLTURlLTAxYV9fdDlNSE5XSU5rSTFxZnlVMlJha21HY1FYQjBPRXhpc1FieDFkUXlJS3IxOGlpZ3VSRmlZYnRXSDB3all4eF9JLTlMMHd4MWVoNzVfQklOSFE?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.166,
+     "eco": 0.128,
+     "science": 0.549,
+     "qhse": 0.137,
+     "fun": 0.463
+    },
+    "score": 11.79,
+    "images": [
+     "https://cdn8.futura-sciences.com/a1280/images/algue-pollution-plastique.jpeg"
     ]
    },
    {
     "sujet": "7 des découvertes scientifiques les plus remarquables de 2026",
-    "score_base": 6.32,
-    "nb_articles": 4,
+    "score_base": 6.17,
+    "nb_articles": 3,
     "sources": [
      "CNRS Le journal",
-     "Vietnam.vn",
-     "Zamin.uz"
+     "Vietnam.vn"
     ],
-    "vitesse_8h": 0.0,
+    "vitesse_8h": 0.33,
     "preuves_tendance": [],
     "titres": [
      "20 articles pour s’étonner avec la science (4)",
      "Carnets de science #21 : Nouveaux regards sur l’Univers",
-     "7 des découvertes scientifiques les plus remarquables de 2026",
-     "La revue Science dévoile les découvertes scientifiques les plus importantes de 2026"
+     "7 des découvertes scientifiques les plus remarquables de 2026"
     ],
     "liens": [
      "https://lejournal.cnrs.fr/dossiers/20-articles-pour-setonner-avec-la-science-4-1",
      "https://lejournal.cnrs.fr/articles/carnets-de-science-21-nouveaux-regards-sur-lunivers",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlZDcVRMTUVKWG9ZODZhNUhwcXIxR1lYZ0Q2Ry1UNXVPX0QwLVNMTHBveDgzb3NOdEFaN2UwY3RPVV9nS1ZBZWFnV1pLc2c1cnJmOHp0bDlGNDNyQUdIaG9hcXoyakVEWlUwR1pvY29HS2pxaW80VTBR?oc=5",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT19aWnQzMTlWM0tRM1dMdVNqSjMzOWpnTjhtT1Z4RXp2SzdZUzJ3REk2TVJsaFY4VnFNMkhGbGdoU3oxRVVnS2V3bXBUaU1pbV94Z0pXTXhDSlIwN3VXaUcxVGxLYjNxVDZ3SVd3T0dmM2U3ZGMxTFF5Mm5oaWh5MjBXMG1tN0lwZlZtZFBUQVlfc0xTOXJ1VDJjRFpKTHFoMlJBbXdBc28yOWtpTXJXY0dtQTAwWWphaFJsOHJn?oc=5"
+     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlZDcVRMTUVKWG9ZODZhNUhwcXIxR1lYZ0Q2Ry1UNXVPX0QwLVNMTHBveDgzb3NOdEFaN2UwY3RPVV9nS1ZBZWFnV1pLc2c1cnJmOHp0bDlGNDNyQUdIaG9hcXoyakVEWlUwR1pvY29HS2pxaW80VTBR?oc=5"
     ],
     "adequation": {
      "actu": 0.159,
-     "eco": 0.286,
-     "science": 0.493,
-     "qhse": 0.208,
-     "fun": 0.438
+     "eco": 0.283,
+     "science": 0.506,
+     "qhse": 0.203,
+     "fun": 0.459
     },
-    "score": 9.01,
+    "score": 9.44,
     "images": [
      "https://lejournal.cnrs.fr/sites/default/files/styles/visuel_principal/public/assets/images/15_cedric_sueur_par_aurelien_prudor_vp.jpg",
      "https://lejournal.cnrs.fr/sites/default/files/styles/visuel_principal/public/assets/images/cnrs-carnets-de-science-z524694_vp.jpg"
     ]
    },
    {
-    "sujet": "En 2026, les robots ont commencé à remplacer les soldats : la prochaine étape est bien plus inquiétante",
-    "score_base": 7.0,
-    "nb_articles": 3,
+    "sujet": "Figure ouvre un laboratoire de 400 robots dédié à l’apprentissage par renforcement dans le monde réel",
+    "score_base": 4.75,
+    "nb_articles": 2,
     "sources": [
-     "Futura",
-     "Sciences et Avenir",
-     "Trends-Tendances"
-    ],
-    "vitesse_8h": 0.33,
-    "preuves_tendance": [],
-    "titres": [
-     "En 2026, les robots ont commencé à remplacer les soldats : la prochaine étape est bien plus inquiétante",
-     "L'armée fait des robots et de l'IA une priorité",
-     "En 2027, les robots seront omniprésents en Chine mais toujours maladroits - Trends-Tendances"
-    ],
-    "liens": [
-     "https://www.futura-sciences.com/tech/actualites/guerre-futur-2026-robots-ont-commence-remplacer-soldats-prochaine-etape-bien-plus-inquietante-140042/#xtor%3DRSS-8",
-     "https://www.sciencesetavenir.fr/high-tech/il-marche-sur-quatre-pattes-et-roule-le-robot-nouvelle-generation-developpe-en-haute-garonne_196869?xtor=RSS-12",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkNKWFRhYlhCNFhwOWxtZXJPcWRFOG5FSmdTbmoyMjkwWl9aUnVyeTU2UElveUQxOXJ4NTQzbVpxenVTb0V1WWJ2ZWtNbGtEdGxiaFVfSkZWaHBzajdGUlYzUC1kMjZjX2NLNXBCVGlBVUZuei1Ka0drVTFudjdhN3Qyb1dfMU51TU0ybmE3R2wzUXRoZFFtazVWZVFLMmR4WDM1NnFpU2taclBxcDZiT09xYTNCSGh5Qm96Sw?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.141,
-     "eco": 0.157,
-     "science": 0.465,
-     "qhse": 0.11,
-     "fun": 0.244
-    },
-    "score": 8.49,
-    "images": [
-     "https://cdn8.futura-sciences.com/a1280/images/retro26.jpg"
-    ]
-   },
-   {
-    "sujet": "Guide : Quels sont les meilleurs aspirateurs-robots avec une petite station de charge ? Noël 2026",
-    "score_base": 6.58,
-    "nb_articles": 5,
-    "sources": [
-     "Le Parisien",
-     "Les Numériques",
-     "NeozOne"
+     "Fredzone",
+     "Unite.AI"
     ],
     "vitesse_8h": 0.0,
     "preuves_tendance": [],
     "titres": [
-     "Comment choisir le meilleur robot cuiseur en décembre 2026 ?",
-     "Pour un bon robot cuiseur multifonctions à prix abordable, privilégiez...",
-     "Le roi du ménage autonome : cet aspirateur robot est en promotion à -33% ce lundi 21 décembre 2026",
-     "Guide : Quels sont les meilleurs aspirateurs-robots avec une petite station de charge ? Noël 2026",
-     "Guide : Quels sont les meilleurs aspirateurs-robots iRobot Roomba ? Noël 2026"
+     "Figure ouvre un laboratoire de 400 robots dédié à l’apprentissage par renforcement dans le monde réel",
+     "Figure AI entraîne 400 robots humanoïdes à charger le lave-vaisselle dans « The Loop »"
     ],
     "liens": [
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd2RreDAzODQ5X20yZWZHaUoyRWk0X1BISzkxV2Y1RUdqbm9qSVN6eUsteE41bmptT0N5VEFpaXphQ1paTWFpb0loWWZFQlhvUkpUd2VwYll1b1U2eWROTjZrd1BqUF9vUzVXLVoyblBlamMxYTNwTkJMVkNIX0NGX2dMdw?oc=5",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcWYtckVjZWdrbnhYbE9PWmptcl94SVZ4bU1KN3NqYU0yeWhNb2xmOXJnYlB6bW94UEh4WHRFRlVkZTFjeEFtMGxaRFc3MnF1QVY2WmJ1MEd5MUhTVjVKUTRWbmZReVdfNTdSOVZaN0xDaUZsVC1xMkpZNTYxeVRiX3BoZW1oWURpVXoxQW1lOTNwNC0zV01nUFJtQU54bnlfb3pIcUQ3dmhLYlNUVWcwU3hsVkZ0aS0zdWh1VDh1UVgwY0RERE1jOW10VE91VGZVdGdYVVk2VQ?oc=5",
-     "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSWh4ZlBMNVhoLS13dmpzTmhEVFRodWtoM2J2b1FyVHFvbnpfVmlzSnNiZ2ExakJpclcteUZYQ3JjU19SU1BIZGZfU01ubmNZSy1SZ2Z1cksyc1ZHNzRLZVphLVlNNHpiLUYzNnZyUWFKaXdTdkc1dERvdi10M21WMEVDWDcyNkZPMWcxU3gxaDBvbVRfcWJWNkV6V1FzODJuMHdDb0dPUEM3R3gwNk1DZEVoaDlqaE52OHJyb2Jab3JBOElNOVZ6OFFXOVk0dEtTSk94YkVLakRsRmJtTmFHVElWLXNUakVFX1UxWGNCS0R6X01STWQzeHYxUzM3SS0yZl9WTGwxQVhHNDRzd1M3NVNFM3VXamU2TXpJaVAxZkI2RENVVHc?oc=5",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWc4M0R1X2ZpWkFMLTNhTWY0U3VHd2U0UExVZThGSjdoSDJRdHNHczQ3dzk1eDZQTWV3VS1raWY0MjNYbHFjazFMTXJuQUV6aTNuaUpsWEEtejd1bm4zd0xzdTRLOVNGV1FXcmh3MUZ4NjFKRjJuU1FZc2RTZjNMTEo3dEhBdzNGMU00aEk2WUpZbFh4eHFueFpicHhqSm9qRVlhRnNncE1nb3pzMzFNaTJoa2FYN0pERUliemQxT2ZmZw?oc=5",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV2dkemROSnZUcFdwUmxaaEVkdzV0azZxMW1QbERVTWhHUFRZVmNCdFgtaGw4cVpueXpKb2V3VnNCejVpV0ltSkw2WjBWQnRUbC1GTElvYjc5TXNxdmdneG5VcEdZNS1uZFpuLVc3RW1HbTBsdHgyVVNtVVNPZG1Ram80Q2NkeUNfVmc0MnZoOFk3WVI4cEhMdXc1WGhxcF9tYWEtbUR2ZGJ5MXNqaVRGZ3FMV3pqR0lGY3ExZG5Kaw?oc=5"
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUl1R21yTjA0TlJxUFoyZDExT1NDeUJBS0w5Y2xTMEM1WDVxRVR0MGRWai1iazZaZm9tOWpqcDl1cWlVV01ERWNSWlRRX2ljTnlXeGxiQkVzMVRzQTExcDFDOVNNaldjVUdpQkVSTmZ0QkZzNnJyRUpWbEI3Ym1OUXYtWXpLNW9xQng3UE9TMXdDVGc?oc=5",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEE1WHZIdWY3RlpwZ1QzVkJOak8wRE5iVFRyakFLanZtNDhoVXVxUHh4b0Mtb3JXWkk1N2FDZ3VtclpHYm1Obkp3M3BUbWtISUxCQXlJcktpM2NTcVhZcjhFcnVsclZyNjRaU0dQNFpjVi1aUHlOQS1xWXJ0M2hSbEhTOUxDY0FQOWJjeGw2WFRzNXh0YS1DXzdXeFl2WUJNNmZXeUFSREFkQjRE?oc=5"
     ],
     "adequation": {
-     "actu": 0.04,
-     "eco": 0.154,
-     "science": 0.417,
-     "qhse": 0.122,
-     "fun": 0.366
+     "actu": -0.008,
+     "eco": 0.019,
+     "science": 0.46,
+     "qhse": 0.004,
+     "fun": 0.324
     },
-    "score": 5.75,
+    "score": 5.58,
     "images": []
+   },
+   {
+    "sujet": "En 2026, les robots ont commencé à remplacer les soldats : la prochaine étape est bien plus inquiétante",
+    "score_base": 4.75,
+    "nb_articles": 2,
+    "sources": [
+     "Futura",
+     "Sciences et Avenir"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "En 2026, les robots ont commencé à remplacer les soldats : la prochaine étape est bien plus inquiétante",
+     "L'armée fait des robots et de l'IA une priorité"
+    ],
+    "liens": [
+     "https://www.futura-sciences.com/tech/actualites/guerre-futur-2026-robots-ont-commence-remplacer-soldats-prochaine-etape-bien-plus-inquietante-140042/#xtor%3DRSS-8",
+     "https://www.sciencesetavenir.fr/high-tech/il-marche-sur-quatre-pattes-et-roule-le-robot-nouvelle-generation-developpe-en-haute-garonne_196869?xtor=RSS-12"
+    ],
+    "adequation": {
+     "actu": 0.132,
+     "eco": 0.121,
+     "science": 0.459,
+     "qhse": 0.113,
+     "fun": 0.215
+    },
+    "score": 5.55,
+    "images": [
+     "https://cdn8.futura-sciences.com/a1280/images/retro26.jpg"
+    ]
    },
    {
     "sujet": "Digital Energy Challenge : six ans d’innovation pour transformer les systèmes électriques africains",
@@ -905,308 +873,217 @@
     "images": []
    },
    {
-    "sujet": "Claude est-il conscient ? Anthropic lève le voile sur les mystères de la «vie» artificielle dans la nouvelle «Constitution» de son IA",
-    "score_base": 8.17,
-    "nb_articles": 3,
-    "sources": [
-     "Le Figaro",
-     "Numerama"
-    ],
-    "vitesse_8h": 1.0,
-    "preuves_tendance": [],
-    "titres": [
-     "Claude est-il conscient ? Anthropic lève le voile sur les mystères de la «vie» artificielle dans la nouvelle «Constitution» de son IA",
-     "« La science de demain ne peut pas se construire à huis clos » : alors qu’Anthropic bride Claude, le français Mistral veut mettre ses IA les plus avancées entre les mains de tous les chercheurs",
-     "« Elle a été créée par des humains, sur Terre » : Anthropic ne veut pas que l’IA Claude se sente « étrangère à notre civilisation »"
-    ],
-    "liens": [
-     "https://www.lefigaro.fr/secteur/high-tech/claude-est-il-conscient-anthropic-leve-le-voile-sur-les-mysteres-de-la-vie-artificielle-dans-la-nouvelle-constitution-de-son-ia-20261222",
-     "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html",
-     "https://www.numerama.com/tech/2406153-elle-a-ete-creee-par-des-humains-sur-terre-anthropic-ne-veut-pas-que-lia-claude-se-sente-etrangere-a-notre-civilisation.html"
-    ],
-    "adequation": {
-     "actu": 0.328,
-     "eco": 0.142,
-     "science": 0.384,
-     "qhse": 0.12,
-     "fun": 0.308
-    },
-    "score": 5.43,
-    "images": [
-     "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/22/73be57ab7dc3b9a25cffe801a9a0b0c4a5fae8623078c70d86baccdf31990412.jpg",
-     "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1-34.png?resize=1600,900&key=6488bc36",
-     "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/sans-titre-19.png?resize=1600,900&key=0938d2a1"
-    ]
-   },
-   {
-    "sujet": "Courtisée par les géants de l’IA et des semi-conducteurs : plongée dans cette ville polonaise qui se rêve en MIT européen",
-    "score_base": 4.75,
+    "sujet": "Comment les robots peuvent nous aider à réapprendre les gestes du quotidien",
+    "score_base": 6.25,
     "nb_articles": 2,
     "sources": [
-     "Challenges",
-     "Les Echos"
+     "The Conversation",
+     "Unite.AI"
     ],
-    "vitesse_8h": 0.0,
+    "vitesse_8h": 0.5,
     "preuves_tendance": [],
     "titres": [
-     "Courtisée par les géants de l’IA et des semi-conducteurs : plongée dans cette ville polonaise qui se rêve en MIT européen",
-     "Levée d'AMI Labs, acquisitions de Mistral, licorne robotique… La folle année de l'IA dans la French Tech"
+     "Comment les robots peuvent nous aider à réapprendre les gestes du quotidien",
+     "Murata constate que le retour de force améliore la précision d’un robot à deux bras"
     ],
     "liens": [
-     "https://www.challenges.fr/entreprise/tech-numerique/courtisee-par-les-geants-de-lia-et-des-semi-conducteurs-plongee-dans-cette-ville-polonaise-qui-se-reve-en-mit-europeen_647689",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcktwa3pFbWhMY0V3czdLbW9pLU5XaDVlODRhUXJPb0VKbTZGZnJfT1JJYk1ueUhXTHVSRFBfdnRTc0x4TkVjSHdoSlNiNTBGTm9JOWtFLS10V2RZcWl1UWlfTHUzcU1TVjVLVk5UWmtYTVQxTjBEUElYeFlGMWd0ZEdySWctU250amFESlhUVnVHS3FhX2ZkUGJkZDlWemRvUFM2VHJvMktrX1EzR0N5SUFPTVR5Skg1U3h5VWJKZjBDRDNzTDJULXA4VG1EZjJkMUU1Y29SR3VkWk83Sy14U2hQVlpqUQ?oc=5"
+     "https://theconversation.com/comment-les-robots-peuvent-nous-aider-a-reapprendre-les-gestes-du-quotidien-298779",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWlBckZmQ0w0RXBhQTJWWWV4dE1JM3J3b0htYnN2NEU4ekRvTUpKWVZXcjV0Y3BhcXZsY2t0YTFJNkc2TmtKc1lHcm9pd3JDa3g0OUpJaEZYYk12UXBKdkpMNjJ3VjcyX3R6X3hiZTlDRnMtalNWbno4QTRlV1JISDRwYlIxczA4SkNBTVRR?oc=5"
     ],
     "adequation": {
-     "actu": 0.252,
-     "eco": 0.025,
-     "science": 0.454,
-     "qhse": 0.239,
-     "fun": 0.35
+     "actu": 0.004,
+     "eco": -0.043,
+     "science": 0.408,
+     "qhse": 0.03,
+     "fun": 0.356
     },
-    "score": 5.38,
+    "score": 5.09,
     "images": [
-     "https://www.challenges.fr/_ipx/f_jpg&enlarge_true&s_1200x630/cha/static/2026-12/66750.HR_1.jpg%3FVersionId=TzDKaBbpUlZNUcjq1GWcj9ssTkq_dR2E"
+     "https://images.theconversation.com/files/778438/original/file-20261214-62-nzlxh5.png?ixlib=rb-4.1.1&rect=0%2C0%2C1780%2C890&q=45&auto=format&w=1356&h=668&fit=crop"
     ]
    },
    {
-    "sujet": "« Si je me sers trop de l'IA, je vais privilégier la productivité au détriment de l'apprentissage » : les tâtonnements d'une chercheuse en intelligence artificielle",
-    "score_base": 8.45,
-    "nb_articles": 6,
+    "sujet": "Booster Robotics ouvre les préventes de BOOSTER 1, un robot conçu pour la compagnie et le développement",
+    "score_base": 6.25,
+    "nb_articles": 2,
     "sources": [
-     "Le Figaro",
-     "Les Echos",
-     "Sciences et Avenir",
-     "TV Plus Afrique"
+     "Unite.AI",
+     "ladepeche.fr"
     ],
-    "vitesse_8h": 0.33,
+    "vitesse_8h": 0.5,
     "preuves_tendance": [],
     "titres": [
-     "Bertille Bayart : « Intelligence artificielle, le grand racket a commencé »",
-     "L’intelligence artificielle s’expose au Bourget",
-     "L'intelligence artificielle menace les premiers échelons de la vie professionnelle",
-     "L’intelligence artificielle, une fausse bonne élève dans les salles de classe ?",
-     "Éducation, les risques de la dépendance à l’intelligence artificielle chez les élèves et les étudiants",
-     "« Si je me sers trop de l'IA, je vais privilégier la productivité au détriment de l'apprentissage » : les tâtonnements d'une chercheuse en intelligence artificielle"
+     "Booster Robotics ouvre les préventes de BOOSTER 1, un robot conçu pour la compagnie et le développement",
+     "Quel est ce robot dernière génération qui entre au bloc opératoire de la clinique du Sidobre à Castres"
     ],
     "liens": [
-     "https://www.lefigaro.fr/vox/economie/bertille-bayart-intelligence-artificielle-le-grand-racket-a-commence-20261222",
-     "https://www.sciencesetavenir.fr/decouvrir/expositions/l-intelligence-artificielle-s-expose-au-bourget_197075?xtor=RSS-27",
-     "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/les-jeunes-craignent-que-l-ia-ne-les-prive-de-travail-des-etudes-leur-donnent-raison_197033?xtor=RSS-12",
-     "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/a-l-ecole-l-intelligence-artificielle-peut-elle-apprendre-a-penser-ou-penser-a-la-place-des-eleves_196527?xtor=RSS-12",
-     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jNWJBVmltRVVTeTFQeXBFWE40VkhxTnBNb1NGVXY2b2FaczBnMUN2M1p1c2Rqb2E0V2pvNkY2RkkzZWFhTFVVUXp5ZjgzTlh6Y2c?oc=5",
-     "https://news.google.com/rss/articles/CBMixgJBVV95cUxOR3hqVGtfLXVpN19sYjctNmVZaGJhUGVIM2xnd0t1RXdPbnRIX01OZzZnNnlybVYwV3NmcUh5cjMwSjNFdDRVNktfMjh3SlVMd2VSRTctRlYtMUFzVzdxTm1EbWc0cnVXWXUyNG1CTzNBU0hsbXZaWi1TZ0JPUEliZG9TZVA3Z3RWVk9zOTBDbnZmeUJYWmdLSTh2dzdQMU5fSVo2ZXBXM21iSEwxWV9PS0VwX3VRWTdUZjdNSjZQRUJ4SlpfRDZpVXVBWE5yX05qTng2alFKSHpCNUhQOTBzam55SnV0Y0pRXzB3c2l6aFg4cTVwRi0tcERvMk5fRGJQUEJ1TW5qNmdfb1hVSzM5cmFCS2xNYVNiNnhoX1ViMXVFVXZmeTBwUk01UlF1V2p6SExwVmViN2UzVmExX0l0UElWN0NRUQ?oc=5"
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR3FvclduRDh4aHFHX1hLRmRPV1hOdGYxSDJMQ1RYTUFTQmJNeDV4Y1NZV1RfTTR2ZktRaW5wb09kTERLV1ZUSktfWE4wMFhoWjRwZEJvcVhTb3JUZG9ETkhwSWVLTnFUZGZjazRzdDBBYWd6OXVNdVF2SlliOTdxNE4yZWlUVFZ4SG03X1RlNHlWRW53b0NXWXdMcjBSUXA1?oc=5",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdmg3eXdkYVhBSEcwdjRnTzFLR0Z4MlhiNTVoa0VSd2JKWWJMVU41TmpPMFZJZmxaWVNpV2pMRm0yQW9GODJQQzlvODI3WUk2VmtCalY3NnNweHJvdDE1eEFRa2ZBRzZDUHhTWXRxQWtSaDJZcW5sZFQtcFoyX2xaQlBiVmRuMGxQU3JOU3ZWOVJueUNPM3dONDlEVUt0V3BFWm9RQWdkWVZIQnRhV3lqNVFsU3ZRU0Z1cmxNYlI5ang3bzlEdzl4SUhSWGg5dTM4bFYxcmpuaEdBaTZEZ1diTmN6NVpndw?oc=5"
     ],
     "adequation": {
-     "actu": 0.135,
-     "eco": 0.127,
-     "science": 0.37,
-     "qhse": 0.175,
-     "fun": 0.339
+     "actu": -0.009,
+     "eco": -0.011,
+     "science": 0.408,
+     "qhse": 0.06,
+     "fun": 0.286
     },
-    "score": 4.91,
-    "images": [
-     "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/22/e4c938ed2235ecdfb45e4e0e151867edf271aee674e76fe5d0611b447a5ebe23.jpg"
-    ]
+    "score": 5.09,
+    "images": []
    }
   ],
   "qhse": [
    {
-    "sujet": "Formation 2027 \"Jeunes travailleurs et apprentis : conditions de travail et protections particulières\"",
-    "score_base": 9.16,
-    "nb_articles": 9,
+    "sujet": "Loi intégrale : quelles conséquences sur le lieu de travail ?",
+    "score_base": 7.0,
+    "nb_articles": 3,
     "sources": [
-     "Force Ouvrière",
+     "LE MONDE DU CHIFFRE",
      "Le Point",
-     "Legifrance",
-     "The Conversation",
-     "ge.ch"
+     "재경일보"
     ],
-    "vitesse_8h": 0.22,
+    "vitesse_8h": 0.33,
     "preuves_tendance": [],
     "titres": [
-     "Crise du sens au travail : ce que les salariés défendent en désobéissant",
      "Loi intégrale : quelles conséquences sur le lieu de travail ?",
-     "Formation 2027 \"Durée du travail et enregistrement du temps de travail : obligations et possibilité de renonciation ou de simplification\"",
-     "Formation 2027 \"Stages en entreprise et premiers emplois: définitions et conditions de travail applicables\"",
-     "Formation 2027 \"Jeunes travailleurs et apprentis : conditions de travail et protections particulières\"",
-     "Formation 2027 \"Aménagement des locaux de travail : de la conception à la réalisation dans le respect des exigences légales en matière de santé et sécurité au travail\""
+     "467 infractions au droit du travail relevées lors de l'inspection de 200 institutions publiques",
+     "Licenciement abusif : indemnisation du salarié ayant dû céder ses parts sociales"
     ],
     "liens": [
-     "https://theconversation.com/crise-du-sens-au-travail-ce-que-les-salaries-defendent-en-desobeissant-295889",
      "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeGpZaHhNc2M3QjRhZ09XOS00YlptTEx4OUhabnJMT1NLTWp1R3lLVVZSQjR2R0RaT0I2cDRtX3lQZHNGVjQ4WE9KTEJDWllwM3Vfa0VfdE5oQm5lVGdqQ0JQX241dVozU2lma1ozS2FFNUJvaHBPNFJ5MWFtb2JuUzlPbzNSNzNDM09vNUpPaDZnZml4ZmpheHd1cjVUdTFpbTRxZmF4STBCNHZwRExkVzY2NFF1RTA?oc=5",
-     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVkM4M1FlbVNWYlRnRmtJWGZFSkdrVUZCdWMzMllZWGlwSXI0cjhVUTVNQU1qUnRsanRpbVRhYjJRaTNNOG52UGJIZTlidTlNcUZ0c3J4NTM1ZS1meFBUN3BkTWJUeTZOQ2RQRTRVSXRTZG5aSnY3VEZnV0xfdWI0Z044NnUxZGY2NzUzWVFEZjBhVkhlVnYwYVd0U29lZE9kTFduQXROTTFKUkxDQWUwWVJ1OTdXcDJDOHo0UXpFUExiOFItLTJHZTZ4NkRKNjdOSlZuTUxJZ1d3cTU3eUkxTlJ1cmZ1aklsb3c?oc=5",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVI3OTk4RWU1cnFrT3M0TmJJc1V1ZWk3R0gzSjdMbHd0ZVVDMHFaelFNSzlEbkVFd3JTM3RmYmxmd25uaWRFd0tVeUplYXlFSzZoU0hfT18wWDdqclRrRXZRMmUxYXlsWVlkOFF3VTZEVnAzSnZndVR3SVdzMlJlak9WaV9RZzdKVFpUT3ZDNFVpakRIckhuVUI1U1p2dmJnV216T1h5M2lHdUJMMzVla0JwQnN5UWotSFNnYnRqNVFkQzI5eWhTZDhCSQ?oc=5",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY1pEYnJPWUNhZnRxX2lkYUZZaHpTSWtmVVV5TkFQbzhGc3NtZG5XQ0x1TTVsNWFfQ05TdjZtYWRTTkZtcjV3XzJmdHV0QUJDV1VIa0gzRDFiTjMxaWhpbG9kTGh3T3dsUWNBSDRrVFhHa0tJZXNaaTBxcUxjX29VRy1IY2JDNzFtSzRfclZfVzhXS2hSNXYxeEdidlZ0MUh6aElILVpNcHYwV1JqVVIydldJWDZnSU5xYlZGLWRyaTM1cEVOMkxj?oc=5",
-     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOekxfeTJPdTNjbEl5Z19LRzBjRl9WSHZzMS1QRmtsTFVHaWQ0SmRrRGZEU25pcnZvaUd6Zmk3X19MV2N0akN3a0c2aDYxQmNnZDZIcjFiQjZaYTM1RktxUWJOc25HQkl4WTFKdGNwUmlGU3pCbVNIeVAxbThFTlhTVEFMVFNKN2hZUmF3NmVOMzdJOEpRYkhKcWQzYUVvaU1VRWlwR0o5M3BtVzBZX09CRDR5TThzLVh2eFpTa0VRNC0tR0pCR3JwR0FHV2xOVmlsWjFlVjZzNEVDTHdBYkNLVW9JNG82aDdfV014dHg1Z2JpTzllNGNkNmQwU3I?oc=5",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDNBWVZlcWFYanRRb1BZY2NYTVZSSVpuOUtBbVdtM2plYlJPbkEwWUZOSXZKcU1EODdYdkZDc0RHNHZNNl9KMVI4dmRuam1sSlRXWXFaYWIwZnN3dFFaR3pNeHpMeWR1UUNKQUxzdElWNE8xelBQNE5KTDVkdWppeWVPYlB4Qm11aUxGaFp4akN2U0U1SndpcUZMRGU?oc=5",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXhPYWo5eHNaTElGSG5wb3Nzcmg3eTNLU28xaWdsLU5VX292dWloVnBLaWJoOG1jWG1xcGF6N3BPU1lIZURzNFVJcWl4MHk1N3ZOdmV6T1FBZGxHTm12YlFvYnlEaWJEWFBoenFkVlN4UTZhS04xTFhZOFJ1bkN4Nkoyamt3d2RIdGxZV1pUMnpidTladUNYWG5n?oc=5",
+     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vbVFITlNPbXJsWUJ1eFktYWV1WEdiVUtjeVkyaE4yY09nSU1hQ01ObDdPT3lhcEhUMFRzUzg1czNPZHZCZEN3V2liNHh4ZlFyUTJuNS1ITzR5RWctWWhKWg?oc=5",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY1ViOXU5Yl9kb25pMTF3T1BTU05wMk9TUmJzLXkwT0QyQkFzcUE4UENqUTNTSDRCUFRSMEs5TVdIMGllWlpDVEFEeFdKMUpLYlVTeEVCWnZjUjQ3NkExSnloMTZsekgwRDk3OWFrcElDd0RUeVVPb2JKMWNEbDBaUGV4R1NhTnoyZUF1aXpwMlpDVjlfS1lWT3NLenlBZXVRdUd5Zmx5c1VnT2N5LU85ZXRPeFBZOUJHSHR5SGdILUVaYzJjTENscDNhOURzT2dMU2t2T0hLYnJzdVczUzlhZ0N2ZFJnOWlwWHNzdlBYTQ?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.311,
+     "eco": 0.183,
+     "science": 0.106,
+     "qhse": 0.507,
+     "fun": 0.117
+    },
+    "score": 10.76,
+    "images": []
+   },
+   {
+    "sujet": "Quatrième partie : Santé et sécurité au travail (Articles R4121-1 à R4823-6)",
+    "score_base": 6.0,
+    "nb_articles": 3,
+    "sources": [
+     "Legifrance",
+     "Science et vie",
+     "ge.ch"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "Formation 2027 \"Conditions climatiques extrêmes : protection de la santé au travail par fortes chaleurs\"",
+     "Santé au travail : pourquoi les risques encourus par les femmes restent sous‑estimés",
+     "Quatrième partie : Santé et sécurité au travail (Articles R4121-1 à R4823-6)"
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbUFGNDNiQXZSUTM0b0s2b09DOXMwMVBWUkRFRlJ0NzB4TXFHNEYzS1hTMnhiaU4zbnY0SFBDLTRlaVRRdVFvOWRCNTEtTFJSb0VUTUFVbnZNWFJlUzFxallMdGJSdm1SaWdkUHhEQkkwTzRiQm9kUHNHdjFXemdKazR3MS1OeGE4RXZ2ZEFvMjd0MnhIY3hnUzMwRHlfc0xWaHY5cm9WMG9nRGstZUdmN2RvOTFLam11VVI1VmVneHJZMFpBWXg3SQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZTZmTk1jLWVsQkFCSUNRRGNRaHpRLVRRZ2NVb3VienVPbEU0MmxjQ0lqWVg2ZS10Zy1qVzRVS3d5RWpGZVR6Zk91MHNvVjdQeGVocW9PREMxV0g1djhsTU5hTTd5aklXTHRmcS1zd0lkNEFMLXJsQWtQMmFYeXp4Q21nSzFydXNmZXYtRFI4RW9yR3ZEUjRicEtmaEpQSFlLNWg2MlJRNFFWNHZiSVZUNmlyTU9NU2ZKX3VSb2dYNVF1a0xwbXpJazRMdElsb2dZS0VhVzl2NA?oc=5",
      "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkszTUNZN1BNNWZWSl92bTdQazh1THhZOHB2d01sM3NDcXhoQmV5eTN1NFRVY2pObDZCeEhDSV93ejdEeG1pZzctLWpmSzBCeFhwbGdQV3dGWk1SUEc2X0k5MkpSZkczU0pKRG9MRjNsXzNQSkFQLWVKY3kwUFJfc0VscTFwT185SEFXZDRXb2lYd0ph?oc=5"
     ],
     "adequation": {
-     "actu": 0.281,
-     "eco": 0.304,
-     "science": 0.276,
-     "qhse": 0.57,
-     "fun": 0.095
-    },
-    "score": 18.97,
-    "images": [
-     "https://images.theconversation.com/files/777655/original/file-20261210-62-7nwx1k.jpg?ixlib=rb-4.1.1&rect=0%2C798%2C4928%2C2464&q=45&auto=format&w=1356&h=668&fit=crop"
-    ]
-   },
-   {
-    "sujet": "Accidents du travail : les indemnités journalières maximales s’effondrent de 73 %",
-    "score_base": 8.0,
-    "nb_articles": 3,
-    "sources": [
-     "Force Ouvrière",
-     "Réussir",
-     "Économie Matin"
-    ],
-    "vitesse_8h": 0.67,
-    "preuves_tendance": [],
-    "titres": [
-     "Licenciements, maladies, accidents du travail : le gouvernement taxe les accidents de la vie",
-     "Accidents au travail : 99 agriculteurs décédés au travail en 2025",
-     "Accidents du travail : les indemnités journalières maximales s’effondrent de 73 %"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3NnS1lWY08tUndyWDR3X2lTbGY2UnphODBoMlgzX2ZjcmVYUmRrQXlNc25mRmt4THgzYWJlZU1zb2JXaGNtNElCMHdIUDZqN19HXzlnVE8tTzFlSFRILTZlajgtX1VNdWRVQVFabjNQeGxpa3pMaVJXZ3Nfc2xyOThjYVBPTEphQlpjSGlXb2N2enBrX09TS1Bn?oc=5",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnVnT21ORkN4YkNWd1NXR09PZDIwQUNzNW1aSnJSb1daWEVrOHhQM1RKTTF2V2d2Sl9HZUhJUGh5LUpXUGhwTHQybF9kTzE4OGg0VkIzcWl6V2dkWWczSEpxeWRFVFFUWk9PVUxOemdhX21PZFFkMkFZNkpSYUw1SU1tdzU0Z0c4SkNmQmp3azhkWVdsUDRSd1VSUQ?oc=5",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdUFrRWFudHhvc253ZklqMUNuYWlTcWN6VTdjc3VVeWV5RUxrTURuNUZXZll1N3pYbXJ5WGUtWlZDcFBWbkxpZUlYN3k4MHVzTDhHdU5NRGtRYmhvampza1N3aS1xc2dRak9rRDk2bGF1RHFCZVkzVHYyRklxTHB6SnlNaFZUOFpZb3Y2VjR1NFd1dw?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.298,
-     "eco": 0.357,
-     "science": 0.12,
-     "qhse": 0.552,
-     "fun": 0.109
-    },
-    "score": 15.3,
-    "images": []
-   },
-   {
-    "sujet": "Pouvoir d’achat : le gouvernement mise sur l’emploi et la revalorisation des revenus",
-    "score_base": 8.95,
-    "nb_articles": 5,
-    "sources": [
-     "Blog RCT",
-     "Infomédiaire",
-     "Le Progrès",
-     "RTL Info",
-     "هبة بريس"
-    ],
-    "vitesse_8h": 0.4,
-    "preuves_tendance": [],
-    "titres": [
-     "Pouvoir d’achat : le gouvernement mise sur l’emploi et la revalorisation des revenus",
-     "Panissières. Hausse des salaires des employés et des tarifs communaux",
-     "Pourquoi les salaires des piliers droits dégringolent en Top 14 ? Analyse d’un mécanisme bien particulier",
-     "Les employeurs bientôt moins taxés sur les salaires : deux mesures approuvées par le gouvernement",
-     "L’accès à l’emploi, principal levier pour améliorer durablement les revenus (Mme El Mansouri)"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUU1QUnQ4aUVwa0otZUlqazd6MVBKSnpmSTdQMWRmR0lKaDJ0NnlNUW1iSjJtbjZwNW90RklhQjBkQTY2M0pFU1pOSEd3RkJrWXZsTGJ5TzQzU0pzVWpSRzk1N1ZGNl9kVHg3QlZGU2hEcEZHakZuRS1URjdJeEc2QURNTkVPYTF5T2VtNS1LRQ?oc=5",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnRBZU5zQXZ4MWdNQ2JlclpqeEpLRGJXaHhYNXkxb1p4b2JiOENjWl90T0hzQWNvWVJnVTFwQjVSZF9jZ2QwR3lFLXVMTjBqTHpJckhDQTRSbG9pZWIzdjhqNUc4MkhhbV8tdDZGZ2tZU0V3LVlHcGs3MGQ3UGdObHFDeE96TzlqaEpVVmdEV1hrYU9SMWpoVVUwV3NDTjNBRmVpeg?oc=5",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXJwT2tuaTVob1k0OW9zWURkZktOcVBOTUs0RjNvdkw2RjBGMENpdzJxdTRzeEViWElTdkNFMFJQdk9DQnlmemZVN0tHc1hIV21BdFJLa2FTQ1YwYkJPNEwyam5iVTVwaHFGTEFMazRmTWNWYlhzanlYS1pyaFk0MTdKbzh1U2JpREotUWpHN0RBQTE1dmRYYzVtTktTVlJwU3hJOWdFZnVmYUFTRTItS0lBZXc5ZmowblNnVGlMTWFGTTljaWVN?oc=5",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMUZiN2JKMDVxdDgwQS1FNHA4ZFlPZ3lKdEVvdlNjbC1TQ3FsaE1ZLU1Ra1JkOVJmb3ZUYkJjUy1Bb3BaOFN0cEFiOEVwNDRqRk80VFFBLUFEZndFeTdTTkhtTG9oWVhUNTVTOTNDd2o4Q1lhMzM1SnVBY0hIRGNhTEZtUkJkS29lQ01DVGlmUXJUOE5ya1h2RVF5cEtFS1V1dnFxZlRZcHgzNEFjamp6djZuTV9MSW5NVlpsSFhiUFB0NFBoWlJYZHRJVWpJdDFfbDg2UU9hTEdLNEhrOGVDaEtn?oc=5",
-     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yYkdrdUUtZGJ5V3piS2F6V2NNdTVPZGlXdzZzYXdJNXFjNFNlNmNvQWc0bFN4VjVzSVZMSHdpRmNjZWU3NXg2cDRiLTVhb0pFaGN3?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.395,
-     "eco": 0.542,
-     "science": 0.146,
-     "qhse": 0.448,
-     "fun": 0.071
-    },
-    "score": 9.74,
-    "images": []
-   },
-   {
-    "sujet": "SONABEL : Les agents d’appui formés à l’intégration de la démarche Qualité selon la norme ISO 9001",
-    "score_base": 4.75,
-    "nb_articles": 2,
-    "sources": [
-     "Aconews",
-     "Bamada.net"
-    ],
-    "vitesse_8h": 0.0,
-    "preuves_tendance": [],
-    "titres": [
-     "QUALITÉ ET PERFORMANCE : LA CANAM CONFIRME LE MAINTIEN DE SA CERTIFICATION ISO 9001:2015 À L’ISSUE DE L’AUDIT D’APAVE",
-     "SONABEL : Les agents d’appui formés à l’intégration de la démarche Qualité selon la norme ISO 9001"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2RrbktmWllfNHE3bnhDa3ZfVkwtek9hVmxBOFRMaVVxSjJrQk0xZVNEajRyTmVGLWlyY1pKRnhoR1BoYkVsbUpfcjk0Q3BIbnFZZl9KYndzWGRsd01ObFQyY09hUlVJTEhRcjd6TWp4bGZtbU1lVXM3OVctWnZhTHloaG5pc2ZXR2NSeVhkUUwta0JpMWN3M2FyOG11bzJucUo5ajNlUHJWMUJpUGF5NGs1azNISGVlT2ZXYkR0Ujlwcm5nOTctU3V3?oc=5",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ1hJUnNpMzFub2pEWm91NjZlVlJkZjVtTVVIdy1WV0U4OEw5Z3BfU2h5VmM2UWRYdnpnT2pEdUU5ZGpHLUJxYUEtQXRXRjZSN3FBVGNqRURlMGM2eHAyMDlUcFYycDhxXy03SWZVWkp0dTc0eFFUMnR1bFFrak5EOUFVbmpGMldQN3NUaDVRTEtnUzZFNlA3U2RIcGMwdjF1eW91b01sS0FJVTZjTlpNQnpSTkswdw?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.137,
-     "eco": 0.065,
-     "science": 0.139,
-     "qhse": 0.534,
-     "fun": 0.311
-    },
-    "score": 8.36,
-    "images": []
-   },
-   {
-    "sujet": "Ouverture des magasins le dimanche : l'inspection du travail prépare des contrôles",
-    "score_base": 4.75,
-    "nb_articles": 2,
-    "sources": [
-     "Hassan KOHEN",
-     "La Libre.be"
-    ],
-    "vitesse_8h": 0.0,
-    "preuves_tendance": [],
-    "titres": [
-     "Ouverture des magasins le dimanche : l'inspection du travail prépare des contrôles",
-     "Amende administrative de la DREETS après un contrôle de l'inspection du travail : présenter ses observations et contester l'amende"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaFh2U1RnNWNGODF1Rm52Rm1sMnJkUkt6Qi1VV1lDdVZPX0dnREZmREk0aW5lSms0ZHA3NVY5QTZZNW1OeEpFQUdhUXIxVXZvTHlLXzk2THM1bWlTbk5vbUotQ3ljSkZROVh6Z1NPcExjdEhpbU5rdC02SUVGYmIySERUdXdwSVZWVnBwMmZvblJMb01rRm5sQ2sydHR1WllpOEpEWV9pNEdrNUFJTnlFNmdmVnh3RWp2RkFORnJ2OXdvMm0yUlNhSlo3UE9Dcm1mOFNFNXdwdWpEUUVFZGhOWGVQczlHcGxPNmVkVW9kTXBrNk9iSUt1ekNjS1FsLWs?oc=5",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdkdLVUJmbHRib3o0SmVqSnZ5ODd1aHVTRXRqZTFVQV9yWFFVb2RGQjFuUG5wU2dqUXhMWmk5NmFDbzF5RkgyVVJZS0hjbnpYaEdYc2w1Z0U2VWlJUWJyWHhWNWw4ZE94bjJFY0dOMWZ1UnVvaVVncHhobW9nb3hlcW8yODV1SExrSUxsUXRTUW5VRmhNX0xxbGduRzdrT2tSdERNTEJVelE?oc=5"
-    ],
-    "adequation": {
-     "actu": 0.157,
-     "eco": 0.176,
-     "science": 0.16,
+     "actu": 0.265,
+     "eco": 0.309,
+     "science": 0.205,
      "qhse": 0.526,
-     "fun": 0.137
+     "fun": 0.114
     },
-    "score": 8.04,
+    "score": 10.16,
     "images": []
    },
    {
     "sujet": "Renforcer la discipline et l'ordre ; améliorer l'efficacité des inspections et de la supervision.",
-    "score_base": 5.07,
-    "nb_articles": 4,
+    "score_base": 5.43,
+    "nb_articles": 7,
     "sources": [
      "Vietnam.vn"
     ],
-    "vitesse_8h": 0.25,
+    "vitesse_8h": 0.14,
     "preuves_tendance": [],
     "titres": [
-     "Le secteur de l'inspection s'attache à améliorer la qualité des inspections et à résoudre les plaintes au niveau local.",
+     "Innover dans le travail d'inspection, prévenir et éliminer de manière proactive les goulots d'étranglement.",
      "Renforcer la discipline et améliorer l’efficacité du travail d’inspection, d’examen et de supervision en 2027.",
+     "Le secteur de l'inspection s'attache à améliorer la qualité des inspections et à résoudre les plaintes au niveau local.",
+     "Les inspecteurs doivent prévenir, signaler et maîtriser les risques de manière précoce, proactive et au niveau local.",
      "Renforcer la discipline et l'ordre ; améliorer l'efficacité des inspections et de la supervision.",
      "Des réformes fortes et globales pour améliorer l'efficacité et l'efficience du secteur de l'inspection."
     ],
     "liens": [
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUk9sX0VEQmRGaFJybVZjN05mUHU5c1BWNTN4c2gwNGJrSlI1RmJvTHZiVzNVU2g3RS1WeU4xT3RiSnp3djVBS2xlemdhTU94WUE1R2M3VnBLMFMtbVNFcXFsNVp3NWFyU1BHbmFyWFdRSEFjTU95RENTemRwakpGalNrVFVCV2dRUzdRWTc0NDRkdTlLd09qcFU4NGNJc01tcmxMdFExS1czWjA?oc=5",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZTVQTUtFTEdVUmp3Ulo0VTEya2tiWnlzcU5icnJoVVktU3dvTURtNnVCVXFlRWMydnlYc2N0LXpwUkRfbnRxdEF2Ri1nSURWTEtvQzMtUkV4eEtMOG1VLUZvRTFSUmpockdCc2VBUTNCeEpLUlphX2RmcFh6Y1lrN3NGZ0o4R2o3YWwzaXJoR2dCSS1NUWZTb19B?oc=5",
      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlpJbm9zMDRKNzU1ZTlqQTlWNDItMWNKOTdUaVEwLWMteXZkLXNOVHRDUElGVk52RzNSUGRJSEQ2N1U2U0t6ci03bFJtVEJBa09lZmdwV0hIa0QyOHBDTTFldHJuVWVIVGhwSjhBS1h3TmdzN09iM0NCM3VCVENCLVFhaDN6c3hvc2FZOVRqNllJOFlDejJ1ME9CVnlpQ1NCdllaWVJGQUtFSEtL?oc=5",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUk9sX0VEQmRGaFJybVZjN05mUHU5c1BWNTN4c2gwNGJrSlI1RmJvTHZiVzNVU2g3RS1WeU4xT3RiSnp3djVBS2xlemdhTU94WUE1R2M3VnBLMFMtbVNFcXFsNVp3NWFyU1BHbmFyWFdRSEFjTU95RENTemRwakpGalNrVFVCV2dRUzdRWTc0NDRkdTlLd09qcFU4NGNJc01tcmxMdFExS1czWjA?oc=5",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkJ1WEtSSDVvYWFPN1Nnek5rNldsbkdSeVM1WmJIVzlsLWhQZ3JQUTM0azN1MDVIZXFyMnRDOWpmRDJmVmFsTUxUMkdhcG94SnlCaGRDVTEyUkhTdWNQZVpVZzNhWHBnVHFybk5ZS2l2VU5VTzdIclpvXzVEQkRBZ3lxVTlMamRzT2hXaUZLU05uT2ZSV2w5WmZkQUdqUTMw?oc=5",
      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3ZMRHJrS3M5QnhwSTdSdE4zZkZPR1pvMmoxVFQxMGEzbFVwUGlmN1hZMTcyRVVRN1VXWXAzMVZDUk5TWEpTY2ZnSHZtNTh4Ri1jUEs5MDlpZnBOWjQ0cEJZSHg2dEFGSnlfNzNlWExwTzJ1N1pLb2ZzODJid05VSmJyRDNmajJ4WmhPMF9GT1JVQQ?oc=5",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM05ITU5tbklHaDVtWVNHQU9CQkVpOEt1Smd3YzZodzdDZ09Ud0xnVHFBSGdrTzFON3NrQ1FmdmI0Y1NmVGRERWpHbkN3MWRGd2xCNklCZDJsa0xpT0dZcUNFMnRoVzllYmU5blo3V2F1WXV6MXlNRTlNY05xbFYtTC1vYi1MRFJyWDlMeUcwZXhiRkVWMXN5NUROeTNkVjVYc3dUaVlRUlUtZzZq?oc=5"
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM05ITU5tbklHaDVtWVNHQU9CQkVpOEt1Smd3YzZodzdDZ09Ud0xnVHFBSGdrTzFON3NrQ1FmdmI0Y1NmVGRERWpHbkN3MWRGd2xCNklCZDJsa0xpT0dZcUNFMnRoVzllYmU5blo3V2F1WXV6MXlNRTlNY05xbFYtTC1vYi1MRFJyWDlMeUcwZXhiRkVWMXN5NUROeTNkVjVYc3dUaVlRUlUtZzZq?oc=5",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUk1wWEdWZUc1LWppNEZxWTIxRXY0WHNYc3pqTVlialhCNnByb2FIMDZrSFp2Mkh0eG1DSHFWUzNnMVBrN1pWMk9BTDlJcVBza01qd09MZ2ctMXgwVi1PVEYxa1Z4QWFoV2ZDbm43U3NJb3VYT2VEQ1dYZDhiSlNVVTZWbHg0TWUzd081cFJqTVgxV1FIZ1FoclZtdVhCQU5RUXp3SEVNZmUwcUlFTzU1dGhHTExfYW1sVDgzZ09oLV9jS0sxMzVSRUZXbw?oc=5"
     ],
     "adequation": {
-     "actu": 0.139,
-     "eco": 0.126,
-     "science": 0.22,
-     "qhse": 0.508,
-     "fun": 0.194
+     "actu": 0.13,
+     "eco": 0.111,
+     "science": 0.23,
+     "qhse": 0.533,
+     "fun": 0.201
     },
-    "score": 7.84,
+    "score": 9.51,
+    "images": []
+   },
+   {
+    "sujet": "2027, France | Accidents du travail : la Sécurité sociale réduit sa prise en charge, quelle facture pour les hôteliers ?",
+    "score_base": 6.25,
+    "nb_articles": 2,
+    "sources": [
+     "La Tribune de l'Hôtellerie",
+     "Nice-Matin"
+    ],
+    "vitesse_8h": 0.5,
+    "preuves_tendance": [],
+    "titres": [
+     "Prime logement « dérisoire », heures supplémentaires, hausse des moyens... Les conditions de travail des policiers de Monaco font débat au Conseil national - Nice-Matin",
+     "2027, France | Accidents du travail : la Sécurité sociale réduit sa prise en charge, quelle facture pour les hôteliers ?"
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMipAJBVV95cUxOaHhySV9YM1R2UHlUZnRNbmhVUWZYY2FNdkQ4ZFAzaDZzUW5Wd2Voa2Fza2FyckVvUU9TdnZOcHFJSDk3ZDNadWFwSTZfd2hqbTQ2aG1MTDFuZU9NS2xxZlVKcGtMVURseW5ISTBQZEd2Y1B5bEVvM0k3b29TcFZ1d0taWDRYQlhXdjk5N3dYcFFGNHZxN0pKb3Eydmw0cWNTTklNellFOTVJS0c3NEdOdGcwamdGUVBNd3V1SFRrbEZGU2pEMnJWR0ZIcDlJb19QdFFNTnF3RkdyQTFKMmI3SnM0WEZzejRKV3JMSVBQNDRtMDNjMDljaVQ3M1IzaS1BR3pDWFc5NjhHcFo3YXlNaUsyNElGVnpMRHBjTWxkamM3QXln?oc=5",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVJ3UU5pQjlyQ0lyZ1hfQ0dhWVpYc2x1U0V6aVJTLXVEczhpa1RiWW9xcFlqYzJseUdqVmJHbzNNbVYyVzBkZ0dPSE5hbWw1RG5QeDZteWF4X3J3TnNVb1Rzb1dydldyYmc4dExqZllGd2h3dHh5dWd3ZzctdFRhWkJiMkkzZ0ljb0JQbA?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.545,
+     "eco": 0.329,
+     "science": 0.114,
+     "qhse": 0.504,
+     "fun": 0.081
+    },
+    "score": 9.46,
+    "images": []
+   },
+   {
+    "sujet": "Accidents au travail : 99 agriculteurs décédés au travail en 2025",
+    "score_base": 4.75,
+    "nb_articles": 2,
+    "sources": [
+     "Force Ouvrière",
+     "Réussir"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "Licenciements, maladies, accidents du travail : le gouvernement taxe les accidents de la vie",
+     "Accidents au travail : 99 agriculteurs décédés au travail en 2025"
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3NnS1lWY08tUndyWDR3X2lTbGY2UnphODBoMlgzX2ZjcmVYUmRrQXlNc25mRmt4THgzYWJlZU1zb2JXaGNtNElCMHdIUDZqN19HXzlnVE8tTzFlSFRILTZlajgtX1VNdWRVQVFabjNQeGxpa3pMaVJXZ3Nfc2xyOThjYVBPTEphQlpjSGlXb2N2enBrX09TS1Bn?oc=5",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnVnT21ORkN4YkNWd1NXR09PZDIwQUNzNW1aSnJSb1daWEVrOHhQM1RKTTF2V2d2Sl9HZUhJUGh5LUpXUGhwTHQybF9kTzE4OGg0VkIzcWl6V2dkWWczSEpxeWRFVFFUWk9PVUxOemdhX21PZFFkMkFZNkpSYUw1SU1tdzU0Z0c4SkNmQmp3azhkWVdsUDRSd1VSUQ?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.32,
+     "eco": 0.377,
+     "science": 0.162,
+     "qhse": 0.539,
+     "fun": 0.129
+    },
+    "score": 8.56,
     "images": []
    },
    {
@@ -1237,413 +1114,381 @@
     "images": []
    },
    {
-    "sujet": "\"Dans une entreprise privée, on serait en plein plan social\": pourquoi 900 postes vont être supprimés à France Travail?",
-    "score_base": 9.48,
-    "nb_articles": 6,
+    "sujet": "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+    "score_base": 9.47,
+    "nb_articles": 7,
     "sources": [
+     "Alternatives économiques",
      "Anadolu Ajansı",
-     "L'Humanité",
+     "Challenges",
+     "Le Journal des Entreprises",
      "Le nouvel Économiste",
-     "Les Echos",
-     "RMC"
+     "Les Echos"
     ],
-    "vitesse_8h": 0.5,
+    "vitesse_8h": 0.29,
     "preuves_tendance": [],
     "titres": [
-     "« On s’attendait à un coup de rabot, on a pris un coup de massue » : colère chez France Travail après l’annonce de la suppression de 900 postes",
+     "France Travail : plus de monde à suivre, moins d’argent pour le faire",
+     "CŒUR DE VISITES : une agence de visites guidées à Paris à destination des entreprises",
+     "Hauts-de-France : les entreprises face à l’attentisme",
      "France : le ministre du Travail présente quatre initiatives en faveur de l’emploi et des filières stratégiques",
-     "Microentrepreneurs, travailleurs indépendants… cette France courtisée par David Lisnard",
-     "\"Dans une entreprise privée, on serait en plein plan social\": pourquoi 900 postes vont être supprimés à France Travail?",
      "« Test entreprises » : pour simplifier, la France crée un conseil",
-     "Stellantis : nouvelles séquences de chômage partiel dans deux usines françaises"
+     "Microentrepreneurs, travailleurs indépendants… cette France courtisée par David Lisnard"
     ],
     "liens": [
-     "https://www.humanite.fr/social-et-economie/budget-2027/on-sattendait-a-un-coup-de-rabot-on-a-pris-un-coup-de-massue-colere-chez-france-travail-apres-lannonce-de-la-suppression-de-900-postes",
+     "https://www.alternatives-economiques.fr/france-travail-plus-de-monde-a-suivre-moins-d-argent-pour-le-faire_23-12-2026",
+     "https://www.challenges.fr/partenaires/vision-dexperts/coeur-de-visites-une-agence-de-visites-guidees-a-paris-a-destination-des-entreprises_647664",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV3gtRUktRUp2SUpFSDZlRkZPMEdMMjEzTWRQYWFNYlUyd1EtckVqb0Q4czVnZHdZd0FtdjZTTDZZRk9HNnY3RjFBM0RLSElNb2lqMFdqeHRDcWc1cFBYMjR1bUdpaHhXMVBWbzBfSVQxeTQ0VVJkbGpHSEhySjBxRUZYTEdGaFF3a3NxdlRnaDRKbnJKRHRERkVDVWZlb1ZSaFZpYVd5NG53VmJiM0hyQlZNT2pJUFMzdVJNSk1PVVA4ak9rVU9obkRUc2oySmNlV0VPM0pGc0FDMXVC?oc=5",
      "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY3JxRHFGN1NMTmVxYXpfSW12MHgxY2FON2g2d2F5SVh2Nmg0LU9IdTFfb1huQnA2cjdBZEE5V2MtcEsyaVJCRjhyZEd5bGtxVFF1WjhwR1FJQkNZMmZ5VzJWNzJXbmZqa0FneTRCYW5BY0VMYUlWelhlTG5hNThoNFF3bjBPend4aFViTlVyRGRCVlhwZXNGMTk3RHE0SXZEc0NYRUFDR19XZ1p4NU9qcXZVX095bWdxcTRqMFJibnJTTXZDSktHcDFucEhMd3lZMmxLT19mQml0cEY5dFpuUXF1MHF3aDBQeHZmbHl6OW1IWEtUNFdXcEV3?oc=5",
-     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEkxb3kybGdMV2ZRb1pZWFFvVVlaQUExb1hlWnhoZlcyOFc1azRRQ2UzRkpTNTdaazZUUUdrMXFoVFFaMy16SHdnTHhxT1liUVRwLUFJRllyazBwQkRnSm1XTS1ZdWJueDNkeDVIUG9OOFdMeFc0a2dRYUp6RUYxY01IcHlQNXk4Y21UTUJfOGdKZDYwMUxBTmJWREYtY2R4clkzM3d6bzloY2h5NHA3VFFvanVkU1JLSjJoZjJnUmMwaWktVEVYOWh0cnE2dXBWcjl3aGhVbjhrcm45dlE?oc=5",
-     "https://news.google.com/rss/articles/CBMikwJBVV95cUxPQS1fSWVFdWsxVzVDd0pCZ2FwSFlKZllPRVd4LXdMRVFGd3JxV3hUcElfNktaaUJLTHFObmNWUVQ5bk1JZ01nM0dNazZwUFNoRm9ZenVjZTB5bVR2NTd0T09sODBlUjNtcW13U050X2VjZWlTRUczTGhNYnRCNUl2U0F1RWRJN28zV2QtQ2c2MnR4QVE2QlN2VFE5M3Z5U3VNekloWnpza200aTJXOG9rNndYOE1ER2NRTXJ0V2JOLTBXT1NoZWNkbzUyY3dfX2NCZXJrejk4bGVyODFRVUhPZ1N0U1FEMlRZSkNDU1RoSGJ4VFJSLU51bGVXU0dXUm96bWh1T3hMa2l4U05Ed1lrelJVMA?oc=5",
      "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR3ZCTEFfbFFEbXJjSjJXNldfbExITkNDWEMxTkloSHQ4QS1qTkF4Yl9SbDhxMGd0RVVUWmdrUFNad2FsUU55X0xuQXBWTHpZNXFLeDg2TnNTZU5qMEtib0JCWVRCV25NR1g3M295NmJGZ2ZkOXBwM1J1akE1NXlYWUEzejA0dkhCdThNeV9HaUFNLW11OEw5MmVJWnBjY0RlTmxuRw?oc=5",
+     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEkxb3kybGdMV2ZRb1pZWFFvVVlaQUExb1hlWnhoZlcyOFc1azRRQ2UzRkpTNTdaazZUUUdrMXFoVFFaMy16SHdnTHhxT1liUVRwLUFJRllyazBwQkRnSm1XTS1ZdWJueDNkeDVIUG9OOFdMeFc0a2dRYUp6RUYxY01IcHlQNXk4Y21UTUJfOGdKZDYwMUxBTmJWREYtY2R4clkzM3d6bzloY2h5NHA3VFFvanVkU1JLSjJoZjJnUmMwaWktVEVYOWh0cnE2dXBWcjl3aGhVbjhrcm45dlE?oc=5",
      "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVhTY3JnZWpHUEQwOFJRQXB6TllnMVhfaHFaUkxrQzNGaFFJQnJnaXNMTmJJTE5wWnpVSEhXa3IxQUVxT0tDWUNqaXJZU0EzcE1oRWttMVZEc05JeUt1Z2F4cU5fN0J4MUE4ekgxZzVZQ01xaGFZOXFDX2s5eWZZS3NTYksteG9oVE03UnB6T0d5YVhOYS12dThqMFNJYlBKNnlkMk44V2hrZ3l0c1RuUmlPemVsdHd5SGFHTGxZeHowd0xzUU9BMXMxUWEyM0tUbWo3SWln?oc=5"
     ],
     "adequation": {
-     "actu": 0.646,
-     "eco": 0.302,
-     "science": 0.253,
-     "qhse": 0.398,
-     "fun": 0.208
+     "actu": 0.621,
+     "eco": 0.29,
+     "science": 0.268,
+     "qhse": 0.388,
+     "fun": 0.241
     },
-    "score": 7.12,
+    "score": 6.52,
     "images": [
-     "https://www.humanite.fr/wp-content/uploads/2026/12/france-travail.jpg"
+     "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/REA11454545.jpg.webp?itok=lCyFLVhP"
     ]
+   },
+   {
+    "sujet": "La réforme du travail d'inspection contribue à débloquer des ressources pour le développement.",
+    "score_base": 3.58,
+    "nb_articles": 2,
+    "sources": [
+     "Vietnam.vn"
+    ],
+    "vitesse_8h": 0.0,
+    "preuves_tendance": [],
+    "titres": [
+     "La réforme du travail d'inspection contribue à débloquer des ressources pour le développement.",
+     "Ville de Can Tho : Améliorer l'efficacité du travail d'inspection et débloquer des ressources pour le développement."
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkxlQjVnNzVIU2RDUGhTOVpidV95OWx6Q21FT0w2NXZsMXJ4SGgxMExMdlNDaDZaMlZWTU96MXlqYXZudEN2OTB6ZkJtN3BuM0NLNjdZYU9YWGRFb2FnSXRlM3U3ZHZTOEhCa0hZSllsSFB5QzdJdHdtOHJzOEtWV3laM2daMzR1VGxMc0pUY1VYenpINDk1NQ?oc=5",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNellVTmxBVFlqc1hLaUI5TW5tcWtZWFJWZ19xdEg1ZEJFVVY5dVBCMkVkdlhoU01UN3kyeTl1VTdURTJYdVpRLUZIekw0UkhIYzNpb01TSjUxeUltYmU1bGV2cXNFY09IM3gxLWp1UVE4UERoN092STk2dWxhQ0NLZWZzcjVJS3UwRUF6a2xaZHc1Q1I1NmVnOWsweEVMYjlsaU56TTFWaXM?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.234,
+     "eco": 0.223,
+     "science": 0.269,
+     "qhse": 0.53,
+     "fun": 0.158
+    },
+    "score": 6.18,
+    "images": []
    }
   ],
   "fun": [
    {
     "sujet": "Parité des Genres: QUID du Secteur des Énergies",
-    "score_base": 10.869999885559082,
-    "nb_articles": 6,
-    "sources": [
-     "Alternatives économiques",
-     "Banque de France",
-     "The Conversation",
-     "bfmtv.com",
-     "energynews.pro",
-     "vosgesmatin.fr"
-    ],
-    "vitesse_8h": 0.33,
-    "preuves_tendance": [
-     "trends : avenger"
-    ],
-    "titres": [
-     "Publicis a 100 ans : retour sur l&#039;histoire trépidante du leader mondial de la pub",
-     "Lunettes connectées : vers une judiciarisation du quotidien ?",
-     "Parité des Genres: QUID du Secteur des Énergies",
-     "A la une toutes les actualités",
-     "Fermeture de la mediatheque : Permanences et ouvertures exceptionnelles a Eloyes",
-     "IA : les pompiers pyromanes de la Silicon Valley – 21 / 12"
-    ],
-    "liens": [
-     "https://www.alternatives-economiques.fr/publicis-a-100-ans-retour-sur-l-histoire-trepidante-du-leader-mondial-de-la-pub_19-12-2026",
-     "https://theconversation.com/lunettes-connectees-vers-une-judiciarisation-du-quotidien-298648",
-     "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yQVNNTWt1amc5dmhtbFBuaF93NzJONVZqc2pJNWs5WG51TFA5RVBnNDNqV1NWMUpJdHFuOWdQRUZMeGNZTG1sYnczV1VCWEpLY3ZPZ01DSExiZW5tVDFPTXVoaGlHMS1QNzQ2ekZydzFaQjZEa0FNTWNpODA?oc=5",
-     "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmU2tGRGNDcjBTd1hjX3laWmhSUzctOVNOUFpUVTVXejBSY0FRa3kzZ2RJLUJodnhqQXdxVk1kcGpnMUxYTjVOS0U5Qk5idEw4Tk9iRQ?oc=5",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=a75f0082-f429-4d88-a8f3-d7f40c94ea9a",
-     "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/ia-les-pompiers-pyromanes-de-la-silicon-valley-21-12_EN-202612210668.html"
-    ],
-    "adequation": {
-     "actu": 0.342,
-     "eco": 0.207,
-     "science": 0.227,
-     "qhse": 0.207,
-     "fun": 0.532
-    },
-    "score": 18.940000534057617,
-    "images": [
-     "https://www.alternatives-economiques.fr/sites/default/files/styles/for_social_networks/public/images/AFP__20170127__L08PZ__v1__HighRes__FranceMediaPublicis.jpg.webp?itok=cd3c7Pdy",
-     "https://images.theconversation.com/files/779119/original/file-20261216-62-do0po2.jpg?ixlib=rb-4.1.1&rect=0%2C83%2C1000%2C500&q=45&auto=format&w=1356&h=668&fit=crop",
-     "https://cdn-files.prsmedia.fr/files/fr/GEVT/images/logoFacebookIS.png"
-    ]
-   },
-   {
-    "sujet": "Lapeyrouse-Fossat. Insolite : un sapin pour dire adieu à la tétine",
-    "score_base": 10.869999885559082,
+    "score_base": 6.0,
     "nb_articles": 3,
     "sources": [
      "Sciences et Avenir",
-     "dna.fr",
-     "ladepeche.fr"
+     "The Conversation",
+     "energynews.pro"
     ],
     "vitesse_8h": 0.0,
-    "preuves_tendance": [
-     "trends : faustine bollaert",
-     "trends : lara colturi",
-     "trends : avenger"
-    ],
-    "titres": [
-     "Kystes, irritations… Les déodorants dans le viseur de l'Anses",
-     "Lapeyrouse-Fossat. Insolite : un sapin pour dire adieu à la tétine",
-     "Braderie de fin d annee : Brocante a Saverne"
-    ],
-    "liens": [
-     "https://www.sciencesetavenir.fr/sante/deodorants-l-anses-met-en-garde-contre-certains-effets-secondaires_196867?xtor=RSS-16",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEhUVWdGUlY2WXNkZjhNNTlCYmlEdnpHQ0NQQ2FCWk5OR0RkTGxuZmlQZlRaRlI1RFJGQTZBTTJ5ZWVYVnJvVlJ3WGVfMWMyUHVJSUVMNzRJbTJqZlg5NDQ5TUwyZ2RYeDVmNi1QVU5WMmw5RTRWTnZKellTQkVaanZPN3BZME96R21KcW1WZHg5MnhHUEhsNnhn?oc=5",
-     "https://www.dna.fr/pour-sortir/loisirs/Marche-brocante-vide-grenier/Brocantes/Alsace/Bas-rhin/Saverne/2026/12/22/Braderie-de-fin-d-annee"
-    ],
-    "adequation": {
-     "actu": 0.2,
-     "eco": 0.067,
-     "science": 0.131,
-     "qhse": 0.051,
-     "fun": 0.419
-    },
-    "score": 9.649999618530273,
-    "images": [
-     "https://cdn-s-www.dna.fr/images/762aaa96-7f1f-44b9-a61a-905670c65322/BES_03/illustration-braderie-de-fin-d-annee_1-1797861629.jpg"
-    ]
-   },
-   {
-    "sujet": "Robots humanoïdes : la France ne manque pas de machines, elle manque de terrains d'essai",
-    "score_base": 10.63,
-    "nb_articles": 8,
-    "sources": [
-     "Clubic.com",
-     "Elektor",
-     "The Conversation",
-     "Unite.AI",
-     "economiematin.fr",
-     "ladepeche.fr",
-     "letarnlibre.com",
-     "objetconnecte.com"
-    ],
-    "vitesse_8h": 0.38,
     "preuves_tendance": [],
     "titres": [
-     "Comment les robots peuvent nous aider à réapprendre les gestes du quotidien",
-     "Robots humanoïdes : la France ne manque pas de machines, elle manque de terrains d'essai",
-     "Quel est ce robot dernière génération qui entre au bloc opératoire de la clinique du Sidobre à Castres",
-     "Figure ouvre un laboratoire de 400 robots dédié à l’apprentissage par renforcement dans le monde réel",
-     "Les robots humanoïdes à l'usine, c'est déjà une réalité chez Renault, et la machine est française",
-     "VALENCE-D'ALBI. Ateliers autour de la robotique"
+     "Lunettes connectées : vers une judiciarisation du quotidien ?",
+     "TotalEnergies : la plainte de 4 associations pour \"climaticide\" jugée irrecevable",
+     "Parité des Genres: QUID du Secteur des Énergies"
     ],
     "liens": [
-     "https://theconversation.com/comment-les-robots-peuvent-nous-aider-a-reapprendre-les-gestes-du-quotidien-298779",
-     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUJIU204bFNoWlAzS05NS2RQd1NtcVo2TUplUEhzWVNUZFVsN3FsbXhRSEJGUXo1YVN0TVVSaVJ0cFJldVZYckFRSWlod2ZNUlhTRGcxY243TTV3YTJ2eENUWFQ1LUJsN3RtaWZtcVRrbFlzUUZUYVJQTHlkWFh6SA?oc=5",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdmg3eXdkYVhBSEcwdjRnTzFLR0Z4MlhiNTVoa0VSd2JKWWJMVU41TmpPMFZJZmxaWVNpV2pMRm0yQW9GODJQQzlvODI3WUk2VmtCalY3NnNweHJvdDE1eEFRa2ZBRzZDUHhTWXRxQWtSaDJZcW5sZFQtcFoyX2xaQlBiVmRuMGxQU3JOU3ZWOVJueUNPM3dONDlEVUt0V3BFWm9RQWdkWVZIQnRhV3lqNVFsU3ZRU0Z1cmxNYlI5ang3bzlEdzl4SUhSWGg5dTM4bFYxcmpuaEdBaTZEZ1diTmN6NVpndw?oc=5",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUl1R21yTjA0TlJxUFoyZDExT1NDeUJBS0w5Y2xTMEM1WDVxRVR0MGRWai1iazZaZm9tOWpqcDl1cWlVV01ERWNSWlRRX2ljTnlXeGxiQkVzMVRzQTExcDFDOVNNaldjVUdpQkVSTmZ0QkZzNnJyRUpWbEI3Ym1OUXYtWXpLNW9xQng3UE9TMXdDVGc?oc=5",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeWtnZWVpM3FKblJSd0VDVWlNN2xWNnhCb1MxOGVVVmI0VWxNRU9hYVJaMExDb0lsZEtHaTlIMnowS2FEM2hhSDdWM3N2amp6N0JGZHN6VUJaVkREMzJJdWpjajBxaUlEMXpWWEpZWFAzaTJsQjQ5RWRQeW5iV0R5eW1VaVd6V2tEZDZnajdtXzlhSDdqb2hmR2drME1yQjZ1YmNJRWJ3U3VMVnV3WDRmcTRvOXVqSEVaUldmTUVzdTB2Q09iY2FONnRzcllDd2g1VmNKNFpHbw?oc=5",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUxFRkNCS1A4UjhDaFhyZFdaSkpCWERCWE1HX0FVU2Z3bHRieV9teHVmRkcyTkNXMmpVdVFPdk5FaWZuUkhaNWR1bl9wQ2FOcDU0ZjhoZ0VCXzZzSkphT1VfVmVHNlZkUkwwdUNSUWtHeXdJZGtYTk5CdWM2OG5ZRUppRGRvQk5qajlhblpUTU51MU52?oc=5",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHk1WU91UEJwWi1oTHpNT0I1d3hubEhJeEZWa3ZTdnpqdFo3cnZLbUk0ZFV6bW1sTE1kLVBDSV9Wa1lBT1ZZZS1uamRwQnpFMUNvcmFhNEhfajN1bm9IUER2WmRxXzlBXy1oSVpPMUFQcnpSazRMd2JBYkVSR081aFdrdFl0NFNjQUY0VnZjVFk0WG9vRUE?oc=5",
-     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qdkdzb3hsNXZZWl9oMV9CaHlBRXV1TjJRYk9OQlk3QXZrQ3VlQjY0ZUFHWjN0UHdiT0JlTUlweExVQy1QeXJWeFJNbjJWaFphT2tudjNVbUlnTnNzV1YyVExzd1V0eC16VU9tbXBDRlEyNkRNNnc?oc=5"
+     "https://theconversation.com/lunettes-connectees-vers-une-judiciarisation-du-quotidien-298648",
+     "https://www.sciencesetavenir.fr/nature-environnement/developpement-durable/totalenergies-la-plainte-de-quatre-associations-pour-climaticide-jugee-irrecevable_196999?xtor=RSS-15",
+     "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yQVNNTWt1amc5dmhtbFBuaF93NzJONVZqc2pJNWs5WG51TFA5RVBnNDNqV1NWMUpJdHFuOWdQRUZMeGNZTG1sYnczV1VCWEpLY3ZPZ01DSExiZW5tVDFPTXVoaGlHMS1QNzQ2ekZydzFaQjZEa0FNTWNpODA?oc=5"
     ],
     "adequation": {
-     "actu": 0.126,
-     "eco": -0.002,
-     "science": 0.498,
-     "qhse": 0.106,
-     "fun": 0.42
+     "actu": 0.317,
+     "eco": 0.213,
+     "science": 0.271,
+     "qhse": 0.278,
+     "fun": 0.493
     },
-    "score": 9.51,
+    "score": 8.56,
     "images": [
-     "https://images.theconversation.com/files/778438/original/file-20261214-62-nzlxh5.png?ixlib=rb-4.1.1&rect=0%2C0%2C1780%2C890&q=45&auto=format&w=1356&h=668&fit=crop"
+     "https://images.theconversation.com/files/779119/original/file-20261216-62-do0po2.jpg?ixlib=rb-4.1.1&rect=0%2C83%2C1000%2C500&q=45&auto=format&w=1356&h=668&fit=crop"
     ]
    },
    {
-    "sujet": "Insolite : Les Ligériens détenteurs d’un record bien spécial",
-    "score_base": 7.0,
-    "nb_articles": 3,
+    "sujet": "Noël 2026 : 7 idées de cadeaux tech insolites (et vraiment utiles) dès 18 € sous le sapin",
+    "score_base": 7.82,
+    "nb_articles": 4,
     "sources": [
-     "Hello Gazette Nantes",
-     "lafranceagricole.fr",
-     "republicain-lorrain.fr"
-    ],
-    "vitesse_8h": 0.33,
-    "preuves_tendance": [],
-    "titres": [
-     "Insolite : Les Ligériens détenteurs d’un record bien spécial",
-     "Grande douve américaine  : les petits ruminants en première ligne",
-     "Mairie : Permanences et ouvertures exceptionnelles a Lironville"
-    ],
-    "liens": [
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQem5LMnZ6aFhKZGM3dVlFTjdSV3ptU3lCY0hjY2hoM0xKZUtGN1hPTElMZEx5Y3VreWpTbDNwV2NmQnRBWHROaE5zUlV6TFAzMmE1T1FVT1A1TmI1RklCYm1EY05CM3FlOWtkdXNaVE9ESHBPTEg3TWFlOGloSzV2Yy1teVBoZGw1U3QxUTdvYkFldw?oc=5",
-     "https://www.lafranceagricole.fr/sante-et-bien-etre-animal/article/907735/grande-douve-americaine-les-petits-ruminants-en-premiere-ligne",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=007fe0f9-80df-4f77-bfc7-59dfee73a034"
-    ],
-    "adequation": {
-     "actu": 0.322,
-     "eco": 0.089,
-     "science": 0.114,
-     "qhse": 0.072,
-     "fun": 0.45
-    },
-    "score": 7.72,
-    "images": [
-     "https://cdn4.regie-agricole.com/ulf/CMS_Content/2/articles/907735/DSCF8641-1400x787.jpg",
-     "https://cdn-files.prsmedia.fr/files/fr/GEVT/images/logoFacebookIS.png"
-    ]
-   },
-   {
-    "sujet": "« C'est extrêmement malveillant » : la fronde contre Anthropic enfle après ses restrictions sur la recherche en IA",
-    "score_base": 10.28,
-    "nb_articles": 8,
-    "sources": [
-     "CNRS Le journal",
-     "L'Express",
-     "Le Figaro",
-     "Le Revenu",
-     "Le Temps",
-     "Les Echos"
+     "Futura",
+     "Les Numériques",
+     "Numerama"
     ],
     "vitesse_8h": 0.5,
     "preuves_tendance": [],
     "titres": [
-     "\"L’IA bouleverse les fondements de notre sécurité numérique\" : les leçons du général Nakasone, ex-directeur de la NSA",
-     "\"Les découvertes réalisées par l'IA en mathématiques n'ont aucune saveur\" : nos lecteurs réagissent à l'actualité",
-     "Wikipédia face à la menace des IA",
-     "#DeClaude : pourquoi Anthropic est confronté à une fronde inédite dans le monde de la recherche en IA",
-     "Wall Street : le Nasdaq replonge, les valeurs de l’IA sous pression",
-     "L’IA peut-elle déjà lire sur les lèvres, reconstituer des documents déchiquetés et prédire le résultat d’un dé? Prudence face à des vidéos époustouflantes"
+     "C’est Noël avant l'heure sur ZigBuy : jusqu'à 200 € de réduction sur une sélection tech pour équiper la maison",
+     "En retard pour Noël ? Voici 5 idées de cadeaux qui n’ont pas besoin d’être livrées",
+     "Emballage cadeau écologique : les meilleures alternatives au papier-cadeau pour un Noël zéro déchet",
+     "Noël 2026 : 7 idées de cadeaux tech insolites (et vraiment utiles) dès 18 € sous le sapin"
     ],
     "liens": [
-     "https://www.lexpress.fr/economie/high-tech/lia-bouleverse-les-fondements-de-notre-securite-numerique-les-lecons-du-general-nakasone-ex-R2JULIKMEZBS5LM7YVOUUAVO34/",
-     "https://www.lexpress.fr/sciences-sante/sciences/les-decouvertes-realisees-par-lia-en-mathematiques-nont-aucune-saveur-nos-lecteurs-reagissent-a-2ILHXRKFUFDNDOGYAQRF6WYFH4/",
-     "https://lejournal.cnrs.fr/articles/wikipedia-face-a-la-menace-des-ia",
-     "https://www.lefigaro.fr/secteur/high-tech/declaude-pourquoi-anthropic-est-confronte-a-une-fronde-inedite-dans-le-monde-de-la-recherche-en-ia-20261222",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcWY3VGlBdjRQbWV0X1dOckg3UkF6VUh1djIzRmhCRDV5WkhMdE9qN2tabjFqYlY0M2phWWlTaHhoc0FzWW5YWEJKWDhIZWZtdjFhaGx1ZmxLSlNHcmplY2dUckxsd1RVejNnV0hPVmt6bTcycWhRd2J1QUlhRjVlbXNuZkRvaFNqSU16eHAxMXZoNldCNFktWEx0RU56S3RwbG1qRk40UUVvczBseFJuZWxTWkFPWktjcUxfdQ?oc=5",
-     "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUE0xRU5nQWtxV3plNlVqV3ZuVVR0b1lMTE1fc0JWNl9wVXZrNmNrS1hNQUVITzdWT3dWZnlkT1doSF9QUE05b1NZMmVIaC1oSjd6V3AwVFc5Wnh1amRkcmt0U1JON0V2RnJlWFlmMWpyYnFIb3hycDV2enIzSG9zalVULWV5NFA4cHJxY056c1hidVpQSXJFTWRyUkhJVzIzVF93S21YZG5VQlBqb1MwY3Q2YXh6akRxU2VnTkRfeEFHaERpS2oxODFfMEstNng1b3NMeXZDNzhVNTd5U3AybC1lYzVTNjMtUV8tejYtYVMtSF9QNy1ZaXBxdEYzajc2WE5iTEpqb2o5LU1WeGc?oc=5",
-     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa2tGRHVsWlBlOUxabXpfUUwzLWd0QTdlVi1KZy1BN1lmR1VZWXU1WEdrZ2lCWk9udTJYa1JBTmhHR192WjljeW9KN19DcDVZNWozM1BfU1ExOGtKUjU0NjA5U2VOZ0tnSFBOZEhqdG44WUdfdXowTWRCaEQ4b2NnbDNva2JsQS1HWTBBQmVrWmpjWWlhX3JKMDdZV2FIUHVDVF9vVEZPQzM3RjVEdWtNY3B5bjJSXzJ0UnRRaEVuQjZtRl9aaFJPYkVwYXM2bmpxQzhTZmNZOS14el9GR0tKM3dhTy1zUDRaYjgydGdLYmtSQkl0dHlHdlhMenUzMFdBelRBMk5kNTY?oc=5",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVjJYVzBVOVE3VDlCSGY4NW5lTHhNREl6N3ZnTEpzdmxxWmUyM2RpbHdqa3piZUViVEhoM3Y0amxFX2l4MzJpblpseVU5YTBLbkhMQVNDcGd6bEd6aWNFUWlmbi0tSElIcVdXWllScC1OcndWNElSRGdvSEpLRUVfSC1MRTN5TU5tYXducC1KOUJtRjZZbnIzR3lLelVsa01vMUlIbVBXZ1pDUkxIYkNyOGtGd2hyR29BQU5YRFFNOG1kR3pMaG1JV2xkdHRiYVZOTXVHVmxjWQ?oc=5"
+     "https://www.futura-sciences.com/conso/guides-achat/offres-noel-cest-noel-avant-heure-zigbuy-jusqua-200-reduction-selection-tech-equiper-maison-1712/#xtor%3DRSS-8",
+     "https://www.numerama.com/tech/2406069-en-retard-pour-noel-voici-5-idees-de-cadeaux-qui-nont-pas-besoin-detre-livrees.html",
+     "https://www.numerama.com/sciences/578362-emballage-cadeau-ecologique-les-meilleures-alternatives-au-papier-pour-un-noel-zero-dechet.html",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbk9fZXVjZHFxZWtpaU40SC1pRjVLWmFyVnVyLWhERTdPMlBIUWxBOWdKS056NHdHeGZBVklXU0FuczVHZU1acG96Sm1vZy1JVUJqTjNvSndoYXZTREhTeExCYUJMNjNFaEdYbG4yUVMweERvR2pVTUg2eWsxVDBMVUZqZmlTTnUxSGc2UTlaR09PT3RIbkpJSElvZXM3cHZJTHppTGNndmtXSXpadEE1c1p4Ny10N2V1dEZjTVY0d0VqYzYwOS1n?oc=5"
     ],
     "adequation": {
-     "actu": 0.23,
-     "eco": 0.116,
-     "science": 0.267,
-     "qhse": 0.208,
-     "fun": 0.396
+     "actu": 0.084,
+     "eco": 0.271,
+     "science": 0.166,
+     "qhse": 0.125,
+     "fun": 0.433
     },
-    "score": 7.59,
+    "score": 7.69,
     "images": [
-     "https://www.lexpress.fr/resizer/v2/LRUCAU6AYNAYDD2YTDMCLF4MXY.jpg?auth=b53e3bf9da3a0e692e61e87d41e5f0dba507a60a88b40663f2728a93a5c4ba0a&width=1200&height=630&quality=85&focal=2180%2C1404",
-     "https://www.lexpress.fr/resizer/v2/A7T5S37QOZEM7ASELLF4IHUUAA.jpg?auth=e4a3d7c5c55eaf737f3ca2c2984d03cb64419eef66dc3b98f1f1d571a5815c42&width=1200&height=630&quality=85&smart=true",
-     "https://lejournal.cnrs.fr/sites/default/files/styles/visuel_principal/public/assets/images/rea9640198_72dpi.jpg"
+     "https://cdn8.futura-sciences.com/a1280/images/Bannie%CC%80re%20publicitaire%20horizontale%2016_9.png",
+     "https://img.numerama.com/www.numerama.com/wp-content/uploads/2022/12/papier-cadeau-noel-2.jpg?resize=1600,900&key=a6ae85ce",
+     "https://img.numerama.com/www.numerama.com/wp-content/uploads/2025/12/cadeaux-noel.jpg?resize=1600,900&key=9438b0d7"
+    ]
+   },
+   {
+    "sujet": "Une algue mangeuse de plastique et un robot comestible : ces technos insolites qui pourraient réparer la planète",
+    "score_base": 6.25,
+    "nb_articles": 2,
+    "sources": [
+     "Futura",
+     "L'Ardennais"
+    ],
+    "vitesse_8h": 0.5,
+    "preuves_tendance": [],
+    "titres": [
+     "Une algue mangeuse de plastique et un robot comestible : ces technos insolites qui pourraient réparer la planète",
+     "« Nos équipes savent réparer tout ça » : robot tondeuse, laveuse… Cibox étend son activité dans les Ardennes"
+    ],
+    "liens": [
+     "https://www.futura-sciences.com/planete/actualites/pollution-plastique-algue-mangeuse-plastique-robot-comestible-ces-technos-insolites-pourraient-reparer-planete-140076/#xtor%3DRSS-8",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFozOUI0SmNVUFk3QTV1MUJTQzRxY1lzcWdWand3OXFPaG9WMDliZHlrSFVVOW1hMTE1V1Z2d3ZBSFY3QXlOUG5RUUE4aEc2dnRKZjN3am5xejJPSzlCZVRYSFZGMXY4WW90RDZLTURlLTAxYV9fdDlNSE5XSU5rSTFxZnlVMlJha21HY1FYQjBPRXhpc1FieDFkUXlJS3IxOGlpZ3VSRmlZYnRXSDB3all4eF9JLTlMMHd4MWVoNzVfQklOSFE?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.166,
+     "eco": 0.128,
+     "science": 0.549,
+     "qhse": 0.137,
+     "fun": 0.463
+    },
+    "score": 7.49,
+    "images": [
+     "https://cdn8.futura-sciences.com/a1280/images/algue-pollution-plastique.jpeg"
     ]
    },
    {
     "sujet": "7 des découvertes scientifiques les plus remarquables de 2026",
-    "score_base": 6.32,
-    "nb_articles": 4,
+    "score_base": 6.17,
+    "nb_articles": 3,
     "sources": [
      "CNRS Le journal",
-     "Vietnam.vn",
-     "Zamin.uz"
+     "Vietnam.vn"
     ],
-    "vitesse_8h": 0.0,
+    "vitesse_8h": 0.33,
     "preuves_tendance": [],
     "titres": [
      "20 articles pour s’étonner avec la science (4)",
      "Carnets de science #21 : Nouveaux regards sur l’Univers",
-     "7 des découvertes scientifiques les plus remarquables de 2026",
-     "La revue Science dévoile les découvertes scientifiques les plus importantes de 2026"
+     "7 des découvertes scientifiques les plus remarquables de 2026"
     ],
     "liens": [
      "https://lejournal.cnrs.fr/dossiers/20-articles-pour-setonner-avec-la-science-4-1",
      "https://lejournal.cnrs.fr/articles/carnets-de-science-21-nouveaux-regards-sur-lunivers",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlZDcVRMTUVKWG9ZODZhNUhwcXIxR1lYZ0Q2Ry1UNXVPX0QwLVNMTHBveDgzb3NOdEFaN2UwY3RPVV9nS1ZBZWFnV1pLc2c1cnJmOHp0bDlGNDNyQUdIaG9hcXoyakVEWlUwR1pvY29HS2pxaW80VTBR?oc=5",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT19aWnQzMTlWM0tRM1dMdVNqSjMzOWpnTjhtT1Z4RXp2SzdZUzJ3REk2TVJsaFY4VnFNMkhGbGdoU3oxRVVnS2V3bXBUaU1pbV94Z0pXTXhDSlIwN3VXaUcxVGxLYjNxVDZ3SVd3T0dmM2U3ZGMxTFF5Mm5oaWh5MjBXMG1tN0lwZlZtZFBUQVlfc0xTOXJ1VDJjRFpKTHFoMlJBbXdBc28yOWtpTXJXY0dtQTAwWWphaFJsOHJn?oc=5"
+     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlZDcVRMTUVKWG9ZODZhNUhwcXIxR1lYZ0Q2Ry1UNXVPX0QwLVNMTHBveDgzb3NOdEFaN2UwY3RPVV9nS1ZBZWFnV1pLc2c1cnJmOHp0bDlGNDNyQUdIaG9hcXoyakVEWlUwR1pvY29HS2pxaW80VTBR?oc=5"
     ],
     "adequation": {
      "actu": 0.159,
-     "eco": 0.286,
-     "science": 0.493,
-     "qhse": 0.208,
-     "fun": 0.438
+     "eco": 0.283,
+     "science": 0.506,
+     "qhse": 0.203,
+     "fun": 0.459
     },
-    "score": 6.43,
+    "score": 7.21,
     "images": [
      "https://lejournal.cnrs.fr/sites/default/files/styles/visuel_principal/public/assets/images/15_cedric_sueur_par_aurelien_prudor_vp.jpg",
      "https://lejournal.cnrs.fr/sites/default/files/styles/visuel_principal/public/assets/images/cnrs-carnets-de-science-z524694_vp.jpg"
     ]
    },
    {
-    "sujet": "Mairie fermee : Fermetures exceptionnelles a Rozerieulles",
-    "score_base": 9.029999732971191,
-    "nb_articles": 20,
+    "sujet": "La Une de Mediapart du 22/12/2026",
+    "score_base": 6.25,
+    "nb_articles": 2,
     "sources": [
-     "republicain-lorrain.fr",
-     "vosgesmatin.fr"
+     "Banque de France",
+     "Mediapart"
     ],
-    "vitesse_8h": 0.0,
-    "preuves_tendance": [
-     "trends : le meilleur pâtissier"
-    ],
+    "vitesse_8h": 0.5,
+    "preuves_tendance": [],
     "titres": [
-     "Mediatheque : Fermetures exceptionnelles a Uxegney",
-     "Fermeture de l agence postale : Fermetures exceptionnelles a Distroff",
-     "Fermeture des bureaux : Fermetures exceptionnelles a Granges Aumontzey",
-     "Mairie fermee : Fermetures exceptionnelles a Rozerieulles",
-     "Mairie fermee : Fermetures exceptionnelles a Lubey",
-     "Mairie fermee : Fermetures exceptionnelles a Bussang"
+     "La Une de Mediapart du 22/12/2026",
+     "A la une toutes les actualités"
     ],
     "liens": [
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=8810130f-046a-4466-9e32-c67d15e97f63",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=f74ad123-b87e-428b-8d8c-babe7806be8c",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=874483d4-a2c9-425a-ae56-7cf3789f957f",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=b2790be7-acf6-4c33-a0bf-a4bb87fb7392",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=05c3a5f5-3ed1-45a7-bbaf-e82582ea0830",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=f8adaa8c-7536-49a0-a656-aac2edf8db1f",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=2c8fe96c-ae45-46e3-8859-952f2ccd4d6a",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=7c8761af-2626-4b3a-a99a-5ff31a5ea8de",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=7d8c0454-ded8-497c-8763-f3454155d30c",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=4f0730eb-95cb-4542-8a94-48362ad73f7a",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=a80dfdd0-f3bd-417c-a084-f326dc464150",
-     "https://www.vosgesmatin.fr/infos-services/detail?infoKey=89ab0fd4-7f72-4efa-8742-f692c7f76b7c",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=fdbebf28-c208-45b7-a56f-8be117a36483",
-     "https://www.republicain-lorrain.fr/infos-services/detail?infoKey=089fa753-60ee-43e8-bab8-d29100acfecb"
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pQ0c2U2NxajhXN01VLWVqX3BncndQOFdTYTdyWUpOVFo5VDlWSVdFb05UY3ExbUxQeXl6bkhlV3JrclJLdFV1Yk1GZnJWOUx4RUVXb3pn?oc=5",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YVWxuQmhhX2Jid1hCN0NZY2FwMldFWlJaZlUxdHZVZ0habWQ0Y0c1WDhkc2duTHlXVEowbW9NTTJpcHlEdWpyT3hFR21xdDdnTURZZ3V3?oc=5"
     ],
     "adequation": {
-     "actu": 0.177,
-     "eco": 0.156,
-     "science": 0.198,
-     "qhse": 0.171,
-     "fun": 0.38
+     "actu": 0.3,
+     "eco": 0.222,
+     "science": 0.142,
+     "qhse": 0.166,
+     "fun": 0.45
     },
-    "score": 5.78000020980835,
+    "score": 6.89,
+    "images": []
+   },
+   {
+    "sujet": "Peluche qui parle, lapin robot : l'IA gagne les rayons de jouets en Chine",
+    "score_base": 6.25,
+    "nb_articles": 2,
+    "sources": [
+     "France 24",
+     "Le Monde.fr"
+    ],
+    "vitesse_8h": 0.5,
+    "preuves_tendance": [],
+    "titres": [
+     "Peluche qui parle, lapin robot : l'IA gagne les rayons de jouets en Chine",
+     "IA et politique : une étude de Sciences Po lève le voile sur les affinités politiques des principaux chatbots"
+    ],
+    "liens": [
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV0RlOHJHRWVka19iOHBrY3ppU0lXMlFhdGsxVGl5ejBqZWYzVkdrUlBseU8yeWY5end0S2pfUlNNTEVFbVV6SHBUR2lycXR0MnJnQXJfMDNYR0RBeHVaWFRGclVGVVdzWlFpM3F4bV9WUmJjbm9uV3JGRmNCNGRpbGk5V3dPRzdPMGpQbWNBQ3J5aGN5OHk4czBrYXRCT05Rcnc4eFItenNkcW1qM2s2ZVV6WE9rcnNzcnJBY2tzcUo?oc=5",
+     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV2oxckVHZDRzbDItTFlsRU5QRmJuYkxLaEZmcDhnRzNxV08xNVAwOFNUSFowTjBwNGI3NGVFOUJ6VWt5UWJVb1hNSXlXcFM3TzVIR0ZacjIzUVF4YnB6SEIzNDhGanZ2N0dFMkRtQVBVTkhvc3czX2djY0IzX0JybmhUTDJfWk5TdFdaUWJoVUlWUW1yM09RMGJvNm8tZE5CYVpLdENadm94cERYdEdMdjFZaDhaMVc1bTVzYTZ4UC0xbUgtUlpfV2wwU3pVNGsyUURuWng0WW5QTlJpYmxBSjB0TUs2ZnFobURlME9oX0V5d1dLTGJaMUtJQXZsLTBMS2ZoRGUzd08?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.281,
+     "eco": 0.132,
+     "science": 0.369,
+     "qhse": 0.116,
+     "fun": 0.447
+    },
+    "score": 6.76,
+    "images": []
+   },
+   {
+    "sujet": "Insolite : à Lapeyrouse-Fossat, un sapin de Noël pour dire adieu à la tétine",
+    "score_base": 9.48,
+    "nb_articles": 6,
+    "sources": [
+     "BFM",
+     "L'Yonne Républicaine",
+     "Le Point",
+     "Numerama",
+     "ladepeche.fr"
+    ],
+    "vitesse_8h": 0.5,
+    "preuves_tendance": [],
+    "titres": [
+     "Lyon : le Noël de nos aînés en ehpad",
+     "On a vu Jumanji : Bienvenue dans notre monde, le parfait film de Noël ? (notre avis sans spoiler)",
+     "Insolite : à Lapeyrouse-Fossat, un sapin de Noël pour dire adieu à la tétine",
+     "L’Œil de Guy Roux du 22 décembre : « Insolite fin d’année »",
+     "Périscolaire à Paris : un deuxième animateur remis en liberté sous bracelet pour Noël ?",
+     "Sophie Coignard - Hamza « la douane » à l’Elysée : un pathétique conte de Noël"
+    ],
+    "liens": [
+     "https://www.bfmtv.com/lyon/replay-emissions/bonjour-lyon/video-lyon-le-noel-de-nos-aines-en-ehpad_VN-202612230227.html",
+     "https://www.numerama.com/pop-culture/2403673-on-a-vu-jumanji-bienvenue-dans-notre-monde-le-parfait-film-de-noel-notre-avis-sans-spoiler.html",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTU9fckd1eFlfUl85RXhJTmlHZXlBQ2tsNFZSdVkwSFZzMEs2TTVleUJJSFBWUUJjM2Zwb1gzeFZHZmF6cGllOExUeFUzWFJETzl5VWJoS2trZm1NV1p5U2hkN25nMnpCOFJIUzBadXdhWHJYVUMtaFBIc3BOY2dIMGN0UFFFZlM5R19rVHNaMXZNUWFFak83TnlrajRWLUR4VU1kMVFlcXJDTHd1MVBpRVdQSFZSYkFUZ19YVG9jSQ?oc=5",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZm1nbG92a1ByZGMtTmMtSTE3YVBOcFREc2d1U1JfbGUtUllvOGt3aVRmUGxEaFZnOWRxSktXV1ZuN3JjMktqZERhZ19zempnMTNZMUUtaXRzTlBHeElKdWNWM1V4QTZfdWlkeDhzaDAtMWpPQ2gwbmVVRC0tNkV5QUhESnF6djViamZ6QTF2SzdmaGVpeUI1Y0ZnR1ktQllvWnJ6Ng?oc=5",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNXzkxOEdxZnk3Y01IY04ySElMRU1mVTlVUDdmWUp1VUgtOVVHalMtVlhlM0dLcDVnYUs1YVkwVklVc0JpUnpWelVsbWN5MHFfZThrM2hJdU9YdjFJbllBWmxVOTJSV0JmNEc4VGE0Y21TR0o4QTNBTi1rdk1DZjE0bkNmQmpvbkpOck91QjV0UjhwU0lXUnUyVlNfRU5xcUFkaDhpTFBfUGlOMEZMeURvMTBpcmViQm5wSVRDTElQazl1MWFIQmp1RGxNTFh6b21teFg0amhmWnJHQQ?oc=5",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWFVdXZEdGdyUkM4c3I3aERHVDFLUjVMNldwUFdyb2czM1BJQXc3b25faUZYdXkyUVBiNFJNM0VlWTN5XzExZ3o0Rzg4LTZxQ1RJNHpxOXlXbkRoZWFSODBPNTdQM0pQLU9waGhKdmpnbXNnSjBoUlFWa3d2RXNHRkVVc0JKeEpEOHVkQ2VKREhNQjZJMzRMaW9Kb0xvOFpWb3RKc09lUTJ5Q2NDc0ktMg?oc=5"
+    ],
+    "adequation": {
+     "actu": 0.243,
+     "eco": 0.106,
+     "science": 0.03,
+     "qhse": -0.025,
+     "fun": 0.382
+    },
+    "score": 6.18,
     "images": [
-     "https://cdn-files.prsmedia.fr/files/fr/GEVT/images/logoFacebookIS.png"
+     "https://io-fsly-bfmtv.cdn.nextradiotv.com/cEeVz1rrRAY9fxkw4jcTUgPoVd4=/0x0:1280x720/1280x0/images/Lyon-le-Noel-de-nos-aines-en-ehpad-2406384.jpg",
+     "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/1358857-1.jpeg?resize=1600,900&key=ddfa14a3"
     ]
    },
    {
-    "sujet": "Cinq détails qui font de l’« Orgueil et Préjugés » de Netflix une excellente adaptation",
-    "score_base": 4.75,
-    "nb_articles": 2,
+    "sujet": "Ecovacs T90 Max Pro Omni : un robot laveur avec station et consommables à moins de 400 €",
+    "score_base": 9.0,
+    "nb_articles": 3,
     "sources": [
-     "AlloCiné",
-     "The Conversation"
+     "CNET France",
+     "La Voix du Nord",
+     "LaboMaison"
     ],
-    "vitesse_8h": 0.0,
+    "vitesse_8h": 1.0,
     "preuves_tendance": [],
     "titres": [
-     "Cinq détails qui font de l’« Orgueil et Préjugés » de Netflix une excellente adaptation",
-     "From : la série Netflix la plus populaire dans le monde vient de battre un record historique !"
+     "Ecovacs T90 Max Pro Omni : un robot laveur avec station et consommables à moins de 400 €",
+     "ECOVACS WINBOT W3 Omni : le robot lave-vitre tombe à son meilleur prix pour Noël",
+     "Poils d’animaux et moquettes : ce robot Ecovacs Deebot T50 Max Pro Omni passe sous les 400 €"
     ],
     "liens": [
-     "https://theconversation.com/cinq-details-qui-font-de-l-orgueil-et-prejuges-de-netflix-une-excellente-adaptation-298932",
-     "https://news.google.com/rss/articles/CBMifkFVX3lxTE16bG1yeVEwZHhFZm5uQjBRRi0wdDBjckN4UlduZ05DdkNjajBiUXh5dUE1TUJLQ0pMRFN3RjlPVWRBMWR4R0diZmpxOHhMbVlIZlhod09FV0dsUVZoTlpBUjlaQ3hXRXVQaFlGMlZnRUJNSmRuSlRPX1pBUGxsUQ?oc=5"
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMVQ5aDZtZ3ktdlBRSDVZSmgzcU9PTDVRcHhNQlJ5ODdnby1lWFBiREhYdGE1cTRaVGJBc0ttNkNHd2M5U3JhWDFBTjRMUE1LZV9TMGZFWWZvRnk2cnh3U1VQcHF4SU1XYlVoR1ZrWUt4N3RzVXZMWWl6WEpSa2hhMF9mejl1VWN0QjJVajNyVWhXVDhpWllSdVV4b1FrbHdwa2loYWF1M082OGszUVBWY2lrUE0ydTFjRmxuQUFaclY?oc=5",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOHZNcVBqUDlXcURfS3phY2VQMzB4aHYxaTFPSnBPQVhUM0hHS0N1ckY2Uk11enBOWk1ueFZ6MmRWVnIzTGU2RUs2Z3QzLVdXYjFaTmRZY0FxcG5JTnU2RlZmQ3hicU1ITDV5cGJ0UU5XdnZ5X2xLNmtJQXlKdFpMMXpFV0Jza0NpZEpBTGFUQ3c1M003U2RuR3I3S0FjaHpMY0ZrcGxPX2J6QjdUZnM3WmJfLVVNZ1B4c3F2ZGJEMkU3d0hRTDlRUmM0dGNqQk9vRVIxZDRIcw?oc=5",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUU90enZxNlBiS3BERWd3dS1oUGt0THVXZGxIdjVQdDN3MXBXeTZxbC16QUhFR0JqUGFDdmdqeWkxcWlXb0FhdHo2cmI5ajlOZWVCZWY4RlpVbTFKc3R3cXczUjBDaERBTnpybjMzc2V6Z3FyRTZSUy1qRF95Snh0RU9yR3ZzZVZiQnkteE9Xd1RRQQ?oc=5"
     ],
     "adequation": {
-     "actu": 0.197,
-     "eco": 0.139,
-     "science": 0.116,
-     "qhse": 0.014,
-     "fun": 0.453
+     "actu": -0.05,
+     "eco": 0.028,
+     "science": 0.332,
+     "qhse": 0.14,
+     "fun": 0.381
     },
-    "score": 5.34,
-    "images": [
-     "https://images.theconversation.com/files/777729/original/file-20261202-62-3cjqq3.jpg?ixlib=rb-4.1.1&rect=0%2C508%2C8139%2C4069&q=45&auto=format&w=1356&h=668&fit=crop"
-    ]
+    "score": 5.81,
+    "images": []
    }
   ]
  },
  "tendances": {
   "trends": [
    {
-    "terme": "sardou",
+    "terme": "lionel messi",
     "volume": 200
    },
    {
-    "terme": "faustine bollaert",
+    "terme": "florian thauvin",
     "volume": 200
    },
    {
-    "terme": "lara colturi",
+    "terme": "paddy pimblett",
     "volume": 200
    },
    {
-    "terme": "le meilleur pâtissier",
-    "volume": 200
-   },
-   {
-    "terme": "chris evans",
-    "volume": 200
-   },
-   {
-    "terme": "thor",
-    "volume": 200
-   },
-   {
-    "terme": "black widow",
+    "terme": "adèle exarchopoulos",
     "volume": 100
    },
    {
-    "terme": "scarlett johansson",
+    "terme": "navidad",
+    "volume": 1000
+   },
+   {
+    "terme": "valerie paecht",
+    "volume": 1000
+   },
+   {
+    "terme": "pleine lune froide",
+    "volume": 10000
+   },
+   {
+    "terme": "cryptomonnaie",
     "volume": 500
    },
    {
-    "terme": "captain marvel",
-    "volume": 200
+    "terme": "seixas",
+    "volume": 100
    },
    {
-    "terme": "avenger",
+    "terme": "j. k. rowling",
     "volume": 200
    }
   ],
