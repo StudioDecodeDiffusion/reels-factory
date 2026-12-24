@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-24",
   "compte": "actu",
-  "source": "state/stats_actu.json (maj 2026-12-22 14 h 55 UTC), state/abonnes_actu.json (dernier point 22/12), state/feedback_cm_actu.json, travail/rapport8_actu.json",
+  "source": "state/stats_actu.json (maj 2026-12-24 14 h 47 UTC, 34 posts), state/abonnes_actu.json (dernier point 24/12), state/feedback_cm_actu.json, travail/rapport8_actu.json",
   "classement": [
     {
       "date": "2026-10-18",
@@ -11,18 +11,18 @@
       "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
     },
     {
-      "date": "2026-10-24",
-      "vues": 244,
-      "portee": 225,
-      "interactions": 5,
-      "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
-    },
-    {
       "date": "2026-10-17",
       "vues": 348,
       "portee": 305,
       "interactions": 4,
       "lien": "https://www.instagram.com/reel/Dem0qqtFULu/"
+    },
+    {
+      "date": "2026-10-24",
+      "vues": 244,
+      "portee": 225,
+      "interactions": 5,
+      "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
     },
     {
       "date": "2026-12-21",
@@ -32,33 +32,41 @@
       "lien": "https://www.instagram.com/reel/DhNgdZTBxku/"
     },
     {
-      "date": "2026-12-17",
-      "vues": 128,
-      "portee": 121,
-      "interactions": 1,
-      "lien": "https://www.instagram.com/reel/DhDE3kfQDgm/"
+      "date": "2026-10-18",
+      "vues": 191,
+      "portee": 171,
+      "interactions": 5,
+      "lien": "https://www.instagram.com/reel/DeovxcBkRv_/"
+    },
+    {
+      "date": "2026-12-23",
+      "vues": 45,
+      "portee": 42,
+      "interactions": 0,
+      "lien": "https://www.instagram.com/reel/DhSlVA_hkkQ/"
     }
   ],
   "ce_qui_marche": [
-    "Dernière vidéo (21/12) : 189 vues, 177 comptes atteints, 2 likes ; au-dessus de la médiane (114), sous les 244 du 24/10 et les 191 du 18/10 (hors pic du 18/10)",
-    "Pic du 18/10 : 1 156 vues, 1 003 de portée, 20 interactions (source stats_actu.json)",
-    "19 posts sur 33 ont au moins une interaction (stats_actu.json)"
+    "Pic du 18/10 : 1 156 vues, 1 003 de portée, 20 interactions (stats_actu.json), tiré par un sujet à la une",
+    "Reprise du 21/12 : 189 vues, 177 comptes atteints, 2 likes ; 4e meilleure vue hors pic du 18/10 (après 348, 244 et 191)",
+    "19 posts sur 34 ont au moins une interaction (stats_actu.json)"
   ],
   "ce_qui_ne_marche_pas": [
-    "Médiane des 33 posts : 114 vues ; moyenne des 10 dernières : 94,2 vues (médiane 109,5), recalculé depuis stats_actu.json",
-    "Abonnés figés à 7 depuis le 26/10 (abonnes_actu.json)",
-    "Aucun partage et 0 enregistrement sur la dernière vidéo ; 0 partage sur l'ensemble des 33 posts"
+    "Dernière publication (23/12, 1X NEO) : 45 vues, 42 comptes atteints, 0 interaction, sous la médiane de 114 vues",
+    "Moyenne des 10 dernières publications : 88 vues (médiane 84), en baisse par rapport à la médiane des 34 posts",
+    "Abonnés figés à 7 depuis le 26/10 (abonnes_actu.json) ; 0 partage sur les 34 posts"
   ],
   "enseignements": [
-    "Les vues restent dans une bande étroite : 20 posts sur 33 entre 105 et 134 vues ; le compte ne grandit pas sans pic thématique",
-    "Le sujet d'actualité politique forte pèse plus que la forme : le seul pic (1 156 vues) vient d'un thème à la une",
-    "Garder une question ouverte en fin de légende : 19 posts sur 33 ont au moins une interaction (échantillon petit, lien non prouvé)"
+    "Les vues restent dans une bande étroite : la majorité des posts entre 100 et 135 vues ; sans pic thématique, le compte ne grandit pas",
+    "Le sujet d'actualité politique forte pèse plus que la forme : les meilleures vues hors pic viennent de sujets d'actualité forte",
+    "Question ouverte en fin de légende : 19 posts sur 34 ont au moins une interaction (échantillon petit, lien non prouvé)"
   ],
-  "test": "Le test A/B du 18/10 (state/test_ab_actu.json) n'a pas de gagnant : les jobs ne sont pas reliés aux posts, à ne pas réutiliser comme acquis. Test proposé sur les 4 prochains posts : question ouverte en fin de légende (oui) contre légende sans question, même format, même heure, mesure à J+2 sur vues, portée, partages et enregistrements.",
+  "test": "Pas de test A/B concluant à ce stade (données trop faibles, 7 abonnés). Proposition sur les 4 prochains posts : légende avec question ouverte en fin (oui) contre légende sans question, même format, même heure, mesure à J+2 sur vues, portée, partages et enregistrements.",
   "reperes_projection": {
     "vues_mediane": 114,
     "meilleure": 1156,
-    "vues_derniere": 189,
-    "vues_moyenne_10_dernieres": 94.2
+    "vues_derniere": 45,
+    "vues_moyenne_10_dernieres": 88,
+    "vues_mediane_10_dernieres": 84
   }
 }
