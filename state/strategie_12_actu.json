@@ -131,27 +131,27 @@
     ]
   },
   "resume_du_jour": {
-    "date": "2026-12-19",
+    "date": "2026-12-24",
     "type": "resume_quotidien",
-    "ou_on_en_est": "7 abonnés (série state/abonnes_actu.json : 7 depuis le 26/10). 30 publications dans stats_actu.json (maj 19/12 13 h 06 UTC). Dernière publication le 17/12 : 127 vues, 120 comptes atteints, 0 like, 1 commentaire. Aucune publication depuis.",
-    "ce_qui_a_bouge": "Depuis le 14/12 : une publication du 17/12 (127 vues) ; le relevé du 19/12 donne une médiane de 113,5 vues sur 30 posts et une moyenne de 86,7 sur les 10 derniers. Ces chiffres contredisent le relevé du 14/12 (23 posts à 0 vue) : à confirmer avant usage.",
+    "ou_on_en_est": "7 abonnés, stables depuis le 26/10 (série state/abonnes_actu.json). 34 publications dans stats_actu.json (maj 24/12 14 h 47 UTC). Dernière publication le 23/12 (1X NEO) : 45 vues, 42 comptes atteints, 0 interaction. Publication précédente le 21/12 : 189 vues, 177 comptes, 2 likes. Médiane des 34 posts : 114 vues ; moyenne des 10 dernières : 88 (médiane 84).",
+    "ce_qui_a_bouge": "Depuis le 19/12 : 4 posts de plus (30 à 34) et une publication du 23/12 sous la médiane. Le pic du 18/10 (1 156 vues) apparaît dans les relevés du 19/12 et du 24/12 ; il reste non utilisé comme repère de projection. Commentaires : 3 comptés (18/10 x2, 17/12 x1) mais texte indisponible, rien à classer.",
     "donnees_douteuses": [
-      "Le post du 18/10 est à 1 156 vues dans le relevé du 19/12 et à 0 vue dans celui du 14/12 : non retenu comme repère.",
-      "La médiane de 113,5 sur 30 posts ne correspond pas à la médiane de 114 sur 7 posts du 14/12 : repère de projection maintenu à 114 (n=7) en attendant.",
-      "Écart 32 publications (abonnes_actu.json) contre 30 (stats_actu.json) : non résolu.",
-      "feedback_cm_actu.json écrit « abonnés inchangés depuis le 17/12 » alors que la série montre 7 depuis le 26/10."
+      "Relevé du 14/12 (0 vue sur la plupart des posts) : anomalie de collecte non confirmée comme résolue ; les relevés du 19/12 et du 24/12 sont concordants.",
+      "Écart 32 publications (abonnes_actu.json) contre 34 (stats_actu.json) : non résolu.",
+      "Repère de projection maintenu à 114 (médiane des posts à vues > 0). Aucune conclusion de format : échantillon trop petit."
     ],
     "actions_du_jour": [
-      "Agent 3 : rattacher les publications 31 et 32 et expliquer les vues du 18/10 (0 au 14/12, 1 156 au 19/12) avant tout bilan.",
-      "Agent 9 : corriger la date de référence « depuis le 17/12 » dans feedback_cm_actu.json et récupérer le texte du commentaire du 17/12.",
-      "Propriétaire : reprendre le rythme (aucune publication depuis le 17/12) ; agent 10 prépare la liste des règles Meta pour la stratégie complète du lundi 21/12."
+      "Agent 9 : récupérer le texte des 3 commentaires comptés (18/10 x2, 17/12) pour pouvoir les classer et proposer des réponses.",
+      "Manager : fixer le créneau du test à 4 posts (question ouverte en fin de légende oui / non, même format, même heure) ; ne pas reconduire le format du 23/12 sans signal de hausse.",
+      "Agent 10 : échéance du 28/12 pour la recherche sourcée des règles Meta (contenu IA, actualité politique) et des seuils de monétisation, avec date de consultation pour chaque chiffre."
     ],
     "sources": [
-      "state/stats_actu.json (maj 19/12 13 h 06 UTC)",
-      "state/abonnes_actu.json",
-      "state/feedback_cm_actu.json (19/12)",
-      "state/rapport_3_actu.json (19/12)",
-      "state/strategie_12_actu.json (14/12, stratégie complète conservée)"
+      "state/stats_actu.json (maj 24/12 14 h 47 UTC)",
+      "state/abonnes_actu.json (dernier point 24/12)",
+      "state/feedback_cm_actu.json (24/12)",
+      "state/rapport_3_actu.json (24/12)",
+      "travail/rapport8_actu.json (agent 9, 24/12)",
+      "state/strategie_12_actu.json (stratégie complète du 14/12 conservée)"
     ]
   }
 }
