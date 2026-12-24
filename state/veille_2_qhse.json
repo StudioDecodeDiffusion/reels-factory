@@ -1,18 +1,45 @@
 {
- "date": "2026-12-20",
- "compte": "qhse",
- "source": "state/veille_brute.json (maj 2026-12-20) + state/feedback_cm_qhse.json + recherche web du 20/12 (sons non vérifiés)",
- "tendances": [],
- "formats": [],
- "accroches_types": [
-  "référence du texte en ouverture (article, décret, norme)"
- ],
- "sujets_qui_buzzent": [],
- "communaute": "6 publications. Meilleure : Seveso seuil haut (131 vues, 27/10). EN 9100 clause 8.1.4 (108 vues) seule publication avec une sauvegarde. Qualiopi le plus faible (11 vues). Aucun commentaire (feedback agent 9, 20/12). Recommandation : sujets à référence locale et concrète.",
- "a_eviter": [
-  "Sujets de la veille brute sans lien source (Mondial 2030, indemnités de licenciement, Inspection du travail) : retirés faute de source vérifiée",
-  "Récits d'accidents, victimes nommées"
- ],
- "sons": [],
- "sons_note": "Aucun son vérifié : la recherche web du 20/12 ne renvoie que des titres de guides, sans contenu exploitable. Rien n'est proposé à l'agent 6."
+  "date": "2026-12-24",
+  "formats": [
+    "Veille réglementaire sur une référence exacte (texte, article, clause) : format le plus porteur (rapport_3_qhse, 20/12)"
+  ],
+  "accroches_types": [
+    "Référence précise et locale (ex. seuil Seveso) plutôt que chiffre général"
+  ],
+  "sujets_qui_buzzent": [
+    {
+      "sujet": "Décret de simplification : attestation d'assurance chômage, règlement intérieur",
+      "date": "2026-12-24",
+      "sources": [
+        "Legifrance (titre)",
+        "AEF info",
+        "Revue Fiduciaire"
+      ],
+      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX1d6ZTJ4MzkyOUthSm8wNmphT1BGWHFZU205UmE2b1JRU2NVWWhBcjRteDU2REp1TGtqbXBTLXJiamZCdmVFZENsOVlpYjB3clR4YVIzcV8wMmNTUU1acEhQX3dsWmdZMC1HU2hVUUEzQzFnSUN3RXdYcXFzRTE1dGk5ZHpOcm9hSjl5Zlo5RXRpTVB2NklIYm12QnRfSG5yUUV1bHhJLV82Qm9mejJud0ZKOERfRFI1Y1ZUT0VkOURnSXh5Nkp0X0lZX0wxdnBndnFoSU4tYWRTQ0E?oc=5",
+      "nb_articles": 3,
+      "note": "A verifier sur Legifrance avant usage"
+    },
+    {
+      "sujet": "27 accidents graves et six morts au travail dans le Var depuis le début de l'année",
+      "date": "2026-12-24",
+      "sources": [
+        "Var Actu",
+        "TV83",
+        "Force Ouvrière",
+        "Réussir"
+      ],
+      "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3NnS1lWY08tUndyWDR3X2lTbGY2UnphODBoMlgzX2ZjcmVYUmRrQXlNc25mRmt4THgzYWJlZU1zb2JXaGNtNElCMHdIUDZqN19HXzlnVE8tTzFlSFRILTZlajgtX1VNdWRVQVFabjNQeGxpa3pMaVJXZ3Nfc2xyOThjYVBPTEphQlpjSGlXb2N2enBrX09TS1Bn?oc=5",
+      "nb_articles": 5,
+      "note": "Chiffre local : pas de récit d'accident, aucune victime nommée"
+    }
+  ],
+  "communaute": "Repère agent 3 (rapport_3_qhse, 20/12) : Seveso seuil haut 131 vues (meilleure), EN 9100 clause 8.1.4 108 vues, ISO 9001 17 vues, Qualiopi 11 vues. Aucun commentaire ni partage.",
+  "a_eviter": [
+    "Sujets institutionnels ou chiffres généraux (ISO 9001, Qualiopi)",
+    "Reprendre le même sujet à une semaine d'écart (DUERP 13/12 puis 20/12)",
+    "Récits ou images d'accidents"
+  ],
+  "sons_tendance": [],
+  "sons_note": "Aucun son Instagram ou TikTok mesuré ce jour : pas de connexion Instagram autorisée, et la veille TikTok (veille_brute.tendances.tiktok_sons) est vide. Rien à recommander à l'agent 6.",
+  "source": "state/veille_brute.json (maj 2026-12-24T12:35+00:00), state/rapport_3_qhse.json"
 }

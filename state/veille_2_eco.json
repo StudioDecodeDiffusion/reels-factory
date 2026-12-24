@@ -1,38 +1,41 @@
 {
- "date": "2026-12-20",
- "compte": "eco",
- "source": "state/veille_brute.json (maj 2026-12-20) + state/feedback_cm_eco.json + recherche web du 20/12 (sons non vérifiés)",
- "tendances": [
-  {
-   "terme": "Budget 2027 définitivement adopté",
-   "pourquoi": "sujet le plus couvert (55 articles, score 12,24) ; Sécu adoptée le 18/12, État ensuite",
-   "date": "2026-12-18 au 2026-12-19",
-   "liens": [
-    "https://www.lexpress.fr/economie/politique-economique/le-budget-2027-definitivement-adopte-apres-quatre-motions-de-censure-rejetees-GYEGO6BQK5ALDDSTY65KG64VQE/",
-    "https://www.la-croix.com/economie/budget-2027-derriere-le-satisfecit-gouvernemental-l-inquietude-des-secteurs-touches-par-les-baisses-de-depenses-20261219"
-   ]
-  },
-  {
-   "terme": "Économies de 2 Md€ imposées aux collectivités",
-   "pourquoi": "angle chiffré qui se détache du budget (L'Express)",
-   "date": "2026-12-19",
-   "liens": [
-    "https://www.lexpress.fr/economie/budget-2027-les-effets-pervers-des-deux-milliards-deconomies-imposees-aux-collectivites-NBEYMHIIOFHHHNRTV5CN5CWKEM/"
-   ]
-  }
- ],
- "formats": [],
- "accroches_types": [
-  "« le budget est voté : ce que ça change pour vous » (chiffre + conséquence)"
- ],
- "sujets_qui_buzzent": [
-  "Budget 2027 : effets sur les collectivités et les ménages"
- ],
- "communaute": "11 publications, médiane 94 vues (79,5 sur les 10 dernières). Dette publique (203 vues) et niches fiscales (172 vues) sont les meilleurs sujets. Aucun commentaire ni partage. Abonnés relevés à 0 : donnée à vérifier (feedback agent 9, 20/12).",
- "a_eviter": [
-  "Avance fiscale de janvier 2027 (640 € en moyenne) : aucun lien source dans la veille, retiré",
-  "Prévisions chiffrées de pouvoir d'achat sans source directe"
- ],
- "sons": [],
- "sons_note": "Aucun son vérifié : la recherche web du 20/12 ne renvoie que des titres de guides, sans contenu exploitable. Rien n'est proposé à l'agent 6."
+  "date": "2026-12-24",
+  "formats": [
+    "Argent public chiffré (dette, déficit, budget) : formats les plus performants du compte (rapport_3_eco, 20/12)"
+  ],
+  "accroches_types": [
+    "Éviter « Devine… » : 8 et 24 vues, échantillon de 2 (rapport_3_eco)"
+  ],
+  "sujets_qui_buzzent": [
+    {
+      "sujet": "Budget 2027 : gel des crédits des ministères avant la présidentielle",
+      "date": "2026-12-24",
+      "sources": [
+        "LCP-Assemblée nationale (titre)",
+        "BFM",
+        "20 Minutes"
+      ],
+      "lien": "A VERIFIER : aucun lien concordant dans la veille",
+      "nb_articles": 16
+    },
+    {
+      "sujet": "Impôt sur le revenu : barèmes 2027",
+      "date": "2026-12-24",
+      "sources": [
+        "Charente Libre",
+        "Contrepoints",
+        "Actu.fr"
+      ],
+      "lien": "A VERIFIER : aucun lien concordant dans la veille",
+      "nb_articles": 12
+    }
+  ],
+  "communaute": "Compte en pause (profil, 20/12). Abonnés relevés à 0 sur toute la série : donnée non fiable (rapport_3_eco).",
+  "a_eviter": [
+    "Accroches « Devine… » (faibles)",
+    "Sujets sans lien source vérifié"
+  ],
+  "sons_tendance": [],
+  "sons_note": "Aucun son Instagram ou TikTok mesuré ce jour : pas de connexion Instagram autorisée, et la veille TikTok (veille_brute.tendances.tiktok_sons) est vide. Rien à recommander à l'agent 6.",
+  "source": "state/veille_brute.json (maj 2026-12-24T12:35+00:00), state/rapport_3_eco.json"
 }
