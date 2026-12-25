@@ -1,0 +1,47 @@
+{
+  "id": "actu-20261225-0800",
+  "profil": "actu",
+  "statut": "rendu_en_cours",
+  "titre": null,
+  "son_tendance": null,
+  "publication_le": "2026-12-25T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": "instagram",
+  "legende": "Noël, c'est la fête ou la facture ?\n\nLe 25 décembre, la facture tombe surtout sur ceux qui n'ont plus de marge : salariés, jeunes, précaires. Pendant ce temps, les discours sur le pouvoir d'achat tournent en rond.\n\nEt chez vous, c'est la fête ou la facture ? 👇\n\nEnvoie-la à celui qui dit que « tout va bien » 📤\n\nSources : L'Express, Libération\n\n#actu #pouvoirdachat #viechere #Noel2026 #decodeactu\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "id": "actu-20261225-0800",
+    "agent": 7,
+    "passage": "critique_finale",
+    "decision": "publiable",
+    "defauts_bloquants": [],
+    "verifications": {
+      "planche_apercu_lue": true,
+      "legende_lue": true,
+      "precritique_lue": true,
+      "aucune_mention_ia": true,
+      "image_presse_ou_deepfake": false,
+      "citation_inventee": false,
+      "texte_deborde_a_l_ecran": false,
+      "voix_mascotte_verifiee_dans_7_spec": "non verifiee (hors perimetre de cette lecture)"
+    },
+    "corrections": [
+      "Scene 14 (quiz) : 'bonne': 1 donne « La facture » comme bonne reponse a une question d'opinion ; retirer la bonne reponse (sondage) pour ne pas presenter une opinion comme un fait.",
+      "Sources : la legende cite « L'Express, Libération ». La page Libération n'a pas ete consultee selon la precritique, et L'Express cite ici est une tribune d'opinion. Sourcer ou retirer la mention.",
+      "Affirmations non sourcees : « la marge est deja epuisee » (plan 5) et « la fete se regle a credit, en plusieurs fois » (plan 10). Les reformuler en angle ou les sourcer. La legende (« ceux qui n'ont plus de marge ») reprend la meme idee et est a sourcer de la meme maniere.",
+      "Miniature : titre_miniature « Noël : la vie chère gâche la fête » fait 7 mots ; la regle est 5 mots max (ex. « La vie chère gâche Noël »).",
+      "Titre de l'outro (plan 15) : « Envoie-la à celui qui dit « tout va bien » » depasse les 3 a 5 mots de la DA ; risque de debordement. Raccourcir (ex. « Pour « tout va bien » »).",
+      "Photos : 7 scenes illustrees avec seulement 2 URL reutilisees (sur 1, 5, 9, 13 et sur 3, 7, 11). Varier les images si possible. Sur la planche, la scene 1 (titre seul) n'affiche aucune image visible : verifier sur le rendu final que la photo s'affiche bien.",
+      "Voix : V4 (mascotte) est declaree dans le concept et voix_override, mais aucune replique n'est attribuee a la mascotte dans le scenario (toutes en 'narrateur'). Attribuer une replique a la mascotte ou retirer V4 du concept.",
+      "Finition (non bloquant) : sur la planche, les etiquettes rouges « ARGENT » (scene 3) et « EUROS » (scene 8) chevauchent le bord de la zone de sous-titres."
+    ]
+  },
+  "community": {},
+  "da_message": "DA actu-20261225-0800 : style pixeldoc, palette rouge_alerte (différente de papier_journal), mise en page jt, musique suspense, voix V2 (narrateur) + V4 (mascotte). 15 scènes de 3,7 s (55,5 s). 7 scènes avec photo réelle du sujet (URL de 4_concept.json, en alternance), mécanismes animés pd_flux (plans 3, 8, 13) et pd_jauge (plans 5, 10). Aucun chiffre affiché : le dossier n'en retient aucun.",
+  "cree": "2026-12-25T04:14:12+00:00"
+}
