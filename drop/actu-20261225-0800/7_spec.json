@@ -1,0 +1,418 @@
+{
+  "id": "actu-20261225-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#1A0505",
+    "texte": "#FFF4EC",
+    "accent": "#FF2D2D",
+    "accent2": "#FFC24B",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "rouge_alerte",
+    "palette": [
+      "#1A0505",
+      "#3D0C0C",
+      "#FF2D2D",
+      "#FFC24B",
+      "#FFF4EC",
+      "#E4572E"
+    ],
+    "mise_en_page": "jt",
+    "tenues": {
+      "narrateur": "ouvrier",
+      "mascotte": "classique"
+    }
+  },
+  "variete": {
+    "accroche": "question_choc",
+    "trend": "aucune (sujet de la veille actu)",
+    "fonctionnement": "enquete",
+    "mise_en_page": "jt",
+    "musique": "suspense",
+    "voix": "V2+V4",
+    "palette": "rouge_alerte"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?ref=pierre&exag=0.6&cfg=0.3",
+    "mascotte": "chatterbox:fr?ref=jessica&exag=0.7&cfg=0.35",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "whoosh"
+    ],
+    "15": [
+      "impact"
+    ]
+  },
+  "musique": {
+    "genre": "suspense",
+    "volume": 0.4
+  },
+  "titre_miniature": "Noël : la vie chère gâche la fête",
+  "mots_choc": "vie chère",
+  "surtitre_miniature": "Société · 25 décembre 2026",
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "title": "Noël : fête ou facture ?",
+      "titre": "Noël : fête ou facture ?",
+      "mot_fort": "facture",
+      "prompt": "a Christmas table with an empty wallet on it, pixel art, side view, single object",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/VDGV63SUNVA6NKBNSE3QQS6DKM.jpg?auth=c17b1100b9b1e97289b535de41ff5372414b736c6cf4835f2ae8de092e0d0764&width=1200&height=630&quality=85&smart=true",
+      "fond_photo_requete": "Noël 2026 France vie chère caddie supermarché",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Noël, c'est la fête ou la facture ?",
+          "expression": "choc"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Le réveillon se prépare. La liste de courses s'allonge.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 8.0
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "titre": "Le caddie plein",
+      "mot_fort": "caddie",
+      "prompt": "a shopping basket full of gifts, pixel art, single object",
+      "etiquette": "Courses",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les cadeaux aussi.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 3.7
+    },
+    {
+      "n": 3,
+      "type": "pd_flux",
+      "titre": "Le salaire descend",
+      "mot_fort": "descend",
+      "de": {
+        "label": "Salaire",
+        "prompt": "a stack of coins, pixel art, single object"
+      },
+      "vers": {
+        "label": "Courses",
+        "prompt": "a shopping basket, pixel art, single object"
+      },
+      "montant": "argent",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/24/223569335f213eed6ebec34bc8511cf4ef201a1c05a9f93725c3e8f1ba006847.jpg",
+      "fond_photo_requete": "Noël 2026 France familles budget courses fin de mois",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Au caddie, chaque article pèse un peu plus lourd.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 4,
+      "type": "pd_versus",
+      "titre": "Cadeaux ou loyer",
+      "mot_fort": "loyer",
+      "gauche": {
+        "label": "Cadeaux",
+        "prompt": "a wrapped gift box, pixel art, single object"
+      },
+      "droite": {
+        "label": "Loyer",
+        "prompt": "a small house key, pixel art, single object"
+      },
+      "verdict": "Le budget craque",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "D'un côté les cadeaux. De l'autre, le loyer qui tombe.",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Pour les salariés et les jeunes, la marge est déjà épuisée.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 9.6
+    },
+    {
+      "n": 5,
+      "type": "pd_jauge",
+      "titre": "Marge à zéro",
+      "mot_fort": "zéro",
+      "niveau": "très bas",
+      "valeur": 10,
+      "etiquette": "Fin de mois",
+      "legende": "Le budget tient à un fil",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/VDGV63SUNVA6NKBNSE3QQS6DKM.jpg?auth=c17b1100b9b1e97289b535de41ff5372414b736c6cf4835f2ae8de092e0d0764&width=1200&height=630&quality=85&smart=true",
+      "fond_photo_requete": "France décembre 2026 pouvoir d'achat salariés précaires",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La vie chère frappe fort, sans prévenir.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 3.7
+    },
+    {
+      "n": 6,
+      "type": "pd_tampon",
+      "titre": "La vie chère",
+      "mot_fort": "chère",
+      "tampon": "VIE CHÈRE",
+      "prompt": "a price tag with a sharp red arrow up, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Elle pèse sur chaque ticket de caisse.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 3.7
+    },
+    {
+      "n": 7,
+      "type": "pd_objet",
+      "titre": "Le jouet importé",
+      "mot_fort": "importé",
+      "prompt": "a toy robot in a gift box, pixel art, single object",
+      "etiquette": "Jouets",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/24/223569335f213eed6ebec34bc8511cf4ef201a1c05a9f93725c3e8f1ba006847.jpg",
+      "fond_photo_requete": "Noël 2026 France jouets magasin prix pouvoir d'achat",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Sur les étagères, le prix du jouet pèse aussi.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 8,
+      "type": "pd_flux",
+      "titre": "Les prix montent",
+      "mot_fort": "montent",
+      "de": {
+        "label": "Étiquette",
+        "prompt": "a price tag, pixel art, single object"
+      },
+      "vers": {
+        "label": "Caisse",
+        "prompt": "a cash register, pixel art, single object"
+      },
+      "montant": "euros",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Étiquette, puis caisse : les prix montent à chaque passage.",
+          "expression": "neutre"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "D'un côté les salaires. De l'autre, des promesses.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 8.4
+    },
+    {
+      "n": 9,
+      "type": "pd_versus",
+      "titre": "Salaires contre promesses",
+      "mot_fort": "promesses",
+      "gauche": {
+        "label": "Salaires",
+        "prompt": "a stack of banknotes, pixel art, single object"
+      },
+      "droite": {
+        "label": "Promesses",
+        "prompt": "an empty speech bubble, pixel art, single object"
+      },
+      "verdict": "Les promesses ne paient pas",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/VDGV63SUNVA6NKBNSE3QQS6DKM.jpg?auth=c17b1100b9b1e97289b535de41ff5372414b736c6cf4835f2ae8de092e0d0764&width=1200&height=630&quality=85&smart=true",
+      "fond_photo_requete": "Noël 2026 France file d'attente caisse supermarché",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les belles promesses ne paient pas la facture.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 10,
+      "type": "pd_jauge",
+      "titre": "Noël à crédit",
+      "mot_fort": "crédit",
+      "niveau": "élevé",
+      "valeur": 80,
+      "etiquette": "À crédit",
+      "legende": "La fête se paie plus tard",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Pour beaucoup, la fête se règle à crédit, en plusieurs fois.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 11,
+      "type": "pd_objet",
+      "titre": "La carte bancaire",
+      "mot_fort": "carte",
+      "prompt": "a bank card with a red warning light, pixel art, single object",
+      "etiquette": "Crédit",
+      "fond_photo": "https://i.f1g.fr/media/cms/1200x630_crop/2026/12/24/223569335f213eed6ebec34bc8511cf4ef201a1c05a9f93725c3e8f1ba006847.jpg",
+      "fond_photo_requete": "France décembre 2026 étiquette prix hausse alimentation",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La carte bancaire chauffe, et le mois d'après s'annonce lourd.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 12,
+      "type": "pd_tampon",
+      "titre": "Fête à crédit",
+      "mot_fort": "crédit",
+      "tampon": "À CRÉDIT",
+      "prompt": "a calendar page with a red stamp, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Fête à crédit : la note arrive plus tard.",
+          "expression": "choc"
+        },
+        {
+          "qui": "narrateur",
+          "texte": "Le budget tourne en rond, entre fin de mois et dettes.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 9.2
+    },
+    {
+      "n": 13,
+      "type": "pd_flux",
+      "titre": "Le budget tourne",
+      "mot_fort": "tourne",
+      "de": {
+        "label": "Fin de mois",
+        "prompt": "an empty wallet, pixel art, single object"
+      },
+      "vers": {
+        "label": "Dettes",
+        "prompt": "a pile of unpaid bills, pixel art, single object"
+      },
+      "montant": "dettes",
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/VDGV63SUNVA6NKBNSE3QQS6DKM.jpg?auth=c17b1100b9b1e97289b535de41ff5372414b736c6cf4835f2ae8de092e0d0764&width=1200&height=630&quality=85&smart=true",
+      "fond_photo_requete": "Noël 2026 France familles budget courses fin de mois",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Et vous : la fête, ou la facture ?",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 14,
+      "type": "quiz",
+      "titre": "Et vous, c'est quoi ?",
+      "mot_fort": "vous",
+      "question": "Noël : la fête ou la facture ?",
+      "options": [
+        "La fête",
+        "La facture"
+      ],
+      "bonne": 1,
+      "prompt": "a Christmas bauble with a question mark, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Envoie ça à celui qui dit que « tout va bien ».",
+          "expression": "content"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 15,
+      "type": "outro",
+      "titre": "Envoie-la à celui qui dit « tout va bien »",
+      "mot_fort": "tout va bien",
+      "text": "Noël : la fête ou la facture ?",
+      "cta": "Envoie-la à celui qui dit « tout va bien »",
+      "prompt": "a red alarm bell, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Noël, c'est la fête ou la facture ?",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.1
+    }
+  ]
+}
