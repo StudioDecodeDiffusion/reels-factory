@@ -1,6 +1,6 @@
 {
- "semaine": "2026-S50",
- "date": "2026-12-13",
+ "semaine": "2026-S52",
+ "date": "2026-12-27",
  "comptes": [
   {
    "nom": "AntifakenewsAI (Thomas Huchon)",
@@ -134,6 +134,7 @@
   }
  ],
  "contexte": [
+  "Siècle Digital 03/12/2026 (article lu, https://siecledigital.fr/2026/12/03/instagram-serre-la-vis-face-aux-fausses-images-generees-par-lia-et-menace-de-reduire-la-visibilite-des-comptes/) : Meta demande de signaler l'usage de l'IA dans les contenus réalistes ; portée limitée pour les contenus réalistes IA non étiquetés ; avertissement puis exclusion des recommandations pour les créateurs qui publient régulièrement sans signaler ; aucun chiffre cité ; étiquettes existantes : « Créateur IA », « Page générée par IA ». Les contenus clairement stylisés ne sont pas visés.",
   "Instagram, 01/09/2026 (Journal du Geek, annonce à 8h33) : étiquette « AI-generated profile » (ex-« AI creator ») pour les profils dont l'identité repose sur une personne générée par IA ; les créateurs qui utilisent l'IA dans leur process n'en ont pas besoin ; visibilité réduite dans les recommandations si non étiqueté, contestation possible (https://www.journaldugeek.com/2026/09/01/instagram-veut-que-ses-faux-humains-en-ia-se-presentent-clairement/ ; Siècle Digital 01/09/2026).",
   "TikTok, 10/07/2026 (AFP via CB News, 10h44) : détection renforcée du spam IA « de faible qualité et très standardisé » ; priorité à la politique/actualité, la santé et les conseils financiers ; critère : achat ou vente d'abonnés (https://www.cbnews.fr/mobile/tiktok-s-attaque-aux-comptes-proposant-uniquement-du-contenu-genere-ia).",
   "Comédiennes IA sur Instagram (Gizmodo 06/10/2026 ; Open 13/10/2026) : sketchs de vrais humoristes repris par des personnages IA, bios sans mention d'IA, liens vers OnlyFans ; les comédiens disent ne pas pouvoir signaler ces contenus (Gizmodo). Open parle d'un phénomène en hausse, sans nombre de comptes.",
@@ -156,7 +157,7 @@
    "agent": "6 et 7"
   }
  ],
- "position_decode": "Toujours quasi seuls sur l'actu française expliquée par IA et transparents sur ce qui est indexé. Cette semaine, Instagram impose une étiquette « Profil généré par IA » aux comptes qui montrent une personne générée : Décodé doit vérifier que ses personnages animés (pixel art, non réalistes) n'entrent pas dans ce cadre, et l'afficher si besoin. Notre différence reste le format animé, le dialogue Lou/Déco et les sources visibles. Mise à jour 13/12/2026 : Instagram (TechCrunch, 02/12/2026 ; Siècle Digital, 03/12/2026) limite la portée et les recommandations des contenus réalistes générés par IA non étiquetés ; les styles clairement stylisés (dessins animés, art numérique) sont exemptés. Décodé (pixel art, animé) n'est pas concerné a priori : garder la mention IA si un visage réaliste apparaît. Étiquette volontaire « Créateur IA » testée depuis mai 2026 (Siècle Digital, 05/05/2026).",
+ "position_decode": "Toujours quasi seuls sur l'actu française expliquée par IA et transparents sur ce qui est indexé. Cette semaine, Instagram impose une étiquette « Profil généré par IA » aux comptes qui montrent une personne générée : Décodé doit vérifier que ses personnages animés (pixel art, non réalistes) n'entrent pas dans ce cadre, et l'afficher si besoin. Notre différence reste le format animé, le dialogue Lou/Déco et les sources visibles. Mise à jour 13/12/2026 : Instagram (TechCrunch, 02/12/2026 ; Siècle Digital, 03/12/2026) limite la portée et les recommandations des contenus réalistes générés par IA non étiquetés ; les styles clairement stylisés (dessins animés, art numérique) sont exemptés. Décodé (pixel art, animé) n'est pas concerné a priori : garder la mention IA si un visage réaliste apparaît. Étiquette volontaire « Créateur IA » testée depuis mai 2026 (Siècle Digital, 05/05/2026). Mise à jour 27/12/2026 : Siècle Digital (03/12/2026) confirme que la mesure vise les contenus réalistes générés par IA ; les personnages stylisés de Décodé restent hors champ a priori. Garder la mention IA si un visage réaliste apparaît.",
  "a_reprendre_style": [
   "Personnages persistants : Lou et Déco restent à l'écran d'une scène à l'autre (pas de nouvelle entrée par le bas à chaque scène) ; seule l'expression change. Aujourd'hui le Duo est remonté dans chaque Sequence (dialogue.tsx, entree=2/6) → saut visible à chaque coupe.",
   "Transition par recouvrement de 6 à 10 images : la scène sortante continue (glisse/zoom de sortie) pendant que la suivante entre, au lieu d'une coupe sèche suivie de la dissolution pixel de l'ancienne couleur seule (TransitionPixel 12 images).",
@@ -240,8 +241,13 @@
   "20/10/2026 : Instagram impose le label « Profil généré par IA » aux comptes qui mettent en scène un personnage entièrement IA ; les profils qui refusent de se signaler peuvent voir leur portée réduite (source : Les Actus du Net, 20/10/2026, https://www.lesactusdunet.com/2026/10/20/instagram-va-retrograder-les-faux-humains-qui-refusent-davouer-quils-sont-generes-par-ia/).",
   "23/10/2026 : comptes Instagram « générés par IA » qui volent des sketchs de comédiens pour devenir viraux ; aucun nom ni chiffre donné ; enquête en cours (source : BFM TV, reprise sur titrespresse.com, https://www.titrespresse.com/26225142603/ia-instagram-tendance)."
  ],
- "a_decortiquer_note": "13/12/2026 : aucune vidéo précise vérifiable pour laboscope, belltakesocial ou phyzolof (aucun résultat indexé, Instagram non consultable sans connexion, interdite). Liste laissée vide plutôt que d'inventer un lien. À renseigner par le propriétaire (lien d'une vidéo publique) ou par une prochaine recherche indexée.",
+ "a_decortiquer_note": "27/12/2026 : aucune vidéo précise vérifiable pour laboscope, belltakesocial ou phyzolof (recherches web du jour : aucun résultat indexé ; Instagram non consulté, interdit). Liste laissée vide : aucun lien inventé. Il faut un lien public fourni par le propriétaire.",
  "nouvelles_sources": [
+  {
+   "date": "2026-12-03",
+   "titre": "Instagram serre la vis face aux fausses images générées par l'IA et menace de réduire la visibilité des comptes",
+   "url": "https://siecledigital.fr/2026/12/03/instagram-serre-la-vis-face-aux-fausses-images-generees-par-lia-et-menace-de-reduire-la-visibilite-des-comptes/"
+  },
   {
    "date": "2026-09-01",
    "titre": "Instagram étiquette les profils générés par IA et réduit la portée des faux influenceurs",
@@ -263,6 +269,6 @@
    "url": "https://siecledigital.fr/2026/05/05/instagram-experimente-un-label-optionnel-pour-signaler-les-createurs-utilisant-lia/"
   }
  ],
- "comptes_mis_a_jour": "2026-11-08 : aucun nouveau chiffre d'abonnés indexé ; aucun compte en croissance ou perte vérifiable.",
+ "comptes_mis_a_jour": "2026-12-27 : aucun nouveau chiffre d'abonnés indexé pour les comptes suivis ; aucun compte en croissance ou perte vérifiable. Tiffany Sloane : dernier chiffre sourcé = Gizmodo 06/10/2026 (≈ 375 000), non actualisé.",
  "contexte_16_11": "Étiquette « profil généré par IA » sur Instagram (presse de septembre 2026) : les comptes qui montrent une personne générée sans le déclarer voient leur portée réduite selon ces articles. Vérifier la position de Décodé (personnages pixel art, non réalistes)."
 }
