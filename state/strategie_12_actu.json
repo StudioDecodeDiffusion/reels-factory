@@ -1,157 +1,78 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-28",
   "compte": "actu",
   "type": "strategie_complete_lundi",
   "agent": 10,
   "sources": [
-    "state/stats_actu.json (maj 14/12 05:05, 30 posts, référence)",
-    "state/rapport_3_actu.json (agent 3, 14/12)",
-    "travail/rapport8_actu.json (agent 9, 14/12)",
-    "state/strategie_12_actu.json (version du 07/12 et résumé du 12/12, remplacée ici)"
+    "state/stats_actu.json (maj 27/12 18 h 50 UTC, 35 posts)",
+    "state/abonnes_actu.json (dernier point 27/12)",
+    "state/rapport_3_actu.json (28/12)",
+    "travail/rapport8_actu.json (agent 9, 28/12)",
+    "state/feedback_cm_actu.json (28/12)"
   ],
-  "fiabilite": "Données Instagram du 14/12 jugées fiables pour les vues médianes et le nombre de posts ; les compteurs cumulés semblent retomber à 0 entre le relevé du 13/12 et les stats du 14/12 (anomalie de collecte non résolue). Source externe instrack.app non consultée dans cette session : aucun chiffre externe n'est retenu.",
+  "fiabilite": "Données Instagram du 27/12, aucune donnée nouvelle au 28/12. Commentaires indisponibles. Recherche Meta non faite.",
   "etat": {
     "abonnes": 7,
-    "abonnes_evolution": "stables depuis le 26/10 (state/abonnes_actu.json)",
-    "publications_total": 30,
-    "publications_avec_vues": 7,
-    "publications_sans_vue": 23,
-    "vues_mediane_7_posts": 114,
-    "vues_fourchette_7_posts": "55 à 191",
-    "vues_mediane_30_posts": 0,
-    "pic": "18/10 : 191 vues, 171 comptes atteints (cas isolé, ne pas projeter)",
-    "interactions_cumulees": "45 likes, 2 commentaires, 0 partage, 3 enregistrements (stats 14/12)",
-    "derniere_publication": "07/12 (0 vue selon stats 14/12)",
-    "jours_sans_publication": 7,
-    "trou_precedent": "18 jours (19/11 au 07/12), cause non trouvée dans state/"
+    "abonnes_evolution": "stables depuis le 26/10 (63 jours au 28/12)",
+    "publications_total": 35,
+    "vues_mediane_35_posts": 114,
+    "vues_moyenne_35_posts": 146.5,
+    "vues_mediane_10_dernieres": 54,
+    "vues_moyenne_10_dernieres": 77.8,
+    "vues_mediane_par_mois": {
+      "oct": 118,
+      "nov": 84.5,
+      "dec": 48.5
+    },
+    "dernieres_publications": [
+      {
+        "date": "2026-12-25",
+        "vues": 10,
+        "interactions": 0
+      },
+      {
+        "date": "2026-12-23",
+        "vues": 45,
+        "interactions": 0
+      },
+      {
+        "date": "2026-12-21",
+        "vues": 189,
+        "interactions": 2
+      }
+    ],
+    "interactions_cumulees": "47 likes, 3 commentaires, 3 enregistrements, 0 partage",
+    "taux_interaction": "1,3 % (58 / 4 591 comptes atteints)",
+    "commentaires": "fichier vide, rien à classer"
   },
-  "ecarts_a_corriger": [
-    "Feedback agent 9 du 12/12 (« dernier post 37 vues, médiane 114 sur 30 ») : faux selon stats 14/12. Le 37 vient de suivi_actu.json (relevés 08 au 13/12) ; la médiane de 114 ne vaut que pour les 7 posts à vues > 0.",
-    "1 156 vues annoncées pour le post du 18/10 (relevé 13/12) : stats 14/12 à 0 vue. Non retenu comme repère.",
-    "2 commentaires dans les stats (post du 18/10) mais commentaires_actu.json et commentaires_vus_actu.json vides : contenu indisponible, rien interprété ni répondu."
-  ],
-  "sources_revenus": [
-    {
-      "source": "Programmes de monétisation Meta (bonus, abonnements, cadeaux)",
-      "conditions": "seuils d'accès et éligibilité France non vérifiés aujourd'hui",
-      "compatibilite_actu_politique": "à vérifier dans les règles Meta avant toute demande",
-      "compatibilite_contenu_IA": "à vérifier dans les règles Meta (contenu original, IA)",
-      "statut": "non évalué, aucun seuil chiffré retenu"
-    },
-    {
-      "source": "Partenariats de marque / contenus sponsorisés",
-      "conditions": "dépend d'une audience régulière et d'un historique de vues ; le compte actuel (7 abonnés) ne s'y prête pas",
-      "compatibilite_actu_politique": "risque élevé de refus de marque ; à évaluer",
-      "statut": "non évalué, aucun prix de Reel sourcé"
-    },
-    {
-      "source": "Reprise sur TikTok / YouTube Shorts (programmes de rémunération)",
-      "conditions": "programmes et seuils non vérifiés ; l'agent 13 suit TikTok",
-      "statut": "non évalué"
-    },
-    {
-      "source": "Affiliation, produits numériques, dons",
-      "conditions": "pas de données sourcées ; ne pas lancer avant une audience mesurable",
-      "statut": "non évalué"
-    }
-  ],
-  "statistiques_generales": {
-    "statut": "non recherchées dans cette session (CPM, RPM, fourchettes par palier, prix de Reel sponsorisé)",
-    "regle": "aucun chiffre externe n'est écrit tant qu'il n'a pas de source et de date"
+  "monetisation": {
+    "statut": "aucune source déclenchable à 7 abonnés ; règles Meta, seuils et partenariats non vérifiés, rien de chiffré retenu"
   },
-  "lecture_strategique": [
-    "Le seul point net des données est la cadence : 7 jours sans publication, après un trou de 18 jours. Sans rythme régulier, aucune mesure de format n'est exploitable.",
-    "Audience stable à 7 abonnés depuis le 26/10 : pas de croissance mesurée, donc aucune source de revenu n'est déclenchable aujourd'hui.",
-    "Référence de projection : 114 vues (médiane des 7 posts à vues > 0, n=7). Ne pas projeter sur 191 (pic isolé) ni sur 1 156 (non confirmé)."
-  ],
   "plan_action": [
     {
-      "date": "14/12",
-      "action": "Propriétaire : vérifier dans l'app Instagram le nombre d'abonnés et le compteur de vues du post du 07/12 (le relevé 14/12 indique 0) ; si le compteur est bien à 0, le signaler à l'agent 3 pour la collecte.",
-      "qui": "Propriétaire"
-    },
-    {
-      "date": "14/12",
-      "action": "Agent 3 : vérifier pourquoi les compteurs cumulés retombent à 0 entre le 13/12 et le 14/12 (contrôle de la collecte stats_actu.json avant toute conclusion format ou horaire).",
-      "qui": "Agent 3"
-    },
-    {
-      "date": "16/12 à 17/12",
-      "action": "Décider et tenir un créneau fixe pour 3 publications (même heure, même format), pour sortir de la pause de 7 jours.",
-      "qui": "Propriétaire, Manager"
-    },
-    {
-      "date": "21/12",
-      "action": "Bilan du test : comparer les vues à 48 h des 3 publications à la médiane de référence 114 (n=7). Pas de conclusion de format avant ce bilan.",
-      "qui": "Agent 3, Agent 10"
-    },
-    {
-      "date": "21/12",
-      "action": "Agent 9 : confirmer la cause du trou du 19/11 au 07/12 et de la pause depuis le 07/12 (non trouvée dans state/).",
-      "qui": "Agent 9"
-    },
-    {
-      "date": "21/12",
-      "action": "Agent 9 : corriger le feedback du 12/12 dans state/feedback_cm_actu.json (37 vues et médiane 114 sur 30 sont faux).",
-      "qui": "Agent 9"
+      "date": "28/12",
+      "action": "Agent 9 ou propriétaire : réexporter les légendes complètes et les textes des 3 commentaires historiques (18/10 x2, 17/12).",
+      "qui": "Agent 9 / propriétaire"
     },
     {
       "date": "28/12",
-      "action": "Agent 10 : recherche sourcée des règles Meta (contenu IA, actualité politique) et des seuils de monétisation, avec date de consultation pour chaque chiffre.",
+      "action": "3 publications par semaine à heure fixe, sur l'actu locale à forte tension, pas de format calendaire.",
+      "qui": "Manager"
+    },
+    {
+      "date": "28/12",
+      "action": "Test de 4 posts (question finale oui/non, même format, même heure), bilan à J+2 contre la médiane 114. Non concluant tant que les légendes complètes ne sont pas exportées.",
+      "qui": "Manager"
+    },
+    {
+      "date": "à reporter",
+      "action": "Recherche sourcée des règles Meta et des seuils de monétisation, avec date de consultation.",
       "qui": "Agent 10"
     }
   ],
-  "objectifs_internes": [
-    "Rythme : 3 publications par semaine à heure fixe, sans trou de plus de 3 jours (objectif interne, pas une règle externe).",
-    "Vues à 48 h : médiane des 3 prochaines publications au moins égale à 114 (référence actuelle, n=7).",
-    "Abonnés : passer au-dessus de 7 sur 4 semaines consécutives de publication (relevé state/abonnes_actu.json)."
-  ],
-  "ameliorations_videos": [
-    "Accroche chiffrée et datée dès la première seconde (proposition de l'agent 3 à valider).",
-    "Pas de conclusion de format : aucun format, question ou horaire ne se distingue sur les données fiables à ce jour.",
-    "Test : 3 publications à heure fixe, comparées entre elles et à la médiane de 114."
-  ],
   "risques": [
-    "Cadence interrompue (7 jours sans publication, 18 jours de trou avant) : aucune croissance tant qu'elle ne reprend pas.",
-    "Données douteuses : compteurs cumulés à 0 et feedback du 12/12 faux. Ne pas prendre de décision irréversible sur un seul relevé.",
-    "Échantillon très petit (7 posts à vues > 0, 30 au total) : toute médiane est fragile.",
-    "Règles Meta non vérifiées : contenu d'actualité politique, contenu généré par IA, droits d'auteur. À relire avant toute demande de monétisation.",
-    "Image de marque : une marque ou un programme peut refuser un compte d'actualité politique ; ne pas forcer de partenariat.",
-    "Aucune donnée externe retenue : les seuils et statistiques de revenus restent à sourcer."
-  ],
-  "questions_agents": {
-    "agent_3": [
-      "Pourquoi les compteurs cumulés retombent-ils à 0 entre le relevé du 13/12 et les stats du 14/12 ?",
-      "Quels formats actu ont le meilleur ratio vues/interactions, une fois la collecte fiabilisée ?"
-    ],
-    "agent_9": [
-      "Quelle est la cause du trou du 19/11 au 07/12 et de la pause depuis le 07/12 ?",
-      "Peux-tu corriger le feedback du 12/12 (37 vues, médiane 114 sur 30) ?",
-      "Qu'est-ce que les 2 commentaires des stats du 14/12 (post du 18/10) : le contenu est-il accessible ?"
-    ]
-  },
-  "resume_du_jour": {
-    "date": "2026-12-24",
-    "type": "resume_quotidien",
-    "ou_on_en_est": "7 abonnés, stables depuis le 26/10 (série state/abonnes_actu.json). 34 publications dans stats_actu.json (maj 24/12 14 h 47 UTC). Dernière publication le 23/12 (1X NEO) : 45 vues, 42 comptes atteints, 0 interaction. Publication précédente le 21/12 : 189 vues, 177 comptes, 2 likes. Médiane des 34 posts : 114 vues ; moyenne des 10 dernières : 88 (médiane 84).",
-    "ce_qui_a_bouge": "Depuis le 19/12 : 4 posts de plus (30 à 34) et une publication du 23/12 sous la médiane. Le pic du 18/10 (1 156 vues) apparaît dans les relevés du 19/12 et du 24/12 ; il reste non utilisé comme repère de projection. Commentaires : 3 comptés (18/10 x2, 17/12 x1) mais texte indisponible, rien à classer.",
-    "donnees_douteuses": [
-      "Relevé du 14/12 (0 vue sur la plupart des posts) : anomalie de collecte non confirmée comme résolue ; les relevés du 19/12 et du 24/12 sont concordants.",
-      "Écart 32 publications (abonnes_actu.json) contre 34 (stats_actu.json) : non résolu.",
-      "Repère de projection maintenu à 114 (médiane des posts à vues > 0). Aucune conclusion de format : échantillon trop petit."
-    ],
-    "actions_du_jour": [
-      "Agent 9 : récupérer le texte des 3 commentaires comptés (18/10 x2, 17/12) pour pouvoir les classer et proposer des réponses.",
-      "Manager : fixer le créneau du test à 4 posts (question ouverte en fin de légende oui / non, même format, même heure) ; ne pas reconduire le format du 23/12 sans signal de hausse.",
-      "Agent 10 : échéance du 28/12 pour la recherche sourcée des règles Meta (contenu IA, actualité politique) et des seuils de monétisation, avec date de consultation pour chaque chiffre."
-    ],
-    "sources": [
-      "state/stats_actu.json (maj 24/12 14 h 47 UTC)",
-      "state/abonnes_actu.json (dernier point 24/12)",
-      "state/feedback_cm_actu.json (24/12)",
-      "state/rapport_3_actu.json (24/12)",
-      "travail/rapport8_actu.json (agent 9, 24/12)",
-      "state/strategie_12_actu.json (stratégie complète du 14/12 conservée)"
-    ]
-  }
+    "Audience figée et cadence irrégulière (4 posts en nov., 6 en déc.) : pas de mesure exploitable sans rythme régulier.",
+    "Échantillon trop petit ; légendes tronquées à 120 caractères.",
+    "Règles Meta non vérifiées (actu, contenu IA)."
+  ]
 }
