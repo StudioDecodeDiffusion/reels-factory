@@ -1,75 +1,43 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "compte": "actu",
-  "source": "state/stats_actu.json (maj 2026-12-27 18 h 50 UTC, 35 posts), state/abonnes_actu.json (dernier point 27/12), state/feedback_cm_actu.json, travail/rapport8_actu.json",
-  "limites": "35 posts, 7 abonnés, API Instagram seule. Aucune donnée nouvelle depuis le 27/12. Légendes tronquées à 120 caractères dans stats_actu.json. Données trop faibles pour une projection au-delà des repères ci-dessous.",
+  "source": "state/stats_actu.json (35 publications), state/abonnes_actu.json, travail/rapport8_actu.json, state/feedback_cm_actu.json",
+  "donnees_maigres": true,
   "classement": [
-    {
-      "date": "2026-10-18",
-      "vues": 1156,
-      "portee": 1003,
-      "interactions": 20,
-      "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
-    },
-    {
-      "date": "2026-10-17",
-      "vues": 348,
-      "portee": 305,
-      "interactions": 4,
-      "lien": "https://www.instagram.com/reel/Dem0qqtFULu/"
-    },
-    {
-      "date": "2026-10-24",
-      "vues": 244,
-      "portee": 225,
-      "interactions": 5,
-      "lien": "https://www.instagram.com/reel/De4SjlaiLAP/"
-    },
-    {
-      "date": "2026-10-18",
-      "vues": 191,
-      "portee": 171,
-      "interactions": 5,
-      "lien": "https://www.instagram.com/reel/DeovxcBkRv_/"
-    },
-    {
-      "date": "2026-12-21",
-      "vues": 189,
-      "portee": 177,
-      "interactions": 2,
-      "lien": "https://www.instagram.com/reel/DhNgdZTBxku/"
-    },
-    {
-      "date": "2026-10-20",
-      "vues": 158,
-      "portee": 141,
-      "interactions": 5,
-      "lien": "https://www.instagram.com/reel/DetoG3RDRGR/"
-    }
+    {"date": "2026-10-18", "vues": 1156, "reach": 1003, "interactions": 20, "sujet": "Macron au concert / 17 octobre (actu forte)"},
+    {"date": "2026-10-18", "vues": 191, "reach": 171, "interactions": 5, "sujet": "Casseurs ou revendications (idées reçues)"},
+    {"date": "2026-10-25", "vues": 130, "reach": 110, "interactions": 1, "sujet": "Macron au concert Céline Dion (question)"},
+    {"date": "2026-10-24", "vues": 244, "reach": 225, "interactions": 5, "sujet": "Aveu du ministre de l'Intérieur (actu forte)"},
+    {"date": "2026-12-21", "vues": 189, "reach": 177, "interactions": 2, "sujet": "Interdiction de manifester en centre-ville"}
   ],
   "ce_qui_marche": [
-    "Pic du 18/10 : 1 156 vues, 1 003 de portée, 20 interactions, sur une accroche d'actualité forte (concert de Céline Dion et bilan du 17/10). C'est un point isolé : il tire la moyenne globale (146,5) bien au-dessus de la médiane (114).",
-    "Le 21/12 (manifestation interdite en centre-ville) : 189 vues, 177 comptes atteints, 2 likes. C'est la meilleure performance depuis le 25/10.",
-    "19 posts sur 35 ont au moins une interaction (likes, commentaires ou enregistrements). Fait descriptif, pas une cause identifiée."
+    "La vidéo la plus vue (1 156 vues, 20 interactions, 18/10) traite d'un sujet d'actu très fort, avec une question en légende. Attention : c'est aussi le jour d'un événement majeur, ce qui peut expliquer une part de la portée.",
+    "Les sujets d'actu forts dépassent 180 vues (18/10, 24/10, 21/12) contre 10 à 52 vues pour des vidéos récentes sans sujet fort (9/11 : 26 ; 14/12 : 52 ; 25/12 : 10)."
   ],
   "ce_qui_ne_marche_pas": [
-    "Dernière publication (25/12, Noël) : 10 vues, 6 comptes atteints, 0 interaction. Avant : 23/12 (1X NEO) 45 vues, 0 interaction.",
-    "Tendance en baisse : médiane mensuelle 118 vues en octobre (25 posts), 84,5 en novembre (4 posts), 48,5 en décembre (6 posts).",
-    "Abonnés figés à 7 depuis le 26/10 (63 jours au 28/12). 0 partage sur 35 posts ; 3 enregistrements au total."
+    "Portée très faible depuis novembre : sur les 10 dernières vidéos, 712 comptes atteints pour 4 interactions (environ 0,6 %).",
+    "Dernière vidéo (25/12, Noël) : 10 vues, 6 comptes atteints, 0 interaction.",
+    "Abonnés stables à 7 depuis le 26/10 (4 le 18/10) : aucune croissance nette depuis deux mois."
   ],
   "enseignements": [
-    "L'actualité très tendue et localisée tire les vues (21/12 : 189 vues) ; les formats génériques ou calendaires sont sous la médiane (23/12 : 45 vues, 25/12 : 10 vues). Sujet et format sont confondus dans les données, on ne peut pas isoler l'effet de l'un ou de l'autre.",
-    "La recommandation « garder une question ouverte en fin de légende » n'est pas démontrée et est retirée. Les posts contenant un « ? » dans la légende ont une médiane de 112 vues (18 posts) contre 118 (17 posts) sans, et 1,2 interaction par post contre 2,1. Mais les légendes sont tronquées à 120 caractères : une question placée en fin de légende n'est pas visible dans les données. Le signal est donc inexploitable en l'état.",
-    "Audience : aucun commentaire textuel disponible (commentaires_actu.json vide). Les 3 commentaires historiques (18/10 x2, 17/12 x1) ne sont plus dans le fichier. Aucune question, demande ou critique à classer."
+    "Sur 35 publications, la médiane est de 114 vues, la moyenne de 146 : les chiffres sont portés par quelques pics.",
+    "Les 10 dernières vidéos ont une médiane de 54 vues contre 114 sur l'ensemble : la tendance récente est à la baisse.",
+    "Ne rien conclure sur un format à partir de deux vidéos (23/12 : 45 vues ; 25/12 : 10 vues)."
   ],
-  "test": "Test A/B proposé, non concluant par avance : sur les 4 prochains posts de même format, une légende avec question explicite en dernière phrase contre une légende sans question, même heure de publication. Mesure à J+2 sur vues, portée, interactions. Avec 2 posts par bras, un écart ne sera pas un résultat ; il faudra un export des légendes complètes pour que le critère soit mesurable. Le test A/B du 18/10 (format « faux JT » contre « messagerie + quiz ») n'a pas de gagnant : les jobs ne sont pas reliés aux posts Instagram.",
+  "test": "Pendant 5 à 10 vidéos : sujets d'actu forts, avec une question fermée (oui ou non) en légende ; comparer la portée à la médiane des 10 dernières (54 vues).",
+  "commentaires": "Compteurs non nuls (2 le 18/10, 1 le 17/12) mais texte absent : rien à analyser. A vérifier côté récupération (agent 9).",
   "reperes_projection": {
-    "vues_mediane": 114,
+    "vues_mediane": 54,
+    "vues_mediane_35_posts": 114,
+    "vues_moyenne_10_dernieres": 78,
     "meilleure": 1156,
-    "vues_derniere": 10,
-    "vues_moyenne_10_dernieres": 77.8,
-    "vues_mediane_10_dernieres": 54,
-    "vues_mediane_6_dernieres": 48.5,
-    "vues_mediane_decembre": 48.5
-  }
+    "interactions_moyennes_10_dernieres": 0.4,
+    "note": "Petit échantillon (7 abonnés, 35 publications) : projeter avec prudence, prévoir des vues basses (10 à 60) pour une vidéo sans sujet d'actu fort."
+  },
+  "conseils_demarrage": [
+    "Garder les sujets d'actu forts du jour et une question fermée en fin de vidéo.",
+    "Répondre aux commentaires à la main et récupérer leur texte pour savoir ce que dit l'audience.",
+    "Publier régulièrement sur 5 à 10 vidéos avant de changer de format."
+  ],
+  "tes_notes": "Aucune note en attente pour l'agent 3 (agent 3, compte actu)."
 }
