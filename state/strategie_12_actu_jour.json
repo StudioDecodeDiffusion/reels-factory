@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-31",
+  "compte": "actu",
+  "type": "resume_strategie_jour",
+  "agent": 10,
+  "note": "Résumé du jeudi. La stratégie complète du lundi (state/strategie_12_actu.json, 28/12) n'est pas modifiée.",
+  "sources": [
+    "state/stats_actu.json (maj 27/12, 35 posts, dernière publication 25/12)",
+    "state/abonnes_actu.json (points 29/12, 30/12, 31/12 : 7 abonnés, 35 publications)",
+    "state/feedback_cm_actu.json (31/12)",
+    "travail/rapport8_actu.json (agent 9, 31/12)",
+    "state/rapport_3_actu.json (agent 3, 31/12)"
+  ],
+  "ou_on_en_est": {
+    "abonnes": 7,
+    "abonnes_evolution": "stables depuis le 26/10",
+    "publications_recensees": 35,
+    "derniere_statistique": "2026-12-25",
+    "vues_mediane_10_dernieres": 54,
+    "vues_moyenne_10_dernieres": 78,
+    "meilleure_video": "2026-10-18, 1 156 vues"
+  },
+  "ce_qui_a_bouge": [
+    "Aucune nouvelle statistique depuis le 25/12. Le nombre de publications reste à 35 du 25/12 au 31/12 dans abonnes_actu.json : les vidéos des 29/12 et 31/12 citées dans l'historique ne sont pas comptées.",
+    "Abonnés toujours à 7 aux points du 29/12, 30/12 et 31/12.",
+    "Le texte des commentaires n'est toujours pas récupéré (commentaires_actu.json vide) : aucune analyse d'audience possible."
+  ],
+  "actions_du_jour": [
+    {
+      "action": "Faire vérifier la collecte des statistiques Instagram (aucune statistique après le 25/12, publications figées à 35).",
+      "qui": "Manager, puis agent 3 (signalement seulement ; pas de modification de pipeline par l'agent 10)"
+    },
+    {
+      "action": "Faire récupérer le texte des commentaires avant toute analyse d'audience.",
+      "qui": "Agent 9 (feedback) puis Manager"
+    },
+    {
+      "action": "Pour les prochaines vidéos d'actu : sujet d'actu fort du jour, question fermée (oui ou non) en fin de légende, chiffres sourcés.",
+      "qui": "Agents 4 et 5 au prochain créneau ; mesurer sur 5 à 10 publications contre la médiane récente de 54 vues"
+    }
+  ],
+  "fiabilite": "Données Instagram arrêtées au 25/12. Aucun chiffre nouveau n'a été vérifié au 31/12. Rien n'a été publié, connecté ni monétisé.",
+  "monetisation": "Aucune action : compte à 7 abonnés, pas de levier monétaire à activer."
+}
