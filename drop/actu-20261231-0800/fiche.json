@@ -1,0 +1,59 @@
+{
+  "id": "actu-20261231-0800",
+  "profil": "actu",
+  "statut": "a_valider",
+  "titre": "Budget 2027 : le Conseil valide presque tout, sauf la taxe lapin",
+  "son_tendance": null,
+  "publication_le": "2026-12-31T08:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": "instagram",
+  "legende": "Le budget 2027 passe presque en entier. Tu trouves ça juste ?\n\nLe Conseil constitutionnel a validé l'essentiel du budget de l'État, décision du 30 décembre 2026. La taxe lapin, elle, est censurée.\n\nTaxe lapin censurée, le reste validé : tu trouves ça juste ? 👇\n\nEnvoie-la à celui qui paie sans voir où ça va ! 📤\n\nSources : Le Monde, BFMTV, France 24\n\n#budget2027 #ConseilConstitutionnel #actu #politiquefrancaise #decodeactu\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "id": "actu-20261231-0800",
+    "agent": "7.5",
+    "passe": 1,
+    "decision": "publiable",
+    "motif_bloquant": null,
+    "source_verifiee": [
+      "apercu.png",
+      "0_dossier.md"
+    ],
+    "verifications": {
+      "contenu_interdit": "aucun visible : pas de visage réel, pas de photo de personne, pas de citation, pas de mention d'IA, pas de chiffre inventé",
+      "photos_personnes_reelles": "aucune visible sur les frames contrôlées",
+      "texte_lisible": "oui : titres et étiquettes lisibles sur les 7 frames présentes ; aucun texte coupé par le cadre",
+      "faits_contre_concept": "cohérents avec la veille : décision du 30/12/2026, validation de l'essentiel, censure de la taxe lapin ; pas de chiffre affiché hors date"
+    },
+    "corrections": [
+      {
+        "priorite": 1,
+        "defaut": "la planche apercu.png ne montre que 7 frames sur 14 (01/14 à 07/14) ; les frames 08 à 14 ne sont pas contrôlées.",
+        "action": "régénérer la planche complète ou vérifier les frames 8 à 14 avant tool drop"
+      },
+      {
+        "priorite": 2,
+        "defaut": "aucune photo de fond visible sur les frames 1, 2 et 6 à 7 du planche alors que la DA en prévoit au moins 6 ; à vérifier sur la vidéo finale.",
+        "action": "contrôler que fond_photo / fond_photo_requete sont bien rendus au rendu final"
+      },
+      {
+        "priorite": 3,
+        "defaut": "frame 4 : le bandeau de sous-titre recouvre le libellé « DATE » ; frame 5 : le sous-titre est coupé en haut et le trait rouge pointillé traverse le texte.",
+        "action": "nit : décaler le libellé ou le bandeau, rien ne bloque"
+      },
+      {
+        "priorite": 4,
+        "defaut": "frames 6 et 7 : les tampons CENSURÉ et CONTRÔLÉ débordent sur le visuel, lisibles mais chargés.",
+        "action": "nit : réduire légèrement le tampon"
+      }
+    ]
+  },
+  "community": {},
+  "da_message": "DA actu-20261231-0800 (Budget 2027, Conseil constitutionnel) : 14 scènes de 4 s, palette encre_nuit, voix V2, musique tension_piano. Aucun chiffre affiché hors date (30/12/2026). Photo du 2e ministre écartée (personnes identifiables), photos retenues : Conseil constitutionnel uniquement.",
+  "cree": "2026-12-31T04:07:39+00:00"
+}

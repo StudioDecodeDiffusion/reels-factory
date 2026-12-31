@@ -1,0 +1,380 @@
+{
+  "id": "actu-20261231-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#0E1116",
+    "texte": "#F2EFE6",
+    "accent": "#E63946",
+    "accent2": "#F4A261",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "encre_nuit",
+    "palette": [
+      "#0E1116",
+      "#1F2733",
+      "#E63946",
+      "#F4A261",
+      "#F2EFE6"
+    ],
+    "mise_en_page": "plein_ecran",
+    "tenues": {
+      "narrateur": "economie",
+      "mascotte": "detective"
+    }
+  },
+  "variete": {
+    "accroche": "affirmation_choc",
+    "trend": "aucune (sujet de la veille actu)",
+    "fonctionnement": "chronologie_decision",
+    "mise_en_page": "plein_ecran",
+    "musique": "tension_piano",
+    "voix": "V2",
+    "palette": "encre_nuit"
+  },
+  "voix_override": {
+    "narrateur": "V2",
+    "mascotte": "V2",
+    "mascotte_effet": "aucun"
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "pop"
+    ],
+    "3": [
+      "whoosh"
+    ],
+    "4": [
+      "pop"
+    ],
+    "5": [
+      "whoosh"
+    ],
+    "6": [
+      "pop"
+    ],
+    "7": [
+      "impact"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "pop"
+    ],
+    "10": [
+      "whoosh"
+    ],
+    "11": [
+      "pop"
+    ],
+    "12": [
+      "whoosh"
+    ],
+    "13": [
+      "pop"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "musique": {
+    "genre": "tension_piano",
+    "volume": 0.4
+  },
+  "titre_miniature": "Budget 2027 : presque tout validé",
+  "mots_choc": [
+    "validé",
+    "censuré"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "titre": "Presque tout validé",
+      "mot_fort": "validé",
+      "title": "Presque tout validé",
+      "prompt": "a stamped government budget document under a dark night sky, pixel art, single object",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/30/2625073-le-conseil-constitutionnel-valide-l-essentiel-du-b.jpg",
+      "fond_photo_requete": "Conseil constitutionnel décision budget 2027 Paris",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le Conseil valide presque tout le budget 2027.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 4.1
+    },
+    {
+      "n": 2,
+      "type": "timeline",
+      "titre": "Le Conseil a tranché",
+      "mot_fort": "tranché",
+      "prompt": "a classical stone court building with columns, pixel art, side view, single object",
+      "etiquette": "Conseil constitutionnel",
+      "fond_photo": "https://www.franceinfo.fr/pictures/ymzISMT8y-2cRq1CeqPkS0O0gEo/0x204:3981x2444/1500x843/2026/12/30/6b354af85563f263354183.jpg",
+      "fond_photo_requete": "Conseil constitutionnel décision budget 2027 Paris",
+      "events": [
+        "30 décembre 2026 : décision du Conseil constitutionnel",
+        "Taxe lapin censurée"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La décision est tombée le 30 décembre 2026, au Conseil constitutionnel.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 3,
+      "type": "pd_objet",
+      "titre": "Le texte passe",
+      "mot_fort": "passe",
+      "prompt": "a stack of government budget papers, pixel art, single object",
+      "etiquette": "Budget 2027",
+      "fond_photo_requete": "loi de finances 2027 Assemblée nationale vote",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le budget de l'État pour 2027 passe presque sans changement.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 4,
+      "type": "pd_versus",
+      "titre": "Quasi intégral",
+      "mot_fort": "intégral",
+      "de": {
+        "label": "Copie du gouvernement",
+        "prompt": "a stack of government budget papers, pixel art, single object"
+      },
+      "vers": {
+        "label": "Censures",
+        "prompt": "a red cross mark, pixel art, single object"
+      },
+      "gauche": {
+        "label": "Copie du gouvernement",
+        "prompt": "a stack of government budget papers, pixel art, single object"
+      },
+      "droite": {
+        "label": "Censures",
+        "prompt": "a red cross mark, pixel art, single object"
+      },
+      "verdict": "Presque tout passe",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/30/2625073-le-conseil-constitutionnel-valide-l-essentiel-du-b.jpg",
+      "fond_photo_requete": "budget de l'État 2027 Conseil constitutionnel 30 décembre 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "L'essentiel des textes et des mesures est validé. Presque tout passe.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 5,
+      "type": "pd_flux",
+      "titre": "Date de la décision",
+      "mot_fort": "30 décembre 2026",
+      "de": {
+        "label": "Décision",
+        "prompt": "a gavel-free court seal, pixel art, single object"
+      },
+      "vers": {
+        "label": "30/12/2026",
+        "prompt": "a pixel calendar page, single object"
+      },
+      "montant": "date",
+      "legende": "Source : Le Monde, BFMTV, France 24",
+      "source": "Le Monde, BFMTV, France 24",
+      "fond_photo": "https://www.franceinfo.fr/pictures/ymzISMT8y-2cRq1CeqPkS0O0gEo/0x204:3981x2444/1500x843/2026/12/30/6b354af85563f263354183.jpg",
+      "fond_photo_requete": "Conseil constitutionnel Palais-Royal décembre 2026",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Même verdict pour les budgets de l'État et de la Sécurité sociale.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 6,
+      "type": "pd_tampon",
+      "titre": "Une mesure tombe",
+      "mot_fort": "tombe",
+      "tampon": "CENSURÉ",
+      "prompt": "a rabbit silhouette crossed out in red, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Mais la taxe lapin, elle, est censurée. Elle ne passe pas.",
+          "expression": "choc"
+        }
+      ],
+      "duration": 5.3
+    },
+    {
+      "n": 7,
+      "type": "pd_tampon",
+      "titre": "Le Conseil contrôle",
+      "mot_fort": "contrôle",
+      "tampon": "CONTRÔLÉ",
+      "prompt": "a pixel stamp on a document, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Le Conseil contrôle la constitutionnalité. Il ne choisit pas les priorités du pouvoir.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 8,
+      "type": "pd_objet",
+      "titre": "Les priorités restent",
+      "mot_fort": "priorités",
+      "prompt": "a government building with a pixel gavel-free podium, single object",
+      "etiquette": "Gouvernement",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Les priorités restent celles du gouvernement, validées quasi intégralement.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 4.5
+    },
+    {
+      "n": 9,
+      "type": "debat",
+      "titre": "Tu trouves ça juste ?",
+      "mot_fort": "juste",
+      "prompt": "a question mark over a government building, pixel art, single object",
+      "pour": "Oui",
+      "contre": "Non",
+      "fond_photo": "https://i.la-croix.com/1400x933/5x5/2026/12/30/2625073-le-conseil-constitutionnel-valide-l-essentiel-du-b.jpg",
+      "fond_photo_requete": "taxe lapin budget 2027 censure Conseil constitutionnel",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Et qui paie cette copie, au bout du compte ? Les salariés ? Les jeunes ?",
+          "expression": "content"
+        }
+      ],
+      "duration": 7.3
+    },
+    {
+      "n": 10,
+      "type": "pd_tampon",
+      "titre": "Qui paie ?",
+      "mot_fort": "paie",
+      "tampon": "QUI PAIE ?",
+      "prompt": "a pixel stamp on a document, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "La réponse n'est pas dans la décision. Elle est dans les choix du budget.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.5
+    },
+    {
+      "n": 11,
+      "type": "checklist",
+      "titre": "Ce qui est validé",
+      "mot_fort": "validé",
+      "prompt": "a newspaper page with a magnifier, pixel art, single object",
+      "etiquette": "Le Monde · BFMTV · France 24",
+      "fond_photo": "https://www.franceinfo.fr/pictures/ymzISMT8y-2cRq1CeqPkS0O0gEo/0x204:3981x2444/1500x843/2026/12/30/6b354af85563f263354183.jpg",
+      "fond_photo_requete": "budget de l'État 2027 Conseil constitutionnel 30 décembre 2026",
+      "items": [
+        "Budget de l'État : l'essentiel validé",
+        "Sécurité sociale : validée",
+        "Taxe lapin : censurée"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Validé : l'essentiel de la copie du gouvernement. Censuré : la taxe lapin.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 6.1
+    },
+    {
+      "n": 12,
+      "type": "kinetic",
+      "titre": "L'essentiel validé",
+      "mot_fort": "essentiel",
+      "prompt": "a government budget document with a green stamp, pixel art, single object",
+      "lines": [
+        "Presque tout validé",
+        "Sauf la taxe lapin"
+      ],
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Reste un texte quasi entier, avec un trou : la taxe lapin.",
+          "expression": "neutre"
+        }
+      ],
+      "duration": 5.7
+    },
+    {
+      "n": 13,
+      "type": "quiz",
+      "titre": "Le saviez-vous ?",
+      "mot_fort": "saviez",
+      "question": "Savez-vous qu'une taxe peut tomber avant d'entrer en vigueur ?",
+      "options": [
+        "Oui",
+        "Non"
+      ],
+      "bonne": "Oui",
+      "prompt": "a question mark over a court building, pixel art, single object",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Savez-vous qu'une taxe peut tomber avant d'entrer en vigueur ?",
+          "expression": "content"
+        }
+      ],
+      "duration": 4.9
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "titre": "Envoie-la à celui qui paie",
+      "mot_fort": "paie",
+      "texte_ecran": "LE CONSEIL VALIDE",
+      "prompt": "a pixel government building with a green check, single object",
+      "fond_photo": "https://www.franceinfo.fr/pictures/ymzISMT8y-2cRq1CeqPkS0O0gEo/0x204:3981x2444/1500x843/2026/12/30/6b354af85563f263354183.jpg",
+      "fond_photo_requete": "loi de finances 2027 Assemblée nationale vote",
+      "text": "Presque tout validé.",
+      "cta": "Envoie-la à celui qui paie.",
+      "dialogue": [
+        {
+          "qui": "narrateur",
+          "texte": "Envoie ça à celui qui paie sans voir où ça va. Presque tout validé.",
+          "expression": "content"
+        }
+      ],
+      "duration": 6.5
+    }
+  ]
+}
