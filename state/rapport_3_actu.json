@@ -1,43 +1,46 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "compte": "actu",
-  "source": "state/stats_actu.json (35 publications), state/abonnes_actu.json, travail/rapport8_actu.json, state/feedback_cm_actu.json",
+  "source": "state/stats_actu.json (35 publications, dernière le 25/12), state/abonnes_actu.json (publications figées à 35 depuis le 25/12), travail/rapport8_actu.json, state/feedback_cm_actu.json, state/historique_actu.json",
   "donnees_maigres": true,
   "classement": [
     {"date": "2026-10-18", "vues": 1156, "reach": 1003, "interactions": 20, "sujet": "Macron au concert / 17 octobre (actu forte)"},
-    {"date": "2026-10-18", "vues": 191, "reach": 171, "interactions": 5, "sujet": "Casseurs ou revendications (idées reçues)"},
-    {"date": "2026-10-25", "vues": 130, "reach": 110, "interactions": 1, "sujet": "Macron au concert Céline Dion (question)"},
+    {"date": "2026-10-17", "vues": 348, "reach": 305, "interactions": 4, "sujet": "TikTok et émeutes du 17 octobre (actu forte)"},
     {"date": "2026-10-24", "vues": 244, "reach": 225, "interactions": 5, "sujet": "Aveu du ministre de l'Intérieur (actu forte)"},
+    {"date": "2026-10-18", "vues": 191, "reach": 171, "interactions": 5, "sujet": "Casseurs ou revendications (idées reçues)"},
     {"date": "2026-12-21", "vues": 189, "reach": 177, "interactions": 2, "sujet": "Interdiction de manifester en centre-ville"}
   ],
   "ce_qui_marche": [
-    "La vidéo la plus vue (1 156 vues, 20 interactions, 18/10) traite d'un sujet d'actu très fort, avec une question en légende. Attention : c'est aussi le jour d'un événement majeur, ce qui peut expliquer une part de la portée.",
-    "Les sujets d'actu forts dépassent 180 vues (18/10, 24/10, 21/12) contre 10 à 52 vues pour des vidéos récentes sans sujet fort (9/11 : 26 ; 14/12 : 52 ; 25/12 : 10)."
+    "Les 3 meilleures vidéos traitent des mobilisations du 17 octobre, avec chiffres en titre (1 156, 348, 244 vues).",
+    "La meilleure (18/10) est aussi le jour d'un événement majeur : une part de sa portée vient peut-être de l'actu, pas du format."
   ],
   "ce_qui_ne_marche_pas": [
     "Portée très faible depuis novembre : sur les 10 dernières vidéos, 712 comptes atteints pour 4 interactions (environ 0,6 %).",
-    "Dernière vidéo (25/12, Noël) : 10 vues, 6 comptes atteints, 0 interaction.",
+    "Sujets légers les plus faibles : 1X NEO (23/12) 45 vues, Noël (25/12) 10 vues.",
     "Abonnés stables à 7 depuis le 26/10 (4 le 18/10) : aucune croissance nette depuis deux mois."
   ],
   "enseignements": [
-    "Sur 35 publications, la médiane est de 114 vues, la moyenne de 146 : les chiffres sont portés par quelques pics.",
-    "Les 10 dernières vidéos ont une médiane de 54 vues contre 114 sur l'ensemble : la tendance récente est à la baisse.",
-    "Ne rien conclure sur un format à partir de deux vidéos (23/12 : 45 vues ; 25/12 : 10 vues)."
+    "Sur 35 publications : médiane 114 vues, moyenne 146,5. Les chiffres reposent sur quelques pics.",
+    "Les 10 dernières vidéos : médiane 54 vues, moyenne 78. La tendance récente est à la baisse.",
+    "Commentaires comptés (3 : 18/10 x2, 17/12 x1) mais texte absent : aucune question, demande ou critique exploitable."
+  ],
+  "doutes_donnees": [
+    "Aucune statistique après le 25/12. L'historique liste des jobs du 29/12 et du 31/12 (le 31/12 est encore au statut rendu_en_cours) : je ne peux pas confirmer leur publication ni leurs chiffres.",
+    "Commentaires_actu.json vide : pas d'analyse d'audience possible."
   ],
   "test": "Pendant 5 à 10 vidéos : sujets d'actu forts, avec une question fermée (oui ou non) en légende ; comparer la portée à la médiane des 10 dernières (54 vues).",
-  "commentaires": "Compteurs non nuls (2 le 18/10, 1 le 17/12) mais texte absent : rien à analyser. A vérifier côté récupération (agent 9).",
   "reperes_projection": {
     "vues_mediane": 54,
     "vues_mediane_35_posts": 114,
     "vues_moyenne_10_dernieres": 78,
     "meilleure": 1156,
     "interactions_moyennes_10_dernieres": 0.4,
-    "note": "Petit échantillon (7 abonnés, 35 publications) : projeter avec prudence, prévoir des vues basses (10 à 60) pour une vidéo sans sujet d'actu fort."
+    "note": "Petit échantillon (7 abonnés, 35 publications) : prévoir des vues basses (10 à 60) pour une vidéo sans sujet d'actu fort. Ne pas projeter au-delà."
   },
   "conseils_demarrage": [
     "Garder les sujets d'actu forts du jour et une question fermée en fin de vidéo.",
-    "Répondre aux commentaires à la main et récupérer leur texte pour savoir ce que dit l'audience.",
-    "Publier régulièrement sur 5 à 10 vidéos avant de changer de format."
+    "Faire récupérer le texte des commentaires avant toute analyse d'audience.",
+    "Publier sur 5 à 10 vidéos avant de changer de format."
   ],
-  "tes_notes": "Aucune note en attente pour l'agent 3 (agent 3, compte actu)."
+  "tes_notes": "Aucune note en attente pour l'agent 3 (compte actu)."
 }
