@@ -1,144 +1,76 @@
 {
-  "date": "2026-12-22",
+  "date": "2027-01-01",
   "compte": "actu",
-  "type": "resume_du_jour",
-  "remplace": "resume du jour du 2026-12-22 ; la strategie complete du 2026-12-21 (publications 32, mediane 114) est conservee dans les autres cles (objectif, monetisation, plan_action)",
-  "etat": {
+  "type": "complete",
+  "source": "state/stats_actu.json (35 publications, maj 31/12 20 h 54 UTC, dernière statistique par publication le 25/12), state/abonnes_actu.json (7 abonnés au 31/12), state/feedback_cm_actu.json, state/rapport_3_actu.json, travail/rapport8_actu.json, travail/rapport3_actu.md",
+  "statistiques_generales": {
     "abonnes": 7,
-    "abonnes_source": "state/abonnes_actu.json (dernier point 2026-12-22) : 4 au 18/10, 6 au 25/10, 7 depuis le 26/10",
-    "publications": 33,
-    "mediane_vues_32": 114,
-    "moyenne_vues_32": 152.6,
-    "moyenne_vues_10_dernieres": 94.2,
-    "mediane_vues_10_dernieres": 109.5,
-    "pic": {
-      "date": "2026-10-18",
-      "vues": 1156,
-      "portee": 1003,
-      "interactions": 20,
-      "lien": "https://www.instagram.com/reel/Deo1Sr6iZnW/"
-    },
-    "derniere_publication": {
-      "date": "2026-12-21",
-      "vues": 189,
-      "portee": 177,
-      "likes": 2,
-      "commentaires": 0,
-      "partages": 0,
-      "enregistrements": 0
-    },
-    "posts_avec_interaction": "19 sur 33",
-    "totaux": {
-      "likes": 47,
-      "commentaires": 3,
-      "partages": 0,
-      "enregistrements": 3
-    },
-    "source_stats": "state/stats_actu.json (maj 2026-12-22 14 h 55 UTC), relaye par agent 3 du 22/12 (travail/rapport3_actu.md)",
-    "mediane_vues_33": 114,
-    "moyenne_vues_33": 153.7
+    "abonnes_evolution": "4 le 18/10, 7 depuis le 26/10 : stable depuis 9 semaines",
+    "publications_recensees": 35,
+    "vues_mediane_35": 114,
+    "vues_moyenne_35": 146.5,
+    "vues_mediane_10_dernieres": 54,
+    "vues_moyenne_10_dernieres": 78,
+    "comptes_atteints_10_dernieres": 712,
+    "interactions_10_dernieres": 4,
+    "taux_interaction_10_dernieres": "environ 0,6 % (4 / 712)",
+    "meilleure_publication": {"date": "2026-10-18", "vues": 1156, "comptes_atteints": 1003, "sujet": "Macron au concert / 17 octobre"},
+    "commentaires_comptes": 3,
+    "commentaires_texte_disponible": false
   },
-  "objectif": {
-    "cap_abonnes": 1000,
-    "echeance": "2026-12-31",
-    "source": "message agent 3 du 2026-10-18 (state/messages/agent_3.json, id 3-2-10181613)",
-    "ecart": 993,
-    "rythme_observe": "+3 abonnes entre le 18/10 et le 26/10, puis 0 jusqu'au 20/12",
-    "lecture": "cap non atteignable au rythme observe : proposer au proprietaire un jalon realiste"
-  },
-  "monetisation": {
-    "conditions_programmes": "non sourcees dans les fichiers lus : aucun seuil ni montant affirme ici",
-    "sources_a_verifier": [
-      "programmes de monetisation Meta",
-      "partenariats de marque",
-      "affiliation",
-      "produits numeriques",
-      "dons (type Ko-fi : aucun signal relevé, zero question du public dans les fichiers)",
-      "reprise sur TikTok / YouTube Shorts"
-    ],
-    "statut": "recherche sourcee non faite (consigne : fichiers lus uniquement)"
-  },
+  "diagnostic": [
+    "La portée des 10 dernières publications est en baisse : médiane 54 vues contre 114 sur les 35 publications.",
+    "Les trois meilleures publications portent sur les mobilisations du 17 octobre (1 156, 348 et 244 vues) : l'actu forte tire la portée.",
+    "Les sujets légers sont les plus faibles : 1X NEO 45 vues, Noël 10 vues.",
+    "Aucune conversion en abonnés depuis le 26/10 : le levier est la portée, pas la fidélisation.",
+    "Aucune analyse d'audience possible : le texte des 3 commentaires n'est pas récupéré."
+  ],
+  "doutes_donnees": [
+    "Pas de statistique par publication après le 25/12 : les publications des 29/12 et 31/12 ne sont pas confirmées dans stats_actu.json.",
+    "commentaires_actu.json est vide alors que 3 commentaires sont comptés."
+  ],
   "plan_action": [
     {
-      "quand": "2026-12-21",
-      "qui": "propriétaire / agent 3",
-      "action": "publier au rythme regulier, prevu 2026-12-21 08 h (state/strategie_12.json du 20/12)"
+      "id": 1,
+      "action": "Faire vérifier la collecte des statistiques par le workflow GitHub (publications après le 25/12 absentes).",
+      "responsable": "agent 3 (vérification des données) avec mise à jour par GitHub Actions",
+      "mesure": "Toutes les publications de 2026 ont une statistique datée du 31/12 ou plus récente",
+      "echeance": "2027-01-04"
     },
     {
-      "quand": "2026-12-21",
-      "qui": "agent 9",
-      "action": "recuperer les textes des 3 commentaires comptes (state/commentaires_actu.json vide)"
+      "id": 2,
+      "action": "Récupérer le texte des commentaires (les 3 comptés) avant toute analyse d'audience.",
+      "responsable": "agent 9",
+      "mesure": "commentaires_actu.json contient le texte des 3 commentaires, ou le fichier explique pourquoi il est vide",
+      "echeance": "2027-01-05"
     },
     {
-      "quand": "2026-12-21",
-      "qui": "agent 3",
-      "action": "clore le test A/B du 18/10 comme non determine (state/test_ab_actu.json, gagnant null) : ne pas le reutiliser comme acquis"
-    },
-    {
-      "quand": "semaine du 21/12",
-      "qui": "agent 3 / agent 6",
-      "action": "test de la semaine : accroche qui nomme une personne ou une institution en premier mot, sur 4 posts ; garder la question ouverte en fin de legende (18 posts sur 32 avec interaction)"
-    },
-    {
-      "quand": "semaine du 21/12",
-      "qui": "propriétaire",
-      "action": "confirmer si la mention « voix et visuels IA » en bio a ete appliquee (statut inconnu dans les fichiers)"
-    },
-    {
-      "quand": "semaine du 21/12",
-      "qui": "propriétaire",
-      "action": "fixer un jalon realiste a la place du cap de 1000 abonnes au 31/12"
+      "id": 3,
+      "action": "Test de 5 à 10 vidéos d'actu forte du jour, avec une question fermée (oui ou non) en légende.",
+      "responsable": "agents 4, 5, 6 et 7 (choix du sujet et critique), agent 3 (mesure)",
+      "mesure": "Médiane de portée des 5 à 10 vidéos comparée à la médiane récente de 54 vues ; seuil de lecture fixé à l'avance : au-dessus de 54 vues, le test est positif",
+      "echeance": "2027-01-15"
     }
+  ],
+  "actions_semaine": [
+    "Vérifier les statistiques des publications du 29/12 au 31/12 (agent 3 avec GitHub).",
+    "Récupérer le texte des commentaires avant toute analyse d'audience (agent 9).",
+    "Lancer le test : 5 vidéos d'actu forte avec une question fermée en légende."
   ],
   "risques": [
-    "echantillon de 32 posts avec un seul pic : conclusions fragiles",
-    "pas de texte de commentaire : aucun signal de demande, aucun contact de marque, media ou ONG releve dans les fichiers",
-    "legendes qui citent des articles de presse : droits a verifier",
-    "contenu IA et actualite politique : regles Meta non verifiees ici",
-    "test A/B du 18/10 non tranche"
+    {"risque": "Petit échantillon : 7 abonnés et 35 publications, les moyennes reposent sur quelques pics.", "parade": "Ne pas projeter au-delà de la médiane récente ; prévoir 10 à 60 vues sans sujet fort."},
+    {"risque": "Le pic du 18/10 coïncide avec un événement majeur : il n'est pas un format acquis.", "parade": "Ne reproduire le format que sur une actu équivalente, et le vérifier par le test."},
+    {"risque": "Données manquantes après le 25/12 : une baisse apparente peut venir de la collecte.", "parade": "Action 1 avant toute conclusion sur la tendance."},
+    {"risque": "Absence de texte de commentaires : aucune lecture de l'audience possible.", "parade": "Action 2 ; aucune réponse proposée tant que le texte n'est pas disponible."}
   ],
-  "questions_ouvertes": {
-    "agent_3": [
-      "ratio vues/interactions par format du 30/11 (29 videos) absent de state/rapport_3_actu.json (question du 02/12, id 3-12-12021627)",
-      "confirmer la mediane de reference 116 (message 19/11) face a 114 releve le 20/12"
-    ],
-    "agent_9": [
-      "confirmer si les commentaires du 18/10 (2) et du 17/12 (1) ont ete lus : non recuperes, state/commentaires_actu.json vide (question du 02/12, id 9-9-12021627)"
-    ]
+  "reperes_agent_7": {
+    "vues_mediane_recentes": 54,
+    "vues_meilleure": 1156,
+    "fourchette_sans_sujet_fort": "10 à 60 vues"
   },
-  "note_routage": "aucune note envoyee aux agents 3 et 9 : a router par le Manager",
-  "sources": [
-    "state/stats_actu.json",
-    "state/abonnes_actu.json",
-    "state/feedback_cm_actu.json",
-    "state/rapport_3_actu.json",
-    "travail/rapport3_actu.md",
-    "travail/rapport8_actu.json",
-    "state/test_ab_actu.json",
-    "state/commentaires_actu.json",
-    "state/messages/agent_3.json",
-    "state/messages/agent_9.json"
-  ],
-  "actions_du_jour": [
-    {
-      "quand": "2026-12-23",
-      "qui": "agent 3",
-      "action": "mesurer a J+2 les vues du 21/12 (189 au 22/12) ; reconduire le format si les vues tiennent et restent au-dessus de la mediane 114"
-    },
-    {
-      "quand": "semaine du 22/12",
-      "qui": "agent 3 / agent 6",
-      "action": "lancer le test de la semaine sur 4 posts : question ouverte en fin de legende contre legende sans question, meme format, meme heure ; mesure a J+2 (vues, portee, partages, enregistrements)"
-    },
-    {
-      "quand": "2026-12-23",
-      "qui": "agent 9",
-      "action": "recuperer le texte du commentaire du 17/12 (commentaires_actu.json vide) pour pouvoir le classer"
-    }
-  ],
-  "corrections": [
-    "Rapport agent 9 du 22/12 : le 21/12 (189 vues) n'est pas la meilleure vue depuis le 18/10 hors pic ; depuis le 18/10, le 24/10 (244 vues) est au-dessus, le 21/12 est 3e (pic du 18/10 exclu, 189 < 244).",
-    "Moyenne des 10 dernieres publications : 94,2 (et non 87,1, valeur de la strategie du 21/12 avant mise a jour)."
-  ],
-  "lecture_objectif": "Objectif de 1000 abonnes au 31/12 : non atteignable au rythme observe (7 abonnes, stables depuis le 26/10). A reformuler par un jalon realiste dans le resume de strategie complete du lundi 28/12."
+  "reponses_agents": {
+    "agent_9": "Récupérer le texte des commentaires (action 2). Aucune réponse proposée tant qu'il manque.",
+    "agent_3": "Vérifier la collecte après le 25/12 (action 1). Conserver le test de la semaine (action 3)."
+  },
+  "notes_a_marquer_lues": []
 }
