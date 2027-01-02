@@ -1,0 +1,12 @@
+{
+  "id": "actu-20270102-0800",
+  "agent": 7,
+  "etape": "precritique",
+  "decision": "go",
+  "raison": "Aucun défaut bloquant : faits sourcés (France 24, L'Express du 1er janvier 2027, titres du dossier), photos de presse du sujet sans crédit, aucune citation directe inventée, aucune accusation personnelle non prouvée. Variété confirmée par rapport à « Dernière vidéo » : accroche contre_intuitif (était affirmation_choc), fonctionnement debat (était chronologie_decision), musique orchestral (était tension_piano), voix V1 (était V2), palette papier_journal (était encre_nuit). Voix présente dans 7_spec via voix_override (narrateur, mascotte). Photos réelles sur 6 scènes sur 14 (DA) et 6 sur 14 (scénario).",
+  "corrections": [
+    "Non bloquant, cohérence : la liste des scènes de 6_da.json ne suit pas le scénario 5_scenario.json (types et ordre différents, ex. scène 2 : pd_flux dans le scénario, pd_objet dans la DA ; scène 7 : photo dans le scénario, checklist dans la DA). La consigne « un plan par plan du scénario, même ordre » n'est pas respectée. À corriger dans 7_spec (scénario comme référence).",
+    "Non bloquant, finition : dialogue total d'environ 175 mots au lieu de 160-170 visés ; voix rapide, pas de blanc bloquant.",
+    "Non bloquant, formulation : « Il concède n'avoir pas tout réussi » est une reprise du titre France 24, pas une citation directe ; garder la formulation sans guillemets."
+  ]
+}

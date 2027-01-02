@@ -1,0 +1,298 @@
+{
+  "id": "actu-20270102-0800",
+  "compte": "actu",
+  "theme": {
+    "fond": "#F3EDE0",
+    "texte": "#141414",
+    "accent": "#D7261E",
+    "accent2": "#141414",
+    "police_titre": "Rubik",
+    "police_texte": "Rubik",
+    "bandeau": null,
+    "grille": false,
+    "style": "pixeldoc",
+    "palette_nom": "papier_journal",
+    "palette": [
+      "#F3EDE0",
+      "#E4DACB",
+      "#141414",
+      "#D7261E",
+      "#7A7A7A"
+    ],
+    "mise_en_page": "jt",
+    "titre": "DÉCODÉ ACTU · VŒUX ET BUDGET 2027",
+    "tenues": {
+      "narrateur": "classique",
+      "mascotte": "classique"
+    }
+  },
+  "variete": {
+    "accroche": "contre_intuitif",
+    "trend": "aucune (sujet de la veille actu)",
+    "fonctionnement": "debat",
+    "mise_en_page": "jt",
+    "musique": "orchestral",
+    "voix": "V1",
+    "palette": "papier_journal"
+  },
+  "voix_override": {
+    "narrateur": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte": "chatterbox:fr?exag=0.6&cfg=0.4",
+    "mascotte_effet": "aucun"
+  },
+  "musique": {
+    "genre": "orchestral",
+    "volume": 0.4,
+    "ambiance_globale": "tension",
+    "ambiance_par_scene": {
+      "1": "tension",
+      "2": "tension",
+      "3": "tension",
+      "4": "tension",
+      "5": "curieux",
+      "6": "curieux",
+      "7": "curieux",
+      "8": "tension",
+      "9": "tension",
+      "10": "tension",
+      "11": "tension",
+      "12": "tension",
+      "13": "tension",
+      "14": "tension"
+    }
+  },
+  "sfx": {
+    "1": [
+      "impact"
+    ],
+    "2": [
+      "whoosh"
+    ],
+    "3": [
+      "pop"
+    ],
+    "4": [
+      "whoosh"
+    ],
+    "5": [
+      "pop"
+    ],
+    "6": [
+      "whoosh"
+    ],
+    "7": [
+      "pop"
+    ],
+    "8": [
+      "whoosh"
+    ],
+    "9": [
+      "impact"
+    ],
+    "10": [
+      "pop"
+    ],
+    "11": [
+      "whoosh"
+    ],
+    "12": [
+      "pop"
+    ],
+    "13": [
+      "whoosh"
+    ],
+    "14": [
+      "ding"
+    ]
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "type": "hook",
+      "duree_s": 4.0,
+      "titre": "Macron : pas tout réussi",
+      "mot_fort": "pas tout réussi",
+      "energie": 3,
+      "prompt": "a French presidential podium with a microphone and a flag, pixel art, single object",
+      "fond_photo": "https://s.rfi.fr/media/display/d1210a58-e766-11f1-ad05-13439ca2fe89/w:1280/p:16x9/000-D8CW322.jpg",
+      "fond_photo_requete": "Emmanuel Macron voeux presidentiels 31 décembre 2026 allocution télévisée",
+      "title": "Macron : pas tout réussi"
+    },
+    {
+      "n": 2,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Un bilan télévisé",
+      "mot_fort": "bilan",
+      "energie": 2,
+      "prompt": "a politician in a suit seen from behind at a podium, pixel art, single object",
+      "etiquette": "Vœux"
+    },
+    {
+      "n": 3,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "titre": "Derniers vœux de président",
+      "mot_fort": "derniers",
+      "energie": 2,
+      "fond_photo": "https://i.la-croix.com/1400x933/709x402/2027/01/01/26259312-emmanuel-macron-lors-de-ses-derniers-voux-presiden.jpg",
+      "fond_photo_requete": "Emmanuel Macron derniers voeux de président 1er janvier 2027 télévision",
+      "lines": [
+        "Derniers vœux de président"
+      ]
+    },
+    {
+      "n": 4,
+      "type": "pd_flux",
+      "duree_s": 4.0,
+      "titre": "Le budget s'applique déjà",
+      "mot_fort": "s'applique",
+      "energie": 3,
+      "de": {
+        "label": "Bilan",
+        "prompt": "a blank printed page with a small chart, pixel art, single object"
+      },
+      "vers": {
+        "label": "Budget 2027",
+        "prompt": "a stack of euro coins, pixel art, single object"
+      },
+      "montant": "argent"
+    },
+    {
+      "n": 5,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "titre": "Budget au 1er janvier",
+      "mot_fort": "1er janvier",
+      "energie": 3,
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/RNWO4SU34JGT5BCFTIHOYOM37U.jpg?auth=e6307b312f23beb06de596ab049948d8d3ac609039c494bccc0db7f937df9f7c&width=1200&height=630&quality=85&focal=2145%2C545",
+      "fond_photo_requete": "budget 2027 entrée en vigueur 1er janvier 2027 France Assemblée nationale",
+      "lines": [
+        "Budget au 1er janvier"
+      ]
+    },
+    {
+      "n": 6,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Une première depuis trois ans",
+      "mot_fort": "trois ans",
+      "energie": 2,
+      "prompt": "a wall calendar page turned to January, pixel art, single object",
+      "etiquette": "Calendrier"
+    },
+    {
+      "n": 7,
+      "type": "checklist",
+      "duree_s": 4.0,
+      "titre": "Ce qui est confirmé",
+      "mot_fort": "confirmé",
+      "energie": 2,
+      "items": [
+        {
+          "texte": "Bilan : pas tout réussi",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Fidélité à la France",
+          "etat": "vrai"
+        },
+        {
+          "texte": "Budget au 1er janvier",
+          "etat": "vrai"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "titre": "Sa fidélité à la France",
+      "mot_fort": "fidélité",
+      "energie": 2,
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/VVUDB2IZFJCCZCQ4VWO5OHNQIY.JPG?auth=0bb1e1cc7c6a9581a8fa578cad7d526a3c50873fa97540d7472704f7b7a10292&width=1200&height=630&quality=85&focal=2922%2C2328",
+      "fond_photo_requete": "Emmanuel Macron discours voeux 2027 pupitre drapeau français",
+      "lines": [
+        "Sa fidélité à la France"
+      ]
+    },
+    {
+      "n": 9,
+      "type": "pd_tampon",
+      "duree_s": 4.0,
+      "titre": "Il le concède lui-même",
+      "mot_fort": "concède",
+      "energie": 3,
+      "tampon": "VÉRIDIQUE",
+      "prompt": "a microphone on a podium in a dim studio, pixel art, single object"
+    },
+    {
+      "n": 10,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "titre": "Le budget en vigueur",
+      "mot_fort": "en vigueur",
+      "energie": 3,
+      "fond_photo": "https://www.lexpress.fr/resizer/v2/ZOMOINLXOVEK5LKFET2XBXF2YA.jpg?auth=0b971b46398bc235eb5d969851cd04cd4946701cc2ea26a385ede179ad318fcc&width=1200&height=630&quality=85&focal=3764%2C1789",
+      "fond_photo_requete": "budget 2027 loi de finances France entrée en vigueur janvier 2027",
+      "lines": [
+        "Le budget en vigueur"
+      ]
+    },
+    {
+      "n": 11,
+      "type": "pd_versus",
+      "duree_s": 4.0,
+      "titre": "Le même jour",
+      "mot_fort": "même jour",
+      "energie": 2,
+      "gauche": {
+        "label": "Vœux",
+        "prompt": "a microphone on a podium, pixel art, single object"
+      },
+      "droite": {
+        "label": "Budget",
+        "prompt": "a stack of euro coins, pixel art, single object"
+      },
+      "verdict": "Le 1er janvier"
+    },
+    {
+      "n": 12,
+      "type": "kinetic",
+      "duree_s": 4.0,
+      "titre": "Et les Français, eux ?",
+      "mot_fort": "eux",
+      "energie": 3,
+      "fond_photo": "https://www.challenges.fr/_ipx/f_jpg&enlarge_true&s_1200x630/cha/static/2026-12/67086.HR_0.jpg%3FVersionId=kcp6TSX04RQ_.JzPB2spyd.hheaiInu3",
+      "fond_photo_requete": "budget 2027 France 1er janvier 2027 Parlement adoption",
+      "lines": [
+        "Et les Français, eux ?"
+      ]
+    },
+    {
+      "n": 13,
+      "type": "pd_objet",
+      "duree_s": 4.0,
+      "titre": "Fin de mandat en 2027",
+      "mot_fort": "2027",
+      "energie": 2,
+      "prompt": "a calendar page marked 2027 with a red circle, pixel art, single object",
+      "etiquette": "2027"
+    },
+    {
+      "n": 14,
+      "type": "outro",
+      "duree_s": 4.0,
+      "titre": "Dites-le en commentaire",
+      "mot_fort": "commentaire",
+      "energie": 3,
+      "prompt": "a folded French flag on a newspaper, pixel art, single object",
+      "text": "Vous avez un avis ?",
+      "cta": "Dites-le en commentaire"
+    }
+  ],
+  "consignes_animation": "Rythme : un plan toutes les 4 s, 14 scènes, durée 56 s, un plan par plan du scénario dans le même ordre. Titres 3 à 5 mots, mot_fort en accent rouge #D7261E ; texte noir #141414 sur crème #F3EDE0. Scènes 1, 3, 5, 8, 10, 12 : photos réelles du sujet en fond assombri (fond_photo + fond_photo_requete), pd_* animées entre elles. Scènes 4 (flux) et 11 (versus) animées. Scène 9 : tampon VÉRIDIQUE qui s'écrase. Pas de visage réel généré : dirigeant vu de dos seulement.",
+  "evolution_charte": "aucune (palette papier_journal pour cette vidéo seulement)",
+  "messages_traites": [],
+  "message_au_proprietaire": "DA actu-20270102-0800 : style pixeldoc, palette papier_journal, mise en page jt, voix V1, musique orchestral. 14 scènes de 4 s (56 s). 6 scènes en photo réelle (Macron et budget 2027, URL du dossier), pd_flux et pd_versus animés. Tous les titres sont tirés des faits vérifiés (France 24, L'Express du 1er janvier 2027)."
+}
