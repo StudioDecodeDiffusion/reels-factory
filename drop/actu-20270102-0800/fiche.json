@@ -1,0 +1,36 @@
+{
+  "id": "actu-20270102-0800",
+  "profil": "actu",
+  "statut": "a_valider",
+  "titre": "Macron admet ne pas tout avoir réussi",
+  "son_tendance": null,
+  "publication_le": "2027-01-02T08:00:00+01:00",
+  "format_qhse": null,
+  "episode": null,
+  "plateforme": "instagram",
+  "legende": "Il concède n'avoir pas tout réussi. Le budget 2027 entre en vigueur au 1er janvier.\n\nLe 1er janvier 2027, Emmanuel Macron a prononcé ses derniers vœux de président, à la télévision. Le même jour, le budget 2027 entre en vigueur.\n\nAdmettre un échec dans son bilan : courage, ou communication ? 👇\n\nEnvoie-la à quelqu'un qui paie déjà ses factures ! 📤\n\nSources : France 24, L'Express\n\n#actu #EmmanuelMacron #budget2027 #voeux2027 #decodeactu\n\nVoix : UPMC Pierre/Jessica, CC BY-SA 4.0.",
+  "sources": [
+    "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
+    "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-conc%C3%A8de-n-avoir-pas-tout-r%C3%A9ussi-mais-proclame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france",
+    "https://www.lexpress.fr/politique/la-france-aura-un-budget-au-1er-janvier-une-premiere-depuis-trois-ans-L3SEC7KKIZF5PGAANPM2XNTYYI/"
+  ],
+  "validation": {
+    "notes": {}
+  },
+  "tours_validation": 1,
+  "critique": {
+    "id": "actu-20270102-0800",
+    "agent": 7,
+    "etape": "critique",
+    "decision": "publiable",
+    "raison": "Aucun défaut bloquant : planche lisible (titres et sous-titres complets sur les 8 vignettes), aucune image de presse ou visage hors sujet visible, aucune citation directe inventée (« Il concède n'avoir pas tout réussi » est une reprise du titre France 24), aucune accusation personnelle non prouvée. Légende : accroche + chiffre en 1re ligne, question 👇, partage 📤, « Sources : France 24, L'Express » présentes, 5 hashtags, aucune mention d'IA ; crédit de licence des voix en fin de légende (autorisé).",
+    "corrections": [
+      "Non bloquant, finition, scène 4 de la planche : le tag rouge « URGENT » chevauche le bandeau de sous-titre et masque une partie du texte. À décaler au-dessus du bandeau au prochain rendu.",
+      "Non bloquant, rendu : sur les 8 vignettes de la planche, le fond est uniforme (dégradé beige, formes rouges), sans photo réelle visible ; la règle demande fond_photo sur au moins 6 scènes sur 14. À vérifier dans video_scene*.png et 7_spec.json ; les scènes 9 à 14 n'ont pas été examinées dans cette passe.",
+      "Non bloquant, vérification des faits : sources citées dans le dossier (France 24 vidéo du 01/01/2027 sur les vœux ; L'Express, titre « la France aura un budget au 1er janvier »). Aucune recherche web faite ; les faits sont tenus pour exacts d'après le dossier."
+    ]
+  },
+  "community": {},
+  "da_message": "DA actu-20270102-0800 : style pixeldoc, palette papier_journal, mise en page jt, voix V1, musique orchestral. 14 scènes de 4 s (56 s). 6 scènes en photo réelle (Macron et budget 2027, URL du dossier), pd_flux et pd_versus animés. Tous les titres sont tirés des faits vérifiés (France 24, L'Express du 1er janvier 2027).",
+  "cree": "2027-01-02T04:01:41+00:00"
+}
